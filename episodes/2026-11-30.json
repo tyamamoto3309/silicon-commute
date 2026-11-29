@@ -1,0 +1,1177 @@
+{
+  "date": "2026-11-30",
+  "published": "2026-11-30T07:38:21+09:00",
+  "title_en": "Apple Leadership Shift, Nvidia Hearings, and Spain's Election Swing",
+  "title_ja": "Apple首脳交代、NVIDIA公聴会決定、スペイン総選挙で右派勝利",
+  "summary_ja": "Appleの新体制への移行やNVIDIAの米議会公聴会の日程決定など最新のテック動向を詳しく解説します。デジタルヘルスではGE HealthCare傘下企業による脳MRI解析AIのFDA申請を取り上げます。さらにスペイン総選挙での右派勝利や日銀利上げ観測、スイスの武器輸出規制緩和など世界の重要ニュースをお届けします。",
+  "duration": 1214.5,
+  "audio": {
+    "file": "2026-11-30.mp3",
+    "bytes": 9716606,
+    "release_tag": "ep-2026-11-30"
+  },
+  "word_count": 2163,
+  "ja_chars": 1444,
+  "hosts": [
+    "Alex",
+    "Mika"
+  ],
+  "models": {
+    "select": "gemini-3.8-flash",
+    "write": "gemini-3.8-flash",
+    "revise": "gemini-3.8-flash",
+    "tts": "gemini-3.8-flash-tts"
+  },
+  "segments": [
+    {
+      "kind": "intro",
+      "heading_en": "Monday Morning Briefing",
+      "heading_ja": "月曜朝のニュースブリーフィング",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Good morning. It is Monday, November 30. Welcome to Commute News, your quick guide to tech, global business, and science.",
+          "ja": "おはようございます。11月30日月曜日、テクノロジーや世界経済、科学の要点をお届けするCommute Newsです。",
+          "t": 0.0
+        },
+        {
+          "speaker": "Mika",
+          "en": "Good morning, Alex. We have an unusually packed lineup of major developments from over the weekend.",
+          "ja": "おはようございます、Alex。今週末は非常に多くの重要な動きがありましたね。",
+          "t": 8.13
+        },
+        {
+          "speaker": "Alex",
+          "en": "Indeed. We start in Silicon Valley, where Apple is adjusting to a historic executive transition as John Ternus takes charge following Tim Cook's departure.",
+          "ja": "その通りです。まずはシリコンバレーから、Tim Cook氏の退任を受けてJohn Ternus氏が指揮を執る歴史的な首脳交代を迎えたAppleの動きです。",
+          "t": 15.04
+        },
+        {
+          "speaker": "Mika",
+          "en": "Then we examine Nvidia facing high-stakes congressional hearings, and SpaceX strongly rejecting claims that Starlink helped a fatal drone strike.",
+          "ja": "続いて、米議会公聴会を控えるNVIDIAや、ドローン攻撃への関与報道を断固否定したSpaceXの話題を取り上げます。",
+          "t": 25.07
+        },
+        {
+          "speaker": "Alex",
+          "en": "We also cover Google halting Belgian data center construction, Amazon buying AI chip tech, brain MRI tools, and major elections in Europe.",
+          "ja": "さらに、ベルギーでAIデータセンター建設を止めたGoogle、Amazonの独自半導体技術取得、脳MRI診断AI、そして欧州の選挙情勢まで網羅します。",
+          "t": 34.54
+        },
+        {
+          "speaker": "Mika",
+          "en": "Let us dive right into our first tech story.",
+          "ja": "それでは早速、最初のテックニュースから見ていきましょう。",
+          "t": 43.62
+        }
+      ],
+      "lang": "en",
+      "t": 0.0
+    },
+    {
+      "kind": "story",
+      "heading_en": "Apple Leadership Enters New Chapter Under John Ternus",
+      "heading_ja": "Apple新時代、John Ternusが率いる新体制の船出",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our top tech story looks closely at the leadership transition at Apple. Tim Cook has formally stepped down as chief executive officer, and John Ternus is now leading the company.",
+          "ja": "最初のテックニュースは、Appleの首脳交代について詳しく見ていきます。Tim Cook氏が正式にCEOを退任し、現在はJohn Ternus氏が会社を率いています。",
+          "t": 47.47
+        },
+        {
+          "speaker": "Mika",
+          "en": "This is a massive moment for global tech. What role did Tim Cook play before stepping aside?",
+          "ja": "世界のテック業界にとって極めて大きな節目ですね。Tim Cook氏は退任前、どのような役割を果たしたのでしょうか？",
+          "t": 58.78
+        },
+        {
+          "speaker": "Alex",
+          "en": "Tim Cook served as CEO for years and turned Apple into the most valuable firm in the world. He built a massive services ecosystem around hardware. Now, he has transitioned to become executive chairman of Apple's board of directors.",
+          "ja": "Tim Cook氏は長年CEOを務め、Appleを世界で最も価値ある企業に育て上げました。ハードウェアを取り巻く巨大なサービス事業を築き、現在は取締役会会長へ移行しています。",
+          "t": 65.3
+        },
+        {
+          "speaker": "Mika",
+          "en": "Who is John Ternus, and what background does he bring to Apple's top job?",
+          "ja": "John Ternus氏とはどのような人物で、トップとしてどのような経歴を持っているのですか？",
+          "t": 79.56
+        },
+        {
+          "speaker": "Alex",
+          "en": "John Ternus previously served as senior vice president of hardware engineering. In his own words, Tim Cook praised Ternus as having the mind of an engineer, the soul of an innovator, and the heart to lead with integrity. Ternus stated that he is profoundly grateful for the opportunity to carry Apple's mission forward.",
+          "ja": "Ternus氏は以前ハードウェアエンジニアリング担当上級副社長を務めていました。Cook氏は彼を「エンジニアの頭脳、革新者の魂、そして誠実さを兼ね備えた人物」と称賛し、Ternus氏もAppleの使命を前進させる機会に深く感謝していると述べました。",
+          "t": 85.02
+        },
+        {
+          "speaker": "Mika",
+          "en": "What will be the most urgent priorities on his desk?",
+          "ja": "彼のデスクにある最も緊急な優先課題は何でしょうか？",
+          "t": 104.19
+        },
+        {
+          "speaker": "Alex",
+          "en": "Ternus must accelerate Apple's artificial intelligence execution while designing popular next-generation devices. Furthermore, he has to navigate strict antitrust scrutiny across the European Union and the United States.",
+          "ja": "Ternus氏は魅力的な次世代機器を設計しつつ、AppleのAI戦略を加速させねばなりません。さらに、欧州連合や米国における厳しい独占禁止法の監視を切り抜ける必要があります。",
+          "t": 108.48
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, John Ternus must use his deep hardware expertise to drive Apple's AI transformation while managing heavy global regulatory scrutiny.",
+          "ja": "要するに、John Ternus氏は自らのハードウェアの専門知識を活かしてAppleのAI変革を推進し、同時に世界的な規制圧力に対処していかなければならないわけですね。",
+          "t": 122.13
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly right. It marks a decisive shift in how the tech giant designs and executes its core products.",
+          "ja": "まさにその通りです。Appleが基幹製品をどのように設計し実行していくかにおいて、決定的な転換点となります。",
+          "t": 131.65
+        }
+      ],
+      "lang": "en",
+      "t": 47.47
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "Appleで長年CEOを務めたTim Cook氏が会長職へ退き、ハードウェア担当重役だったJohn Ternus氏が新CEOに就任しました。世界最高峰の時価総額を誇る同社において、AI機能の統合や次世代機器の開発、そして欧米での独禁法規制への対応が新トップの手腕に委ねられています。",
+          "en": "",
+          "lang": "ja",
+          "t": 139.18
+        }
+      ],
+      "t": 139.18
+    },
+    {
+      "kind": "story",
+      "heading_en": "Nvidia CEO Jensen Huang Scheduled for Congressional Hearings",
+      "heading_ja": "NVIDIAのJensen Huang CEO、米議会で証言へ",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our second story brings significant political and technological tension from Washington. Nvidia chief executive Jensen Huang and general counsel Tim Teter are scheduled to appear before United States congressional committees this week.",
+          "ja": "2つ目のニュースは、ワシントンから政治とテクノロジーの緊迫した話題です。NVIDIAのJensen Huang CEOとTim Teter法務総顧問が今週、米議会委員会に出席する予定となりました。",
+          "t": 162.77
+        },
+        {
+          "speaker": "Mika",
+          "en": "What is the exact schedule for these congressional hearings?",
+          "ja": "議会での公聴会の正確な日程はどうなっていますか？",
+          "t": 177.89
+        },
+        {
+          "speaker": "Alex",
+          "en": "On Tuesday, Huang sits down for a private, closed-door session with three House panels, including the intelligence and foreign affairs committees. On Wednesday, Tim Teter faces House questioning. Then on Thursday, Huang will testify in a public hearing before the Senate Banking Committee.",
+          "ja": "火曜日、Huang氏は情報特別委員会や外交委員会を含む下院3委員会による非公開聴取に臨みます。水曜日にはTeter氏が下院の尋問を受け、木曜日にはHuang氏が上院銀行委員会の公開公聴会で証言します。",
+          "t": 182.83
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why are lawmakers focusing so heavily on Nvidia?",
+          "ja": "議員らはなぜこれほどNVIDIAに焦点を当てているのですか？",
+          "t": 201.09
+        },
+        {
+          "speaker": "Alex",
+          "en": "Lawmakers are investigating how advanced American AI chips reached Chinese data centers. Singapore-based Megaspeed International bought nearly five billion dollars in advanced Nvidia chips, and lawmakers suspect intermediaries smuggled those processors into China.",
+          "ja": "議員らは最先端の米国製AI半導体がどのように中国のデータセンターに届いたのかを調査しています。シンガポールのMegaspeed社が約50億ドル相当のNVIDIA製チップを購入しており、仲介業者がそれらを中国へ密輸した疑いが持たれています。",
+          "t": 205.34
+        },
+        {
+          "speaker": "Mika",
+          "en": "What personal questions will committee leaders put forward?",
+          "ja": "委員会幹部はどのような個人的な質問を投げかける予定ですか？",
+          "t": 222.14
+        },
+        {
+          "speaker": "Alex",
+          "en": "Incoming House intelligence chair Jim Himes stated lawmakers will ask Huang what confidential information he gave to Alice Huang, a suspected Chinese intelligence operative. Representative Ro Khanna also plans to press him on whether intermediaries used Singapore to bypass export controls.",
+          "ja": "下院情報特別委員会のJim Himes次期委員長は、中国情報工作員と疑われるAlice Huang氏にどのような機密情報を渡したのかを追及すると述べました。またRo Khanna議員も、シンガポールを経由して輸出規制を回避した経緯を問いただす方針です。",
+          "t": 227.02
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, American lawmakers are conducting formal closed and public hearings to determine if Nvidia chips or technology roadmaps leaked to China.",
+          "ja": "要するに、米議員らは非公開および公開の公聴会を開き、NVIDIAの半導体や技術ロードマップが中国に流出したかどうかを厳しく調査するわけですね。",
+          "t": 245.34
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, and these hearings could lead directly to much tougher semiconductor export control laws.",
+          "ja": "はい、これらの公聴会は、より厳格な半導体輸出管理法の制定に直接つながる可能性があります。",
+          "t": 255.52
+        }
+      ],
+      "lang": "en",
+      "t": 162.77
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "NVIDIAのJensen Huang CEOが今週、米議会で証言することが決まりました。火曜日に下院情報委員会などの非公開聴取、水曜日に法務総顧問の証言、木曜日に上院銀行委員会の公開公聴会が開かれます。シンガポール経由での中国への先端チップ密輸疑惑や、中国当局関係者とされる人物への情報漏洩の有無が追及されます。",
+          "en": "",
+          "lang": "ja",
+          "t": 262.44
+        }
+      ],
+      "t": 262.44
+    },
+    {
+      "kind": "story",
+      "heading_en": "SpaceX Denies Report That Starlink Aided Drone Attack",
+      "heading_ja": "SpaceX、イランの米軍攻撃へのStarlink利用報道を全面否定",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our third story concerns the intersection of commercial space technology and global military conflict. SpaceX has issued a vehement denial against a published story in The Washington Post over the weekend.",
+          "ja": "3つ目のニュースは、民間宇宙技術と世界的な軍事紛争の交差点に関する話題です。SpaceXは週末、The Washington Post紙に掲載された報道に対して強い否定声明を発表しました。",
+          "t": 288.99
+        },
+        {
+          "speaker": "Mika",
+          "en": "What specifically did the newspaper report allege about Starlink?",
+          "ja": "その新聞報道は、具体的にStarlinkについてどのような疑惑を伝えたのですか？",
+          "t": 301.73
+        },
+        {
+          "speaker": "Alex",
+          "en": "The Post reported on a classified summer military briefing shared with Defense Secretary Pete Hegseth. The report alleged Iranian armed forces used Starlink satellite internet for command and control to supervise a drone strike on March 1, 2026, at Port Shuaiba in Kuwait, which tragically killed six United States service members.",
+          "ja": "同紙は、ヘグセス国防長官に共有されたとされる軍の機密報告書を報じました。イラン軍が衛星通信Starlinkを指揮統制に使い、2026年3月1日にクウェートのシュアイバ港で米兵6人が死亡したドローン攻撃を遠隔指揮したと伝えています。",
+          "t": 306.72
+        },
+        {
+          "speaker": "Mika",
+          "en": "How did SpaceX and government officials respond to these claims?",
+          "ja": "SpaceXや政府関係者はこれらの主張にどう反応したのでしょうか？",
+          "t": 326.44
+        },
+        {
+          "speaker": "Alex",
+          "en": "SpaceX published a formal statement calling the article patently false and grossly inaccurate. The company insisted it has zero internal or Pentagon evidence of Iranian military use and demanded an immediate retraction and apology. A Pentagon spokesperson also stated they are not aware of any such report.",
+          "ja": "SpaceXは声明を発表し、記事は完全に虚偽で著しく不正確だと批判しました。同社は社内にも国防総省にもイラン軍利用の証拠は皆無だと主張し、即時撤回と謝罪を求めました。国防総省報道官も該当報告書の存在は把握していないとしています。",
+          "t": 331.37
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why has Starlink usage created so much debate in conflict areas?",
+          "ja": "なぜ紛争地域におけるStarlinkの運用がこれほど大きな議論を呼んでいるのですか？",
+          "t": 349.71
+        },
+        {
+          "speaker": "Alex",
+          "en": "Starlink operates without a license in Iran to assist dissidents facing state censorship. However, tracking dual-use commercial hardware in war zones is extremely complex, prompting SpaceX to enforce strict identification checks for high-speed airborne terminals.",
+          "ja": "Starlinkは国家検閲に直面する反体制派を支援するためイラン国内で無認可運用されています。しかし戦場での民生・軍事デュアルユース機器の追跡は極めて複雑で、SpaceXも高速飛行する端末に対して厳格な身元確認を実施するなどの措置を取っています。",
+          "t": 354.64
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, SpaceX rejected allegations that its satellite constellation guided a lethal strike on American soldiers, while Washington scrutinizes commercial space oversight.",
+          "ja": "要するに、SpaceXは自社の衛星通信網が米軍兵士への致命的な攻撃を誘導したという疑惑を全面否定し、ワシントンでは民間宇宙通信の監督体制に注目が集まっているわけですね。",
+          "t": 370.59
+        },
+        {
+          "speaker": "Alex",
+          "en": "Precisely. The debate over who ultimately controls dual-use space infrastructure during modern conflicts will only intensify.",
+          "ja": "その通りです。現代の紛争において、デュアルユースの宇宙インフラを最終的に誰が管理するのかという議論は今後ますます激しくなるでしょう。",
+          "t": 381.72
+        }
+      ],
+      "lang": "en",
+      "t": 288.99
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "SpaceXは、3月にクウェートで米兵6人が死亡したイランのドローン攻撃にStarlinkが使われたとするThe Washington Post紙の報道を「完全に誤り」と全面否定し、記事の撤回を求めました。国防総省も報告書の存在を否定しています。反体制派支援や軍事利用が交錯する中、民間衛星通信網の管理責任が浮き彫りになっています。",
+          "en": "",
+          "lang": "ja",
+          "t": 390.03
+        }
+      ],
+      "t": 390.03
+    },
+    {
+      "kind": "story",
+      "heading_en": "Google Halts Construction on Belgian AI Data Center",
+      "heading_ja": "Google、ベルギーのAIデータセンター建設を中断",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our fourth story moves across the Atlantic to Western Europe. Regional authorities in the Wallonia region of Belgium have ordered Google to halt construction immediately on a planned artificial intelligence data center.",
+          "ja": "4つ目のニュースは、大西洋を渡った西欧の話題です。ベルギーのワロン地域当局がGoogleに対し、計画中だったAIデータセンターの建設工事を直ちに中断するよう命じました。",
+          "t": 416.25
+        },
+        {
+          "speaker": "Mika",
+          "en": "What did Google do after receiving the order from regional officials?",
+          "ja": "地域当局からの命令を受けて、Googleはどのような対応を取りましたか？",
+          "t": 429.77
+        },
+        {
+          "speaker": "Alex",
+          "en": "Google ordered approximately three hundred construction workers off the fifty-hectare site on a former coal mine in Farciennes. A Wallonia government spokesperson labelled building on three hectares without valid amended permits a major offence.",
+          "ja": "Googleはファルシエンヌの旧炭鉱跡地にある50ヘクタールの現場から、約300人の建設作業員を退去させました。ワロン政府の報道官は、有効な修正許可なしに3ヘクタールを建設したことは重大な違反行為であると指摘しました。",
+          "t": 434.97
+        },
+        {
+          "speaker": "Mika",
+          "en": "What caused this permitting dispute between Google and local regulators?",
+          "ja": "Googleと地元規制当局の間でこの許可をめぐる対立が生じた原因は何ですか？",
+          "t": 449.93
+        },
+        {
+          "speaker": "Alex",
+          "en": "Google originally obtained approval for an air-cooled facility. However, it later requested permission to switch to water cooling, drawing water from the nearby River Sambre. Regional authorities refused the water cooling amendment over environmental drought concerns, yet construction continued.",
+          "ja": "Googleは当初、空冷式施設として認可を得ていました。しかしその後、近くのサンブル川から取水する水冷方式への変更を申請しました。地域当局は干ばつや環境への懸念からその変更を却下したものの、工事が続けられていました。",
+          "t": 455.3
+        },
+        {
+          "speaker": "Mika",
+          "en": "Are environmental advocates pushing back against these large tech installations?",
+          "ja": "環境活動家たちもこうした巨大テック施設に反対の声を上げているのですか？",
+          "t": 473.09
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. Activists from Greenpeace Belgium voiced strong objections against energy-guzzling and water-consuming infrastructure, and an appeal hearing is set for early 2027. Google reiterated that it has operated in Belgium for fifteen years and respects local environmental laws.",
+          "ja": "はい。グリーンピース・ベルギーなどの活動家は、膨大なエネルギーと水を消費するインフラに強く抗議しており、2027年初頭に審理が予定されています。Google側はベルギーで15年間活動しており、現地の環境法を尊重していると表明しています。",
+          "t": 478.9
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, water constraints and legal permit challenges forced Google to freeze its Belgian data center development.",
+          "ja": "要するに、水資源の制約と法的な許認可の問題によって、Googleはベルギーでのデータセンター建設の一時凍結に追い込まれたわけですね。",
+          "t": 495.52
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly, showing how physical resource limits are becoming a major roadblock for expanding artificial intelligence.",
+          "ja": "その通りです。物理的な資源の限界が、人工知能インフラの拡張にとって大きな障壁になりつつあることを示しています。",
+          "t": 503.55
+        }
+      ],
+      "lang": "en",
+      "t": 416.25
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "Googleはベルギー南部ファルシエンヌで進めていたAIデータセンターの工事を当局の命令により中断し、作業員約300人を撤収させました。サンブル川の水を利用する水冷方式への変更申請が却下されたにもかかわらず、3ヘクタールの敷地で違法に工事を続けたと指摘されています。AI施設の電力や水消費に対する反発が欧州で顕在化しています。",
+          "en": "",
+          "lang": "ja",
+          "t": 511.76
+        }
+      ],
+      "t": 511.76
+    },
+    {
+      "kind": "story",
+      "heading_en": "Amazon Expands Custom Silicon Push to Challenge Nvidia",
+      "heading_ja": "Amazon、独自AI半導体の展開を加速しNVIDIAに対抗",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our fifth tech story focuses on the escalating war for AI hardware supremacy. Amazon is accelerating its push into custom silicon by acquiring critical optimization technology from startup Decart.",
+          "ja": "5つ目のテックニュースは、激化するAIハードウェアの覇権争いに焦点を当てます。AmazonはスタートアップDecartから重要な最適化技術を取得し、自社製半導体の展開を加速させています。",
+          "t": 539.7
+        },
+        {
+          "speaker": "Mika",
+          "en": "What are the details of this deal, and how much is Amazon investing?",
+          "ja": "この取引の詳細はどのようなもので、Amazonはどれほどの投資を行っているのですか？",
+          "t": 552.97
+        },
+        {
+          "speaker": "Alex",
+          "en": "Reports value the transaction at around 7.5 billion dollars. Amazon is acquiring the core technology behind the Decart Optimization Stack and absorbing approximately one hundred skilled software engineers and researchers to improve its Trainium chip family.",
+          "ja": "報道によると取引規模は約75億ドルに達します。Amazonは「Decart Optimization Stack」の中核技術を取得し、Trainiumチップ群の向上のため約100名の熟練ソフトウェアエンジニアや研究者を迎え入れます。",
+          "t": 558.56
+        },
+        {
+          "speaker": "Mika",
+          "en": "How significant is Amazon's existing custom chip business today?",
+          "ja": "Amazonの既存の独自半導体事業は、現在どれほどの規模になっているのでしょうか？",
+          "t": 575.5
+        },
+        {
+          "speaker": "Alex",
+          "en": "Amazon's custom chip division, which includes Trainium and Graviton processors, has already surpassed twenty-five billion dollars in annual revenue run rate. Furthermore, Amazon plans to ship Trainium chips commercially to external data center operators starting in late 2027.",
+          "ja": "TrainiumやGravitonプロセッサを含むAmazonの独自半導体部門は、年率換算の売上高ですでに250億ドルを突破しています。さらに2027年後半からは、社外のデータセンター事業者への一般出荷も計画しています。",
+          "t": 580.84
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why does software optimization matter so much in competing against Nvidia?",
+          "ja": "NVIDIAに対抗する上で、なぜソフトウェアの最適化がそれほど重要なのでしょうか？",
+          "t": 598.92
+        },
+        {
+          "speaker": "Alex",
+          "en": "Most developers stay locked into Nvidia because of its proprietary CUDA software. Peter DeSantis, Amazon senior vice president, explained that efficient compute means better training and faster inference. Decart's tools make it seamless for customers to run complex models on Amazon chips without rewriting code.",
+          "ja": "多くの開発者はNVIDIA独自のCUDAソフトウェアに囲い込まれています。AmazonのPeter DeSantis上級副社長は、効率的な計算がより優れた学習と高速な推論をもたらすと説明しました。Decartのツールは、コードを書き直さずにAmazonのチップで複雑なモデルを実行できるようにします。",
+          "t": 604.87
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Amazon is investing billions in specialized compiler software to help customers migrate away from Nvidia GPUs.",
+          "ja": "要するに、Amazonは顧客がNVIDIA製GPUから移行しやすくなるよう、専用のコンパイラソフトウェアに巨額の投資を行っているわけですね。",
+          "t": 625.11
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. Breaking the software barrier is the key to competing in the custom silicon market.",
+          "ja": "はい。ソフトウェアの壁を突破することこそが、独自半導体市場で競合するための鍵となります。",
+          "t": 634.06
+        }
+      ],
+      "lang": "en",
+      "t": 539.7
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "Amazonは独自AI半導体「Trainium」の普及を加速するため、AI企業Decartの最適化技術を約75億ドルで取得し、約100人の技術者を獲得しました。同社の独自半導体部門はすでに年換算売上高250億ドルを超えています。NVIDIAの牙城であるCUDAの壁を崩し、2027年後半には外部データセンターへの販売も開始する計画です。",
+          "en": "",
+          "lang": "ja",
+          "t": 640.85
+        }
+      ],
+      "t": 640.85
+    },
+    {
+      "kind": "health",
+      "heading_en": "GE HealthCare Unit Seeks FDA Clearance for Brain MRI AI",
+      "heading_ja": "GE HealthCare傘下企業、脳MRI診断AIを米FDAに申請",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Turning now to digital health and medical imaging. A specialized subsidiary of GE HealthCare, called icometrix, has officially submitted two advanced artificial intelligence software applications to the United States Food and Drug Administration.",
+          "ja": "続いて、デジタルヘルスと医療画像診断のニュースです。GE HealthCare傘下の専門企業icometrixが、2つの高度なAIソフトウェアを米食品医薬品局（FDA）に正式申請しました。",
+          "t": 670.05
+        },
+        {
+          "speaker": "Mika",
+          "en": "What specific diagnostic problems do these new tools solve for clinicians?",
+          "ja": "これらの新しいツールは、臨床医にとってどのような具体的な診断課題を解決するのですか？",
+          "t": 685.97
+        },
+        {
+          "speaker": "Alex",
+          "en": "The first submission upgrades their multiple sclerosis tool to detect paramagnetic rim lesions. These specialized rim lesions serve as a key imaging biomarker for chronic active brain inflammation. Kelly Londy, president of MR at GE HealthCare, highlighted that this gives clinicians a meaningful way to quantify active lesions directly within hospital imaging workflows.",
+          "ja": "最初の申請は、多発性硬化症向けのツールを改良し、常磁性リム病変を検出する機能です。この特殊な病変は脳内の慢性活動性炎症の重要なバイオマーカーです。GE HealthCareのKelly Londy社長は、臨床医が画像診断ワークフローの中で活動性病変を客観的に定量化できる意義を強調しました。",
+          "t": 691.78
+        },
+        {
+          "speaker": "Mika",
+          "en": "And what does the second artificial intelligence software focus on?",
+          "ja": "そして、2つ目のAIソフトウェアは何に焦点を当てているのですか？",
+          "t": 715.05
+        },
+        {
+          "speaker": "Alex",
+          "en": "The second application, named icobrain tm, provides automated segmentation and precise volume measurements for brain tumors. Wim Van Hecke, chief executive of icometrix, explained that tracking both enhancing and non-enhancing tissue helps doctors see tumor progression more clearly over time.",
+          "ja": "2つ目の「icobrain tm」と呼ばれるツールは、脳腫瘍の自動セグメンテーションと正確な体積測定を提供します。icometrixのWim Van Hecke CEOは、造影組織と非造影組織の両方を追跡することで、医師が腫瘍の進行を長期的に明確に把握できると説明しています。",
+          "t": 720.45
+        },
+        {
+          "speaker": "Mika",
+          "en": "How will this improve daily hospital workflows and patient outcomes?",
+          "ja": "これは日々の病院の業務や患者の治療結果をどのように改善するのでしょうか？",
+          "t": 739.13
+        },
+        {
+          "speaker": "Alex",
+          "en": "Rather than radiologists manually inspecting hundreds of MRI slices and estimating lesion boundaries, AI delivers consistent and automated volumetric numbers within minutes. This helps neurologists evaluate whether drug therapies are actually stopping disease progression.",
+          "ja": "放射線科医が何百枚ものMRI画像を手作業で確認して病変の境界を推測する代わりに、AIが数分で一貫した体積測定値を算出します。これにより、神経内科医は薬物治療が病気の進行を確実に抑えているかどうかを評価できます。",
+          "t": 744.59
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, GE HealthCare is expanding its medical AI portfolio to give doctors objective data on multiple sclerosis and brain tumors.",
+          "ja": "要するに、GE HealthCareは医療AIの品揃えを拡充し、医師に多発性硬化症や脳腫瘍に関する客観的なデータを提供しようとしているわけですね。",
+          "t": 762.04
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly. Objective quantification makes neurological treatments far more precise and reliable.",
+          "ja": "まさにその通りです。客観的な定量化によって、神経疾患の治療ははるかに正確で信頼できるものになります。",
+          "t": 771.5
+        }
+      ],
+      "lang": "en",
+      "t": 670.05
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "health",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "GE HealthCare傘下のicometrixは、脳MRI画像解析AIの新たな510(k)申請を米FDAに提出しました。多発性硬化症の慢性活動性炎症を示す常磁性リム病変の自動検出と、脳腫瘍組織の体積変化を経時的に測定する機能の2点です。客観的な測定数値を迅速に提供することで、神経疾患の治療評価や個別化医療の進展が期待されています。",
+          "en": "",
+          "lang": "ja",
+          "t": 778.49
+        }
+      ],
+      "t": 778.49
+    },
+    {
+      "kind": "world",
+      "heading_en": "Right-Wing Bloc Wins Snap Election in Spain",
+      "heading_ja": "スペイン総選挙、右派勢力が過半数を獲得",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In world news, Spain has experienced a historic political realignment. A conservative and far-right coalition secured a decisive parliamentary majority in Sunday's high-turnout snap election.",
+          "ja": "国際ニュースでは、スペインで歴史的な政治的再編が起きました。日曜日の高い投票率となった前倒し総選挙で、保守と極右の連合が議会の明確な過半数を獲得しました。",
+          "t": 806.6
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why did Spain hold an early election right now?",
+          "ja": "なぜスペインは今、前倒し選挙を実施したのですか？",
+          "t": 819.29
+        },
+        {
+          "speaker": "Alex",
+          "en": "Socialist Prime Minister Pedro Sanchez called the snap vote in October after opposition parties blocked his sweeping housing crisis reform bill. However, his political gamble backfired. With over ninety-four percent of ballots counted, the conservative People's Party won about 133 seats, and the far-right Vox party captured around 52 seats.",
+          "ja": "社会党のPedro Sanchez首相は、包括的な住宅危機改革法案が野党に否決されたことを受け、10月に解散総選挙に踏み切りました。しかしその政治的賭けは裏目に出ました。開票率94％以上の時点で、保守の国民党が約133議席、極右のVoxが約52議席を獲得しました。",
+          "t": 823.52
+        },
+        {
+          "speaker": "Mika",
+          "en": "How did Prime Minister Sanchez react to the final election outcome?",
+          "ja": "Sanchez首相は最終的な選挙結果にどのように反応したのですか？",
+          "t": 845.08
+        },
+        {
+          "speaker": "Alex",
+          "en": "Sanchez officially conceded defeat in a courteous phone call to People's Party leader Alberto Nunez Feijoo. He stated that the progressive bloc was not strong enough to overcome the right, and pledged that his party will stand firm in opposition to defend progressive labour, climate, and social rights.",
+          "ja": "Sanchez氏は国民党のFeijoo党首に電話をかけて正式に敗北を認めました。同氏は革新派勢力が右派の結束を超えることができなかったと述べ、野党として労働や気候、人権などの成果を守るため毅然と立ち向かうと誓いました。",
+          "t": 850.48
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, the right-wing bloc secured over 185 seats, clearing the 176 threshold and opening the door for Vox to enter national government for the first time since Franco's era.",
+          "ja": "要するに、右派勢力が過半数の176議席を超える185議席以上を確保し、フランコ体制以降で初めて極右Voxが国政に参画する道が開かれたわけですね。",
+          "t": 869.75
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. This will bring significant shifts in Spain's economic policies and European Union cooperation.",
+          "ja": "はい。これにより、スペインの経済政策や欧州連合との連携に大きな変化がもたらされるでしょう。",
+          "t": 881.85
+        }
+      ],
+      "lang": "en",
+      "t": 806.6
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "スペインの解散総選挙で、中道右派の国民党が約133議席、極右Voxが約52議席を獲得し、合計で過半数の176議席を大きく突破しました。住宅法案否決を機に打って出た社会党のSanchez首相は敗北を認め、8年間の革新政権に終止符が打たれました。1975年の民主化以降で初めて極右政党が連立与党入りする見通しです。",
+          "en": "",
+          "lang": "ja",
+          "t": 889.64
+        }
+      ],
+      "t": 889.64
+    },
+    {
+      "kind": "world",
+      "heading_en": "Former BOJ Official Signals December Rate Hike",
+      "heading_ja": "元日銀理事、12月の利上げと来年2.25％への到達を予測",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Next, we examine monetary policy in Tokyo. Former Bank of Japan executive director Eiji Maeda has delivered an important forecast regarding upcoming interest rate hikes.",
+          "ja": "次に、東京の金融政策に目を向けます。日本銀行元理事の前田栄治氏が、今後の利上げ方針について重要な見通しを語りました。",
+          "t": 916.36
+        },
+        {
+          "speaker": "Mika",
+          "en": "What specific timeline did Maeda outline for the Bank of Japan?",
+          "ja": "前田氏は日銀の具体的なスケジュールについてどのように述べているのですか？",
+          "t": 928.05
+        },
+        {
+          "speaker": "Alex",
+          "en": "Maeda told Reuters that the central bank will likely raise its benchmark interest rate from 1.25 percent to 1.5 percent at its policy meeting this December. He then expects another hike to 1.75 percent in March 2027 following the annual spring wage negotiations.",
+          "ja": "前田氏はロイターの取材に対し、日銀が今年12月の金融政策決定会合で政策金利を1.25％から1.5％に引き上げる公算が大きいと語りました。さらに来年3月の春闘賃上げ結果を受けて1.75％への追加利上げを予想しています。",
+          "t": 933.36
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why does he believe interest rates could reach as high as 2.25 percent next year?",
+          "ja": "来年中に金利が2.25％にまで達する可能性があると考えるのはなぜですか？",
+          "t": 950.65
+        },
+        {
+          "speaker": "Alex",
+          "en": "Maeda explained that persistent imported inflation, driven by high Middle East energy costs and a weak Japanese yen, continues to push consumer prices higher. He noted that recent dips in global tech stocks were a healthy pullback rather than a reason for domestic recession fears.",
+          "ja": "前田氏は、中東情勢によるエネルギー高や円安を背景とした輸入インフレが物価を押し上げ続けていると説明しました。また最近の世界的なテック株の調整は健全なものであり、国内景気後退の要因にはならないと指摘しています。",
+          "t": 957.04
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Japan may face a much steeper monetary tightening path than general consensus estimates anticipated.",
+          "ja": "要するに、日本は市場の一般的なコンセンサス予想よりもはるかに急激な金融引き締め局面に直面する可能性があるわけですね。",
+          "t": 975.47
+        },
+        {
+          "speaker": "Alex",
+          "en": "Indeed. Businesses and home borrowers across Japan should prepare for borrowing costs to move higher.",
+          "ja": "その通りです。日本の企業や住宅ローン利用者は、借入コストの上昇に備える必要があります。",
+          "t": 983.85
+        }
+      ],
+      "lang": "en",
+      "t": 916.36
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "日銀元理事の前田栄治氏は、日銀が12月に政策金利を1.5％へ引き上げ、来年3月には1.75％、さらに来年後半には2.25％まで利上げを進める可能性があるとの予測を示しました。円安やエネルギー高に伴う輸入インフレへの対応が主因であり、市場予想よりもタカ派的な引き締めシナリオとなっています。",
+          "en": "",
+          "lang": "ja",
+          "t": 991.44
+        }
+      ],
+      "t": 991.44
+    },
+    {
+      "kind": "world",
+      "heading_en": "Swiss Voters Approve Easing Arms Export Rules",
+      "heading_ja": "スイス国民投票、武器輸出規制の緩和を可決",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our final global story takes us to Switzerland. In a nationwide referendum on Sunday, Swiss voters officially approved a government proposal to ease strict restrictions on arms exports.",
+          "ja": "最後の国際ニュースはスイスからです。日曜日の国民投票で、スイスの有権者は厳格だった武器輸出規制を緩和する政府提案を可決しました。",
+          "t": 1016.38
+        },
+        {
+          "speaker": "Mika",
+          "en": "What were the referendum results, and what rules will change now?",
+          "ja": "国民投票の結果はどうなり、今後どのようなルールが変更されるのですか？",
+          "t": 1029.03
+        },
+        {
+          "speaker": "Alex",
+          "en": "The measure passed with 54.3 percent approval. The amendment allows Switzerland to sell defense equipment to thirty-six partner nations, including EU members, the United States, Canada, the UK, and Japan, even if they are involved in conflicts. In addition, purchasing nations will no longer have to ask Berne for consent before re-exporting weapons.",
+          "ja": "法案は54.3％の賛成票を得て可決されました。この改正により、EU諸国や米国、カナダ、英国、日本など36の対象国が紛争に関与している場合でも防衛装備品を売却できるようになります。さらに、購入国が再輸出する際の個別許可申請も不要となります。",
+          "t": 1034.45
+        },
+        {
+          "speaker": "Mika",
+          "en": "Does this mean weapons can now flow directly to Ukraine?",
+          "ja": "これは、ウクライナへ武器が直接送られるようになることを意味するのですか？",
+          "t": 1057.05
+        },
+        {
+          "speaker": "Alex",
+          "en": "No, direct weapons transfers to Ukraine remain explicitly banned under Swiss neutrality laws. Supporters backed the change because European allies had begun excluding Swiss manufacturers from defense supply chains after Switzerland blocked previous ammunition transfers.",
+          "ja": "いいえ、スイスの中立法に基づきウクライナへの直接的な武器供与は引き続き明示的に禁止されています。過去にスイスが弾薬供与を拒否したことで欧州の防衛調達網から締め出されつつあったため、自国防衛産業を守る観点から賛成票が集まりました。",
+          "t": 1061.93
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Swiss citizens chose to loosen historic neutrality constraints to safeguard their defense industry within Western alliances.",
+          "ja": "要するに、スイス国民は西側同盟網の中で自国の防衛産業を守るため、歴史的な厳格中立の規制を緩和する道を選んだのですね。",
+          "t": 1079.71
+        },
+        {
+          "speaker": "Alex",
+          "en": "Precisely. It shows how the conflict in Europe continues to reshape longstanding diplomatic traditions.",
+          "ja": "その通りです。欧州での紛争が、長年の中立外交の伝統をいかに変容させているかを示しています。",
+          "t": 1089.53
+        }
+      ],
+      "lang": "en",
+      "t": 1016.38
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "スイスで行われた国民投票で、武器輸出規制を緩和する法改正が賛成54.3％で可決されました。日本や欧米など36カ国を対象に、紛争中であっても防衛装備の売却や購入国による再輸出が認められます。ウクライナへの直接輸出は禁止されたままですが、孤立を恐れる防衛産業の維持を優先した歴史的一歩です。",
+          "en": "",
+          "lang": "ja",
+          "t": 1097.69
+        }
+      ],
+      "t": 1097.69
+    },
+    {
+      "kind": "ceo_watch",
+      "heading_en": "Tech Leaders on Talent and Market Targets",
+      "heading_ja": "テックリーダーの発言：才能と市場目標",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now for CEO Watch. In an interview, Microsoft chief executive Satya Nadella praised Nvidia founder Jensen Huang as a unique talent, but remarked that company founders are not gods and need strong engineering teams.",
+          "ja": "続いてCEOウォッチです。MicrosoftのSatya Nadella CEOはインタビューで、NVIDIA創業者のJensen Huang氏を唯一無二の才能と称えつつも、創業者は神ではなく強力な技術陣が必要だと述べました。",
+          "t": 1120.87
+        },
+        {
+          "speaker": "Alex",
+          "en": "Meanwhile, Arm CEO Rene Haas declared that hitting two billion dollars in chip sales is now very achievable despite recent market fluctuations.",
+          "ja": "一方、ArmのRene Haas CEOは、最近の市況変動にもかかわらず、半導体売上高20億ドルの達成は今や十分に可能であると表明しました。",
+          "t": 1134.34
+        },
+        {
+          "speaker": "Mika",
+          "en": "And in Tokyo, the CEO of Sakana AI emphasized that their homegrown artificial intelligence models aim to bolster Japan's broad industrial competitiveness, extending well beyond narrow defense interests.",
+          "ja": "そして東京では、Sakana AIのCEOが自社製AIモデルについて、単なる安全保障にとどまらず日本の幅広い産業競争力を底上げすることを目指していると強調しました。",
+          "t": 1143.82
+        }
+      ],
+      "lang": "en",
+      "t": 1120.87
+    },
+    {
+      "kind": "phrase",
+      "heading_en": "Phrase of the Day: Run Rate",
+      "heading_ja": "今日のフレーズ：Run rate（年換算値）",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "en": "Today's business phrase of the day is run rate.",
+          "ja": "本日のビジネスフレーズは「run rate（年換算値）」です。",
+          "t": 1156.61
+        },
+        {
+          "speaker": "Mika",
+          "en": "Alex used it when discussing Amazon's custom silicon revenue. A run rate takes the financial performance of a shorter period, such as one month or one quarter, and projects it forward over an entire year to estimate annual pace.",
+          "ja": "AlexがAmazonの独自半導体の売上を解説した際に使っていましたね。「run rate」とは、1カ月や四半期などの短期間の実績をもとに、年間ペースを推計して算出する指標のことです。",
+          "t": 1160.67
+        },
+        {
+          "speaker": "Mika",
+          "en": "For instance, you might say: The cloud division reached a twenty-five billion dollar annual run rate this quarter.",
+          "ja": "例えば、「クラウド部門は今四半期、年換算250億ドルの売上規模に達した」というように使います。",
+          "t": 1174.94
+        }
+      ],
+      "lang": "en",
+      "t": 1156.61
+    },
+    {
+      "kind": "outro",
+      "heading_en": "Sign-off",
+      "heading_ja": "エンディング",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "From high-stakes leadership transitions in Silicon Valley to decisive European referendums and election swings, technological innovation and geopolitics remain deeply intertwined as we enter December.",
+          "ja": "シリコンバレーの歴史的首脳交代から欧州の国民投票や政権交代まで、12月を迎える中でテクノロジーの革新と地政学は深く結びついて動いています。",
+          "t": 1182.78
+        },
+        {
+          "speaker": "Mika",
+          "en": "Thank you for listening. Keep these vital stories in mind, and have a safe and productive Monday morning commute.",
+          "ja": "お聴きいただきありがとうございました。これらの重要ニュースを参考に、今朝もどうぞ気をつけて安全に通勤してくださいね。",
+          "t": 1195.46
+        },
+        {
+          "speaker": "Alex",
+          "en": "We will see you again on tomorrow's commute.",
+          "ja": "それでは、また明日の通勤時間にお会いしましょう。",
+          "t": 1203.24
+        }
+      ],
+      "lang": "en",
+      "t": 1182.78
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "outro",
+      "heading_en": "Japanese",
+      "heading_ja": "日本語",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "以上、Commute Newsでした。今週もどうぞ気をつけていってらっしゃい。",
+          "en": "",
+          "lang": "ja",
+          "t": 1207.13
+        }
+      ],
+      "t": 1207.13
+    }
+  ],
+  "stories": [
+    {
+      "title_en": "Apple Leadership Enters New Chapter Under John Ternus",
+      "title_ja": "Apple新時代、John Ternusが率いる新体制の船出",
+      "summary_ja": "Appleで長年CEOを務めたTim Cookが退任し、ハードウェア部門を統括してきたJohn Ternusが新CEOに就任しました。世界最大の時価総額を誇る巨大テック企業において、次世代ハードウェアの開発とAI機能の統合を担う新体制が本格始動します。",
+      "why_ja": "AI競争での出遅れ挽回と欧米における規制強化への対応が求められる中、ハードウェア主導の新体制が今後の製品ロードマップと世界戦略を左右します。",
+      "section": "tech",
+      "topic_key": "apple-tim-cook-succession-john-ternus",
+      "companies": [
+        "Apple"
+      ],
+      "sources": [
+        {
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "title": "Apple CEO Tim Cook is stepping down, John Ternus set to replace him",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTXg5VFBDbk1xMmlfZEdLVW1sOW5pOUd5ZWY5NWtFbzFwQmpDMzQ3c1lrVjhyVEVpZmhuZmh5X0VHeVVNV1d5d3VWTi1jazI5QjRoRkFrMTd1TnJER0lkS05hTGR4WTQyNUFNeDBOMkRBRFhPNlFkQ2tNbDdJUGdJc0lVTWVQbWo3OW56OFdn0gGTAUFVX3lxTE9Zbjg0dnVYX2NodkpINTY0UXJaNGdlYUp5MXNFcTJ2c3ZRQW5lVE5rX1Z6dEtYUVJBdjdJRmVsMjJtN21MVWhlZFBveE9SYmJMeDM5VTRfQWUyejNTYnY3RlBBdjd0OWgwOXRwaWtEN0x1Y0czWXhuRlJSWVlQUy11LXE1TDNrUTAzZlFRWGw0OG5zaw?oc=5"
+        },
+        {
+          "publisher": "Forbes",
+          "title": "How Tim Cook’s Helpful Ecosystem Made Apple The World’s Most Valuable Firm",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONjZvWWQ1NzlLdFVxWTA3Z0VxN1BiUmh6NkZidFUyMEppLXZnaVQ3ZHh0S0RmRWlaNUdISVM1OEZ5TTNGYlQ1SlVXSTRrY2V6V2tQbG84SWFIUmZramtWVElON1ZkNXdLR1dnaU9WVTlvRlgxbklNbDd6Z3d6Wm81SHdJTjJrYkJGUExmVy00ekh1dWZKMVJvMzZmdlRaTXlieHFMUWZ4RzlXWkFEYzBzdWF2S3VzSFIzaGIzQ3Z2M194b196?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Nvidia CEO Jensen Huang Scheduled for Congressional Hearings",
+      "title_ja": "NVIDIAのJensen Huang CEO、米議会で証言へ",
+      "summary_ja": "NVIDIAのJensen Huang CEOが今週、米議会で証言することが決まりました。火曜日に下院3委員会の非公開聴取、木曜日に上院銀行委員会の公聴会に登壇し、シンガポール経由での中国への半導体流出疑惑や情報管理体制について追及を受けます。",
+      "why_ja": "米中半導体摩擦が激化する中、最先端AI半導体の輸出規制の実効性と半導体大手トップへの直接的な安全保障追及の行方が注目されます。",
+      "section": "tech",
+      "topic_key": "nvidia-jensen-huang-china-spy-investigation",
+      "companies": [
+        "Nvidia",
+        "Megaspeed International"
+      ],
+      "sources": [
+        {
+          "publisher": "The Verge",
+          "title": "Jensen Huang scheduled to testify before Congress this week",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+        },
+        {
+          "publisher": "PBS",
+          "title": "Top Trump economic adviser downplays security risk of Huang affair as Nvidia CEO heads to D.C.",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMjRFaVBwdHljdjkzZHV3Ymc1NnEtRXdEemZqS0hSeFN4czhaaGZwNklZTGduTHZUSjRoX1AwTUZCWXlNNkc4aDNvUHBacGVpSXBIUklxZ1JQbktscnhWd2FCNVRGUFR4SUhHYVVxMTR5YkNYSzEzMWtON1dmZXJ5alJLMXFtVlBBSTJ5cGt5M3pLaHg3MVlpSnFXbXVPMXhiMmVHdmcySmZyVTE0T05JMGhMbW5uWkhYM2c2MGNaWEYtMHE2RWh6ZmpXVdIB0AFBVV95cUxOUjZ3ckc3cFZCbXlTVGNxQXAxODVDR2FOUGZPUWozNGlMMlBEcDVoR1ZFTG5nUmR5NVBJcVdEOWFGRnF3WlpEUERJWlRRUHhxN2E5MlBXVGpDa2lGRnFjQldhR3BPeFliQ3F4eF9QZVBLS0h2N1Jqc0I3amcxclJ0MlN3cUFlWXlhWnZFZzAxb1ktUDRHT2czS2U5NjFYQXFHek5id0VQZE1SZWo4WTNkRUxfSno3X3B4dHRfVk14anktaVdkaWE4OGlqREJ1ZEZs?oc=5"
+        },
+        {
+          "publisher": "NBC News",
+          "title": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips during Congressional hearings",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOclE5WEE1WmQyd09ld054RHJoTFg5T0dOejRuN3BfV0xlRVhpTjJHc2NfRWJ4WG9zSGdxc2d5bUg1SUpUOHRja0lSU1BKcHQ1NkZyS1QzYnY0Zjc1VS1RRlFBYkV2Y3hhR19relhESUVRVFg0d0VySEtPclFxNkp3VzZidDV1QTB6Qy1HTkNBVTREOHhRYmgwM3pGNWh1TThXZk9sNUFMY2FuWkxRR0NhNERKZVFTX3RpMEIw?oc=5"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+          "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang"
+        }
+      ]
+    },
+    {
+      "title_en": "SpaceX Denies Report That Starlink Aided Drone Attack",
+      "title_ja": "SpaceX、イランの米軍攻撃へのStarlink利用報道を全面否定",
+      "summary_ja": "クウェートの米軍施設で兵士6人が死亡したイランのドローン攻撃にStarlinkが使われたとするThe Washington Post紙の報道に対し、SpaceXは事実無根であると全面否定しました。国防総省も関連する機密報告書の存在を把握していないと発表しています。",
+      "why_ja": "民間衛星インターネットが現代の紛争で極めて重要な通信基盤となる中、民間デュアルユース技術の軍事転用防止と運用責任の所在が問われています。",
+      "section": "tech",
+      "topic_key": "spacex-starlink-iran-drone-strike-allegations",
+      "companies": [
+        "SpaceX"
+      ],
+      "sources": [
+        {
+          "publisher": "TechCrunch",
+          "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+          "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+        },
+        {
+          "publisher": "Tom's Hardware",
+          "title": "Iran reportedly used Starlink to attack U.S. forces with drones in the Middle East",
+          "url": "https://www.tomshardware.com/service-providers/network-providers/iran-reportedly-used-starlink-to-attack-u-s-forces-with-drones-in-the-middle-east-analysts-say-washington-hesitant-on-geo-blocking-country-due-to-dissident-use"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+          "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "title_en": "Google Halts Construction on Belgian AI Data Center",
+      "title_ja": "Google、ベルギーのAIデータセンター建設を中断",
+      "summary_ja": "ベルギーの地域当局は、適切な建築許可を欠いているとしてGoogleに対しファルシエンヌでのAIデータセンター建設の中断を命じました。Googleは冷却方式を水冷へ変更しようとしていましたが、河川の水資源利用に対する環境懸念から申請が却下されていました。",
+      "why_ja": "生成AIブームに伴うデータセンターの電力・水資源の過剰消費に対し欧米自治体や市民社会の反発が強まっており、インフラ拡張への制約となっています。",
+      "section": "tech",
+      "topic_key": "google-ai-datacenter-construction-halts",
+      "companies": [
+        "Google"
+      ],
+      "sources": [
+        {
+          "publisher": "Fortune",
+          "title": "Google paused data centers in Belgium and Virginia in the same week, exposing a transatlantic AI policy split",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeUZMVzlhaURwZFZ2WjBtRUN2RVczMnF6RGdpcnhNRk1yY3NfOW9MeGEzN25mc2VTN1RXdERmNEQycmx1X1VsVDhCNzM5S3hTOEI0cTBJa0dVY20zd0hBbDRGS2IwWldmUk1TMkY4eDE3UVlzZFhWWVB2WnloaTdjcUw4cm50bkpwRkg4?oc=5"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Google halts 'illegal construction' of Belgian AI data centre",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title_en": "Amazon Expands Custom Silicon Push to Challenge Nvidia",
+      "title_ja": "Amazon、独自AI半導体の展開を加速しNVIDIAに対抗",
+      "summary_ja": "Amazonは自社製AI半導体「Trainium」を強化するため、AI新興企業Decartの最適化技術を約75億ドルで取得し、約100人の技術者を獲得しました。独自半導体事業はすでに年率250億ドル規模に達しており、2027年後半には外部への本格出荷も計画しています。",
+      "why_ja": "クラウド大手がNVIDIAの独占的ソフトウェア網（CUDA）に対抗して独自半導体の自前化を急ぐことで、AI計算コストの低減と調達リスクの分散が進みます。",
+      "section": "tech",
+      "topic_key": "amazon-custom-ai-chips-nvidia-rivalry",
+      "companies": [
+        "Amazon",
+        "Nvidia",
+        "Decart"
+      ],
+      "sources": [
+        {
+          "publisher": "Bloomberg.com",
+          "title": "Amazon Angles to Take On Nvidia With Its Own AI Chip Business",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjB1TUFSQXdkZkNpMTJNR1Vpb1ptYk52WkpSVTlvVkloRVJoeDdrNHZkaHN4ak1UbXZRcUJRWUl4eEJWTlFRVlVIdDNMX0MzaEFqYmhGRWxjakpocW54LWM2QUdVSFMtWVMyX0wwWW1pRENjaUQ3NXNRRnBkc2IyT0liNnZpN2tvTDE5ZW9wVUt5Q0w2a3dRTDFZaGFud2J6c0g3X0RYOWdERTdLY1FMOE5kN0Z3N3hIRzgw?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "GE HealthCare Unit Seeks FDA Clearance for Brain MRI AI",
+      "title_ja": "GE HealthCare傘下企業、脳MRI診断AIを米FDAに申請",
+      "summary_ja": "GE HealthCare傘下のicometrixが、脳MRI画像を解析する2つのAIソフトウェアを米FDAに510(k)申請しました。多発性硬化症の慢性炎症を示す病変の自動検出と、脳腫瘍組織の体積測定を自動化し、神経疾患の進行を客観的に追跡します。",
+      "why_ja": "画像診断AIが客観的なバイオマーカーの定量化を自動で行うことで、多忙な放射線科医や神経内科医の負担を軽減し、個別化医療の精度向上に寄与します。",
+      "section": "health",
+      "topic_key": "ge-healthcare-icometrix-fda-brain-mri-ai",
+      "companies": [
+        "GE HealthCare",
+        "icometrix"
+      ],
+      "sources": [
+        {
+          "publisher": "Mugglehead Investment Magazine",
+          "title": "GE HealthCare's icometrix submits MS lesion and brain tumour MRI tools to FDA",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOc2N2V3A3SWl5bG9TejRyS0JWa2hjYWZoNUFLQ05MVkVLYk5zZFpiS3JrVTR3XzNSOEZuTlVlTTZodjZsSEFrRnpyc2VyQjNRMHlZN2dvclFYenFvejczN1QzWGNLLVc1MGNfdVlVd3pLczdsTEdaM3JnVFZrTGlSZHFB?oc=5"
+        },
+        {
+          "publisher": "Investing.com",
+          "title": "GE HealthCare unit submits two new brain MRI AI tools to FDA",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaGJEanRMTk5XbXBtZWtGaEJYTG9LRnBSWmtkdTA2LUxNeXlmdlBBenI5MnplNHV2WWI2UVVmZ21ubWRrNV92ZzJ3QzNLRHJTaG1tdDg5emZYVzFZT21sQ2VMZ0haZEpTOWd5YkxnaDJtMld3TGVxYXFua0pTVnpWYVhUZks1djhMTFdwOVg1QTdvd3E4NlNIU1hNZDVaaVgyb2J6RUxpSHdiWmZHeGFGWG1YbUhOaE9T?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Right-Wing Bloc Wins Snap Election in Spain",
+      "title_ja": "スペイン総選挙、右派勢力が過半数を獲得",
+      "summary_ja": "スペインで実施された前倒し総選挙において、中道右派の国民党と極右政党Voxが合わせて下院の過半数176議席を上回る勝利を収めました。住宅法案否決を機に賭けに出た革新派のPedro Sanchez首相は敗北を認め、8年間の社会党政権に終止符が打たれました。",
+      "why_ja": "ユーロ圏主要国であるスペインで民主化以降初めて極右が連立政権に参画する見通しとなり、欧州全体の気候変動政策や移民政策に大きな転換を迫る可能性があります。",
+      "section": "world",
+      "topic_key": "spain-snap-general-election-right-wing-majority",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Spain’s rightwing parties set to win majority as Trump celebrates ‘great news’ of socialist Sánchez’s defeat – Europe live",
+          "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates"
+        },
+        {
+          "publisher": "NPR",
+          "title": "Spain swings to the right, pushing out Sanchez - who stood up to Trump",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-swings-to-the-right-pushing-out-sanchez-who-stood-up-to-trump"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Spain’s rightwing parties win majority as Sánchez faces end of eight years in power",
+          "url": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Right, far-right parties set to win Spain’s elections",
+          "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Spain election results live: People’s Party wins as Pedro Sanchez concedes",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race?traffic_source=rss"
+        },
+        {
+          "publisher": "EL PAÍS English",
+          "title": "Right-wing bloc projected to secure majority in Spain election with 178 seats",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWGhfcWNqSGhpZmJvNldwbFVDS1BOOGc4ZmtmMTIwWUVrTzBFRXRwSE9xRnZfNGhnMTBna0dSUzlRU2RLb2N1aWJBRnBDS2NpQ1lkZ1VOdUZDbFBuRzFybzA3YTdHOFh3cDFuckR6Z3E5dHhSOE9QdnNhdmtSLWNZSXR6YnhQNG8ybnprRVNHVk4zVHhyQ1laaE9qSHdTN0huN1JXUWpueXXSAbwBQVVfeXFMTkdHTUZYTjdKQ0dub1YtY0gyMUpoYVRWazlNbnhnT24xb2p4aW9zdzF1eTZmMnBsZDNzc2dUbzhETFg0TUZCMDgyM2NhZ1RtMWRqWG56dmRINGxrOS0yaGJmaF9yU1Q5elhBeFhyY0MzR3N2MFVpMnBFR0dmZnNaYzROaHB3VktWT1F4OEQ3bi1RTVRWY3dOUS1Jcy0yRDlaem91dzBHT2VLckpLazRwRloteWxPNk83Snk1bXo?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Former BOJ Official Signals December Rate Hike",
+      "title_ja": "元日銀理事、12月の利上げと来年2.25％への到達を予測",
+      "summary_ja": "日銀元理事の前田栄治氏はロイターの取材に対し、日銀が12月に政策金利を1.5％に引き上げる可能性が高いとの見方を示しました。さらに来年3月の春闘後に1.75％へ引き上げ、輸入インフレの抑制に向けて来年中には2.25％に達すると予測しました。",
+      "why_ja": "市場想定を上回るペースでの日銀の追加利上げ観測は、日本の国債利回り上昇や為替レートの変動、住宅ローンや企業融資コストの上昇に直結します。",
+      "section": "world",
+      "topic_key": "boj-rate-hike-projections-december-2026",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "Traders Union",
+          "title": "Bank of Japan rate hikes may reach 2.25% next year, Maeda says",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTWhQM0l2RGlzd0tDZ0xvZjBBTVF3YnZTazdZelZxRFZJNUZNbW90b0hYRUFOU205emhiU0EwYjQ0Zzc3VFA2RGNjNDY0WWZKSmdhbXUzdl9jSHlWTGx2SDdNMmg0cFJjelltclV0VmhUWk1FNFpUZG91Nk1RRUttWGNkc0Y0UjRzS0lF?oc=5"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMU5fM1QtNjJheGFlakk3SkhaRTVmSldNcGJsNWRvSWtkcWgwUEVpbWtFQ0FlNGRvRXRZSDN0cVh6SHl4RkVZQTVqTXJCVUlmUkN0NkJCcE5RMDJYb0lPZ1VIN2lQTmU4Ujc0d1lMTzBwME9FdC1hSTc1Z1B4RmRTSUVrVllub3dNUUVRQmJGa2xTeVRpRld4TnBoNVhFTmNSSlg1Sy0yTnRJTkppeHBRRw?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Swiss Voters Approve Easing Arms Export Rules",
+      "title_ja": "スイス国民投票、武器輸出規制の緩和を可決",
+      "summary_ja": "スイスで29日に行われた国民投票で、武器輸出規制を緩和する法改正案が賛成54.3％で可決されました。日本や欧米など36の対象国に対し、紛争中であっても防衛装備の売却や購入国による再輸出が認められるようになり、伝統的な厳格中立路線が修正されました。",
+      "why_ja": "欧州防衛供給網からの自国防衛産業の排除を防ぐ決断であり、ウクライナ戦争以降大きく変化する欧州安全保障環境に中立国スイスが適応した形です。",
+      "section": "world",
+      "topic_key": "switzerland-arms-export-neutrality-referendum",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Switzerland votes to ease strict restrictions on arms exports",
+          "url": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Switzerland votes to ease strict arms export rules",
+          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "step down",
+      "meaning_ja": "退任する、辞任する",
+      "note_ja": "役職や地位から自発的または正式に身を引く際に広く使われる表現です。",
+      "example_en": "Tim Cook has formally stepped down as chief executive officer, and John Ternus is now leading the company."
+    },
+    {
+      "term": "testify",
+      "meaning_ja": "証言する",
+      "note_ja": "議会の公聴会や法廷などの公式な場で事実を述べる際に使います。",
+      "example_en": "Huang will testify in a public hearing before the Senate Banking Committee."
+    },
+    {
+      "term": "hearing",
+      "meaning_ja": "公聴会、聴取",
+      "note_ja": "議会や委員会が関係者を呼んで証言を聞き、調査を行う公式の会議です。",
+      "example_en": "American lawmakers are conducting formal closed and public hearings to determine if Nvidia chips or technology roadmaps leaked to China."
+    },
+    {
+      "term": "smuggle",
+      "meaning_ja": "密輸する、不正に持ち込む",
+      "note_ja": "輸出規制や法律を逃れて物品を秘密裏に運ぶことを指します。",
+      "example_en": "Lawmakers suspect intermediaries smuggled those processors into China."
+    },
+    {
+      "term": "deny",
+      "meaning_ja": "否定する",
+      "note_ja": "報道や疑惑が事実ではないと主張する時に用いられます。",
+      "example_en": "SpaceX has issued a vehement denial against a published story in The Washington Post."
+    },
+    {
+      "term": "permit",
+      "meaning_ja": "許可、認可証",
+      "note_ja": "公的機関が発行する建設や事業の公式な認可証を指します。",
+      "example_en": "A Wallonia government spokesperson labelled building on three hectares without valid amended permits a major offence."
+    },
+    {
+      "term": "in-house",
+      "meaning_ja": "社内の、自社製の",
+      "note_ja": "外部委託ではなく社内の組織やリソースで行うことを表します。",
+      "example_en": "Amazon is accelerating its push into custom silicon by acquiring critical optimization technology."
+    },
+    {
+      "term": "run rate",
+      "meaning_ja": "年換算値、年率換算の売上高",
+      "note_ja": "月次や四半期の数値を1年間続いたと仮定して年換算した推計値です。",
+      "example_en": "Amazon's custom chip division has already surpassed twenty-five billion dollars in annual revenue run rate."
+    },
+    {
+      "term": "lesion",
+      "meaning_ja": "病変、損傷部",
+      "note_ja": "医学分野で、病気やけがによって組織に生じた異常や障害部分のことです。",
+      "example_en": "These specialized rim lesions serve as a key imaging biomarker for chronic active brain inflammation."
+    },
+    {
+      "term": "snap election",
+      "meaning_ja": "前倒し総選挙、解散総選挙",
+      "note_ja": "任期満了を待たずに議会を前倒しで解散・実施する選挙を意味します。",
+      "example_en": "A conservative and far-right coalition secured a decisive parliamentary majority in Sunday's high-turnout snap election."
+    },
+    {
+      "term": "concede defeat",
+      "meaning_ja": "敗北を認める",
+      "note_ja": "選挙などで自らの負けを公式に宣言する表現です。",
+      "example_en": "Sanchez officially conceded defeat in a courteous phone call to People's Party leader Alberto Nunez Feijoo."
+    },
+    {
+      "term": "benchmark interest rate",
+      "meaning_ja": "政策金利、基準金利",
+      "note_ja": "中央銀行が金融政策の誘導目標とする金利のことです。",
+      "example_en": "The central bank will likely raise its benchmark interest rate from 1.25 percent to 1.5 percent."
+    },
+    {
+      "term": "referendum",
+      "meaning_ja": "国民投票",
+      "note_ja": "特定の重要政策や法改正について直接国民が投票して決める手続きです。",
+      "example_en": "In a nationwide referendum on Sunday, Swiss voters officially approved a government proposal to ease strict restrictions on arms exports."
+    }
+  ],
+  "phrase_of_the_day": {
+    "phrase": "run rate",
+    "meaning_ja": "年換算値（短期間の実績をもとに推計した年間数値）",
+    "example_en": "The cloud division reached a twenty-five billion dollar annual run rate this quarter.",
+    "example_ja": "クラウド部門は今四半期、年換算で250億ドルの売上規模に達しました。"
+  }
+}
