@@ -1,0 +1,1089 @@
+{
+  "date": "2026-12-01",
+  "published": "2026-12-01T15:40:34+09:00",
+  "title_en": "Anthropic AI Pause, Apple News Deals, and Kim in Beijing",
+  "title_ja": "AnthropicのAI訓練延期、Appleのニュース提携、金正恩氏の訪中",
+  "summary_ja": "Anthropicが次世代AIモデルの事前学習を6週間延期し安全基準の法制化を呼びかける一方、AppleはSiri向けに大手報道各社と正規ライセンス契約を結びました。米国の遠隔医療では規制期限が迫る向精神薬の処方ルールを巡る議論が続き、国際社会では北朝鮮の金正恩総書記が北京で初の公式国賓訪問を行っています。",
+  "duration": 1154.7,
+  "audio": {
+    "file": "2026-12-01.mp3",
+    "bytes": 9238436,
+    "release_tag": "ep-2026-12-01"
+  },
+  "word_count": 2061,
+  "ja_chars": 1387,
+  "hosts": [
+    "Alex",
+    "Mika"
+  ],
+  "models": {
+    "select": "gemini-3.8-flash",
+    "write": "gemini-3.8-flash",
+    "revise": "gemini-3.8-flash",
+    "tts": "gemini-3.8-flash-tts"
+  },
+  "segments": [
+    {
+      "kind": "intro",
+      "heading_en": "Tuesday Morning Headlines",
+      "heading_ja": "火曜日の朝の主要ニュース",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Good morning, it is Tuesday, December first. This is Commute News. We bring you the most important stories in technology, digital health, and world news for your morning commute.",
+          "ja": "おはようございます、12月1日火曜日です。通勤ニュースをお届けします。朝の通勤時間に役立つテクノロジー、デジタルヘルス、そして世界の重要ニュースをお伝えします。",
+          "t": 0.0
+        },
+        {
+          "speaker": "Mika",
+          "en": "Good morning, Alex. Today, Anthropic pauses its next AI model training to improve safety rules. In digital health, United States regulators face a deadline on telehealth prescriptions. And in world news, North Korea's leader visits Beijing.",
+          "ja": "おはようございます、Alex。本日はまず、Anthropicが安全対策のため次世代AIモデルの学習を一時停止した話題です。デジタルヘルスでは米規制当局が遠隔処方の期限に直面し、世界ニュースでは北朝鮮の指導者が北京を訪問しています。",
+          "t": 11.61
+        },
+        {
+          "speaker": "Alex",
+          "en": "We have plenty of ground to cover. Let us jump into our top technology stories.",
+          "ja": "内容が盛りだくさんです。それでは最初のテクノロジーストーリーに入りましょう。",
+          "t": 26.78
+        }
+      ],
+      "lang": "en",
+      "t": 0.0
+    },
+    {
+      "kind": "story",
+      "heading_en": "Anthropic Delays AI Training Over Safety",
+      "heading_ja": "Anthropicが安全対策で次世代AI学習を延期",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our top story is about artificial intelligence safety. Anthropic announced a pause in the pretraining of its next frontier model. That delay will last for six weeks, pushing the start of training from November to January.",
+          "ja": "トップニュースは人工知能の安全性に関する話題です。Anthropicは次世代先端モデルの事前学習の一時停止を発表しました。その延期は6週間に及び、事前学習の開始時期は11月から1月にずれ込みます。",
+          "t": 32.73
+        },
+        {
+          "speaker": "Mika",
+          "en": "Did Anthropic experience a dangerous security breach or a system crash?",
+          "ja": "Anthropicで危険なセキュリティ侵害やシステム障害が発生したのですか。",
+          "t": 46.8
+        },
+        {
+          "speaker": "Alex",
+          "en": "Chief Executive Dario Amodei said no specific incident occurred. He described the move as proactive. The company moved more than one hundred technical workers into alignment, security, and safeguard roles. They also repaired over eighteen thousand internal security weaknesses and created restricted computing clusters to prevent model weights from being stolen.",
+          "ja": "Dario Amodei最高経営責任者は具体的な事故は起きていないと述べました。事前の予防策だと説明しています。同社は100人以上の技術者をアライメントや安全監視の部署へ異動させました。また1万8000件以上の社内脆弱性を修正し、モデルの重みデータの盗難を防ぐ厳格な計算クラスターを整備しました。",
+          "t": 52.29
+        },
+        {
+          "speaker": "Mika",
+          "en": "What other safety rules did Anthropic introduce during this pause?",
+          "ja": "Anthropicはこの停止期間中に他にどのような安全ルールを導入したのですか。",
+          "t": 74.43
+        },
+        {
+          "speaker": "Alex",
+          "en": "Anthropic added a mandatory fourteen-day waiting period before newly trained models can be used to help build successor models. That rule is meant to act as a speed limit on artificial intelligence improving itself too fast without human oversight.",
+          "ja": "Anthropicは、新しく学習させたモデルを後継モデルの開発支援に使う前に、14日間の待機期間を義務付けました。これは人間の監視なしにAIが急速に自己改良を進めてしまうのを防ぐ速度制限の役割を果たします。",
+          "t": 79.64
+        },
+        {
+          "speaker": "Mika",
+          "en": "How are rivals like OpenAI reacting to this pause?",
+          "ja": "OpenAIなどのライバル企業はこの停止にどのように反応していますか。",
+          "t": 95.26
+        },
+        {
+          "speaker": "Alex",
+          "en": "OpenAI leaders Sam Altman and Greg Brockman also called for limits on superintelligence. However, unlike Anthropic, OpenAI did not ask for statutory government enforcement. Taking six weeks off is a substantial commercial sacrifice in an industry where frontier models arrive every few months.",
+          "ja": "OpenAIの指導者であるSam Altman氏とGreg Brockman氏も超知能への制限を呼びかけました。しかしAnthropicとは異なり、OpenAIは政府による法定制限までは求めませんでした。先端モデルが数か月ごとに登場する業界において、6週間の停止は大きな商業的犠牲です。",
+          "t": 99.55
+        },
+        {
+          "speaker": "Mika",
+          "en": "So Anthropic is taking a deliberate competitive risk to harden its internal defenses.",
+          "ja": "つまりAnthropicは社内防護を固めるため、あえて競争上のリスクを冒しているのですね。",
+          "t": 117.74
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, Anthropic is delaying its next big AI model by six weeks to upgrade alignment safeguards, protect its weights, and push lawmakers for binding safety speed limits.",
+          "ja": "要するに、Anthropicはアライメントの安全策を強化し、重みデータを保護し、拘束力のある法定制限を推進するため、次世代大型AIモデルの学習を6週間遅らせる決断を下しました。",
+          "t": 124.04
+        }
+      ],
+      "lang": "en",
+      "t": 32.73
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "日本語でおさらいします。AI企業のAnthropicは、次世代モデルの事前学習を6週間延期し、開始を11月から来年1月に送らせると発表しました。事故への対応ではなく予防的措置で、100人以上の技術者を安全監視に再配置し、1万8000件超の脆弱性を修復しました。さらに14日間の開発待機期間を設け、業界全体の法制化も呼びかけています。",
+          "en": "",
+          "lang": "ja",
+          "t": 135.54
+        }
+      ],
+      "t": 135.54
+    },
+    {
+      "kind": "story",
+      "heading_en": "Apple Partners with News Publishers for Siri",
+      "heading_ja": "AppleがSiri向けに大手報道各社と提携",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Next, Apple announced major commercial deals with a wide range of news publishers. These licensing agreements will supply past reporting and real-time news articles directly into generative AI answers inside Siri.",
+          "ja": "続いて、Appleが幅広いニュース出版社との大型商業提携を発表しました。これらのライセンス契約により、過去の報道記事や最新ニュースがSiriの生成AIによる回答に直接提供されます。",
+          "t": 163.06
+        },
+        {
+          "speaker": "Mika",
+          "en": "Which media companies are participating in this program?",
+          "ja": "どのメディア企業がこのプログラムに参加しているのですか。",
+          "t": 176.63
+        },
+        {
+          "speaker": "Alex",
+          "en": "The partner list includes prominent international and local outlets such as the Associated Press, BBC, CNN, The Guardian, The Atlantic, The Chosun Daily, and USA TODAY Co. Apple plans to add more regional publishers as the system expands.",
+          "ja": "提携先にはAssociated Press、BBC、CNN、The Guardian、The Atlantic、朝鮮日報、USA TODAY Co.など国内外の著名メディアが名を連ねています。Appleはシステム拡大に伴い地域メディアをさらに追加する予定です。",
+          "t": 181.24
+        },
+        {
+          "speaker": "Mika",
+          "en": "How will Siri users actually experience this news content?",
+          "ja": "Siriの利用者は実際にどのようにこのニュースコンテンツを体験するのですか。",
+          "t": 196.24
+        },
+        {
+          "speaker": "Alex",
+          "en": "When someone asks Siri about current events, Siri uses reporting from these licensed partners. Every generated response includes clickable links directly to the original publisher articles. That allows users to easily tap and explore the full story directly on the publisher's platform.",
+          "ja": "利用者がSiriに時事問題について質問すると、Siriはこれら提携先の報道を活用します。生成された回答には出版社の元記事へのリンクが明記され、利用者は簡単にタップして出版社のサイト上で全文を読むことができます。",
+          "t": 200.97
+        },
+        {
+          "speaker": "Mika",
+          "en": "Are there any geographic or age restrictions on this feature?",
+          "ja": "この機能に地域や年齢の制限はあるのでしょうか。",
+          "t": 218.69
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. Siri AI is currently in beta across six languages, including Japanese, English, and Spanish. However, it is not available to children under thirteen. It is also unavailable in the European Union while Apple works through regulatory discussions with European officials.",
+          "ja": "はい。Siri AIは現在、日本語、英語、スペイン語など6つの言語でベータ版として提供されています。ただし13歳未満の子供は利用できません。またAppleが欧州当局と規制面で協議中であるため、欧州連合内では利用できません。",
+          "t": 223.6
+        },
+        {
+          "speaker": "Mika",
+          "en": "While rivals face copyright lawsuits for scraping content, Apple chose to pay publishers directly.",
+          "ja": "競合が無断スクレイピングで著作権侵害訴訟に直面する中、Appleは出版社に対価を直接支払う道を選びましたね。",
+          "t": 240.58
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, Apple is partnering with major publishers to deliver accurate news through Siri AI while driving referral traffic back to journalism websites.",
+          "ja": "要するに、AppleはSiri AIを通じて正確なニュースを提供しつつ、ジャーナリズムのサイトへ読者を誘導するため、大手報道各社と提携を結びました。",
+          "t": 247.59
+        }
+      ],
+      "lang": "en",
+      "t": 163.06
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "Appleは、Siriの生成AI機能に最新ニュースを統合するため、Associated PressやBBCなど大手報道各社と商業ライセンス契約を結びました。回答には元記事へのリンクが明記されます。日本語を含む6言語のベータ版で提供されますが、EU圏内や13歳未満は対象外です。無断利用を避け、正規契約で信頼性を高める狙いがあります。",
+          "en": "",
+          "lang": "ja",
+          "t": 257.91
+        }
+      ],
+      "t": 257.91
+    },
+    {
+      "kind": "story",
+      "heading_en": "China Restricts Robotics Hardware Exports",
+      "heading_ja": "中国がロボット関連部品の輸出規制を強化",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our third story comes from Beijing. The Chinese Ministry of Commerce announced strict export controls on advanced robotics hardware and software technologies. These new restrictions take effect on December twenty-ninth.",
+          "ja": "3つ目のニュースは北京からです。中国商務省は、高度なロボット工学のハードウェアとソフトウェア技術に対する厳格な輸出規制を発表しました。この新たな規制は12月29日に発効します。",
+          "t": 284.88
+        },
+        {
+          "speaker": "Mika",
+          "en": "What specific criteria make a robot subject to these export licenses?",
+          "ja": "どのような基準によってロボットがこの輸出許可の対象となるのですか。",
+          "t": 298.79
+        },
+        {
+          "speaker": "Alex",
+          "en": "The rules classify heavy machines as dual-use goods with potential military value. Controls cover legged and wheeled robots weighing over sixty-five kilograms without batteries. They also cover machines designed for extreme heat or cold, or robots equipped with satellite communications and advanced jumping capabilities.",
+          "ja": "この規則は大型ロボットを軍事転用可能なデュアルユース品目と位置付けています。バッテリーを除き65キログラムを超える歩行型や車輪型ロボットが対象です。また極度の高温・低温に耐える設計や、衛星通信、高度な跳躍力を備えた機器も対象となります。",
+          "t": 304.15
+        },
+        {
+          "speaker": "Mika",
+          "en": "Are individual robot components included as well?",
+          "ja": "個別のロボット部品も規制に含まれるのですか。",
+          "t": 323.87
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, and that is what worries engineers most. China is restricting integrated joints that move robot arms and legs, as well as dexterous hands. The controls also cover essential software, including robot operating systems, simulation platforms, and AI motion models.",
+          "ja": "はい、それこそがエンジニアが最も懸念している点です。中国はロボットの手足を動かす一体型関節や精巧なハンド部品を制限します。さらにロボットOS、シミュレーション基盤、AI動作モデルなどの必須ソフトウェアも対象です。",
+          "t": 328.09
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why does this create such a severe bottleneck for Western robotics makers?",
+          "ja": "なぜこれが欧米のロボット開発企業にとって深刻なボトルネックになるのですか。",
+          "t": 344.68
+        },
+        {
+          "speaker": "Alex",
+          "en": "Western companies rely heavily on Chinese supply lines. For example, Tesla relies on Chinese parts to build its Optimus humanoid robot. Chinese manufacturers shipped more than ninety-seven percent of advanced legged robots globally in the third quarter.",
+          "ja": "欧米企業は中国のサプライチェーンに大きく依存しています。たとえばTeslaは人型ロボットOptimusの製造に中国製部品を活用しています。第3四半期には世界の高度な歩行型ロボットの97％以上を中国メーカーが出荷しました。",
+          "t": 350.32
+        },
+        {
+          "speaker": "Mika",
+          "en": "Any company hoping to ship these critical parts out of China will now need official government approval.",
+          "ja": "これらの重要部品を中国国外へ出荷しようとする企業は、今後政府の正式な許可が必要になりますね。",
+          "t": 366.17
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, China's export controls on integrated joints and heavy robots threaten Western automation programs and humanoid robot manufacturing.",
+          "ja": "要するに、一体型関節や大型ロボットに対する中国の輸出規制は、欧米の自動化計画や人型ロボットの製造を大きく揺るがしています。",
+          "t": 373.52
+        }
+      ],
+      "lang": "en",
+      "t": 284.88
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "中国商務省は、12月29日から高度なロボット本体および重要部品の輸出規制を実施すると発表しました。電池を除く重量65キロ以上の機体や、手足を動かす一体型関節、制御ソフトが許可制となります。世界の歩行ロボット出荷の大半を握る中国の規制は、TeslaのOptimusなど米国の自動化戦略に深刻な打撃を与える可能性があります。",
+          "en": "",
+          "lang": "ja",
+          "t": 383.72
+        }
+      ],
+      "t": 383.72
+    },
+    {
+      "kind": "story",
+      "heading_en": "Chitose Builds Chip Hub Around Rapidus",
+      "heading_ja": "千歳市がRapidus周辺で半導体集積地を整備",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now to Japan, where the city of Chitose in Hokkaido is accelerating its semiconductor hub. Chitose is rapidly expanding industrial land and infrastructure around domestic chip venture Rapidus. Rapidus aims to mass-produce cutting-edge two-nanometer logic chips.",
+          "ja": "日本に目を向けます。北海道千歳市が半導体ハブの構築を加速させています。千歳市は国内の半導体ベンチャーRapidusの周辺で工業用地とインフラの整備を急ピッチで進めています。Rapidusは最先端の2ナノメートル半導体の量産を目指しています。",
+          "t": 410.39
+        },
+        {
+          "speaker": "Mika",
+          "en": "What specific kinds of companies is Chitose hoping to attract to Hokkaido?",
+          "ja": "千歳市はどのような企業を北海道に誘致したいと考えているのですか。",
+          "t": 427.08
+        },
+        {
+          "speaker": "Alex",
+          "en": "Chitose is actively courting suppliers from Taiwan. Fabricating two-nanometer wafers and advanced chip packaging requires hundreds of specialized firms. Chitose is developing industrial parcels near its central railway station to welcome Taiwanese equipment manufacturers, testing facilities, and chemical suppliers.",
+          "ja": "千歳市は台湾のサプライチェーン企業を積極的に誘致しています。2ナノメートルウエハーの製造や先端パッケージングには何百もの専門企業が不可欠です。千歳市は駅近くに工業用地を整備し、台湾の製造装置メーカーや検査施設、化学材料会社を迎え入れようとしています。",
+          "t": 432.85
+        },
+        {
+          "speaker": "Mika",
+          "en": "Are Chitose officials trying to replicate what happened in Kumamoto?",
+          "ja": "千歳市の当局者は熊本で起きた集積を再現しようとしているのでしょうか。",
+          "t": 452.75
+        },
+        {
+          "speaker": "Alex",
+          "en": "Precisely. Kumamoto successfully built a dense supplier ecosystem around TSMC's manufacturing plants. Hokkaido wants to build that same industrial network for Rapidus. A cutting-edge chip fab cannot operate smoothly without nearby technical partners who supply quick maintenance, spare parts, and raw materials.",
+          "ja": "まさにその通りです。熊本はTSMCの製造工場周辺に緊密なサプライヤーのエコシステムを構築しました。北海道もRapidusのために同様の産業ネットワークを作りたいと考えています。最先端の半導体工場は、迅速な保守、予備部品、原材料を提供する近隣パートナーなしには円滑に稼働できません。",
+          "t": 458.18
+        },
+        {
+          "speaker": "Mika",
+          "en": "This local ecosystem will be essential as Rapidus prepares for pilot manufacturing runs.",
+          "ja": "Rapidusが試作ラインの稼働を準備するにあたり、この地域エコシステムは絶対に欠かせないものになりますね。",
+          "t": 477.79
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, Chitose is building a robust industrial base to attract Taiwanese semiconductor partners and guarantee local supply lines for Rapidus.",
+          "ja": "要するに、千歳市は台湾の半導体パートナー企業を誘致し、Rapidusの現地供給網を確保するため、強固な産業基盤を整備しています。",
+          "t": 484.38
+        }
+      ],
+      "lang": "en",
+      "t": 410.39
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "北海道千歳市は、2ナノメートル半導体の量産を目指すRapidusを支えるため、駅周辺の工業用地整備を急ぎ、台湾の部材・装置企業の誘致を進めています。TSMCが進出した熊本の集積モデルを参考に、先端工場の安定稼働に必要なサプライチェーンを道内に根付かせる狙いがあります。",
+          "en": "",
+          "lang": "ja",
+          "t": 494.48
+        }
+      ],
+      "t": 494.48
+    },
+    {
+      "kind": "story",
+      "heading_en": "Google Adds Opt-Out for Search AI Training",
+      "heading_ja": "Googleが検索データのAI学習除外設定を追加",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our fifth technology story concerns Google. The search company introduced a new privacy setting for user data. Signed-in users can now stop Google from using their search activity and location history to train artificial intelligence models.",
+          "ja": "5つ目のテクノロジーストーリーはGoogleに関するものです。検索大手の同社はユーザーデータ向けに新たなプライバシー設定を導入しました。ログインした利用者は、検索履歴や位置情報履歴がAIモデルの学習に使われるのを停止できるようになります。",
+          "t": 517.05
+        },
+        {
+          "speaker": "Mika",
+          "en": "Could users already turn off AI training before this change?",
+          "ja": "今回の変更の前から、利用者はAI学習を停止できたのではないですか。",
+          "t": 532.57
+        },
+        {
+          "speaker": "Alex",
+          "en": "Previously, it was an all-or-nothing choice. If you wanted to stop AI training, you had to turn off Search Services History entirely. That meant losing saved locations in Google Maps, personalized travel plans in Google Flights, and search history. Now, users can keep their history active while opting out of AI training.",
+          "ja": "以前は全か無かの選択でした。AI学習を止めたい場合、検索サービス履歴そのものを完全に切る必要がありました。それはGoogleマップの保存場所やGoogleフライトの個人設定、過去の検索履歴を失うことを意味しました。今後は履歴を残したまま学習だけを拒否できます。",
+          "t": 537.53
+        },
+        {
+          "speaker": "Mika",
+          "en": "What prompted Google to make this sudden policy reversal?",
+          "ja": "何がきっかけでGoogleはこの急な方針転換を行ったのですか。",
+          "t": 557.78
+        },
+        {
+          "speaker": "Alex",
+          "en": "Google faced mounting criticism from privacy advocacy groups like the Electronic Frontier Foundation, along with an inquiry by a consumer protection law firm. The new toggle applies to future activity across Google Search, Maps, and Shopping. However, it does not delete past historical data already harvested.",
+          "ja": "Googleは電子フロンティア財団などのプライバシー保護団体からの強い批判や、消費者保護専門の法律事務所による調査に直面していました。この新しい切り替え設定はGoogle検索、マップ、ショッピングの今後の活動に適用されます。ただしすでに収集された過去のデータは削除されません。",
+          "t": 562.56
+        },
+        {
+          "speaker": "Mika",
+          "en": "The toggle is rolling out globally over the coming months to give users clearer control.",
+          "ja": "利用者が明確な管理権を持てるよう、この設定は今後数か月かけて世界中で順次展開されますね。",
+          "t": 582.11
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, Google is decoupling account history from AI training, letting people keep convenient search features without feeding their personal data into new models.",
+          "ja": "要するに、Googleはアカウント履歴とAI学習を切り離し、個人データを新モデルに吸い取られることなく便利な検索機能を維持できるようにしました。",
+          "t": 588.71
+        }
+      ],
+      "lang": "en",
+      "t": 517.05
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "Googleは、検索やマップの利用履歴を保存したまま、生成AIの学習への利用だけを拒否できる新設定を発表しました。従来は履歴機能自体をオフにする必要があり、利便性とプライバシーの二者択一が批判されていました。消費者の反発や法的な調査を受けた方針転換で、今後の利用データに適用されます。",
+          "en": "",
+          "lang": "ja",
+          "t": 600.42
+        }
+      ],
+      "t": 600.42
+    },
+    {
+      "kind": "health",
+      "heading_en": "Telehealth Faces Crucial Prescription Deadline",
+      "heading_ja": "遠隔医療における向精神薬処方の期限迫る",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now, our digital health story. In the United States, digital clinics and doctors face an urgent regulatory deadline. Temporary pandemic rules allowing the telehealth prescription of controlled substances are scheduled to expire on December thirty-first.",
+          "ja": "それでは、デジタルヘルスの話題です。米国では、オンライン診療機関や医師たちが差し迫った規制の期限に直面しています。規制薬物の遠隔処方を許可するパンデミック期の暫定ルールが、12月31日に失効する予定です。",
+          "t": 624.48
+        },
+        {
+          "speaker": "Mika",
+          "en": "What types of medications are regulated as controlled substances?",
+          "ja": "どのような種類の医薬品が規制薬物として管理されているのですか。",
+          "t": 640.87
+        },
+        {
+          "speaker": "Alex",
+          "en": "Controlled substances include crucial medications for mental health conditions like anxiety, ADHD treatments, pain management drugs, and therapies for substance use disorders. Before the COVID-19 pandemic, federal law strictly required an in-person medical examination before a doctor could prescribe these medications. Temporary rules waived that in-person requirement.",
+          "ja": "規制薬物には、不安障害などのメンタルヘルス治療薬、ADHD治療薬、疼痛管理薬、薬物依存症の治療薬といった極めて重要な医薬品が含まれます。コロナ禍の前、連邦法はこれらの処方に医師による事前の対面診療を厳格に義務付けていました。暫定ルールはその対面要件を免除していたのです。",
+          "t": 646.17
+        },
+        {
+          "speaker": "Mika",
+          "en": "Has the Drug Enforcement Administration published its final permanent rule yet?",
+          "ja": "米麻薬取締局（DEA）は恒久的な最終規則をすでに公表したのでしょうか。",
+          "t": 669.44
+        },
+        {
+          "speaker": "Alex",
+          "en": "Not yet. While some industry reports prematurely claimed a final rule was finished, federal records show the DEA's draft framework is still undergoing review at the White House budget office. Healthcare providers warn of a steep regulatory cliff in thirty-one days if the government fails to finalize rules or grant another extension.",
+          "ja": "まだです。一部の業界報道では最終規則が完成したと報じられましたが、政府記録によるとDEAの草案は依然としてホワイトハウスの予算局で審査中です。政府が規則を確定するか再延長を行わなければ、医療提供者は31日後に深刻な規制の崖に直面すると警告しています。",
+          "t": 675.57
+        },
+        {
+          "speaker": "Mika",
+          "en": "Millions of psychiatric patients depend on virtual appointments to receive their regular prescriptions safely without traveling long distances.",
+          "ja": "何百万人もの精神科の患者さんが、遠くまで移動することなく日常のお薬を安全に受け取るため、オンライン診療に依存しています。",
+          "t": 696.72
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, American telemedicine providers are waiting on federal regulators to resolve a pending deadline that could disrupt virtual prescriptions for millions of patients.",
+          "ja": "要するに、米国の遠隔医療関係者は、何百万人もの患者のオンライン処方を混乱させかねない差し迫った期限を連邦当局がどう解決するか、固唾をのんで見守っています。",
+          "t": 706.62
+        }
+      ],
+      "lang": "en",
+      "t": 624.48
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "health",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "米国の遠隔医療業界では、向精神薬などのオンライン処方を認めるコロナ禍の特例が12月末に期限を迎えます。DEA（麻薬取締局）による恒久ルールの策定が待たれていますが、審査は長引いています。失効すれば対面診療が再び必須となる可能性があり、精神科治療などを遠隔で受ける数多くの患者への影響が懸念されています。",
+          "en": "",
+          "lang": "ja",
+          "t": 718.47
+        }
+      ],
+      "t": 718.47
+    },
+    {
+      "kind": "world",
+      "heading_en": "Kim Jong Un Arrives for China State Visit",
+      "heading_ja": "金正恩氏が初の国賓待遇で北京を訪問",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now, a look at the world beyond tech. North Korean leader Kim Jong Un arrived at Beijing Railway Station on Tuesday for an official three-day state visit. He traveled from Pyongyang on his private armored train.",
+          "ja": "ここからは、テクノロジー以外の世界ニュースを見ていきます。北朝鮮の金正恩総書記が火曜日、3日間の公式国賓訪問のため専用の装甲列車で平壌から北京駅に到着しました。",
+          "t": 743.96
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is this specific visit considered a major diplomatic milestone?",
+          "ja": "なぜ今回の訪問が大きな外交的節目とみなされているのですか。",
+          "t": 757.87
+        },
+        {
+          "speaker": "Alex",
+          "en": "While this is Kim's seventh trip to China since taking power, it is Beijing's first time hosting him for a formal state visit, the highest level of diplomatic protocol. In fact, it is the first state visit by a North Korean leader to China in forty-four years, since Kim Il Sung visited in 1982.",
+          "ja": "金氏の訪中は就任以来7回目ですが、外交儀礼上最高位となる公式国賓訪問としての受け入れは中国側にとって初となります。北朝鮮指導者の中国への国賓訪問としては、1982年の金日成氏以来実に44年ぶりです。",
+          "t": 763.29
+        },
+        {
+          "speaker": "Mika",
+          "en": "How does the timing connect to broader global diplomacy?",
+          "ja": "そのタイミングはより広範な世界外交とどのように結びついているのですか。",
+          "t": 782.15
+        },
+        {
+          "speaker": "Alex",
+          "en": "Chinese President Xi Jinping travels to Florida in two weeks for the G20 summit, where he is scheduled to meet United States President Donald Trump. Analysts say Kim wants Xi to carry North Korea's firm diplomatic positions to Trump, while Beijing uses close ties with Pyongyang to gain negotiating leverage over Washington.",
+          "ja": "中国の習近平国家主席は2週間後にG20サミットのため米フロリダへ向かい、ドナルド・トランプ米大統領と会談する予定です。専門家は、金氏がトランプ氏への明確な立場を習氏に託すとともに、中国側も強固な中朝関係を対米交渉のテコとして利用する狙いがあると分析しています。",
+          "t": 786.92
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, Kim Jong Un's historic state visit to Beijing cements high-level coordination with China just before Xi Jinping meets Donald Trump.",
+          "ja": "要するに、金正恩氏の歴史的な北京国賓訪問は、習近平氏がトランプ氏と会談する直前に、中朝の高度な戦略的協調を固める狙いがあります。",
+          "t": 807.48
+        }
+      ],
+      "lang": "en",
+      "t": 743.96
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "北朝鮮の金正恩総書記が専用列車で北京に到着し、北朝鮮の首脳としては44年ぶりとなる中国への公式国賓訪問を行いました。習近平国家主席は2週間後に米フロリダでのG20サミットを控えており、トランプ米大統領との会談を前に中朝の結束を誇示し、米側への外交的牽制や伝言のすり合わせを行う狙いがあると見られています。",
+          "en": "",
+          "lang": "ja",
+          "t": 817.95
+        }
+      ],
+      "t": 817.95
+    },
+    {
+      "kind": "world",
+      "heading_en": "Duterte Pleads Not Guilty at ICC Trial",
+      "heading_ja": "ドゥテルテ元大統領がICC初公判で無罪主張",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In The Hague, the historic trial of former Philippine President Rodrigo Duterte commenced at the International Criminal Court. The eighty-one-year-old former leader stood before Presiding Judge Joanna Korner and pleaded not guilty to three counts of crimes against humanity.",
+          "ja": "ハーグの国際刑事裁判所（ICC）で、フィリピンのロドリゴ・ドゥテルテ元大統領の歴史的な裁判が始まりました。81歳の元指導者はジョアンナ・コーナー裁判長の前に立ち、人道に対する罪の3つの訴因すべてについて無罪を主張しました。",
+          "t": 844.39
+        },
+        {
+          "speaker": "Mika",
+          "en": "What specific criminal actions are prosecutors presenting in court?",
+          "ja": "検察側は法廷でどのような具体的な犯罪行為を提示しているのですか。",
+          "t": 862.55
+        },
+        {
+          "speaker": "Alex",
+          "en": "Prosecutors presented video montages of Duterte boasting about death squads and hit lists during his deadly war on drugs. The trial examines fifty-six specific incidents involving eighty-six killings between 2011 and 2019, covering his time as Davao City mayor and national president. Rights groups estimate the broader anti-drug crackdown killed up to thirty thousand people.",
+          "ja": "検察側は、血みどろの麻薬戦争中にドゥテルテ氏が暗殺部隊や殺害対象者リストを誇示した映像を提示しました。裁判では、ダバオ市長時代および大統領時代の2011年から2019年に起きた86人の殺害を含む56の具体的事案を審査します。人権団体は一連の取り締まりで最大3万人が命を落としたと推計しています。",
+          "t": 868.14
+        },
+        {
+          "speaker": "Mika",
+          "en": "What argument is Duterte's defense team making in response?",
+          "ja": "それに対してドゥテルテ氏の弁護側はどのような主張を行っているのですか。",
+          "t": 892.49
+        },
+        {
+          "speaker": "Alex",
+          "en": "His lawyers argue his aggressive public speeches were tough political rhetoric rather than literal operational commands. Duterte is the first Asian former head of state to go on trial before the ICC, and he faces potential life imprisonment if convicted.",
+          "ja": "弁護側は、彼の過激な演説は文字通りの作戦命令ではなく、強硬な政治的レトリックに過ぎないと主張しています。ドゥテルテ氏はアジアの元国家元首として初めてICCで公判に臨んでおり、有罪となれば終身刑の可能性があります。",
+          "t": 897.59
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, Rodrigo Duterte entered a formal plea of not guilty as international judges open a landmark trial over thousands of Philippine drug war killings.",
+          "ja": "要するに、ロドリゴ・ドゥテルテ氏は、フィリピンの麻薬戦争における数千人の殺害を巡る国際司法の歴史的公判において、正式に無罪を主張しました。",
+          "t": 914.53
+        }
+      ],
+      "lang": "en",
+      "t": 844.39
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "フィリピンのドゥテルテ元大統領が、在任中およびダバオ市長時代の「麻薬戦争」に伴う超法規的殺人を巡り、国際刑事裁判所（ICC）で初公判に臨み、人道に対する罪について無罪を主張しました。アジアの元国家元首がICCで裁かれる初の事例となり、国際的な人権責任の追及として注目されています。",
+          "en": "",
+          "lang": "ja",
+          "t": 925.71
+        }
+      ],
+      "t": 925.71
+    },
+    {
+      "kind": "world",
+      "heading_en": "Estonia Closes Land Border with Russia",
+      "heading_ja": "エストニアがロシアとの全検問所を閉鎖",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our final world story comes from northeastern Europe. Estonia closed all road and pedestrian border checkpoints with Russia on Monday evening for at least six months. The total shutdown cuts off one of the last remaining overland routes into the European Union for Russian citizens.",
+          "ja": "最後の世界ニュースは北東欧からです。エストニアは月曜日の夕方、ロシアとのすべての道路および歩行者用国境検問所を少なくとも6か月間閉鎖しました。この全面閉鎖により、ロシア市民が欧州連合に入るための数少ない残された陸路の一つが遮断されます。",
+          "t": 950.18
+        },
+        {
+          "speaker": "Mika",
+          "en": "What specific incident prompted Estonian officials to order this closure?",
+          "ja": "エストニア当局がこの閉鎖を命じる決定打となった具体的な事件は何ですか。",
+          "t": 968.82
+        },
+        {
+          "speaker": "Alex",
+          "en": "Prime Minister Kristen Michal and security officials pointed to repeated hybrid threats and sabotage plots. The immediate trigger was an attempted arson attack in mid-November targeting an Estonian defense contractor. Authorities blamed Russian military intelligence for organizing the plot and arrested eight suspects.",
+          "ja": "Kristen Michal首相と治安当局は、繰り返されるハイブリッド脅威と破壊工作を理由に挙げました。直接の引き金となったのは、11月中旬に発生したエストニア防衛関連企業に対する放火未遂事件です。当局はロシア軍参謀本部情報総局が計画を主導したと非難し、容疑者8人を拘留しました。",
+          "t": 974.78
+        },
+        {
+          "speaker": "Mika",
+          "en": "How are local border communities coping with the sudden shutdown?",
+          "ja": "地元の国境コミュニティはこの突然の閉鎖にどのように対応しているのですか。",
+          "t": 995.67
+        },
+        {
+          "speaker": "Alex",
+          "en": "In the border city of Narva, where over ninety-five percent of residents speak Russian, the closure severed close cross-border family connections. Interior Minister Igor Taro stated the border will remain closed until Russia halts its regional aggression, refusing to grant local travel exceptions.",
+          "ja": "住民の95％以上がロシア語を話す国境の町ナルヴァでは、閉鎖によって親密な国境越えの家族の絆が断ち切られました。Igor Taro内務大臣は、ロシアが地域への侵略をやめるまで国境は閉鎖されたままであり、地元住民への例外規定は設けないと明言しました。",
+          "t": 1001.13
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, Estonia has sealed its land border with Russia to prevent intelligence sabotage, hardening NATO's eastern frontier.",
+          "ja": "要するに、エストニアはロシア情報機関による破壊工作を防ぐため陸路国境を封鎖し、NATOの東部戦線を一段と強固に防備しています。",
+          "t": 1020.75
+        }
+      ],
+      "lang": "en",
+      "t": 950.18
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "エストニア政府は、安全保障上の懸念と破壊工作への対抗措置として、ロシアとの陸路国境検問所をすべて最低6か月間閉鎖しました。自国の防衛産業施設を狙ったロシア軍情報機関による放火未遂などが引き金とされています。ロシア系住民が多い国境のナルヴァなどでは、親族訪問が遮断され生活に大きな影響が出ています。",
+          "en": "",
+          "lang": "ja",
+          "t": 1030.55
+        }
+      ],
+      "t": 1030.55
+    },
+    {
+      "kind": "ceo_watch",
+      "heading_en": "Tech Leaders Debate Frontier AI Limits",
+      "heading_ja": "先端AIの規制を巡る経営陣の議論",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In CEO Watch, tech leaders debated how fast artificial intelligence should develop. Anthropic CEO Dario Amodei said, We undertook this pause proactively, to hold ourselves to a higher standard of safety. He argued that the whole industry may need statutory speed limits.",
+          "ja": "CEOウォッチでは、技術系経営陣が人工知能の開発ペースについて議論しました。AnthropicのDario Amodei最高経営責任者は「より高い安全基準を課すため、予防的にこの中断を実施した」と述べ、業界全体に法定制限が必要だと主張しました。",
+          "t": 1055.99
+        },
+        {
+          "speaker": "Mika",
+          "en": "OpenAI CEO Sam Altman and President Greg Brockman echoed caution, writing, Even if we succeed in building perfectly aligned AI, something vastly beyond our understanding may also be beyond our control.",
+          "ja": "OpenAIのSam Altman最高経営責任者とGreg Brockman社長も警戒感を示し、「完全に調整されたAIを作れたとしても、我々の理解をはるかに超えるものは制御不能になるかもしれない」と記しました。",
+          "t": 1073.67
+        }
+      ],
+      "lang": "en",
+      "t": 1055.99
+    },
+    {
+      "kind": "phrase",
+      "heading_en": "Phrase of the Day: All-or-Nothing",
+      "heading_ja": "今日のフレーズ: All-or-nothing",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "en": "Today's phrase of the day is all-or-nothing. Earlier, Alex explained that Google users once had an all-or-nothing choice between personal data privacy and useful search history features.",
+          "ja": "今日のフレーズは「all-or-nothing」です。先ほどAlexが、Googleの利用者はかつて個人データのプライバシーと便利な検索履歴機能の間で全か無かの選択を迫られていたと説明しました。",
+          "t": 1087.21
+        },
+        {
+          "speaker": "Alex",
+          "en": "All-or-nothing describes a situation where you must accept total success or total loss, with absolutely no middle option or flexible compromise allowed.",
+          "ja": "All-or-nothingとは、中間の妥協や柔軟な選択肢が一切認められず、完全な獲得か完全な喪失かのどちらか極端な一方を受け入れなければならない状況を表します。",
+          "t": 1099.85
+        },
+        {
+          "speaker": "Mika",
+          "en": "How would you use it in everyday business conversation?",
+          "ja": "日常のビジネス会話ではどのように使いますか。",
+          "t": 1110.46
+        },
+        {
+          "speaker": "Alex",
+          "en": "You might tell a negotiating partner: We do not want an all-or-nothing deal; we need flexible choices that fit both teams.",
+          "ja": "交渉相手に「全か無かの極端な取引は望んでいません。双方のチームに合った柔軟な選択肢が必要です」と伝えることができます。",
+          "t": 1115.25
+        }
+      ],
+      "lang": "en",
+      "t": 1087.21
+    },
+    {
+      "kind": "outro",
+      "heading_en": "Sign-Off",
+      "heading_ja": "番組のまとめと終わりの挨拶",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "From artificial intelligence guardrails to tightly monitored borders, managing rapid change and protecting security have been our main themes today. That brings us to the end of today's commute report. Thank you for listening to Commute News.",
+          "ja": "人工知能の安全策から厳格に監視される国境に至るまで、急速な変化を管理し安全を守ることが本日の共通テーマでした。本日の通勤ニュースは以上となります。お聞きいただきありがとうございました。",
+          "t": 1124.06
+        },
+        {
+          "speaker": "Mika",
+          "en": "Stay safe, have a wonderful and productive day ahead, and join us again tomorrow morning for your daily commute update.",
+          "ja": "安全に気をつけて、実りある素晴らしい一日をお過ごしください。明日の朝の通勤ニュースでまたお会いしましょう。",
+          "t": 1140.05
+        }
+      ],
+      "lang": "en",
+      "t": 1124.06
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "outro",
+      "heading_en": "Japanese",
+      "heading_ja": "日本語",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "以上、Commute Newsでした。いってらっしゃい。",
+          "en": "",
+          "lang": "ja",
+          "t": 1148.68
+        }
+      ],
+      "t": 1148.68
+    }
+  ],
+  "stories": [
+    {
+      "title_en": "Anthropic Delays AI Training Over Safety Concerns",
+      "title_ja": "Anthropicが安全対策のため次世代AI学習を延期",
+      "summary_ja": "Anthropicは次世代AIモデルの事前学習を6週間延期し、開始時期を1月に変更しました。事故への対応ではなく予防的措置であり、100名以上の技術者を安全性や監視チームへと再配置しています。同社は業界全体を対象とした法定制限の導入も訴えています。",
+      "why_ja": "AIの能力向上速度に対して安全対策が追いつかないリスクが指摘される中、主導的企業が自発的に開発を一時停止し法規制を求めた前例として極めて重要です。",
+      "section": "tech",
+      "topic_key": "anthropic-frontier-model-pause-regulation",
+      "companies": [
+        "Anthropic",
+        "OpenAI"
+      ],
+      "sources": [
+        {
+          "publisher": "TechCrunch",
+          "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+        },
+        {
+          "publisher": "Ars Technica",
+          "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        }
+      ]
+    },
+    {
+      "title_en": "Apple Partners with Major News Publishers for Siri AI",
+      "title_ja": "AppleがSiri向けに大手報道各社と提携",
+      "summary_ja": "AppleはSiriの生成AI機能に最新ニュースを活用するため、Associated PressやBBC、CNNなど世界の主要メディアと商用ライセンス契約を結びました。回答には元記事へのリンクが付与されます。日本語を含む6言語のベータ版で開始されますが、EU域内では規制協議のため提供が保留されています。",
+      "why_ja": "著作権侵害訴訟が相次ぐAI業界において、Appleが正規の対価を支払って報道機関と協業する道を選んだことは、今後のコンテンツ利用の標準モデルとなる可能性があります。",
+      "section": "tech",
+      "topic_key": "apple-siri-ai-publisher-agreements",
+      "companies": [
+        "Apple"
+      ],
+      "sources": [
+        {
+          "publisher": "Apple Newsroom",
+          "title": "Apple partnerships expand access to news content in Siri AI responses",
+          "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+        },
+        {
+          "publisher": "The Register",
+          "title": "Siri AI will start regurgitating news articles from major publishers",
+          "url": "https://www.theregister.com/ai-and-ml/2026/11/30/siri-ai-will-start-regurgitating-news-articles-from-major-publishers/5313439"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+          "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
+        }
+      ]
+    },
+    {
+      "title_en": "China Tightens Export Controls on Robotics Hardware",
+      "title_ja": "中国がロボット関連部品の輸出規制を強化",
+      "summary_ja": "中国商務省は、電池を除く重量65キロ以上の歩行型・車輪型ロボットや、手足を動かす一体型関節、関連制御ソフトウェアの輸出規制を発表しました。12月29日に発効し、海外への輸出には政府許可が必要となります。",
+      "why_ja": "TeslaのOptimusなど欧米の人型ロボット開発は中国の部品供給に依存しており、米中ハイテク摩擦が自動化サプライチェーンを直撃する懸念があります。",
+      "section": "tech",
+      "topic_key": "china-robotics-hardware-export-controls",
+      "companies": [
+        "Tesla"
+      ],
+      "sources": [
+        {
+          "publisher": "Ars Technica",
+          "title": "China’s new export rules may block US access to robotics hardware",
+          "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
+        }
+      ]
+    },
+    {
+      "title_en": "Chitose Accelerates Chip Hub to Support Rapidus",
+      "title_ja": "千歳市がRapidus支援へ半導体集積地を整備",
+      "summary_ja": "北海道千歳市は、2ナノメートル半導体の国産化を目指すRapidusの工場周辺で工業用地の整備を加速させています。駅周辺などの開発を進め、製造装置や部材、検査を担う台湾の有力サプライヤー企業の誘致を図っています。",
+      "why_ja": "先端半導体の量産には強固な周辺エコシステムが不可欠であり、TSMCを誘致した熊本に続く日本の半導体再生に向けた重要拠点形成となります。",
+      "section": "tech",
+      "topic_key": "rapidus-chitose-semiconductor-hub",
+      "companies": [
+        "Rapidus",
+        "TSMC"
+      ],
+      "sources": [
+        {
+          "publisher": "digitimes",
+          "title": "Chitose builds semiconductor hub around Rapidus, woos Taiwan's supply chain",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdVdCTldDUENUSmVxdHpOMlJiTUdaYmNDa01vVkx2SEZUOUk2V1BXeXIxaDZveTdxUTRBcDMyRkd4VGpZdjdHRVhqSll0cHBycUF2YTFnVTVBdkhnbzJRcm9IZk9Ud2hRTC16cWYwMDhlNHEzQ2NhRXZ3YUxWaVlGdlpUVWgwdFU3N21wLWpfOWNFQjRqbkJid1ktTF9GQ2RsN0o2Ny1XZWpOU3JncFZBU3FR?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Google Introduces User Opt-Out for Search AI Training",
+      "title_ja": "Googleが検索履歴のAI学習除外設定を新設",
+      "summary_ja": "Googleは、検索やマップの履歴機能を残したまま、今後の利用データを生成AIモデルの学習に使わせないオプトアウト設定を発表しました。従来は履歴機能自体を完全に切る必要があり、消費者保護団体や法律事務所から批判を受けていました。",
+      "why_ja": "パーソナライズの利便性とデータプライバシーの二者択一を迫るテック大手に対し、消費者のデータ自己決定権を認める重要な前例となります。",
+      "section": "tech",
+      "topic_key": "google-search-history-ai-training-opt-out",
+      "companies": [
+        "Google"
+      ],
+      "sources": [
+        {
+          "publisher": "Google Blog",
+          "title": "We're rolling out a new model training control for Search Services History.",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "Google backtracks on controversial AI training policy",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+        },
+        {
+          "publisher": "The Hacker News",
+          "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcGppQ3ZMaldfMTNmMkNNZmU5LUZCOXRsMV9ZSmRIaXp0OXNNQmZuM2poUGF2cktsSERmNHFEbjdrTXBYR3lBMGhBVzhJZnYydkh4NG1QVDBDdTNDdjNWaUFBNGxWMTZGTGxjSGFXUlRNOGZhMTZ5YkNtallRMkgzdkx2YjQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Telehealth Faces Crucial Prescription Deadline",
+      "title_ja": "遠隔医療における向精神薬処方の特例期限迫る",
+      "summary_ja": "米国でコロナ禍に導入された、対面診察なしでの向精神薬などの遠隔処方を認める暫定措置が12月31日に期限を迎えます。DEA（麻薬取締局）による恒久的なルール策定は依然としてホワイトハウスの審査段階にあり、医療現場には規制の崖への危機感が高まっています。",
+      "why_ja": "精神医療や遠隔診療プラットフォームの運営継続性に直結し、日本の医療DXにおける遠隔処方ガイドラインの議論にも多くの示唆を与えます。",
+      "section": "health",
+      "topic_key": "dea-telehealth-controlled-substances-rule",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "Modern Healthcare",
+          "title": "DEA finalizes telehealth prescribing rule for controlled substances",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcWpSc3QtczFkZXNyajBMcFpWempqazVqN0l0TkRiOTZVSDY1dFRIdi1qRnpIUFlwWTRFQ01aQVAxSUp6VnNnTTVIRW5LODBnLW9iTl8wZW56SmRTMzRMUGJNNHFoeWlGR3BuNlE4VndDMjFlOFBhV3ZhZWQ3ckN4VWNJcGxlcURUSmZOd0o5X0RuQzVwVUpKMTlOdXo?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Kim Jong Un Arrives in Beijing for First State Visit",
+      "title_ja": "金正恩氏が初の国賓待遇で北京を訪問",
+      "summary_ja": "北朝鮮の金正恩総書記が専用列車で北京に到着し、自身初となる中国への公式国賓訪問を開始しました。習近平国家主席と首脳会談を行い、緊密な協力関係の強化を確認します。",
+      "why_ja": "2週間後に予定されるフロリダG20サミットでの米中首脳会談を前に、中朝の結束を誇示してトランプ米大統領への外交的テコ（レバレッジ）を確保する狙いがあります。",
+      "section": "world",
+      "topic_key": "kim-jong-un-china-state-visit",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "NPR",
+          "title": "North Korea's Kim Jong Un heads to China for first state visit",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Xi Jinping invites Kim Jong-un to China for state visit",
+          "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
+          "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "NPR",
+          "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit"
+        },
+        {
+          "publisher": "AP News",
+          "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeFk4aXR3bVFaNkVMdF9MZVlWUk9UZkRZcVJBSnI4MGEwVVo1T2xkMzNLVlUtaUVud2FqVkg1U2txNnVUbG5ESUJUWFlsNnFNYkZQY3VkQ3NFM2xiQnNLQmhMTmRHbjJpaUpjNUhzazZIejR0RktlSFI1Y2RpbGY5MmVENFVFTkRWdi1XdkxwRDVRd3o3a1JF?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Duterte Pleads Not Guilty as Historic ICC Trial Opens",
+      "title_ja": "ドゥテルテ元大統領がICC初公判で無罪を主張",
+      "summary_ja": "ハーグの国際刑事裁判所（ICC）で、フィリピンのドゥテルテ元大統領の初公判が開かれました。在任中およびダバオ市長時代に行われた「麻薬戦争」での超法規的殺人による人道に対する罪について、同氏は無罪を主張しました。",
+      "why_ja": "アジアの元国家元首がICCで裁かれる史上初の裁判であり、国家指導者による治安対策の名を借りた重大な人権侵害に対する国際司法の試金石となります。",
+      "section": "world",
+      "topic_key": "duterte-icc-crimes-against-humanity-trial",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "BBC News",
+          "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+          "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
+          "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs"
+        },
+        {
+          "publisher": "NPR",
+          "title": "Can Duterte's 'drug war' trial restore faith in international justice?",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+          "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title_en": "Estonia Shuts All Border Checkpoints with Russia",
+      "title_ja": "エストニアがロシアとの全陸路国境を閉鎖",
+      "summary_ja": "エストニアは安全保障上の脅威とロシアによる破壊工作への懸念から、ロシアとの陸路国境検問所をすべて最低6か月間閉鎖しました。防衛産業施設を狙った放火未遂事件が直接の引き金となっています。",
+      "why_ja": "ロシア市民がEUにアクセスできる数少ない陸路が断たれ、NATO東部正面における軍事的・ハイブリッド脅威の緊張が一段と高まっています。",
+      "section": "world",
+      "topic_key": "estonia-russia-border-closure",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Estonia shuts its border with Russia",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures?traffic_source=rss"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Estonia's border shutdown with Russia poses dilemma for families",
+          "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "DW.com",
+          "title": "Estonia shuts border with Russia over alleged Russian sabotage plot",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT2tPSEExY1o2Q25QMEs4Q25xT0J1OGNUYlpRLWRidmk5S1A1UHczUnpaaENuZGpiVkNjN3NKRjVYTDJ1MDZTVklBUkpzdTNzTnhZSDFTOWRtZkpIazItTDFjczFZOHhwMUlWaVVBU1REZ0pPSVBkc3QzQXBPZm1XMktUQW9rRE9VTmhwel9pcXh6OWtCdk5wTk1sRklBTzFOT2fSAaIBQVVfeXFMT21qbEQtSVh5VGNNREhKeUVJZUljdWF1ZDRENXlwZ185QVBNS2V6VGFSS2Ziby0wRkE2SHNMTE1WTGlFdWRMT1dwRUtBSE9IUUt1U0dsbGxqYUQySmxUMlpIUkRTamplU1V3NzRNY2E3X3NMT0VlYzNKVXFqdWZRcmtmdm1tTE8xekpmQTVIeGhHU3NxQkxXazJja2YtZUVVQUxB?oc=5"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "pretraining",
+      "meaning_ja": "事前学習",
+      "note_ja": "AIモデルが大量のデータから基本的な言語パターンや知識を習得する初期段階のことです。",
+      "example_en": "Anthropic announced a pause in the pretraining of its next frontier model."
+    },
+    {
+      "term": "alignment",
+      "meaning_ja": "アライメント（AIの価値観適合・安全性調整）",
+      "note_ja": "AIの出力や挙動を人間の意図や安全基準、倫理に適合させる技術や取り組みのことです。",
+      "example_en": "The company moved more than one hundred technical workers into alignment, security, and safeguard roles."
+    },
+    {
+      "term": "proactive",
+      "meaning_ja": "予防的な、先手を打った",
+      "note_ja": "問題が起きてから対処する（reactive）のではなく、事前に自発的に行動する態度を表します。",
+      "example_en": "He described the move as proactive."
+    },
+    {
+      "term": "commercial licensing",
+      "meaning_ja": "商業ライセンス契約",
+      "note_ja": "著作権や知的財産を金銭的な契約を結んで合法的に利用する仕組みです。",
+      "example_en": "Apple announced new commercial deals with major news publishers."
+    },
+    {
+      "term": "integrated joints",
+      "meaning_ja": "一体型関節（ロボット関節モジュール）",
+      "note_ja": "モーター、減速機、センサーなどが一つに組み合わされた、ロボットの手足を動かす中核部品です。",
+      "example_en": "Crucially, China is restricting integrated joints that move robot arms and legs."
+    },
+    {
+      "term": "dual-use",
+      "meaning_ja": "軍民両用（デュアルユース）",
+      "note_ja": "民間用途と軍事用途の双方に転用可能な技術や物資を指す安全保障用語です。",
+      "example_en": "China's Ministry of Commerce cited national security interests in expanding export controls to cover dual-use items."
+    },
+    {
+      "term": "infrastructure",
+      "meaning_ja": "インフラ、基盤整備",
+      "note_ja": "産業や生活を支える電力、道路、通信などの基盤的施設のことです。",
+      "example_en": "Chitose is expanding land and infrastructure around domestic chip maker Rapidus."
+    },
+    {
+      "term": "opt out",
+      "meaning_ja": "（参加や利用を）拒否する、オプトアウトする",
+      "note_ja": "自動的に適用される設定やサービスから、自分の意志で離脱・拒否することです。",
+      "example_en": "Now, you can keep your history on and opt out of AI training."
+    },
+    {
+      "term": "controlled substances",
+      "meaning_ja": "規制薬物（麻薬・向精神薬など）",
+      "note_ja": "依存性や乱用の危険性があるため、法律によって製造・流通・処方が厳しく管理されている薬物です。",
+      "example_en": "Temporary pandemic rules that allow telehealth prescribing of controlled substances are scheduled to end on December thirty-first."
+    },
+    {
+      "term": "in-person",
+      "meaning_ja": "対面の、直接会っての",
+      "note_ja": "オンラインや書面ではなく、直接人間が顔を合わせる形を指します。",
+      "example_en": "United States law required an in-person medical exam before doctors could prescribe these drugs."
+    },
+    {
+      "term": "state visit",
+      "meaning_ja": "公式国賓訪問",
+      "note_ja": "国家元首が他国を訪れる外交儀礼の中で、最高の格式とされる公式訪問です。",
+      "example_en": "This marks his first formal state visit to China."
+    },
+    {
+      "term": "crimes against humanity",
+      "meaning_ja": "人道に対する罪",
+      "note_ja": "文民に対する組織的または広範な攻撃（殺人、拷問など）として国際刑事裁判所が裁く重大な犯罪です。",
+      "example_en": "The eighty-one-year-old former leader pleaded not guilty to three counts of crimes against humanity."
+    }
+  ],
+  "phrase_of_the_day": {
+    "phrase": "all-or-nothing",
+    "meaning_ja": "全か無かの、妥協のない二者択一の",
+    "example_en": "We do not want an all-or-nothing deal; we need flexible choices.",
+    "example_ja": "全か無かの極端な取引は望んでいません。柔軟な選択肢が必要です。"
+  }
+}
