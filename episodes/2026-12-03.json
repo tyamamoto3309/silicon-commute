@@ -1,0 +1,886 @@
+{
+  "date": "2026-12-03",
+  "published": "2026-12-03T00:20:24+09:00",
+  "title_en": "Robotaxis in Las Vegas, On-Premises AI, and New Telehealth Rules",
+  "title_ja": "ラスベガスでの完全無人タクシー開始、企業内Claude、米遠隔処方の恒久化",
+  "summary_ja": "UberとMotionalがラスベガスで完全自動運転タクシーの営業運行を開始し、AWSはAnthropicのAIを顧客の自社施設内で動かす新基盤を発表しました。米DEAはパンデミック期の特例だった遠隔診療による規制薬物処方を恒久化する最終規則を公布しました。国際面ではイスラエルのアイゼンコット氏による新政権樹立交渉、英政府によるロシア軍事衛星網への初制裁、パプアニューギニア議会によるブーゲンビル独立批准の否決を詳しく伝えます。",
+  "duration": 1216.1,
+  "audio": {
+    "file": "2026-12-03.mp3",
+    "bytes": 9729554,
+    "release_tag": "ep-2026-12-03"
+  },
+  "word_count": 2233,
+  "ja_chars": 1281,
+  "hosts": [
+    "Alex",
+    "Mika"
+  ],
+  "models": {
+    "select": "gemini-3.8-flash",
+    "write": "gemini-3.8-flash",
+    "revise": "gemini-3.8-flash",
+    "tts": "gemini-3.8-flash-tts"
+  },
+  "segments": [
+    {
+      "kind": "intro",
+      "heading_en": "Thursday Morning Briefing",
+      "heading_ja": "木曜朝のニュースブリーフィング",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Good morning, it is Thursday, December 3. This is Commute News. I am Alex in San Francisco.",
+          "ja": "おはようございます。12月3日木曜日、Commute Newsです。サンフランシスコのAlexです。",
+          "t": 0.0
+        },
+        {
+          "speaker": "Mika",
+          "en": "And I am Mika in Kyoto. Today, robotaxis begin driverless commercial rides in Las Vegas through the Uber app. In digital health, the United States creates a permanent rule for online prescribing of controlled medicines. And in world news, Israeli opposition leader Gadi Eisenkot moves closer to forming a new government.",
+          "ja": "そして京都のMikaです。本日は、Uberアプリを通じてラスベガスで完全無人ロボタクシーの営業運行が始まった話題、米当局が規制薬物の遠隔処方を恒久化する最終規則を発表したニュース、そしてイスラエルの野党指導者Gadi Eisenkot氏が連立政権樹立に近づいた動きを取り上げます。",
+          "t": 6.47
+        },
+        {
+          "speaker": "Alex",
+          "en": "We also have updates on enterprise artificial intelligence, software pricing, and global chip investments. Let us jump right in.",
+          "ja": "さらに企業向け人工知能、ソフトウェアの価格改定、半導体への世界的な大型投資に関するニュースもお届けします。さっそく始めましょう。",
+          "t": 25.71
+        }
+      ],
+      "lang": "en",
+      "t": 0.0
+    },
+    {
+      "kind": "story",
+      "heading_en": "Motional and Uber Launch Driverless Rides in Las Vegas",
+      "heading_ja": "MotionalとUber、ラスベガスで完全無人ロボタクシーを開始",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "On Wednesday, Motional officially launched fully driverless robotaxi rides on the Uber network in Las Vegas. Motional is majority-owned by Hyundai Motor Group. Riders who request UberX, Uber Electric, Uber Comfort, or Uber Comfort Electric can now be matched with an electric Hyundai Ioniq 5 that has no human safety driver behind the wheel.",
+          "ja": "水曜日、MotionalはラスベガスのUberネットワーク上で完全自動運転ロボタクシーの営業運行を正式に開始しました。MotionalはHyundai Motor Groupが過半数の株式を保有しています。UberX、Uber Electric、Uber Comfort、Uber Comfort Electricを呼んだ利用客は、運転席に安全員が乗っていない電気自動車Hyundai Ioniq 5に配車される可能性があります。",
+          "t": 34.24
+        },
+        {
+          "speaker": "Mika",
+          "en": "Where in the city can people catch these driverless cars, and can passengers choose not to ride in one?",
+          "ja": "市内のどこでこの無人車に乗ることができますか？また乗客が乗車を拒否することはできますか？",
+          "t": 54.65
+        },
+        {
+          "speaker": "Alex",
+          "en": "The fleet is starting small with fewer than two dozen vehicles. The service covers popular tourist areas along the Las Vegas Strip, Downtown, and the Town Square shopping center. However, trips to the airport and rides on major highways are excluded for now. If an Uber rider is matched with a robotaxi, they can accept the ride or easily decline and switch to a standard car with a human driver. There is no extra charge.",
+          "ja": "運行台数は24台未満と小規模でスタートしています。運行エリアはラスベガス・ストリップ沿いの人気観光地、ダウンタウン、タウン・スクエア商業施設周辺をカバーしています。ただし空港への移動や主要な高速道路の走行は現時点では除外されています。Uber利用者がロボタクシーにマッチングされた場合、そのまま乗車するか、断って人間のドライバーによる通常車両に変更するかを自由に選べます。追加料金は一切かかりません。",
+          "t": 61.79
+        },
+        {
+          "speaker": "Mika",
+          "en": "Motional has tested cars in Las Vegas for a long time. What changed to make this driverless launch possible?",
+          "ja": "Motionalはラスベガスで長年テスト走行を行ってきましたが、完全無人での開始を可能にした背景には何があるのですか？",
+          "t": 86.72
+        },
+        {
+          "speaker": "Alex",
+          "en": "Motional originally partnered with Aptiv and logged over 100,000 rides with human safety drivers years ago. Two years ago, the company paused public rides to rebuild its self-driving system with an artificial intelligence approach. Safety drivers returned to Uber cars in March, and now Motional feels confident enough to remove them entirely. Motional CEO Laura Major stated that the service is designed for everyday riders without waitlists or separate apps. Furthermore, Las Vegas is now the first United States city where Uber riders can access two driverless partners, because Amazon's Zoox also joined the Uber app last month. Waymo also operates minivans in the city. In short, Las Vegas is rapidly becoming the most competitive commercial hub for driverless rides.",
+          "ja": "MotionalはもともとAptivと提携し、数年前に安全確認員同乗のもとで10万回以上の走行を行っていました。2年前、同社はAI優先のアプローチで自動運転システムを一新するため一般運行を一時中断しました。今年3月にUberアプリで安全員付きの運行を再開し、今回完全に安全員を外す準備が整いました。MotionalのLaura Major最高経営責任者は、専用アプリや順番待ちリストを不要にし、一般利用者のためのサービスを目指したと述べています。さらに先月Amazon傘下のZooxもUberアプリに参加したため、ラスベガスはUberアプリから2社の完全無人タクシーを選べる全米初の都市となりました。Alphabet傘下のWaymoも市内でミニバンを運行しています。要するに、ラスベガスは完全自動運転タクシーの最も競争の激しい商用拠点になりつつあります。",
+          "t": 94.13
+        }
+      ],
+      "lang": "en",
+      "t": 34.24
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "日本語でおさらいします。Hyundai傘下のMotionalとUberがラスベガスで完全無人ロボタクシーの営業を開始しました。対象エリアで追加料金なしで利用でき、辞退して人間の運転手に切り替えることも可能です。安全員なしの運行により、WaymoやZooxとの競争が一段と激化しています。",
+          "en": "",
+          "lang": "ja",
+          "t": 139.03
+        }
+      ],
+      "t": 139.03
+    },
+    {
+      "kind": "story",
+      "heading_en": "AWS Brings Anthropic Claude to Private Data Centers",
+      "heading_ja": "AWS、AnthropicのClaudeを顧客の専用施設で提供",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Amazon Web Services and Anthropic made a major announcement at the AWS re:Invent conference in Las Vegas. Enterprise customers will soon be able to run Anthropic's Claude artificial intelligence models inside their own on-premises data centers for the very first time. This service will be delivered through AWS AI Factories and the Amazon Bedrock platform.",
+          "ja": "Amazon Web ServicesとAnthropicはラスベガスで開催された年次会議AWS re:Inventで大きな発表を行いました。法人顧客は近いうちに、Anthropicの人工知能モデルClaudeを自社のオンプレミス・データセンター内で初めて直接実行できるようになります。このサービスはAWS AI FactoriesとAmazon Bedrock基盤を通じて提供されます。",
+          "t": 163.79
+        },
+        {
+          "speaker": "Mika",
+          "en": "What exactly is an AI Factory, and why would an enterprise choose it over the regular cloud?",
+          "ja": "AI Factoryとは具体的にどのようなもので、企業はなぜ通常のクラウドではなくこれを選ぶのでしょうか？",
+          "t": 186.79
+        },
+        {
+          "speaker": "Alex",
+          "en": "An AI Factory acts like a dedicated private cloud installed directly inside a customer's physical building. The customer supplies the physical facility space and electrical power. Amazon provides, manages, and maintains all the hardware, including custom Trainium AI chips, Nvidia processors, internal networks, and storage drives. Highly regulated organizations, such as major banks, healthcare systems, and government agencies, face strict laws about data residency. They cannot upload sensitive customer files or national records across the public internet. Running Claude on-site lets them use advanced artificial intelligence while obeying strict privacy regulations.",
+          "ja": "AI Factoryは、顧客の自社ビル内に直接設置される専用プライベートクラウドのような役割を果たします。顧客側は物理的な施設スペースと電力を提供します。Amazon側が特製チップTrainiumやNvidiaプロセッサ、内部ネットワーク、ストレージなどすべてのハードウェアを設置・管理・保守します。大手銀行、医療機関、政府機関などの厳格な規制対象組織は、データ保管場所に関する厳しい法律に直面しています。機密性の高い顧客ファイルや国家の記録を公衆インターネット経由でアップロードすることはできません。Claudeを自社施設内で動かすことで、厳格なプライバシー規制を遵守しながら先端AIを活用できます。",
+          "t": 193.84
+        },
+        {
+          "speaker": "Mika",
+          "en": "How do companies know their confidential company secrets will stay safe from Anthropic and Amazon?",
+          "ja": "顧客企業は、自社の秘密情報がAnthropicやAmazonに流出しないとどうやって確信できるのですか？",
+          "t": 235.82
+        },
+        {
+          "speaker": "Alex",
+          "en": "AWS relies on its latest Nitro v7 security hardware. This system completely isolates all workloads so that neither Amazon nor Anthropic can see user prompts, document uploads, or generated answers. It guarantees that enterprise data cannot be used to train future foundation models. That level of technical protection convinced Anthropic to allow its closed proprietary model onto private customer hardware. Typically, setting up an AI Factory takes three to six months once the facility is ready. In short, AWS is breaking down regulatory barriers to put frontier artificial intelligence directly inside corporate server rooms.",
+          "ja": "AWSは最新のNitro v7セキュリティハードウェアを採用しています。このシステムはすべてのワークロードを完全に隔離し、AmazonもAnthropicもユーザーの入力プロンプト、アップロード文書、生成回答を一切閲覧できません。企業データが将来の基盤モデルの学習に流用されることも確実に防ぎます。この水準の技術的保護が実証されたことで、Anthropicは非公開モデルを顧客企業の専用ハードウェア上に展開することを認めました。施設準備完了後、AI Factoryの設置には通常3〜6か月かかります。要するに、AWSは規制の壁を取り払い、最先端AIを企業のサーバールームに直接届ける仕組みを整えました。",
+          "t": 243.22
+        }
+      ],
+      "lang": "en",
+      "t": 163.79
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "AWSとAnthropicは、顧客企業の自社データセンター内でAIモデルClaudeを運用できる新基盤を発表しました。新型のNitro v7ハードウェアで機密データを隔離し、学習への流用を防ぎます。厳しいプライバシー規制を抱える金融や行政機関などでの大規模導入を促す狙いがあります。",
+          "en": "",
+          "lang": "ja",
+          "t": 283.0
+        }
+      ],
+      "t": 283.0
+    },
+    {
+      "kind": "story",
+      "heading_en": "Microsoft Unbundles Copilot From Office 365",
+      "heading_ja": "Microsoft、CopilotをOffice 365から分離し単体販売を開始",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Microsoft has made a fundamental shift in how it sells workplace artificial intelligence. Starting this month, businesses can purchase Microsoft 365 Copilot as a standalone product. Companies no longer need an underlying Microsoft 365 productivity suite license. This decision ends a bundling restriction that has been in place since Copilot first launched in 2023.",
+          "ja": "Microsoftは業務向け人工知能の販売方法を根本から変更しました。今月から、企業は単体製品としてMicrosoft 365 Copilotを購入できるようになります。Microsoft 365のオフィス生産性スイートの基本契約を結んでいる必要はもうありません。この決定により、2023年のCopilot登場以来続いていたセット販売の制限が撤廃されました。",
+          "t": 308.16
+        },
+        {
+          "speaker": "Mika",
+          "en": "What is the new pricing structure, and what tools do standalone subscribers actually get?",
+          "ja": "新しい価格体系はどうなっており、単体契約者は実際にどんなツールを使えるのですか？",
+          "t": 332.34
+        },
+        {
+          "speaker": "Alex",
+          "en": "The standalone business plan is currently offered at a promotional rate of 18 dollars per user per month billed annually through the end of December. After that promotion, the standard regular price will be 21 dollars per month. Subscribers receive access to leading frontier models from OpenAI and Anthropic, coding assistance, agent automations, and web browsing search tools.",
+          "ja": "単体ビジネスプランは、12月末までの年払い契約の場合、月額1ユーザーあたり18ドルの特別割引価格で提供されています。キャンペーン終了後の通常価格は月額21ドルになります。契約者はOpenAIやAnthropicの主要な先端モデル、プログラミング支援、自律型エージェント自動化機能、ウェブ検索ツールを利用できます。",
+          "t": 339.41
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why would a company buy Microsoft's Copilot if they do not already use Microsoft Office programs?",
+          "ja": "すでにMicrosoft Officeを使っていない企業が、なぜMicrosoftのCopilotを購入するのでしょうか？",
+          "t": 364.4
+        },
+        {
+          "speaker": "Alex",
+          "en": "Microsoft is directly targeting businesses that rely on competing software, especially Google Workspace. The standalone Copilot package includes built-in connectors for Google Drive, Sheets, Tasks, Calendar, and Contacts. This allows workers to analyze Google documents and summarize meetings using Microsoft's artificial intelligence. However, Microsoft still reserves its Work IQ feature, which searches through company emails and internal chats, exclusively for customers with full Microsoft 365 licenses. In short, Microsoft is removing product walls and lowering subscription costs to take the fight directly to Google Gemini.",
+          "ja": "Microsoftは競合ソフトウェア、特にGoogle Workspaceを利用している企業を直接ターゲットにしています。単体のCopilotパッケージには、Google Drive、Sheets、Tasks、カレンダー、連絡先向けの連携コネクタが標準搭載されています。これにより、従業員はGoogleの文書を分析したり会議を要約したりする作業にMicrosoftのAIを活用できます。ただし社内メールや社内チャット全体を横断検索するWork IQ機能については、依然としてMicrosoft 365の正規ライセンス保有者に限定しています。要するに、Microsoftは製品の垣根を取り払い、導入費用を下げることでGoogle Geminiに直接勝負を挑んでいます。",
+          "t": 371.96
+        }
+      ],
+      "lang": "en",
+      "t": 308.16
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "MicrosoftはCopilotの単体販売を開始し、Microsoft 365の契約なしでも利用可能にしました。年契約で月額18ドルから設定され、Google Workspaceとの連携機能も備えています。オフィス製品の壁を取り払うことで、競合するGoogle Geminiに対抗し普及を一気に加速させる戦略です。",
+          "en": "",
+          "lang": "ja",
+          "t": 412.64
+        }
+      ],
+      "t": 412.64
+    },
+    {
+      "kind": "story",
+      "heading_en": "Huawei Cloud Begins Global Rentals of Ascend 950",
+      "heading_ja": "Huawei Cloud、Ascend 950チップ群の国際レンタルを開始",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Huawei Cloud has officially begun renting its flagship artificial intelligence processors to international customers outside of China. These cloud clusters run on Huawei's homegrown Lingqu Ascend 950 chips. This commercial rollout gives overseas software developers their first official cloud access to China's most powerful AI computing architecture.",
+          "ja": "Huawei Cloudは、中国国外の国際顧客向けに旗艦人工知能プロセッサのレンタル提供を公式に開始しました。このクラウドクラスターはHuawei自社開発のLingqu Ascend 950チップで動作します。この商業展開により、海外のソフトウェア開発者は中国で最も強力なAI計算基盤にクラウド経由でアクセスできるようになります。",
+          "t": 441.09
+        },
+        {
+          "speaker": "Mika",
+          "en": "How capable are these Ascend 950 clusters, and what kinds of tasks are they designed to handle?",
+          "ja": "このAscend 950クラスターはどれほどの能力を持ち、どのような用途向けに設計されているのですか？",
+          "t": 464.02
+        },
+        {
+          "speaker": "Alex",
+          "en": "Huawei's Lingqu architecture can combine up to 8,192 Ascend 950 accelerators into a single supernode. Semiconductor industry analysts and Nvidia CEO Jensen Huang have compared the raw computational power of the Ascend 950 to Nvidia's advanced H200 accelerator. Huawei rotating chairman Eric Xu explained in an interview that several overseas countries urgently requested artificial intelligence computing power. That strong demand convinced Huawei to make the hardware available globally.",
+          "ja": "HuaweiのLingquアーキテクチャは、最大8,192基のAscend 950アクセラレータを単一のスーパーノードに接続できます。半導体アナリストやNvidiaのJensen Huang最高経営責任者は、Ascend 950の計算性能をNvidiaの先端製品H200に匹敵すると評価しています。HuaweiのEric Xu輪番会長はインタビューで、海外の複数国からAI計算資源の緊急要請があったと説明しました。その強い需要を受けて、Huaweiはハードウェアの世界提供に踏み切りました。",
+          "t": 471.34
+        },
+        {
+          "speaker": "Mika",
+          "en": "Can international buyers use these clusters to train new massive frontier models right away?",
+          "ja": "海外の顧客は、このクラスターを使ってすぐに新しい超大規模モデルを訓練できるのですか？",
+          "t": 502.62
+        },
+        {
+          "speaker": "Alex",
+          "en": "Not yet. Chairman Xu clarified that overseas availability is currently restricted to very small quantities strictly meant for running existing models, known as inference. Specialized clusters built for training new foundation models remain in domestic testing, as Huawei must prioritize massive demand from mainland Chinese companies. Still, United States export controls prevent Nvidia from selling its premier hardware to many foreign countries. In short, Huawei is stepping into the global semiconductor gap to offer an alternative to Western chips.",
+          "ja": "まだできません。Xu会長は、海外への提供は現時点ではごく少量にとどまり、推論と呼ばれる既存モデルの実行用途に厳格に制限されていると説明しました。新しい基盤モデルの訓練に特化したクラスターは現在も中国国内でテスト中であり、中国本土企業からの膨大な需要を優先する必要があるためです。それでも米国の輸出規制により、Nvidiaは多くの国に先端ハードを販売できない状況が続いています。要するに、Huaweiは世界の半導体の供給不足に介入し、西側製チップに代わる選択肢を提示しています。",
+          "t": 509.76
+        }
+      ],
+      "lang": "en",
+      "t": 441.09
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "Huawei Cloudは自社開発のAI半導体Ascend 950を束ねたクラスターの海外レンタルを開始しました。現在は推論用途の小規模な提供にとどまるものの、性能はNvidiaの先端品に迫るとされます。米国の輸出規制で高性能半導体の調達に悩む海外の顧客層を取り込む狙いがあります。",
+          "en": "",
+          "lang": "ja",
+          "t": 544.94
+        }
+      ],
+      "t": 544.94
+    },
+    {
+      "kind": "story",
+      "heading_en": "TSMC Seeks Texas Tax Incentives for New Campus",
+      "heading_ja": "TSMC、テキサス州で新半導体工場の税優遇を申請",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Taiwan Semiconductor Manufacturing Company, known as TSMC, has formally submitted an application for major state tax incentives in Texas. Operating through its TSMC Arizona Corporation subsidiary, the world's largest contract chipmaker is seeking a 354 million dollar limitation on school property taxes. This tax request supports a proposed 22.6 billion dollar semiconductor manufacturing campus in Brazos County, Texas.",
+          "ja": "世界最大の半導体受託製造企業であるTSMCが、テキサス州で大規模な税制優遇措置を正式に申請しました。アリゾナの子会社を通じて、ブラゾス郡で計画されている総額226億ドルの半導体製造キャンパスを支援するため、3億5400万ドルの学区固定資産税減免を求めています。",
+          "t": 569.68
+        },
+        {
+          "speaker": "Mika",
+          "en": "How large would this Texas semiconductor site be, and what advanced chips would it produce?",
+          "ja": "このテキサスの半導体拠点はどれほどの規模で、どのような先端チップを製造する予定ですか？",
+          "t": 596.88
+        },
+        {
+          "speaker": "Alex",
+          "en": "The proposed property spans an enormous 3,232 acres within the College Station school district. According to TSMC's project timeline, construction could potentially break ground in 2027. The plant would begin commercial production of advanced two-nanometer or even more sophisticated microchips by the year 2031. The Texas Comptroller recommended the incentive proposal in late November, and the local school board will hold a public hearing on December 10.",
+          "ja": "提案された敷地はカレッジステーション学区内の広大な3,232エーカーに及びます。TSMCの計画表によると、早ければ2027年に着工する可能性があります。工場は2031年までに先端2ナノメートル、あるいはそれ以上に微細なマイクロチップの商業生産を開始する見通しです。テキサス州財務官は11月下旬にこの優遇案を推奨しており、地元学区の理事会が12月10日に公聴会を開く予定です。",
+          "t": 603.95
+        },
+        {
+          "speaker": "Mika",
+          "en": "Is TSMC legally committed to building this massive factory in Texas?",
+          "ja": "TSMCはこの巨大工場の建設を法的に確約しているのでしょうか？",
+          "t": 633.35
+        },
+        {
+          "speaker": "Alex",
+          "en": "No, this filing is exploratory. In its official paperwork, TSMC clearly stated that if Texas does not grant these property tax savings, the company will evaluate expanding its current factories in Arizona instead. Building in Arizona carries lower capital risk because TSMC already has established operational efficiencies there. TSMC Chairman C.C. Wei noted that United States government support has been very helpful. In short, TSMC is weighing its financial options to decide where its next multi-billion-dollar American chip factory will rise.",
+          "ja": "いいえ、この申請は事前調査の段階です。提出書類の中でTSMCは、テキサス州から固定資産税の減免が得られない場合、既存のアリゾナ工場の拡張を代わりに検討すると明確に記しています。アリゾナにはすでに確立された運用体制があるため、投資リスクが低く抑えられます。TSMCのC.C. Wei会長は、米国政府の支援が極めて有益であると述べています。要するに、TSMCは次の数百億ドル規模となる米国工場の建設地を決めるため、税制上の選択肢を慎重に見極めています。",
+          "t": 639.02
+        }
+      ],
+      "lang": "en",
+      "t": 569.68
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "TSMCはテキサス州ブラゾス郡での226億ドル規模の半導体工場建設計画に向け、約3億5400万ドルの固定資産税減免を申請しました。2031年までに2ナノメートル級の先端品生産を目指す構想ですが、優遇が得られない場合はアリゾナ工場を拡張する選択肢も残しています。",
+          "en": "",
+          "lang": "ja",
+          "t": 674.35
+        }
+      ],
+      "t": 674.35
+    },
+    {
+      "kind": "health",
+      "heading_en": "DEA Finalizes Permanent Rule for Telemedicine Prescriptions",
+      "heading_ja": "米DEA、遠隔診療での規制薬物処方を恒久化",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now for our digital health segment. The United States Drug Enforcement Administration has officially issued its finalized rule creating a permanent framework for prescribing controlled substances through telemedicine. Under this landmark policy, qualified medical practitioners can prescribe certain restricted medications online without requiring an initial in-person physical examination.",
+          "ja": "続いてデジタルヘルス関連のニュースです。米麻薬取締局（DEA）は、遠隔診療を通じて規制薬物を処方するための恒久的な枠組みを創設する最終規則を正式に公布しました。この画期的な政策のもとでは、資格を持つ医師が最初に対面診察を行わなくても、特定の規制薬物をオンラインで処方できるようになります。",
+          "t": 698.47
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why were healthcare providers so worried about this issue, and what specific rules are included?",
+          "ja": "医療機関はなぜこの問題をそれほど懸念していたのですか？また具体的なルールはどうなっていますか？",
+          "t": 725.1
+        },
+        {
+          "speaker": "Alex",
+          "en": "During the pandemic emergency, federal regulators waived the 2008 Ryan Haight Act requirement for in-person appointments. But doctors faced a looming regulatory cliff as those temporary emergency waivers neared expiration. The final rule establishes two special registration pathways starting January 1, 2027. A standard registration allows clinicians to prescribe Schedule III to Schedule V medicines like anxiety treatments remotely. An advanced registration allows specialists such as psychiatrists, oncologists, and hospice doctors to prescribe Schedule II medications, including ADHD therapies like Adderall and cancer pain treatments.",
+          "ja": "コロナ禍の緊急事態下で、連邦規制当局は2008年ライアン・ハイト法が義務付ける対面診察の要件を一時免除しました。しかし特例の失効が近づくにつれ、医療機関は法的な断絶に直面していました。新規則は2027年1月1日から2つの特別登録制度を新設します。一般登録では不安症治療薬などのスケジュールIIIからVの薬を遠隔処方でき、上級登録では精神科医、腫瘍医、ホスピス医などの専門医がAdderallなどのADHD治療薬やがん性疼痛治療薬を含むスケジュールIIの薬を処方できます。",
+          "t": 732.86
+        },
+        {
+          "speaker": "Mika",
+          "en": "Did the DEA address concerns from doctors about being overly restrictive?",
+          "ja": "規制が厳しすぎるという医師たちからの懸念に対して、DEAはどう対応したのですか？",
+          "t": 775.53
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, the DEA made significant concessions. It dropped a widely criticized plan to cap virtual Schedule II prescriptions at 50 percent per clinic, and it dropped a rule requiring clinicians to practice in the same state as the patient. To ensure uninterrupted care, existing temporary rules will remain active until August 15, 2027. Clinicians and pharmacies must maintain detailed digital records to prevent drug diversion. In short, the DEA has preserved vital virtual care access for rural and mental health patients while establishing strict digital accountability.",
+          "ja": "はい、DEAは大幅な歩み寄りを見せました。クリニックごとのスケジュールII処方を50％に制限する案や、医師と患者が同一州内にいなければならないとする案など、批判の多かった要件を撤回しました。また治療の中断を防ぐため、現行の暫定ルールは2027年8月15日まで継続されます。医師と薬局には薬物流出を防ぐための厳格なデジタル記録管理が義務付けられます。要するに、DEAは薬物の不正防止を徹底しつつ、地方や精神科の患者にとって不可欠な遠隔診療へのアクセスを恒久的に確保しました。",
+          "t": 781.82
+        }
+      ],
+      "lang": "en",
+      "t": 698.47
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "health",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "米DEAは、対面診察なしでの遠隔診療による規制薬物処方を認める恒久規則を確定しました。専門登録制度を新設し、精神科薬などの処方継続を可能にすることで地方の医療アクセスを守ります。一方で処方記録の厳正な管理を義務付け、薬物の不正流出防止を図っています。",
+          "en": "",
+          "lang": "ja",
+          "t": 819.86
+        }
+      ],
+      "t": 819.86
+    },
+    {
+      "kind": "world",
+      "heading_en": "Eisenkot Closes In on Israeli Coalition",
+      "heading_ja": "アイゼンコット氏、イスラエル新政権樹立に前進",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Turning to international diplomacy, Israeli opposition leader Gadi Eisenkot is moving closer to assembling a replacement governing coalition. The former military chief has signed formal agreements with opposition leaders Naftali Bennett and Yair Lapid, securing 48 Knesset seats and allocating major cabinet ministries.",
+          "ja": "続いて国際政治の動きです。イスラエルの野党指導者Gadi Eisenkot元参謀総長が、後継の連立政権樹立に向けて大きく前進しています。同氏は野党指導者のNaftali Bennett氏やYair Lapid氏と正式な合意を結び、クネセトで48議席を固めて主要閣僚ポストを配分しました。",
+          "t": 843.57
+        },
+        {
+          "speaker": "Mika",
+          "en": "Does Eisenkot have enough legislative votes to officially unseat Prime Minister Benjamin Netanyahu?",
+          "ja": "Eisenkot氏はBenjamin Netanyahu首相を正式に退陣させるのに十分な議席を確保できたのですか？",
+          "t": 864.12
+        },
+        {
+          "speaker": "Alex",
+          "en": "Eisenkot is currently courting an ultra-orthodox faction to break its long alliance with Netanyahu. He could also rely on an informal parliamentary safety net from 19 legislators representing Palestinian-led parties. United States President Donald Trump held his first direct phone call with Eisenkot this week, describing the talk as constructive and noting they are on the same wavelength regarding Iran's nuclear ambitions. However, Eisenkot opposes launching fresh strikes against Iran before a new Israeli cabinet takes office. A parliamentary confidence vote could occur within days. In short, Eisenkot is mounting the most serious political challenge yet to Netanyahu's long rule.",
+          "ja": "Eisenkot氏はNetanyahu氏との長年の協調関係を断つよう、超正統派政党への働きかけを続けています。また過半数を支える事実上のセーフティネットとして、アラブ系政党の19人の議員の協力も得られる状態にあります。米国のDonald Trump大統領は今週Eisenkot氏と初の直接電話会談を行い、極めて建設的でイランの核開発阻止に関しても波長が合っていると述べました。ただしEisenkot氏は新内閣発足前にイランへの新たな攻撃を行うことには反対しています。数日中にも議会採決が行われる見通しです。要するに、Eisenkot氏はNetanyahu氏の長期政権に対して過去最も深刻な退陣の圧力をかけています。",
+          "t": 871.52
+        }
+      ],
+      "lang": "en",
+      "t": 843.57
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "イスラエルの野党指導者Gadi Eisenkot元参謀総長が、Bennett氏やLapid氏らと連立合意を結び、政権交代に近づいています。Trump米大統領とも電話会談を行い対話を進めています。超正統派などを取り込んで過半数を固め、Netanyahu現首相を退陣に追い込めるかが焦点です。",
+          "en": "",
+          "lang": "ja",
+          "t": 914.05
+        }
+      ],
+      "t": 914.05
+    },
+    {
+      "kind": "world",
+      "heading_en": "UK Sanctions Russian Space Satellite Network",
+      "heading_ja": "英政府、ロシア版Starlink衛星網に制裁発動",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "The United Kingdom has become the first NATO member to impose sanctions directly targeting Russia's military satellite communications network. British Foreign Secretary Ed Miliband unveiled 17 new economic sanctions during a meeting of NATO foreign ministers in Brussels. The targeted entities include five companies responsible for developing Rassvet, a low-Earth orbit satellite network.",
+          "ja": "英国は、ロシアの軍事衛星通信網を直接の標的とした制裁を発動した最初のNATO加盟国となりました。英国のEd Miliband外相はブリュッセルで開かれたNATO外相会合で17件の新たな経済制裁を発表しました。制裁対象には低軌道衛星ネットワーク「Rassvet」の開発を担う企業5社が含まれています。",
+          "t": 938.77
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is the Rassvet constellation so important to Moscow's battlefield operations?",
+          "ja": "Rassvet衛星網はロシア軍の戦場作戦にとってなぜそれほど重要なのですか？",
+          "t": 963.5
+        },
+        {
+          "speaker": "Alex",
+          "en": "British intelligence officials view Rassvet as Russia's attempt to build an operational equivalent to Elon Musk's Starlink. Ukrainian forces rely heavily on Starlink and military Starshield systems for real-time battlefield coordination and drone guidance, while Russia is legally barred from using the network. The sanctions also singled out Maksim Vladimirovich Filchenkov, an intelligence officer accused of running covert supply operations under the guise of an airline employee. British officials emphasized that Rassvet is not yet fully operational. In short, the United Kingdom is acting early to cut off hardware components before Russia can establish orbital dominance.",
+          "ja": "英情報当局は、RassvetをElon Musk氏率いるStarlinkに対抗するロシアの軍事衛星網と位置づけています。ウクライナ軍は戦場でのリアルタイム調整やドローン誘導にStarlinkおよび軍用Starshieldを多用していますが、ロシアは規約上利用を遮断されています。制裁ではさらに、航空会社職員を装ってドローンやミサイル部品の調達網を運営していたロシア情報将校Maksim Vladimirovich Filchenkov氏も名指しされました。英当局はRassvetがまだ本格稼働前である点を強調しています。要するに、英国はロシアが軌道上の優位を確立する前に部品調達網を断ち切るべく先手を打ちました。",
+          "t": 969.83
+        }
+      ],
+      "lang": "en",
+      "t": 938.77
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "英国はNATO加盟国として初めて、ロシア版Starlinkとされる低軌道衛星網Rassvetの開発企業5社に制裁を科しました。ウクライナ軍がStarlinkを活用するなか、ロシア軍が通信傍受されにくい独自の衛星ネットワークを完成させるのを未然に阻止する狙いがあります。",
+          "en": "",
+          "lang": "ja",
+          "t": 1012.27
+        }
+      ],
+      "t": 1012.27
+    },
+    {
+      "kind": "world",
+      "heading_en": "Papua New Guinea Rejects Bougainville Referendum",
+      "heading_ja": "パプアニューギニア議会、ブーゲンビル独立承認を否決",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "The national parliament of Papua New Guinea has voted against ratifying the historic independence referendum held by the island of Bougainville. In 2019, nearly 98 percent of Bougainville residents voted overwhelmingly to separate from Papua New Guinea. However, on Wednesday, national lawmakers soundly rejected the ratification motion by a vote of 81 to 25.",
+          "ja": "パプアニューギニア国民議会は、ブーゲンビル島で実施された歴史的な独立住民投票の批准案を否決しました。2019年の住民投票では、ブーゲンビル住民の98パーセント近くがパプアニューギニアからの分離独立を圧倒的多数で支持していました。しかし水曜日、国の議員らは81対25の反対多数で批准動議を否決しました。",
+          "t": 1036.28
+        },
+        {
+          "speaker": "Mika",
+          "en": "How are national leaders and local island authorities responding to this parliamentary rejection?",
+          "ja": "国の首脳陣と島の自治政府当局はこの議会否決にどう反応しているのでしょうか？",
+          "t": 1060.11
+        },
+        {
+          "speaker": "Alex",
+          "en": "Papua New Guinea Prime Minister James Marape defended the vote, arguing that economic self-reliance must come before political separation. He proposed a 15-year transitional period of enhanced self-government before reconsidering independence. In contrast, Bougainville President Ishmael Toroama stated that the people's mandate was already sealed, warning that the region might pursue a unilateral declaration of independence by 2027. The dispute is deeply rooted in grievances over the mothballed Panguna copper mine, which previously sparked a devastating decade-long civil war. In short, the parliamentary vote has reopened delicate historical wounds and created renewed political instability in the South Pacific.",
+          "ja": "パプアニューギニアのJames Marape首相は採決結果を擁護し、政治的独立の前に経済的自立が必要だと主張しました。独立の可否を再考する前に、自治権を強化する15年間の移行期間を提案しています。これに対してブーゲンビルのIshmael Toroama自治政府大統領は、民意はすでに確定していると反発し、2027年までに一方的な独立宣言に踏み切る可能性を示唆しました。この対立の根底には、かつて悲惨な10年間の内戦を引き起こしたパングナ銅山をめぐる歴史的確執があります。要するに、議会での否決はデリケートな歴史の傷跡を再び開き、南太平洋地域に新たな政治的緊張を生んでいます。",
+          "t": 1067.68
+        }
+      ],
+      "lang": "en",
+      "t": 1036.28
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "パプアニューギニア議会は、2019年に住民の98％近くが賛成したブーゲンビル島の独立批准案を81対25で否決しました。Marape首相は15年間の経済準備期間を提案していますが、現地指導者は民意は決定済みだと反発しており、太平洋地域の安定への影響が懸念されます。",
+          "en": "",
+          "lang": "ja",
+          "t": 1113.8
+        }
+      ],
+      "t": 1113.8
+    },
+    {
+      "kind": "ceo_watch",
+      "heading_en": "CEO Watch: Amazon and Nvidia",
+      "heading_ja": "CEOウォッチ：AmazonとNvidia",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In executive statements, Amazon Web Services leadership promoted its upcoming Trainium4 AI processor this week. AWS promised faster speeds and accelerators that do not need high-bandwidth memory, directly challenging specialized AI hardware startups like Groq and Cerebras.",
+          "ja": "経営陣の発言として、Amazon Web Services幹部は今週、開発中のAIプロセッサTrainium4をアピールしました。AWSは、広帯域メモリを必要としない高速処理を約束し、GroqやCerebrasといった新興AI半導体企業に対抗する姿勢を鮮明にしました。",
+          "t": 1137.31
+        },
+        {
+          "speaker": "Mika",
+          "en": "Meanwhile, Nvidia CEO Jensen Huang appeared before United States lawmakers in Washington. Huang firmly denied allegations that Nvidia had knowingly shared chip technology secrets, following growing questions about global semiconductor security.",
+          "ja": "一方、NvidiaのJensen Huang最高経営責任者はワシントンで米議員らの聴聞会に出席しました。Huang氏は、世界的な半導体安全保障への関心が高まるなか、Nvidiaが故意に半導体技術の機密を漏洩させたとする疑惑を断固として否定しました。",
+          "t": 1155.8
+        }
+      ],
+      "lang": "en",
+      "t": 1137.31
+    },
+    {
+      "kind": "phrase",
+      "heading_en": "Phrase of the Day: On the Same Wavelength",
+      "heading_ja": "今日のフレーズ：On the same wavelength",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "en": "Today's phrase of the day is on the same wavelength. Donald Trump used this phrase when describing his first direct phone call with Israeli opposition leader Gadi Eisenkot. It means to think in a similar way or to understand each other very well.",
+          "ja": "今日のフレーズは「on the same wavelength」です。Donald Trump大統領がイスラエルの野党指導者Gadi Eisenkot氏との最初の電話会談を説明する際に使いました。考え方が似ていて、お互いを非常によく理解し合えている状態を意味します。",
+          "t": 1172.95
+        },
+        {
+          "speaker": "Alex",
+          "en": "Here is another example: In our team meeting, the engineering team and design team were on the same wavelength about product speed.",
+          "ja": "別の例文を挙げましょう。「チームの会議で、エンジニア陣とデザインチームは製品の表示速度に関して波長が合っていました。」",
+          "t": 1186.96
+        }
+      ],
+      "lang": "en",
+      "t": 1172.95
+    },
+    {
+      "kind": "outro",
+      "heading_en": "Sign-off",
+      "heading_ja": "番組の締めくくり",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "That wraps up our news for this morning. From autonomous cars to sovereign AI and global policy, technology is changing everyday choices quickly. See you on tomorrow's commute.",
+          "ja": "今朝のニュースはここまでです。自動運転車から専用AI、世界秩序に至るまで、テクノロジーは日常の選択を急速に変えています。明日の通勤時間にお会いしましょう。",
+          "t": 1195.02
+        },
+        {
+          "speaker": "Mika",
+          "en": "Thank you for listening, and have a safe and wonderful day ahead.",
+          "ja": "お聴きいただきありがとうございました。今日も安全で素敵な一日をお過ごしください。",
+          "t": 1205.41
+        }
+      ],
+      "lang": "en",
+      "t": 1195.02
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "outro",
+      "heading_en": "Japanese",
+      "heading_ja": "日本語",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "以上、Commute Newsでした。今日も一日、いってらっしゃい。",
+          "en": "",
+          "lang": "ja",
+          "t": 1210.06
+        }
+      ],
+      "t": 1210.06
+    }
+  ],
+  "stories": [
+    {
+      "title_en": "Motional and Uber Launch Driverless Robotaxi Rides in Las Vegas",
+      "title_ja": "MotionalとUber、ラスベガスで完全無人ロボタクシーを商用開始",
+      "summary_ja": "MotionalとUberは、ラスベガスのUberアプリ上で安全確認員の同乗しない完全無人ロボタクシーの営業運行を開始しました。利用者は追加料金なしでHyundai Ioniq 5の自動運転車両に乗車でき、人間の運転手を選ぶことも可能です。ラスベガスはUberアプリを通じて複数社の完全無人タクシーを選べる初の都市となりました。",
+      "why_ja": "自動運転タクシーが実証実験から日常的な配車サービスへと本格移行しており、WaymoやZooxとの競争が激化しています。日本でも地方の移動手段確保や都市部でのライドシェア導入に向けた規制・技術の参考事例となります。",
+      "section": "tech",
+      "topic_key": "motional-uber-las-vegas-driverless-robotaxi",
+      "companies": [
+        "Uber",
+        "Motional",
+        "Hyundai Motor Group",
+        "Zoox",
+        "Waymo"
+      ],
+      "sources": [
+        {
+          "publisher": "Ars Technica",
+          "title": "You can now hail a robotaxi through Uber in Las Vegas",
+          "url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "Motional goes driverless in Las Vegas",
+          "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/"
+        },
+        {
+          "publisher": "The New York Times",
+          "title": "Uber and Hyundai Begin Driverless Taxi Rides in Las Vegas",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObDZEcm5TalRoSkt2b1F2d2VUbWpLM3U4c2pNdnJreWpvWklabEtBV0N5VEE1N05SOFhfdTFYWDVKSjNrRVVkTFRJczY3NXVXUUZNeGh3bUlhSkpzeVVuYTExcE1NUkNKb0ozQjVGNjZ0RXRMVUdWQ3FtbGo3MTBuWG94QTg0Vll2NHp0Z1lGNHQ4WXc?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "AWS Makes Anthropic Claude Available On-Premises via AI Factories",
+      "title_ja": "AWS、AnthropicのClaudeをオンプレミスで提供へ",
+      "summary_ja": "AWSは年次会議re:Inventにて、Anthropicの先端AIモデルClaudeを顧客の自社データセンター内で稼働させる新基盤を発表しました。新型のNitro v7ハードウェアによって顧客データを完全に隔離し、クラウド事業者やモデル開発元へのデータ流出を防ぎます。",
+      "why_ja": "厳格なデータ主権や個人情報保護が求められる金融・医療・行政機関でも最高水準の商用AIが活用可能になり、自社専用環境における生成AI導入のハードルを大きく引き下げます。",
+      "section": "tech",
+      "topic_key": "aws-anthropic-claude-on-premises",
+      "companies": [
+        "Amazon Web Services",
+        "Anthropic"
+      ],
+      "sources": [
+        {
+          "publisher": "TechCrunch",
+          "title": "AWS is making Anthropic Claude available on-premises for the first time",
+          "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+        },
+        {
+          "publisher": "About Amazon",
+          "title": "AWS and Anthropic extend partnership to help even more organizations expand their use of AI",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQXRFa2JVZHZidS0tOUdqeDlZVktDSzBTQ2RGOElrbEw1M0hVbzNSWEhDNVlac1diRjBmeTFXODJXaWxEQ2NFd1YtNVlBa3owZlMtTnVIWmQ2NDJPcHgzTXY2R3RPR2tzdG9uTWdMdDNjX2dvNnlXQnR4aDNSQVZqZTFFYUtpd2daTEJ5OA?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Microsoft Unbundles Copilot From Office 365 in Standalone Enterprise Push",
+      "title_ja": "Microsoft、CopilotをOffice 365から分離し単体販売を開始",
+      "summary_ja": "Microsoftは法人向けCopilotの販売体系を見直し、Microsoft 365の基本ライセンスなしでも月額18ドルからの単体プランとして購入できるようにしました。Google Workspaceとの連携コネクタも標準搭載し、他社製ツールを利用する企業への導入を図ります。",
+      "why_ja": "AIアシスタントの導入障壁を劇的に下げることで、競合するGoogle Geminiに対抗し市場シェアの獲得を急いでいます。SaaSやオフィスイネーブルメント戦略の大きな転換点です。",
+      "section": "tech",
+      "topic_key": "microsoft-copilot-standalone-unbundling",
+      "companies": [
+        "Microsoft",
+        "Google",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "sources": [
+        {
+          "publisher": "The Register",
+          "title": "Microsoft will now sell you Copilot without the 365 baggage",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/02/microsoft-will-now-sell-you-copilot-without-the-365-baggage/5313973"
+        }
+      ]
+    },
+    {
+      "title_en": "Huawei Cloud Begins Global Rentals of Flagship Ascend 950 GPU Clusters",
+      "title_ja": "Huawei Cloud、旗艦AI半導体Ascend 950の海外レンタルを開始",
+      "summary_ja": "Huawei Cloudは自社開発のAIプロセッサAscend 950を搭載したLingquクラスターの海外向けレンタルを開始しました。最大8,192基を接続可能な構成で、米国の輸出規制で先端半導体の入手が困難な海外諸国の計算需要に応じる狙いがあります。",
+      "why_ja": "米国の半導体規制下でも中国製AIハードウェアが国際市場で実用化されつつあることを示しており、世界のAIインフラの二極化とNvidia依存からの脱却の動きを促しています。",
+      "section": "tech",
+      "topic_key": "huawei-cloud-ascend-950-global-clusters",
+      "companies": [
+        "Huawei",
+        "Nvidia"
+      ],
+      "sources": [
+        {
+          "publisher": "The Register",
+          "title": "Huawei Cloud starts renting its flagship GPU clusters to the world",
+          "url": "https://www.theregister.com/off-prem/2026/12/02/huawei-cloud-starts-renting-its-flagship-gpu-clusters-to-the-world/5313893"
+        }
+      ]
+    },
+    {
+      "title_en": "TSMC Seeks Texas Tax Incentives to Build New US Semiconductor Campus",
+      "title_ja": "TSMC、テキサス州で新半導体工場の税優遇措置を申請",
+      "summary_ja": "TSMCはテキサス州ブラゾス郡における総額226億ドルの先端半導体製造キャンパス計画に向け、約3億5400万ドルの学区税減免を申請しました。2027年着工、2031年までに2ナノメートル級の生産開始を構想していますが、税優遇が得られない場合はアリゾナ拠点の拡張を優先する姿勢を示しています。",
+      "why_ja": "米国におけるTSMCの製造拠点がアリゾナ以外に拡大する可能性を示唆しており、米国の半導体サプライチェーン強靱化と先端プロセスの誘致競争に直結します。",
+      "section": "tech",
+      "topic_key": "tsmc-texas-manufacturing-campus",
+      "companies": [
+        "TSMC"
+      ],
+      "sources": [
+        {
+          "publisher": "KJZZ",
+          "title": "TSMC asks Texas for tax incentives to build semiconductor manufacturing campus",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM3prTnBvVmRiS0NFZWtQemtwSExObkRXY0pwbHhHa1czSDZXRi02MV9CTl9GTXFnbHBwUkZ6c19UcmlOTDhFblZvVnNDRUFBWnZ5bDlJQ1NjN2xQa0NUeURuaVQ3QjFiVnNZNmhLX0dvZU1YUXdtUVhGd2xnZHhuTlMyd2t4SlI2ZWtpdFdUSDRlVXprZmxWeDE1QTFuT2RpZEVxdV84T3E3R2g3MzVDZEJwb090QkQxdGJr?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "DEA Finalizes Permanent Rule for Telemedicine Controlled Substance Prescribing",
+      "title_ja": "米DEA、遠隔診療による規制薬物処方の恒久ルールを確定",
+      "summary_ja": "米麻薬取締局（DEA）は、事前に対面診療を行わずに遠隔診療だけで規制薬物を処方できる特別登録制度の最終規則を公布しました。コロナ禍の特例失効による医療断絶を防ぎつつ、厳格な処方記録と監視体制を課すことで適正利用とアクセス確保の両立を図ります。",
+      "why_ja": "精神医療や在宅・緩和医療における遠隔処方の継続性が法的に確立されました。過疎地での医師不足に悩む日本のオンライン診療や規制改革の議論にも有益な先行モデルです。",
+      "section": "health",
+      "topic_key": "dea-telehealth-controlled-substances-rule",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "Fierce Healthcare",
+          "title": "DEA final rule creates long-awaited special registration for telemedicine prescribing of controlled substances",
+          "url": "https://www.fiercehealthcare.com/health-tech/dea-final-rule-creates-special-registration-telemedicine-prescribing-controlled"
+        },
+        {
+          "publisher": "Clark Hill",
+          "title": "DEA Telemedicine Rule: Special Registration Requirements",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLTB2THVJODBsVDZQYTlpdFJ1dW0zYVhwZ2tNNE9JM3BqT3VQZUV6dEJRa0hYZy0wWGRLWElUWFdtVUNKTk5ZdFJmWUhGX0Q4Z1R5b1hYc0lXNk40cmRxcUJ5ZTF6cmUyTFN2UWlpVUpaTmViNUxlb3luaEdGU3ZNS0VDdmk2dEJmYnVJeXE1VQ?oc=5"
+        },
+        {
+          "publisher": "AHCA/NCAL",
+          "title": "DEA Final Rule Preserves Telehealth Prescribing for LTC Residents",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYmljLWNUNU1VMW5qMExyTmpBR2tzN2JFQUk4UzJZQ0QzZ2t2dlFKMzV1NWJ2dUsxdng0UWJlZGZmQ000NVhncU9FRUJMQ2p0bFRLaXUzYnE2M3F0cEJGYll1UDlWXzF6dkxMSEhBTlFxTG9zYU5RTGpXNzkzWjNUY1hud0Nlb0xrQ1RZa3NvTDU2b1VRRXRLY1VnUVF6UFhPLUdETUluUXlaRk9FS3dGSEsxOGxYbkJkNVRyNlVVODhLdS1ud3Y0MGlQQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Israeli Opposition Leader Eisenkot Closes In on Coalition Deal to Unseat Netanyahu",
+      "title_ja": "イスラエル野党指導者アイゼンコット氏、新政権樹立に前進",
+      "summary_ja": "イスラエル野党指導者のGadi Eisenkot氏はBennett氏やLapid氏と連立協定を結び、国会で48議席を確保して主要閣僚ポストを内定させました。Trump米大統領とも電話会談を行い対話を進めており、超正統派などを巻き込んでNetanyahu首相を退陣させられるかが焦点です。",
+      "why_ja": "イスラエルの政権交代はガザ停戦交渉や対イラン外交、中東情勢全体のパワーバランスに決定的な影響を及ぼす可能性があります。",
+      "section": "world",
+      "topic_key": "israel-eisenkot-coalition-netanyahu",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Trump hails talks with Eisenkot as Israeli opposition leader closes in on coalition deal",
+          "url": "https://www.theguardian.com/world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks"
+        },
+        {
+          "publisher": "AP News",
+          "title": "Israeli opposition leader on the verge of forming new government without Netanyahu",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVlhERjNLVVg1ZTRKenZfTGJmWkgzQm92Q2JqQ3Z3dElMSEVubGIzUmNSd0dwWC1lS3lBNFozQU9wWm5nSy1MYkpZSFdkNUc4YmJ0M2RGSzBnN3pvZ25OYnYxb25zR3kwbFRrS3FxQnF5WWk3Ykc5TWw5MjVwSkloVlNMR1B2ak9tcnBFWkdieHBQQWExS3hNc0NMaHFRcHpndUdJTw?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "UK Becomes First NATO Ally to Sanction Russia's Space Communications Network",
+      "title_ja": "英政府、ロシアの軍事衛星網「Rassvet」にNATO初の制裁を発動",
+      "summary_ja": "英国のEd Miliband外相は、ロシアがStarlinkの対抗馬として開発を進める低軌道衛星網「Rassvet」に関連する企業5社を含む17件の制裁を発表しました。ロシア軍による戦場通信や長距離精密打撃の強化を未然に妨害することが狙いです。",
+      "why_ja": "ウクライナ戦争における衛星コンステレーションの戦略的重要性が増すなか、西側諸国の制裁対象が軌道上の宇宙インフラとサプライチェーンへと拡大したことを示しています。",
+      "section": "world",
+      "topic_key": "uk-nato-sanctions-russia-satellite-starlink",
+      "companies": [
+        "SpaceX"
+      ],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Burnham accuses Badenoch of ranting, after she claims Labour’s education reforms ‘evil’ – UK politics live",
+          "url": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
+          "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title_en": "Papua New Guinea Parliament Rejects Bougainville Independence Ratification",
+      "title_ja": "パプアニューギニア議会、ブーゲンビル独立の批准動議を否決",
+      "summary_ja": "パプアニューギニア議会は、2019年の住民投票で98％近くが賛成したブーゲンビル自治州の分離独立批准案を81対25で否決しました。Marape首相は15年間の経済移行期間を提案しましたが、ブーゲンビル側指導部は合意済みの民意であるとして反発を強めています。",
+      "why_ja": "過去の内戦と資源開発をめぐる対立の歴史を持つ地域であり、一方的な独立宣言に発展した場合は南太平洋地域の治安や地政学的安定に深刻な波紋を広げかねません。",
+      "section": "world",
+      "topic_key": "png-bougainville-independence-rejection",
+      "companies": [
+        "Rio Tinto"
+      ],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
+          "url": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "driverless",
+      "meaning_ja": "運転手のいない、完全自動運転の",
+      "note_ja": "自動運転車で人間が乗車・操作していない状態を指す日常表現です。",
+      "example_en": "On Wednesday, Motional officially launched fully driverless robotaxi rides on the Uber network in Las Vegas."
+    },
+    {
+      "term": "majority-owned",
+      "meaning_ja": "過半数の株式を保有されている",
+      "note_ja": "企業統治や出資比率を説明するときによく使われる表現です。",
+      "example_en": "Motional is majority-owned by Hyundai Motor Group."
+    },
+    {
+      "term": "on-premises",
+      "meaning_ja": "オンプレミス、自社施設内の設備で稼働する",
+      "note_ja": "パブリッククラウドに対して自社の敷地や専用データセンターにサーバーを置く形態のことです。",
+      "example_en": "Enterprise customers will soon be able to run Anthropic's Claude artificial intelligence models inside their own on-premises data centers."
+    },
+    {
+      "term": "isolate",
+      "meaning_ja": "隔離する、分離する",
+      "note_ja": "情報セキュリティ分野で外部からの干渉や流出を防ぐ文脈で使われます。",
+      "example_en": "This system completely isolates all workloads so that neither Amazon nor Anthropic can see user prompts."
+    },
+    {
+      "term": "standalone",
+      "meaning_ja": "単体の、独立した",
+      "note_ja": "セット販売や付属機能ではなく、単独で購入・動作する製品を指します。",
+      "example_en": "Starting this month, businesses can purchase Microsoft 365 Copilot as a standalone product."
+    },
+    {
+      "term": "promotional rate",
+      "meaning_ja": "特別割引価格、プロモーション価格",
+      "note_ja": "発売当初や期間限定の割引料金を意味するビジネス英語です。",
+      "example_en": "The standalone business plan is currently offered at a promotional rate of 18 dollars per user per month billed annually."
+    },
+    {
+      "term": "inference",
+      "meaning_ja": "推論（学習済みAIモデルを実行すること）",
+      "note_ja": "AIの「訓練（training）」と対比して、実際にデータを処理して結果を出す処理を指します。",
+      "example_en": "Chairman Xu clarified that overseas availability is currently restricted strictly to running existing models, known as inference."
+    },
+    {
+      "term": "tax incentive",
+      "meaning_ja": "税制優遇措置、減税措置",
+      "note_ja": "企業誘致のために自治体や政府が提供する税の減免制度です。",
+      "example_en": "TSMC has formally submitted an application for major state tax incentives in Texas."
+    },
+    {
+      "term": "controlled substance",
+      "meaning_ja": "規制薬物（処方に厳格な管理が必要な医薬品）",
+      "note_ja": "麻薬、向精神薬、睡眠薬など依存性や乱用の恐れがあるため法律で規制された医薬品です。",
+      "example_en": "The Drug Enforcement Administration has officially issued its finalized rule creating a permanent framework for prescribing controlled substances through telemedicine."
+    },
+    {
+      "term": "drug diversion",
+      "meaning_ja": "医薬品の不正流出、目的外転用",
+      "note_ja": "処方薬が患者以外の第三者や闇市場に転売・悪用されることを指す公衆衛生用語です。",
+      "example_en": "Clinicians and pharmacies must maintain detailed digital records to prevent drug diversion."
+    },
+    {
+      "term": "ratification",
+      "meaning_ja": "批准、承認",
+      "note_ja": "議会が条約や住民投票の結果などを正式に承認・成立させる手続きのことです。",
+      "example_en": "However, on Wednesday, national lawmakers soundly rejected the ratification motion by a vote of 81 to 25."
+    },
+    {
+      "term": "unilateral declaration",
+      "meaning_ja": "一方的な宣言",
+      "note_ja": "相手側の合意や承認を得ずに一方の当事者だけで公式に宣言することです。",
+      "example_en": "Toroama warned that the region might pursue a unilateral declaration of independence by 2027."
+    }
+  ],
+  "phrase_of_the_day": {
+    "phrase": "on the same wavelength",
+    "meaning_ja": "考え方が一致している、波長が合っている",
+    "example_en": "In our team meeting, the engineering team and design team were on the same wavelength about product speed.",
+    "example_ja": "チームの会議で、エンジニア陣とデザインチームは製品の表示速度に関して波長が合っていました。"
+  }
+}
