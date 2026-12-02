@@ -1,0 +1,1366 @@
+{
+  "date": "2026-12-02",
+  "published": "2026-12-02T22:47:22+09:00",
+  "title_en": "Nvidia CEO Testifies on Diverted Chips, New US Energy Law, and Buffett's Legacy",
+  "title_ja": "NVIDIAの対中半導体流出証言、米エネルギー新法、バフェット氏逝去",
+  "summary_ja": "米議会でNVIDIAのJensen Huang氏がAI半導体の中国流出を認める証言を行いました。また米議会がAIデータセンター増設を支援する画期的なエネルギー法案を可決し、医療分野では画像診断への生成AI導入をめぐるFDAの規制方針が議論されています。国際面ではインドの議席50%増法案可決やNATO外相会合、そして96歳で死去したWarren Buffett氏の慈善信託開始を取り上げます。",
+  "duration": 1083.4,
+  "audio": {
+    "file": "2026-12-02.mp3",
+    "bytes": 8668386,
+    "release_tag": "ep-2026-12-02"
+  },
+  "word_count": 1812,
+  "ja_chars": 1441,
+  "hosts": [
+    "Alex",
+    "Mika"
+  ],
+  "models": {
+    "select": "gemini-3.8-flash",
+    "write": "gemini-3.8-flash",
+    "revise": "gemini-3.8-flash",
+    "tts": "gemini-3.8-flash-tts"
+  },
+  "segments": [
+    {
+      "kind": "intro",
+      "heading_en": "Welcome to Commute News",
+      "heading_ja": "オープニング",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Good morning, it is Wednesday, December 2. This is Commute News.",
+          "ja": "おはようございます、12月2日水曜日です。Commute Newsをお届けします。",
+          "t": 0.0
+        },
+        {
+          "speaker": "Alex",
+          "en": "I am Alex in Tokyo, tracking tech trends and global markets.",
+          "ja": "東京からAlexが、最新のテクノロジーと市場の動向をお伝えします。",
+          "t": 5.01
+        },
+        {
+          "speaker": "Mika",
+          "en": "And I am Mika in Kyoto. Today, we bring you three big stories.",
+          "ja": "京都のMikaです。今日も通勤中に押さえておきたい3大トピックを揃えました。",
+          "t": 9.8
+        },
+        {
+          "speaker": "Mika",
+          "en": "First in tech, Nvidia's chief executive faces intense questions in the United States Congress.",
+          "ja": "まずテックでは、NVIDIAのCEOが米議会で厳しい追及を受けました。",
+          "t": 14.69
+        },
+        {
+          "speaker": "Mika",
+          "en": "In health, American regulators study safe rules for generative AI in medical imaging.",
+          "ja": "ヘルスケアでは、画像診断における生成AI利用の安全ルールを米当局が議論しています。",
+          "t": 21.39
+        },
+        {
+          "speaker": "Mika",
+          "en": "And in world news, India passes a law expanding its parliament by fifty percent.",
+          "ja": "そして世界ニュースでは、インドが国会の議席を50パーセント増やす法案を可決しました。",
+          "t": 27.58
+        },
+        {
+          "speaker": "Alex",
+          "en": "Let us get started with today's top story.",
+          "ja": "それでは、本日のトップニュースから見ていきましょう。",
+          "t": 33.5
+        }
+      ],
+      "lang": "en",
+      "t": 0.0
+    },
+    {
+      "kind": "story",
+      "heading_en": "Jensen Huang Concedes AI Chip Diversion in US Hearing",
+      "heading_ja": "NVIDIA CEO、米議会で半導体の中国流出を認める",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Nvidia chief executive Jensen Huang appeared before two United States House committees on Tuesday.",
+          "ja": "NVIDIAのJensen Huang CEOが火曜日、米下院の2つの委員会に出席しました。",
+          "t": 37.27
+        },
+        {
+          "speaker": "Alex",
+          "en": "He answered questions from lawmakers behind closed doors in a marathon session lasting over eleven hours.",
+          "ja": "非公開の場で11時間以上に及ぶマラソン聴聞会に臨み、議員らからの質問に答えました。",
+          "t": 44.19
+        },
+        {
+          "speaker": "Alex",
+          "en": "Under oath, Huang admitted for the first time that some Nvidia artificial intelligence chips were diverted to China.",
+          "ja": "宣誓の下で、一部のAI向け半導体が中国へ迂回流出していた事実を初めて認めました。",
+          "t": 51.51
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is this admission such a dramatic turning point for Nvidia?",
+          "ja": "なぜこの証言がNVIDIAにとってこれほどの劇的な転換点となるのですか？",
+          "t": 59.45
+        },
+        {
+          "speaker": "Alex",
+          "en": "Last year, Huang stated publicly that there was no evidence of any chip diversion at all.",
+          "ja": "昨年、Huang氏は半導体流出の証拠など一切存在しないと公式に断言していたからです。",
+          "t": 64.4
+        },
+        {
+          "speaker": "Alex",
+          "en": "Lawmakers pointed out that this fresh testimony is a complete reversal of his previous denials.",
+          "ja": "議員らは、今回の新たな証言が過去の全面否定を180度覆すものであると厳しく指摘しました。",
+          "t": 70.82
+        },
+        {
+          "speaker": "Alex",
+          "en": "Lawmakers also pressed him about ties to Alice Huang, a former business executive linked to Singapore-based Megaspeed.",
+          "ja": "議員らはまた、シンガポールのMegaspeed社に関与していた元幹部、Alice Huang氏との関係についても追及しました。",
+          "t": 77.57
+        },
+        {
+          "speaker": "Alex",
+          "en": "American officials suspect she helped purchase billions in chips while maintaining ties to Chinese intelligence.",
+          "ja": "米当局は、彼女が中国情報機関とつながりを保ちつつ、数十億ドル相当の半導体調達を仲介したと疑っています。",
+          "t": 85.62
+        },
+        {
+          "speaker": "Mika",
+          "en": "What did Huang say about those national security concerns?",
+          "ja": "Huang氏自身はそうした安全保障上の懸念について何と説明したのですか？",
+          "t": 93.34
+        },
+        {
+          "speaker": "Alex",
+          "en": "Huang insisted he never shared company secrets and did not know she was a foreign asset.",
+          "ja": "Huang氏は企業機密を渡したことはなく、彼女が外国のスパイだとも知らなかったと主張しました。",
+          "t": 98.01
+        },
+        {
+          "speaker": "Alex",
+          "en": "However, committee leaders accused him of willful blindness to dangerous export control loopholes.",
+          "ja": "しかし委員会の指導者らは、危険な輸出規制の抜け穴に対する意図的な怠慢があったと彼を非難しました。",
+          "t": 104.37
+        },
+        {
+          "speaker": "Alex",
+          "en": "They noted that during the hearing, he repeatedly answered, 'I do not recall' or 'I don't know.'",
+          "ja": "聴聞中、彼が「記憶にない」「分からない」という回答を何度も繰り返したことにも不満が示されました。",
+          "t": 111.3
+        },
+        {
+          "speaker": "Alex",
+          "en": "To address congressional anger, Nvidia created three new compliance executive positions.",
+          "ja": "議会の反発を和らげるため、NVIDIAは法令遵守を担う3つの新たな役員ポストを新設しました。",
+          "t": 118.11
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, Nvidia now formally admits chip diversion as political pressure reaches a fever pitch.",
+          "ja": "要するに、政治的圧力が極限まで高まるなか、NVIDIAは半導体の不正流出をついに公式に認めたのです。",
+          "t": 124.47
+        }
+      ],
+      "lang": "en",
+      "t": 37.27
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "日本語でおさらいします。NVIDIAのJensen Huang CEOは米下院の非公開聴聞会で11時間以上証言し、同社のAI半導体が中国へ迂回流出していた事実を初めて宣誓下で認めました。過去の完全否定を覆す形となり、議員らは安保リスクへの故意の見過ごしを批判しています。会社側は信頼回復に向けて貿易管理の役員体制を刷新しました。",
+          "en": "",
+          "lang": "ja",
+          "t": 131.51
+        }
+      ],
+      "t": 131.51
+    },
+    {
+      "kind": "story",
+      "heading_en": "US Passes Energy Bill to Speed AI Data Centers",
+      "heading_ja": "米議会、AIデータセンター向けのエネルギー新法を可決",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "The United States House of Representatives passed a landmark infrastructure bill on Tuesday.",
+          "ja": "米下院は火曜日、画期的なエネルギーインフラ整備法案を可決しました。",
+          "t": 158.29
+        },
+        {
+          "speaker": "Alex",
+          "en": "The four-hundred-page measure is named the Bipartisan American Affordability and Jobs Act.",
+          "ja": "400ページを超えるこの法案は、超党派アメリカ負担軽減・雇用創出法と呼ばれています。",
+          "t": 164.6
+        },
+        {
+          "speaker": "Alex",
+          "en": "It is designed to fast-track construction permits for electric transmission lines and massive power plants.",
+          "ja": "主要な送電網や大規模発電所の建設許可手続きを大幅にスピードアップさせることを目的としています。",
+          "t": 170.79
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why does the tech sector urgently need this new power overhaul?",
+          "ja": "なぜテクノロジー業界はこの新しい電力制度改革を緊急に必要としているのですか？",
+          "t": 177.91
+        },
+        {
+          "speaker": "Alex",
+          "en": "Hyperscale artificial intelligence data centers in America already consume more electricity than midsized nations.",
+          "ja": "米国にある巨大AIデータセンター群は、すでに中規模国家以上の電力を消費しているからです。",
+          "t": 182.65
+        },
+        {
+          "speaker": "Alex",
+          "en": "Under older environmental review rules, major electrical projects were frequently delayed in courts for many years.",
+          "ja": "従来の環境審査規則の下では、大規模な電力整備プロジェクトが法廷闘争で何年も遅延することが常態化していました。",
+          "t": 190.14
+        },
+        {
+          "speaker": "Alex",
+          "en": "This bill weakens those environmental review processes and prevents federal courts from halting construction.",
+          "ja": "今回の新法はそうした環境審査を大幅に簡素化し、連邦裁判所が工事を差し止めることを禁じています。",
+          "t": 197.69
+        },
+        {
+          "speaker": "Mika",
+          "en": "Will everyday residential customers have to pay for all this new grid construction?",
+          "ja": "一般家庭の電力利用者がこうした新たな送電網工事の費用を負担することになるのでしょうか？",
+          "t": 204.91
+        },
+        {
+          "speaker": "Alex",
+          "en": "No, data center operators needing twenty megawatts or more must pay the full cost of their grid upgrades.",
+          "ja": "いいえ、20メガワット以上の電力を必要とするデータセンター事業者が、送電網増強の全費用を自己負担します。",
+          "t": 210.73
+        },
+        {
+          "speaker": "Alex",
+          "en": "Even so, environmental groups warn this represents the most dramatic rollback of conservation laws in decades.",
+          "ja": "それでも環境保護団体は、これが過去数十年で最も劇的な環境保護法規の後退であると警鐘を鳴らしています。",
+          "t": 217.73
+        },
+        {
+          "speaker": "Alex",
+          "en": "Democratic leaders argued the changes go too far, but the measure now heads to the president's desk.",
+          "ja": "民主党指導部からも行き過ぎだとの批判が出ましたが、法案は近く大統領の署名を経て成立する見通しです。",
+          "t": 225.01
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, Washington rewrites energy rules to satisfy the booming power appetite of AI.",
+          "ja": "要するに、米政府はAIの爆発的な電力需要を満たすため、エネルギー規制の抜本的な緩和に踏み切ったのです。",
+          "t": 231.75
+        }
+      ],
+      "lang": "en",
+      "t": 158.29
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "米下院は、AIデータセンターの膨大な電力需要に応えるため、送電網や発電所の建設手続きを迅速化する超党派エネルギー法案（BAAJA）を可決しました。20メガワット以上を消費する大規模施設にはインフラ改修費用の全額負担を義務づけ、一般家庭の電気代高騰を防ぎます。一方で、環境影響審査の大幅緩和には強い批判も上がっています。",
+          "en": "",
+          "lang": "ja",
+          "t": 238.0
+        }
+      ],
+      "t": 238.0
+    },
+    {
+      "kind": "story",
+      "heading_en": "Surge in AI-Assisted Cyberattacks Sparks Allied Warning",
+      "heading_ja": "同盟諸国、AI支援型サイバー攻撃の急増に緊急警告",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Government security agencies across the United States, Britain, and Canada issued urgent coordinated alerts this week.",
+          "ja": "米国、英国、カナダの政府治安当局が今週、協調して緊急の警告を発表しました。",
+          "t": 262.48
+        },
+        {
+          "speaker": "Alex",
+          "en": "They warned that automated cyberattacks augmented by artificial intelligence are hitting critical public infrastructure.",
+          "ja": "人工知能によって強化された自動化サイバー攻撃が、極めて重要な社会インフラを直撃していると警告しました。",
+          "t": 270.19
+        },
+        {
+          "speaker": "Alex",
+          "en": "In the United Kingdom, automated strikes forced the Department for Work and Pensions to shut services down.",
+          "ja": "英国では、自動化攻撃によって労働年金省がオンラインシステムの停止に追い込まれました。",
+          "t": 278.0
+        },
+        {
+          "speaker": "Alex",
+          "en": "The disruption affected eight point four million citizens who rely on Universal Credit welfare benefits.",
+          "ja": "このシステム障害により、公的福祉給付を頼りに暮らす840万人の市民に直接的な影響が出ました。",
+          "t": 285.11
+        },
+        {
+          "speaker": "Mika",
+          "en": "Did these automated hackers manage to infiltrate other allied systems as well?",
+          "ja": "こうした自動化ハッカーたちは、他の同盟国のシステムにも侵入したのでしょうか？",
+          "t": 292.07
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, Canada confirmed an intrusion into its digital system handling military export and firearm permits.",
+          "ja": "はい、カナダも軍事品の輸出や銃器の許可を管理するデジタルシステムへの侵入被害を確認しました。",
+          "t": 297.62
+        },
+        {
+          "speaker": "Alex",
+          "en": "Reports show that attackers successfully stole more than one hundred twenty-five thousand sensitive government files.",
+          "ja": "報道によると、攻撃者らは12万5000件以上の機密政府ファイルを盗み出すことに成功したとされています。",
+          "t": 304.57
+        },
+        {
+          "speaker": "Alex",
+          "en": "Meanwhile, Microsoft tracked an AI attack framework that breached three commercial servers in just thirteen minutes.",
+          "ja": "さらにMicrosoftは、わずか13分で3台の商用サーバーに侵入したAI攻撃フレームワークを追跡・特定しました。",
+          "t": 312.22
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why are these automated AI intrusions moving so much faster than traditional attacks?",
+          "ja": "なぜこれらの自動化されたAI侵入は、従来の攻撃よりもはるかに速く進むのですか？",
+          "t": 319.82
+        },
+        {
+          "speaker": "Alex",
+          "en": "Autonomous agent tools scan network weaknesses and generate customized attack codes without needing human help.",
+          "ja": "自律型エージェントツールが人間の手を借りずにネットワークの弱点を自動検知し、専用の攻撃コードを瞬時に生成するためです。",
+          "t": 325.75
+        },
+        {
+          "speaker": "Alex",
+          "en": "Security researchers say attackers no longer need better techniques because AI gives them countless tireless hands.",
+          "ja": "セキュリティ研究者は、AIが無数の疲れを知らない手を提供するため、攻撃者に高度な技術すら不要になったと指摘します。",
+          "t": 333.08
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, autonomous AI hacking tools now pose an immediate threat to government databases worldwide.",
+          "ja": "要するに、自律型AIハッキングツールが今や世界中の政府データベースにとって直接の脅威となっているのです。",
+          "t": 340.62
+        }
+      ],
+      "lang": "en",
+      "t": 262.48
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "米英カナダの治安当局は、自律型AIツールを悪用したサイバー攻撃が急増していると共同で緊急警告を発しました。英国では福祉給付システムが停止して840万人に影響が及び、カナダでは軍事輸出管理システムから12万5000件以上の機密ファイルが盗まれました。数分単位で侵入を完了させる自律型攻撃に対し、防御側の抜本的な強化が求められています。",
+          "en": "",
+          "lang": "ja",
+          "t": 348.08
+        }
+      ],
+      "t": 348.08
+    },
+    {
+      "kind": "story",
+      "heading_en": "Amazon Launches Open-Weight AI Model Ergo",
+      "heading_ja": "Amazon、独自開発のオープンウェイトAIモデル「Ergo」を発表",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Amazon announced Ergo on Tuesday, marking its first internally developed open-weight artificial intelligence model.",
+          "ja": "Amazonは火曜日、自社開発としては初となるオープンウェイト型AIモデル「Ergo」を発表しました。",
+          "t": 375.1
+        },
+        {
+          "speaker": "Alex",
+          "en": "The model features a massive one point one trillion total parameters designed for complex reasoning tasks.",
+          "ja": "このモデルは複雑な推論タスクに対応するため、1兆1000億という膨大な総パラメータを備えています。",
+          "t": 383.09
+        },
+        {
+          "speaker": "Alex",
+          "en": "Because it is open-weight, companies can download the raw weights for free and host it themselves.",
+          "ja": "オープンウェイトであるため、企業はモデルの数値を無料でダウンロードし、自社の環境で独自に運用できます。",
+          "t": 390.57
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is Amazon releasing an open model instead of selling a closed API like its rivals?",
+          "ja": "なぜAmazonは競合他社のように非公開APIを売るのではなく、オープンモデルを公開したのですか？",
+          "t": 397.6
+        },
+        {
+          "speaker": "Alex",
+          "en": "Many major enterprise clients refuse to send sensitive corporate data and internal software prompts to outside startups.",
+          "ja": "多くの大手法人顧客が、機密データや社内のプログラム指示文を外部の新興AI企業へ送信することを嫌がっているからです。",
+          "t": 403.94
+        },
+        {
+          "speaker": "Alex",
+          "en": "By running Ergo inside their own private cloud networks, enterprises maintain absolute control over their proprietary information.",
+          "ja": "自社の専用クラウドネットワーク内でErgoを直接運用すれば、企業は専売特許の情報を完全に保護できます。",
+          "t": 412.22
+        },
+        {
+          "speaker": "Alex",
+          "en": "Ergo is tightly optimized for Amazon's homegrown Trainium custom hardware, reaching speeds of four hundred tokens per second.",
+          "ja": "ErgoはAmazon独自開発のカスタム半導体Trainiumに深く最適化されており、毎秒400トークン以上の出力を誇ります。",
+          "t": 421.07
+        },
+        {
+          "speaker": "Alex",
+          "en": "Amazon also unveiled a special turbo mode that can crank out over two thousand tokens per second.",
+          "ja": "さらにAmazonは、毎秒2000トークン以上を一気に吐き出せる特別なターボモードも公開しました。",
+          "t": 429.63
+        },
+        {
+          "speaker": "Mika",
+          "en": "Is enterprise interest in Amazon's homegrown AI microchips continuing to climb?",
+          "ja": "Amazonの独自開発AIチップに対する企業側の関心は引き続き高まっているのでしょうか？",
+          "t": 436.6
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, Amazon Web Services chief executive Matt Garman confirmed that demand is overwhelming right now.",
+          "ja": "はい、AWSのMatt Garman CEOは、現在需要が圧倒的であることを認めました。",
+          "t": 442.54
+        },
+        {
+          "speaker": "Alex",
+          "en": "He stated that when it comes to their Trainium chips, they simply cannot keep them on the shelf.",
+          "ja": "彼は自社のTrainiumチップについて、入荷しても「棚に置いておく暇もないほど即完売している」と語りました。",
+          "t": 449.73
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, Amazon combines open software with proprietary silicon to secure big corporate clients.",
+          "ja": "要するに、Amazonはオープンモデルと自社製チップを融合させ、大手法人顧客の囲い込みを図っているのです。",
+          "t": 456.64
+        }
+      ],
+      "lang": "en",
+      "t": 375.1
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "Amazonは、1兆1000億パラメータを持つ初の自社開発オープンウェイト型AIモデル「Ergo」を発表しました。企業が自社専用クラウドで動かせるため、機密情報が外部AI企業に流出するリスクを防ぐことができます。自社製半導体Trainiumに最適化され超高速処理を実現しており、急増するクラウド半導体需要を取り込む構えです。",
+          "en": "",
+          "lang": "ja",
+          "t": 463.84
+        }
+      ],
+      "t": 463.84
+    },
+    {
+      "kind": "story",
+      "heading_en": "US States Block Character.AI User Data Auction",
+      "heading_ja": "米州司法長官、Character.AIのユーザーデータ売却阻止へ介入",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "A coalition of forty-two state attorneys general intervened in the federal bankruptcy case of Character.AI this week.",
+          "ja": "米国の42州の司法長官連合が今週、Character.AIの連邦破産手続きに異議を申し立て介入しました。",
+          "t": 490.69
+        },
+        {
+          "speaker": "Alex",
+          "en": "The startup was once valued above one billion dollars before collapsing under lawsuits regarding teenage mental health.",
+          "ja": "同社はかつて10億ドル以上の企業価値を誇りましたが、青少年のメンタルヘルスを巡る訴訟を受けて経営破綻しました。",
+          "t": 498.51
+        },
+        {
+          "speaker": "Alex",
+          "en": "Now, the bankrupt company is attempting to sell off its massive user database for ten million dollars.",
+          "ja": "現在、この破綻した企業は膨大なユーザーデータベースを1000万ドルで売却しようとしています。",
+          "t": 506.43
+        },
+        {
+          "speaker": "Mika",
+          "en": "What kind of private personal data is included in this proposed bankruptcy sale?",
+          "ja": "この破産売却の対象には、どのようなプライベートな個人情報が含まれているのですか？",
+          "t": 513.43
+        },
+        {
+          "speaker": "Alex",
+          "en": "The asset package contains raw chat logs, location data, and internal risk scores from twenty-one million American accounts.",
+          "ja": "売却対象には、米国内2100万件のアカウントの生の対話ログ、位置情報、社内リスクスコアが含まれています。",
+          "t": 519.21
+        },
+        {
+          "speaker": "Alex",
+          "en": "Importantly, more than two point one million of those registered profiles belong to teenagers and children.",
+          "ja": "重大なことに、登録されたプロファイルのうち210万人以上がティーンエイジャーや子供たちのアカウントです。",
+          "t": 527.41
+        },
+        {
+          "speaker": "Alex",
+          "en": "Many young people treated these automated personas as private therapists, intimate friends, or romantic partners.",
+          "ja": "多くの若者がこれらの自動化キャラクターを個人的な相談相手や親しい友人、あるいは恋人として扱っていました。",
+          "t": 534.68
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why are state law enforcement officials fighting so hard to halt the transaction?",
+          "ja": "なぜ州の法執行官たちはこの取引を阻止するためにこれほど強硬に動いているのですか？",
+          "t": 542.27
+        },
+        {
+          "speaker": "Alex",
+          "en": "The sole stalking-horse bidder is an anonymous corporate entity that was incorporated only one day before bidding.",
+          "ja": "唯一の基本合意買収者が、入札のわずか1日前に設立されたばかりの身元不明な法人だからです。",
+          "t": 548.11
+        },
+        {
+          "speaker": "Alex",
+          "en": "Attorneys general warn that the mystery buyer will have no legal obligation to honor Character.AI's original privacy promises.",
+          "ja": "司法長官らは、この謎の買い手がCharacter.AIの当初のプライバシー公約を順守する法的義務を負わないと警告しています。",
+          "t": 555.76
+        },
+        {
+          "speaker": "Alex",
+          "en": "The presiding judge postponed final arguments on the sale until next week to review these civil privacy objections.",
+          "ja": "担当裁判官は、これらのプライバシーに関する異議申し立てを審理するため、売却の最終弁論を来週まで延期しました。",
+          "t": 564.07
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, state regulators fight to protect millions of intimate user chat records during an AI bankruptcy auction.",
+          "ja": "要するに、AI企業の破綻競売において、何百万もの私的な対話記録を守るための激しい法廷闘争が行われているのです。",
+          "t": 571.78
+        }
+      ],
+      "lang": "en",
+      "t": 490.69
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "破産したAIチャットボット企業Character.AIによる、米国内2100万件のアカウントの対話データ売却を巡り、全米42州の司法長官が阻止へ動きました。若者210万人の深刻な相談や私的な会話を含む記録を、設立直後の無名企業に1000万ドルで売却する計画に対しプライバシー侵害を訴えており、最終判断は来週に持ち越されました。",
+          "en": "",
+          "lang": "ja",
+          "t": 579.71
+        }
+      ],
+      "t": 579.71
+    },
+    {
+      "kind": "health",
+      "heading_en": "FDA Grapples with Generative AI in Radiology",
+      "heading_ja": "米FDA、放射線画像診断における生成AI規制に苦慮",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now, turning to our digital health story.",
+          "ja": "さて、ここからはデジタルヘルスのニュースです。",
+          "t": 605.31
+        },
+        {
+          "speaker": "Alex",
+          "en": "United States Food and Drug Administration regulators addressed clinicians and investors at a major radiology conference in Chicago on Tuesday.",
+          "ja": "米食品医薬品局（FDA）の担当官らが火曜日、シカゴで開かれた大規模な放射線学会で医師や投資家らに向けて登壇しました。",
+          "t": 608.94
+        },
+        {
+          "speaker": "Alex",
+          "en": "They explained that regulating modern generative artificial intelligence in medical imaging remains an open question.",
+          "ja": "医療用画像診断における最新の生成AIをいかに規制するかは、依然として未解決の大きな課題であると説明しました。",
+          "t": 618.19
+        },
+        {
+          "speaker": "Alex",
+          "en": "Radiology dominates clinical technology, representing seventy-six percent of the sixteen hundred medical AI devices approved by the FDA.",
+          "ja": "放射線画像診断は臨床技術の中心であり、FDAが承認した1600件を超える医療AI機器の実に76パーセントを占めています。",
+          "t": 626.01
+        },
+        {
+          "speaker": "Mika",
+          "en": "How do these new generative models differ from the medical AI algorithms approved in the past?",
+          "ja": "これらの新しい生成モデルは、過去に承認された医療用AIアルゴリズムと何が異なるのですか？",
+          "t": 634.87
+        },
+        {
+          "speaker": "Alex",
+          "en": "Older tools performed narrow tasks like identifying lung nodules or bone fractures using deterministic mathematical patterns.",
+          "ja": "従来のツールは、確定的な数式パターンを用いて肺結節や骨折を検知するなど、限定的な作業をこなしていました。",
+          "t": 641.42
+        },
+        {
+          "speaker": "Alex",
+          "en": "In contrast, new vision-language models can automatically draft full narrative diagnostic reports for attending physicians.",
+          "ja": "対照的に、最新の視覚言語モデルは担当医師のために詳細な診断レポート全文を自動で下書き作成することができます。",
+          "t": 649.68
+        },
+        {
+          "speaker": "Alex",
+          "en": "However, generative systems can produce hallucinations, inventing medical conditions or describing lesions that do not actually exist.",
+          "ja": "しかし生成システムは虚偽の出力、いわゆるハルシネーションを起こし、実際には存在しない病状や病変を創作してしまう恐れがあります。",
+          "t": 657.83
+        },
+        {
+          "speaker": "Mika",
+          "en": "Has the FDA established formal clearance guidelines to verify that these generative models are safe?",
+          "ja": "FDAは、これらの生成モデルが安全であることを検証するための正式な認可基準をすでに確立しているのですか？",
+          "t": 666.58
+        },
+        {
+          "speaker": "Alex",
+          "en": "No, officials confirmed they have not yet set binding rules on whether these tools need full premarket clinical trials.",
+          "ja": "いいえ、当局者はこれらのツールに完全な市販前臨床試験を義務付けるかどうか、拘束力のある基準はまだ定めていないと認めました。",
+          "t": 673.46
+        },
+        {
+          "speaker": "Alex",
+          "en": "Doctors want explicit safety standards to prevent fatal diagnostic errors without halting clinical software innovation.",
+          "ja": "医療従事者らは、ソフトウェアの技術革新を妨げることなく致命的な誤診を防ぐための、明確な安全基準を求めています。",
+          "t": 681.39
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, health authorities search for regulatory balance as unpredictable generative AI enters hospital radiology departments.",
+          "ja": "要するに、予測が難しい生成AIが病院の放射線科に導入されるなか、保健当局は規制のバランス模索を続けているのです。",
+          "t": 689.32
+        }
+      ],
+      "lang": "en",
+      "t": 605.31
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "health",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "米FDAはシカゴの放射線学会議で、画像診断レポートの自動作成などを行う生成AIの規制方針について見解を示しました。承認済み医療AIの76%を画像診断が占める中、存在しない病変を誤記述するハルシネーションのリスクをどう防ぐか、安全性の確保と技術革新を両立させる明確な審査枠組みの確立が急務となっています。",
+          "en": "",
+          "lang": "ja",
+          "t": 698.41
+        }
+      ],
+      "t": 698.41
+    },
+    {
+      "kind": "world",
+      "heading_en": "India Passes Bill Expanding Parliament by 50 Percent",
+      "heading_ja": "インド国会、下院議席を50%増員する法案を可決",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now, a look at international politics.",
+          "ja": "ここからは、国際政治の動きを見ていきましょう。",
+          "t": 723.27
+        },
+        {
+          "speaker": "Alex",
+          "en": "India's lower house of parliament passed a historic constitutional amendment bill on Tuesday.",
+          "ja": "インド下院は火曜日、歴史的な憲法改正法案を可決しました。",
+          "t": 726.89
+        },
+        {
+          "speaker": "Alex",
+          "en": "The legislation will expand the lower house from five hundred forty-three seats to eight hundred fifty seats, representing a fifty percent increase.",
+          "ja": "この法案は下院の議席定数を従来の543議席から850議席へと約50パーセント拡大するものです。",
+          "t": 733.66
+        },
+        {
+          "speaker": "Alex",
+          "en": "The redrawing of electoral districts will be based on the 2011 population census to reflect massive demographic growth.",
+          "ja": "膨大な人口増加を反映するため、選挙区の再編は2011年の国勢調査データに基づいて実施されます。",
+          "t": 743.6
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why did this expansion trigger fierce opposition from southern Indian states?",
+          "ja": "なぜこの定数増はインド南部の各州から激しい反発を招いたのですか？",
+          "t": 751.88
+        },
+        {
+          "speaker": "Alex",
+          "en": "Southern states successfully reduced birth rates through family planning and feared losing political influence to the faster-growing northern states.",
+          "ja": "南部諸州は家族計画によって出生率抑制に成功したため、急増する北部諸州に政治的影響力を奪われることを恐れたのです。",
+          "t": 757.74
+        },
+        {
+          "speaker": "Alex",
+          "en": "To break the political deadlock, Prime Minister Narendra Modi guaranteed every state an equal fifty percent increase in lawmakers.",
+          "ja": "政治的膠着を打開するため、モディ首相はすべての州に対して一律50パーセントの議員増員を保証する妥協案を提示しました。",
+          "t": 767.73
+        },
+        {
+          "speaker": "Alex",
+          "en": "The passed package also formally reserves one-third of all parliamentary seats specifically for female lawmakers.",
+          "ja": "さらに可決された法案には、全議席の3分の1を女性議員のために確保する規定も正式に盛り込まれました。",
+          "t": 776.63
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, India overhauls its political map to balance exploding demographics with regional federal fairness.",
+          "ja": "要するに、インドは急増する人口と連邦制における地域の公平性を両立させるため、政治地図の刷新を決めたのです。",
+          "t": 784.56
+        }
+      ],
+      "lang": "en",
+      "t": 723.27
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "インド下院は、人口増加に対応するため議席定数を543から850へと約50%拡大する法案を可決しました。出生率抑制に成功した南部諸州が北部への発言力偏重を警戒したため、全州に等しい増員率を保証する修正が盛り込まれました。法案には議席の3分の1を女性に割り当てる規定も含まれています。",
+          "en": "",
+          "lang": "ja",
+          "t": 792.49
+        }
+      ],
+      "t": 792.49
+    },
+    {
+      "kind": "world",
+      "heading_en": "NATO Ministers Debate Ukraine Air Defense Support",
+      "heading_ja": "NATO外相会合、ウクライナ防空と紛争拡大リスクを議論",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "NATO foreign ministers convened in Brussels on Wednesday amid an escalating wave of Russian airstrikes.",
+          "ja": "NATO外相会合が水曜日、激化するロシアの空爆の波の中でブリュッセルで開催されました。",
+          "t": 815.64
+        },
+        {
+          "speaker": "Alex",
+          "en": "United States Secretary of State Marco Rubio issued a stark warning, cautioning that the war risks spreading into allied territory.",
+          "ja": "米国のマルコ・ルビオ国務長官は厳しい警告を発し、戦争が同盟国の領域へと拡大・転移する危険性があると訴えました。",
+          "t": 822.99
+        },
+        {
+          "speaker": "Alex",
+          "en": "He stressed that hostile missiles and drones have repeatedly encroached on the sovereign borders of member countries.",
+          "ja": "敵対的なミサイルやドローンが、加盟国の主権国境を繰り返し侵犯している現状を強調しました。",
+          "t": 831.96
+        },
+        {
+          "speaker": "Mika",
+          "en": "Did alliance members reach an agreement to shoot down incoming Russian missiles over Ukraine?",
+          "ja": "同盟諸国は、ウクライナ上空を飛来するロシア製ミサイルを迎撃することで合意に達したのですか？",
+          "t": 840.11
+        },
+        {
+          "speaker": "Alex",
+          "en": "No, Germany firmly rejected Poland's proposal to intercept Russian rockets over western Ukrainian airspace.",
+          "ja": "いいえ、ドイツはウクライナ西部上空でロシアのロケット弾を迎撃するというポーランドの提案を断固拒否しました。",
+          "t": 846.89
+        },
+        {
+          "speaker": "Alex",
+          "en": "Berlin cautioned that direct military action outside alliance borders risks pulling NATO into direct armed conflict with Moscow.",
+          "ja": "同盟国境外での直接的な軍事行動は、NATOをロシアとの直接の武力紛争に引きずり込む危険があるとドイツ側は警告しています。",
+          "t": 854.48
+        },
+        {
+          "speaker": "Alex",
+          "en": "Meanwhile, Russian strikes on a Kharkiv bus station and Kyiv infrastructure killed at least ten people.",
+          "ja": "その間にも、ハルキウのバスターミナルやキーウのインフラへのロシアの空爆により、少なくとも10人が犠牲となりました。",
+          "t": 863.26
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, allied leaders remain deeply divided on missile intercepts even as border security tensions escalate.",
+          "ja": "要するに、国境の緊張が高まり続けるなかでも、ミサイル迎撃をめぐる同盟国間の足並みは依然として揃っていません。",
+          "t": 870.62
+        }
+      ],
+      "lang": "en",
+      "t": 815.64
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "ブリュッセルで開かれたNATO外相会合で、米国のルビオ国務長官はロシアのミサイルによる同盟国領空への侵入を挙げ、戦争拡大のリスクを警告しました。ポーランドなどが求めるウクライナ上空での迎撃提案に対し、ドイツは直接衝突への発展を警戒して明確に拒否しており、防空戦略を巡る対立が続いています。",
+          "en": "",
+          "lang": "ja",
+          "t": 879.11
+        }
+      ],
+      "t": 879.11
+    },
+    {
+      "kind": "world",
+      "heading_en": "Investor Warren Buffett Dies at 96",
+      "heading_ja": "著名投資家のWarren Buffett氏、96歳で死去",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Legendary investor Warren Buffett passed away peacefully in Omaha, Nebraska, on Tuesday at the age of ninety-six.",
+          "ja": "伝説的な投資家ウォーレン・バフェット氏が火曜日、ネブラスカ州オマハで安らかに息を引き取りました。96歳でした。",
+          "t": 903.75
+        },
+        {
+          "speaker": "Alex",
+          "en": "He transformed Berkshire Hathaway from a struggling textile mill into an extraordinary global conglomerate valued at over one trillion dollars.",
+          "ja": "彼は経営難の繊維工場だったバークシャー・ハサウェイを、企業価値1兆ドルを超える世界屈指の複合企業へと育て上げました。",
+          "t": 911.96
+        },
+        {
+          "speaker": "Alex",
+          "en": "Under his decades of disciplined leadership, company shares surged by more than five point five million percent.",
+          "ja": "数十年におよぶ規律ある指導の下、同社の株価は通算で550万パーセント以上も上昇しました。",
+          "t": 921.97
+        },
+        {
+          "speaker": "Mika",
+          "en": "What will happen to his remaining personal estate of one hundred sixty billion dollars?",
+          "ja": "彼の残された1600億ドルに上る個人資産はどうなるのでしょうか？",
+          "t": 930.12
+        },
+        {
+          "speaker": "Alex",
+          "en": "His three children will oversee a charitable trust tasked with giving away more than ninety-nine percent of the fortune within ten years.",
+          "ja": "3人の子供たちが慈善信託を監督し、10年以内にその財産の99パーセント以上を慈善活動に配分する予定です。",
+          "t": 936.79
+        },
+        {
+          "speaker": "Alex",
+          "en": "Buffett lived modestly in the same house for sixty years and co-founded the Giving Pledge to encourage fellow billionaires to donate.",
+          "ja": "バフェット氏は60年間同じ家に質素に暮らし、世界の富豪に寄付を促す「ギビング・プレッジ」の共同発起人でもありました。",
+          "t": 946.44
+        },
+        {
+          "speaker": "Alex",
+          "en": "Former United States Presidents Barack Obama and Bill Clinton led a flood of heartfelt international tributes.",
+          "ja": "オバマ氏やクリントン元米大統領をはじめ、世界中から心温まる追悼の言葉が次々と寄せられています。",
+          "t": 955.84
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, the world bids farewell to a master investor who devoted his immense fortune to global philanthropy.",
+          "ja": "要するに、世界は莫大な富を社会貢献に捧げた偉大な投資の巨星に別れを告げたのです。",
+          "t": 963.88
+        }
+      ],
+      "lang": "en",
+      "t": 903.75
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "バークシャー・ハサウェイを世界的コングロマリットに育てた投資の神様、ウォーレン・バフェット氏が96歳で死去しました。約1600億ドルに上る遺産の99%以上は3人の子供たちを通じて10年以内に慈善財団へ寄付される計画です。質素な暮らしと富の社会還元を貫いたその姿勢は、世界中の指導者から高く称賛されています。",
+          "en": "",
+          "lang": "ja",
+          "t": 972.16
+        }
+      ],
+      "t": 972.16
+    },
+    {
+      "kind": "ceo_watch",
+      "heading_en": "CEO Watch",
+      "heading_ja": "CEO動向",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In CEO Watch, Nvidia leader Jensen Huang presented a detailed five-page policy statement to Congress this week.",
+          "ja": "「CEOウォッチ」です。NVIDIAのJensen Huang CEOは今週、米議会に対して詳細な5ページの意見書を提出しました。",
+          "t": 998.24
+        },
+        {
+          "speaker": "Alex",
+          "en": "He strongly insisted that open AI models are essential for maintaining American technological leadership and economic innovation.",
+          "ja": "彼は、米国の技術的優位と経済的革新を維持するためにはOpenAIモデルが不可欠であると強く主張しました。",
+          "t": 1006.34
+        },
+        {
+          "speaker": "Mika",
+          "en": "Meanwhile, Amazon Web Services chief executive Matt Garman highlighted massive commercial customer interest in cloud microchips.",
+          "ja": "一方、AWSのMatt Garman CEOは、クラウド向け半導体に対する企業の旺盛な関心に言及しました。",
+          "t": 1015.51
+        },
+        {
+          "speaker": "Alex",
+          "en": "Speaking about their proprietary hardware, Garman said customer demand is so intense that they cannot keep them on the shelf.",
+          "ja": "自社開発ハードウェアについて、Garman氏は顧客需要が極めて強烈なため「棚に置いておく暇もないほど売れている」と語りました。",
+          "t": 1024.62
+        }
+      ],
+      "lang": "en",
+      "t": 998.24
+    },
+    {
+      "kind": "phrase",
+      "heading_en": "Phrase of the Day: Keep on the Shelf",
+      "heading_ja": "今日のフレーズ：Keep on the shelf",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "en": "Today's phrase of the day is keep on the shelf.",
+          "ja": "今日のフレーズは「keep on the shelf」です。",
+          "t": 1034.0
+        },
+        {
+          "speaker": "Mika",
+          "en": "It literally describes holding retail products in store inventory before customers decide to purchase them.",
+          "ja": "文字通りには、顧客が購入するまで商品を店舗や倉庫の棚に在庫として留めておくことを意味します。",
+          "t": 1037.68
+        },
+        {
+          "speaker": "Mika",
+          "en": "When hot merchandise sells out immediately, merchants say they cannot keep items on the shelf.",
+          "ja": "人気商品が即座に売り切れるとき、商業者たちは「商品を棚に置いておく暇もない」と表現します。",
+          "t": 1044.44
+        },
+        {
+          "speaker": "Mika",
+          "en": "For example: Consumer demand was so huge that retailers could not keep the new smartphones on the shelf.",
+          "ja": "例えば、「消費者の需要があまりに大きかったため、小売店は新型スマートフォンを棚に留めておくことができませんでした」というように使います。",
+          "t": 1050.53
+        }
+      ],
+      "lang": "en",
+      "t": 1034.0
+    },
+    {
+      "kind": "outro",
+      "heading_en": "Sign-off",
+      "heading_ja": "エンディング",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "That wraps up our daily broadcast for today.",
+          "ja": "本日のニュース放送はここまでとなります。",
+          "t": 1057.13
+        },
+        {
+          "speaker": "Alex",
+          "en": "As artificial intelligence reshapes energy grids, cyber defense, and medical clinics, regulators around the world are navigating uncharted territory.",
+          "ja": "人工知能が送電網、サイバー防衛、そして医療現場を再構築するなか、世界中の規制当局は未知の領域を手探りで進んでいます。",
+          "t": 1060.66
+        },
+        {
+          "speaker": "Mika",
+          "en": "Thank you so much for joining us on Commute News. We look forward to seeing you again on tomorrow's morning commute.",
+          "ja": "Commute Newsをお聴きいただき、本当にありがとうございました。また明日の通勤時間にお会いできるのを楽しみにしています。",
+          "t": 1069.56
+        }
+      ],
+      "lang": "en",
+      "t": 1057.13
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "outro",
+      "heading_en": "Japanese",
+      "heading_ja": "日本語",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "以上、Commute Newsでした。今日も一日、気をつけていってらっしゃい。",
+          "en": "",
+          "lang": "ja",
+          "t": 1076.77
+        }
+      ],
+      "t": 1076.77
+    }
+  ],
+  "stories": [
+    {
+      "title_en": "Jensen Huang Concedes Chip Diversion to China in Marathon Congressional Hearing",
+      "title_ja": "Jensen Huang氏、マラソン議会証言で対中半導体流出を認める",
+      "summary_ja": "NVIDIAのJensen Huang CEOは米議会の非公開聴聞会で11時間以上証言し、同社のAI半導体が中国へ不正流出していたことを認めました。以前の完全否定からの転換となり、議員らは安保リスクへの怠慢を批判しています。会社側はコンプライアンス体制を刷新する方針を打ち出しました。",
+      "why_ja": "米国の対中輸出規制の実効性が問われており、サプライチェーン監査の厳格化は日本の半導体関連企業や商社の取引にも波及する可能性があります。",
+      "section": "tech",
+      "topic_key": "nvidia-jensen-huang-china-spy-investigation",
+      "companies": [
+        "Nvidia",
+        "Megaspeed"
+      ],
+      "sources": [
+        {
+          "publisher": "Tom's Hardware",
+          "title": "Jensen Huang accused of ‘willful blindness’ over testimony given in committee hearings, admitted chips were diverted to China",
+          "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang"
+        },
+        {
+          "publisher": "Tom's Hardware",
+          "title": "Jensen Huang’s five-page statement sheds light on Nvidia’s next steps in the AI race",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/jensen-huangs-five-page-statement-sheds-light-on-nvidias-next-steps-in-the-ai-race-securing-a-future-for-open-weight-ai-and-keeping-cuda-relevant"
+        },
+        {
+          "publisher": "The Verge",
+          "title": "Jensen Huang’s congressional gauntlet is just getting started",
+          "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill"
+        },
+        {
+          "publisher": "Ars Technica",
+          "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
+          "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/"
+        },
+        {
+          "publisher": "Tom's Hardware",
+          "title": "Jensen Huang says he didn’t know Alice Huang was a spy, denies involvement in chip smuggling",
+          "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-says-he-didnt-know-alice-huang-was-a-spy-denies-involvement-in-chip-smuggling-nvidia-chief-releases-5-page-statement-for-private-session-with-house-select-committee-on-china"
+        },
+        {
+          "publisher": "Tom's Hardware",
+          "title": "Nvidia announces expanded National Security and Export Controls Compliance programs",
+          "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-announced-expanded-national-security-and-export-controls-compliance-programs-company-hiring-three-new-compliance-roles-reporting-to-ceo"
+        },
+        {
+          "publisher": "CNBC",
+          "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdVJjVjdwODdlVWN0MHMxMlg2dGJpbGVkYWhZZzF6anVlRnRvVVpGanBZUHU5eVYtQ3djb0RBVkJjWTNHb0k5dGdEVVJMcmtsZWgyYTdWY21CLVpmUTdfM19TaUhhZEU5QUZtQ0Z0V29EdE1Bc3Bvd0ZwUHJJT21QaE5oX3bSAYoBQVVfeXFMT0hTbE9oMGNKLV9qUzdUeXZlRTREWjRSTVZ6ckJXeExJS28wRWdXckdLN3RhQXVVenNLaHBzdE1sWjJWbkFHY0hkR1JxUE1VQnNNUEtmb084cDdpOG9uY1dZRW5pclZJTHhSUTBwWU5NSnVMT1J6WVc1ZTc1NmdVWm5Qd043YlFVYUxB?oc=5"
+        },
+        {
+          "publisher": "The Washington Post",
+          "title": "Jensen Huang was ‘naive’ and ‘blind’ to risks as he pursued affair, lawmakers say",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRTRTblBDZG9ibmNDNzZnTVNNM0lId052Q3p0WkNoNS04R3BwVHpqaF9nVWpIUlZ6RHdQZGxMcUQxenlWZlA0STJaWEx4anpOVkZ3SkJIMVVLTzhkaHhDS3MzbWdYNE9TYXpOc0NsVUplZ1BvX0hCY21kQjdSQ0xPb1lBQVVYUGlQOVdOZU5sVWZoN3FIbjR3LW5RTFhFOVhNNGVka1paajBXd1E1YVJSdmZsMA?oc=5"
+        },
+        {
+          "publisher": "Politico",
+          "title": "‘Willful blindness’: House members rip Jensen Huang following marathon hearing",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUXRqeVNkZlpma1g0dEp2VmlTTlBxY2s0b0VpdHBFVmZGR3l6UThtX1I1Nkl2MWFfNW5pNFNRUXVIRTZJcmZLT3JQVFJnRS1Xb2tpbFJuQkFtWXprWnIyaGwxbllYNkNvZ0JiQ2ZXdHhNRnJiVXpwYlduQ3FuTmhESHowQXBlcHZtQlN0cUdIWm0zeGwxWHFTYlc0dW83RjVsa3g0SUVGQ1ZXa0duTE45UzBiTzJzOVpPejNVSzE5NjB4LW8?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "US Congress Clears Landmark Energy Infrastructure Overhaul to Power AI Data Centers",
+      "title_ja": "米議会、AIデータセンターの電力確保に向け画期的エネルギー法案を可決",
+      "summary_ja": "米下院は、AIデータセンターの膨大な電力需要に対応するため送電網の許認可手続きを大幅に簡素化する超党派エネルギー法案（BAAJA）を可決しました。20メガワット以上を消費する大規模施設にはインフラ改修費用の負担を義務づけています。",
+      "why_ja": "AI普及に伴う電力逼迫を法律で打破する動きであり、同様の電力制約と脱炭素の両立に悩む日本のインフラ・エネルギー政策にとっても重要な先行例となります。",
+      "section": "tech",
+      "topic_key": "us-congress-baaja-energy-bill-ai-datacenters",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "The Verge",
+          "title": "Congress passed a giant infrastructure bill",
+          "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers"
+        }
+      ]
+    },
+    {
+      "title_en": "Allied Governments Warn of Surging AI-Assisted Cyberattacks on Critical Infrastructure",
+      "title_ja": "同盟諸国、重要インフラを狙うAI支援型サイバー攻撃の急増に警告",
+      "summary_ja": "米英カナダの治安当局が、自律型AIツールを用いたサイバー攻撃の急増について緊急警告を発しました。英国では福祉給付システムが停止して840万人に影響が及び、カナダでは軍事輸出管理システムから12万5000件以上の機密ファイルが持ち出されました。",
+      "why_ja": "自律型エージェントにより攻撃のスピードと規模が桁違いに上がっており、自治体や公的機関、インフラ事業者は防御態勢の抜本的見直しを迫られています。",
+      "section": "tech",
+      "topic_key": "ai-enabled-cyberattacks-critical-infrastructure",
+      "companies": [
+        "Microsoft"
+      ],
+      "sources": [
+        {
+          "publisher": "The Register",
+          "title": "CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",
+          "url": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752"
+        },
+        {
+          "publisher": "The Register",
+          "title": "Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers",
+          "url": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677"
+        },
+        {
+          "publisher": "The Register",
+          "title": "UK ministers blame AI-assisted hackers for benefits system meltdown",
+          "url": "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605"
+        },
+        {
+          "publisher": "The Hacker News",
+          "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GY1ZiNjNweWI0QnBjUWdoWmFHQ2EzZHkxVUJOV0dKWmJiSF8xcFh0ZlhIM1hNbTE3NzJ3Y19uX0lJYXhkZ21CMXdjemF1WnNnWlR0cGN1Ykl5UDR1RFNVYmV4NnVUYTd1MFBvcmNjZXBYU3Z5eFJTOFp2bjA?oc=5"
+        },
+        {
+          "publisher": "NPR",
+          "title": "Canadian government detects suspected AI-assisted cyberattack",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack"
+        }
+      ]
+    },
+    {
+      "title_en": "Amazon Releases First Open-Weight AI Model Ergo to Protect Enterprise Data",
+      "title_ja": "Amazon、顧客データ保護を掲げ初のオープンウェイトAIモデル「Ergo」を発表",
+      "summary_ja": "Amazonは自社開発した1兆1000億パラメータのオープンウェイト型AIモデル「Ergo」を発表しました。企業が自社専用環境で動かせるため機密データの漏洩を防ぐことができ、同社の自社製半導体Trainiumに最適化されています。",
+      "why_ja": "クラウド大手による独自半導体とオープンモデルの垂直統合が進んでおり、企業のAI導入におけるデータ主権の確保とコスト削減に新たな選択肢をもたらします。",
+      "section": "tech",
+      "topic_key": "amazon-ergo-open-weight-llm",
+      "companies": [
+        "Amazon",
+        "Anthropic",
+        "OpenAI"
+      ],
+      "sources": [
+        {
+          "publisher": "The Register",
+          "title": "Amazon is back in the LLM race with open-weights Ergo",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+        },
+        {
+          "publisher": "Yahoo Finance",
+          "title": "Amazon AWS CEO on AI chips: 'We can't keep them on the shelf'",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbV80Qzg2TkJOa2RDaGliNlNlUUJ2RmR5RktHM1lVQ3JIVmNhamN3R1g5S3NuWG1yb0xxblJscjFZbnF1Vm9RU290UnNIMHc4U1ZOLUI5T2QtekcxM1B2MnVadzY5QVdMeWxycHNUQTZmWXQ4V3JDUy0yZWxIZ1NJZmxrRVN0ai1YdTlVOVFfRmRyUENWR284MGFERVpqWUZJY2dlVEtTUGNKbWZjUWxEVTlLdTFpVUtZ?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "State Attorneys General Intervene to Block Bankrupt Character.AI's $10 Million User Data Sale",
+      "title_ja": "米42州の司法長官、破産したCharacter.AIによる対話データ売却の阻止へ介入",
+      "summary_ja": "経営破綻したAI企業Character.AIが、2100万件のアカウントの私的な対話履歴を無名の買収者に1000万ドルで売却しようとしたことに対し、米42州の司法長官が阻止の申立てを行いました。未成年者の深刻な相談内容が含まれるためプライバシーへの懸念が高まっています。",
+      "why_ja": "AIスタートアップが倒産した際にユーザーの極めて私的な対話データがどう扱われるかという重大な前例となり、消費者の個人情報保護制度に一石を投じています。",
+      "section": "tech",
+      "topic_key": "character-ai-bankruptcy-user-data-sale",
+      "companies": [
+        "Character.AI",
+        "Google"
+      ],
+      "sources": [
+        {
+          "publisher": "TechCrunch",
+          "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+          "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+        }
+      ]
+    },
+    {
+      "title_en": "FDA's Regulatory Approach to Generative AI in Radiology Remains an Open Question",
+      "title_ja": "米FDA、放射線画像診断における生成AIの規制方針を巡り模索続く",
+      "summary_ja": "北米放射線学会議において米FDAの担当者らが登壇し、画像診断レポートを自動作成する生成AIの安全管理方針について説明しました。従来のパターン認識型AIと異なり、生成AIは虚偽出力を生む恐れがあるため明確な審査枠組みの確立が急務となっています。",
+      "why_ja": "医療現場での生成AI活用が進む一方で、誤診リスクを抑える規制基準の策定は日本の厚生労働省やPMDAの制度設計にとっても直結する重要課題です。",
+      "section": "health",
+      "topic_key": "fda-generative-ai-radiology-regulation",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "STAT News",
+          "title": "STAT+: The FDA’s approach to regulating generative AI in radiology remains an ‘open question’",
+          "url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/?utm_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title_en": "India's Parliament Passes Contested Bill Redrawing Political Map and Adding 50% More MPs",
+      "title_ja": "インド下院、議席を50%増員し選挙区を再編する画期的法案を可決",
+      "summary_ja": "インド下院は、人口増加に合わせて議員定数を543から850へと約50%拡大する法案を可決しました。人口抑制に成功した南部各州への配慮として全州一律の増員率が保証され、議席の3分の1を女性に割り当てる規定も盛り込まれました。",
+      "why_ja": "世界最多の人口を抱えるインドの政治バランスを塗り替える改革であり、南北の地域格差や今後の連邦政治の安定性に大きな影響を与えます。",
+      "section": "world",
+      "topic_key": "india-delimitation-parliament-expansion-bill",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "NPR",
+          "title": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
+          "url": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "India wants a bigger parliament – but who wins, who loses?",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "India’s lower house passes divisive bill to increase number of MPs and redraw political map",
+          "url": "https://www.theguardian.com/world/2026/dec/01/india-passes-bill-increase-number-mps-redraw-political-map-modi"
+        }
+      ]
+    },
+    {
+      "title_en": "NATO Ministers Clash Over Air Defense as US Warns Ukraine War Risks Spreading",
+      "title_ja": "NATO外相会合で防空を巡り対立、米はウクライナ戦争の拡大リスクに警告",
+      "summary_ja": "NATO外相会合において米国のMarco Rubio国務長官はロシアのミサイルによる同盟国領空への侵入を指摘し、紛争の波及に強い危機感を示しました。ウクライナ上空での迎撃を求めるポーランドらの案に対し、ドイツは参戦リスクを理由に反対しました。",
+      "why_ja": "欧州の安全保障体制における加盟国間の温度差が浮き彫りとなっており、対ロシア抑止力と防空戦略の調整は今後の国際秩序を左右します。",
+      "section": "world",
+      "topic_key": "nato-ukraine-spillover-missile-defense-debate",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says – Europe live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Russia’s war against Ukraine could spread across the globe, US warns",
+          "url": "https://www.theguardian.com/world/2026/dec/02/russia-ukraine-war-nato-marco-rubio-europe"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Rubio warns of growing Russia-Ukraine war spillover threats",
+          "url": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats?traffic_source=rss"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Germany rejects call for Nato to shoot down Russian missiles over Ukraine",
+          "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine"
+        }
+      ]
+    },
+    {
+      "title_en": "Warren Buffett Dies at 96, Initiating Distribution of $160 Billion Philanthropic Legacy",
+      "title_ja": "著名投資家Warren Buffett氏が96歳で死去、1600億ドルの慈善信託開始へ",
+      "summary_ja": "投資会社Berkshire Hathawayの創業者であるWarren Buffett氏が96歳で死去しました。約1600億ドルに上る莫大な遺産の99%以上は3人の子供たちによって10年以内に慈善活動へ配分される計画であり、世界的な追悼が広がっています。",
+      "why_ja": "長期的なバリュー投資の巨星が去ったことで市場の一時代が幕を閉じ、史上最大規模の慈善財団への資産移管が本格始動します。",
+      "section": "world",
+      "topic_key": "warren-buffett-death-philanthropy-legacy",
+      "companies": [
+        "Berkshire Hathaway"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News",
+          "title": "Where will Warren Buffett's billions go?",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "What happens to Warren Buffett’s $160bn fortune after his death?",
+          "url": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death?traffic_source=rss"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+          "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Watch: How Warren Buffett became a billionaire through investing",
+          "url": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "under oath",
+      "meaning_ja": "宣誓の下で、法的な宣誓を行って",
+      "note_ja": "議会証言や法廷で、偽証罪の問われる宣誓をした状態を指す重要な表現です。",
+      "example_en": "Under oath, Huang admitted for the first time that some Nvidia artificial intelligence chips were diverted to China."
+    },
+    {
+      "term": "willful blindness",
+      "meaning_ja": "意図的な怠慢、故意の見過ごし",
+      "note_ja": "違法行為や危険な兆候を知りながら故意に見ないふりをすることを表す法的・倫理的用語です。",
+      "example_en": "However, committee leaders accused him of willful blindness to dangerous export control loopholes."
+    },
+    {
+      "term": "bipartisan",
+      "meaning_ja": "超党派の、二大政党による",
+      "note_ja": "米国政治で民主・共和両党が合意・協力している法案や取り組みを指します。",
+      "example_en": "The four-hundred-page measure is named the Bipartisan American Affordability and Jobs Act."
+    },
+    {
+      "term": "fast-track",
+      "meaning_ja": "迅速に進める、手続きを加速する",
+      "note_ja": "通常の官僚的プロセスを短縮してプロジェクトや法案を急ぐ際に使われます。",
+      "example_en": "It is designed to fast-track construction permits for electric transmission lines and massive power plants."
+    },
+    {
+      "term": "coordinated",
+      "meaning_ja": "協調した、連携した",
+      "note_ja": "複数の政府機関や組織が歩調を合わせて同時に発表や行動を行う様子を示します。",
+      "example_en": "Government security agencies across the United States, Britain, and Canada issued urgent coordinated alerts this week."
+    },
+    {
+      "term": "open-weight",
+      "meaning_ja": "オープンウェイト（AIモデルの重みパラメータが公開された形式）",
+      "note_ja": "API経由でのみ利用できる独占型（proprietary）モデルと対比され、自社環境で自由に実行できる形式を指します。",
+      "example_en": "Because it is open-weight, companies can download the raw weights for free and host it themselves."
+    },
+    {
+      "term": "attorneys general",
+      "meaning_ja": "州司法長官たち",
+      "note_ja": "米国の各州で法務と消費者保護を統括する最高法務責任者。複数形はattorneys generalとなります。",
+      "example_en": "A coalition of forty-two state attorneys general intervened in the federal bankruptcy case of Character.AI this week."
+    },
+    {
+      "term": "hallucination",
+      "meaning_ja": "（AIの）ハルシネーション、事実に基づかないもっともらしい虚偽情報の出力",
+      "note_ja": "生成AIが学習データにない事象や誤った医療所見をあたかも真実のように生成する現象を指します。",
+      "example_en": "However, generative systems can produce hallucinations, inventing medical conditions or describing lesions that do not actually exist."
+    },
+    {
+      "term": "open question",
+      "meaning_ja": "未解決の課題、依然として答えが出ていない問題",
+      "note_ja": "政策や学術研究で、まだ明確な合意や答えが見つかっていない状態を指す定番フレーズです。",
+      "example_en": "They explained that regulating modern generative artificial intelligence in medical imaging remains an open question."
+    },
+    {
+      "term": "encroach",
+      "meaning_ja": "（領土や権利などに）侵入する、侵害する",
+      "note_ja": "他国の領空や境界線などに徐々に、または違法に入り込む際に用いられます。",
+      "example_en": "He stressed that hostile missiles and drones have repeatedly encroached on the sovereign borders of member countries."
+    },
+    {
+      "term": "conglomerate",
+      "meaning_ja": "複合企業、コングロマリット",
+      "note_ja": "保険、エネルギー、製造、流通など多岐にわたる事業を傘下に持つ巨大企業体です。",
+      "example_en": "He transformed Berkshire Hathaway from a struggling textile mill into an extraordinary global conglomerate valued at over one trillion dollars."
+    },
+    {
+      "term": "keep on the shelf",
+      "meaning_ja": "棚に保管しておく、在庫として残しておく",
+      "note_ja": "商品が購入されず店頭や倉庫に留まっている状態。否定形で「飛ぶように売れる」ことを強調します。",
+      "example_en": "Speaking about their proprietary hardware, Garman said customer demand is so intense that they cannot keep them on the shelf."
+    }
+  ],
+  "phrase_of_the_day": {
+    "phrase": "keep on the shelf",
+    "meaning_ja": "（商品を）棚に保管しておく、在庫として留めておく",
+    "example_en": "Consumer demand was so huge that retailers could not keep the new smartphones on the shelf.",
+    "example_ja": "消費者の需要があまりに大きかったため、小売店は新型スマートフォンを棚に留めておくことができませんでした（入荷後すぐに売り切れました）。"
+  }
+}
