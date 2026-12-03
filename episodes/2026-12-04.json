@@ -1,0 +1,1411 @@
+{
+  "date": "2026-12-04",
+  "published": "2026-12-04T03:11:27+09:00",
+  "title_en": "AI Encryption Alarm, TSMC Expansion, and Yen Talks",
+  "title_ja": "AIによる暗号脅威、TSMC米拡張、円安協議",
+  "summary_ja": "米政府機関と大手テック企業がAIの急速な進化による暗号解読リスクを警告し、新規格への移行を呼びかけました。ヘルスケア分野ではGoogleが病院内で安全に動かせる医療特化型AIモデルMedGemma 2を発表しています。世界情勢では日米の財務トップが急速な円安を受けて緊密な連携を確認しました。",
+  "duration": 1175.1,
+  "audio": {
+    "file": "2026-12-04.mp3",
+    "bytes": 9401428,
+    "release_tag": "ep-2026-12-04"
+  },
+  "word_count": 2204,
+  "ja_chars": 1294,
+  "hosts": [
+    "Alex",
+    "Mika"
+  ],
+  "models": {
+    "select": "gemini-3.8-flash",
+    "write": "gemini-3.8-flash",
+    "revise": "gemini-3.8-flash",
+    "tts": "gemini-3.8-flash-tts"
+  },
+  "segments": [
+    {
+      "kind": "intro",
+      "heading_en": "Friday Morning Briefing",
+      "heading_ja": "金曜朝のニュースブリーフィング",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Good morning, it is Friday, December 4. This is Commute News. We are very glad to have you with us for your morning trip.",
+          "ja": "おはようございます、12月4日金曜日です。Commute Newsをお届けします。今朝の通勤もご一緒できてうれしいです。",
+          "t": 0.0
+        },
+        {
+          "speaker": "Mika",
+          "en": "Good morning, Alex! Today we look at why tech giants want to overhaul digital encryption because of fast AI progress.",
+          "ja": "おはようございます、Alex！本日は、急速なAIの進化を受けて大手テック企業がデジタル暗号の刷新を求めている理由を見ていきます。",
+          "t": 8.35
+        },
+        {
+          "speaker": "Alex",
+          "en": "In digital health, Google unveiled a new open AI model made specifically for clinical hospital tools.",
+          "ja": "デジタルヘルスでは、Googleが臨床ツール向けに特化した新しいOpenAIモデルを発表しました。",
+          "t": 16.47
+        },
+        {
+          "speaker": "Mika",
+          "en": "And in world news, Japan and the United States hold emergency talks on the weakening yen. Let us get started!",
+          "ja": "そして世界ニュースでは、円安進行を受けて日米が緊急協議を行いました。それでは始めましょう！",
+          "t": 23.67
+        }
+      ],
+      "lang": "en",
+      "t": 0.0
+    },
+    {
+      "kind": "story",
+      "heading_en": "Tech Giants Warn AI Threatens Encryption",
+      "heading_ja": "大手テック企業、AIによる暗号解読リスクを警告",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our top story is a big warning about internet security. United States security agencies and major tech companies want a fast upgrade to digital encryption.",
+          "ja": "トップニュースはインターネットセキュリティに関する重大な警告です。米国の安全保障機関と大手テック企業は、デジタル暗号の迅速な更新を求めています。",
+          "t": 31.34
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why are they so worried about our passwords and data right now?",
+          "ja": "なぜ今、パスワードやデータについてそこまで心配しているのですか？",
+          "t": 41.63
+        },
+        {
+          "speaker": "Alex",
+          "en": "The United States National Security Agency, or NSA, warned that new AI tools can break common security codes much faster than expected. Companies like Apple, Google, Anthropic, and Amazon joined the call.",
+          "ja": "米国家安全保障局（NSA）は、新しいAIツールが一般的な暗号を予想よりはるかに速く解読できると警告しました。Apple、Google、Anthropic、Amazonなどの企業もこの呼びかけに賛同しています。",
+          "t": 46.66
+        },
+        {
+          "speaker": "Mika",
+          "en": "Is our money or banking system in danger today?",
+          "ja": "私たちの預金や銀行システムは今日すぐに危険にさらされているのでしょうか？",
+          "t": 59.75
+        },
+        {
+          "speaker": "Alex",
+          "en": "No. The UK cyber agency chief technology officer Ollie Whitehouse said there is no immediate threat today. The United States agencies agreed that operational systems are still safe right now.",
+          "ja": "いいえ。英国サイバーセキュリティセンターの最高技術責任者Ollie Whitehouse氏は、現在差し迫った脅威はないと述べました。米国の各機関も、稼働中のシステムは現時点では安全であると同意しています。",
+          "t": 63.87
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, why do we need to act so quickly?",
+          "ja": "では、なぜそんなに急いで対策する必要があるのですか？",
+          "t": 76.22
+        },
+        {
+          "speaker": "Alex",
+          "en": "Bad actors can steal encrypted data today and store it. Later, when better AI tools arrive, they can read all of it. Replacing encryption takes several years across the global web.",
+          "ja": "悪意ある人物が今日暗号化データを盗んで保存し、後でより優れたAIツールが登場したときにすべて解読する可能性があるからです。暗号の刷新には世界規模で数年かかります。",
+          "t": 79.77
+        },
+        {
+          "speaker": "Mika",
+          "en": "How did financial markets react to these warnings?",
+          "ja": "金融市場はこの警告にどのように反応しましたか？",
+          "t": 91.49
+        },
+        {
+          "speaker": "Alex",
+          "en": "Crypto prices plunged sharply on the news, with Bitcoin dropping to multi-year lows. Traders worry that weak encryption undermines the security foundation of digital assets.",
+          "ja": "暗号資産の価格はこのニュースで急落し、ビットコインは数年来の安値に落ち込みました。投資家は、暗号の脆弱化がデジタル資産の安全基盤を損なうと懸念しています。",
+          "t": 95.78
+        },
+        {
+          "speaker": "Mika",
+          "en": "What deadline are governments looking at for this upgrade?",
+          "ja": "政府はこの更新に向けてどのような期限を見据えているのですか？",
+          "t": 107.1
+        },
+        {
+          "speaker": "Alex",
+          "en": "The UK confirmed its post-quantum deadline remains January 2031. But security officials stress that updating global networks before advanced AI strikes will require continuous work.",
+          "ja": "英国は耐量子暗号への移行期限が2031年1月のままであると確認しました。しかし安全保障関係者は、高度なAIが脅威となる前に世界規模のネットワークを更新するには不断の作業が必要だと強調しています。",
+          "t": 111.85
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, tech leaders want to fix the locks before AI picks them.",
+          "ja": "要するに、AIに破られる前に鍵を強化しておこうということですね。",
+          "t": 123.63
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly. They want everyone to adopt post-quantum standards without delay.",
+          "ja": "その通りです。遅れることなく耐量子暗号の標準を採用することを求めています。",
+          "t": 129.06
+        }
+      ],
+      "lang": "en",
+      "t": 31.34
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "日本語でおさらいします。米国家安全保障局（NSA）やApple、Googleなどの大手企業は、AIの急速な進歩により既存の暗号が破られるリスクが高まっているとして、耐量子暗号規格への移行を呼びかけました。現時点で即座の危険はありませんが、将来の解読に備えて今から基盤を刷新することが狙いです。",
+          "en": "",
+          "lang": "ja",
+          "t": 134.72
+        }
+      ],
+      "t": 134.72
+    },
+    {
+      "kind": "story",
+      "heading_en": "TSMC Breaks Ground on Fifth Arizona Chip Factory",
+      "heading_ja": "TSMC、米アリゾナで第5工場を起工",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Next, the world's biggest chip maker, TSMC, broke ground on its fifth semiconductor factory in Phoenix, Arizona. This marks another huge step for manufacturing in the United States.",
+          "ja": "次は、世界最大の半導体受託製造企業であるTSMCが、米アリゾナ州フェニックスで第5工場の建設に着工したというニュースです。米国での製造業にとって大きな前進となります。",
+          "t": 159.14
+        },
+        {
+          "speaker": "Mika",
+          "en": "Five factories in one city sounds huge! What are the numbers behind this expansion?",
+          "ja": "1つの都市に5つの工場とは膨大ですね！この拡張にはどんな数字が関わっているのですか？",
+          "t": 170.73
+        },
+        {
+          "speaker": "Alex",
+          "en": "TSMC has pledged a total capital investment of 265 billion dollars across a huge 902-acre site. The project will create over 10,000 direct high-tech jobs and 11,000 indirect jobs.",
+          "ja": "TSMCは902エーカーの広大な敷地に、総額2650億ドルの設備投資を約束しています。この事業により1万人以上の直接雇用と、1万1000人の間接雇用が創出される見込みです。",
+          "t": 176.8
+        },
+        {
+          "speaker": "Mika",
+          "en": "Are political leaders celebrating this project in Arizona?",
+          "ja": "アリゾナでは政治指導者たちもこのプロジェクトを祝っているのですか？",
+          "t": 188.28
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. President Donald Trump is scheduled to deliver remarks at the ceremony. He claims the factory proves his tariff policies work.",
+          "ja": "はい。Donald Trump大統領が式典でスピーチを行う予定です。彼はこの工場が自身の関税政策の成果であると主張しています。",
+          "t": 192.95
+        },
+        {
+          "speaker": "Mika",
+          "en": "Did these factories start under the CHIPS Act signed by President Biden?",
+          "ja": "これらの工場は、Biden前大統領が署名したCHIPS法によって始まったのではありませんでしたか？",
+          "t": 201.73
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, that is true. State leaders note the original money came from the bipartisan CHIPS Act. But both administrations want cutting-edge silicon built on American soil.",
+          "ja": "はい、その通りです。州の幹部は、当初の資金が超党派のCHIPS法によるものだと指摘しています。しかし両政権とも、最先端の半導体を米国内で製造したいという点は一致しています。",
+          "t": 207.18
+        },
+        {
+          "speaker": "Mika",
+          "en": "How big is the construction work happening on the ground right now?",
+          "ja": "現在、現地の建設現場はどのくらいの規模で動いているのですか？",
+          "t": 217.98
+        },
+        {
+          "speaker": "Alex",
+          "en": "Between 12,000 and 15,000 construction workers are already active on the site, building what could eventually become a campus of up to twelve factories.",
+          "ja": "すでに1万2000人から1万5000人の建設作業員が現場で稼働しており、最終的には最大12棟の工場群になる可能性があります。",
+          "t": 223.16
+        },
+        {
+          "speaker": "Mika",
+          "en": "Has TSMC shared exact technical details about this fifth facility?",
+          "ja": "TSMCはこの第5工場の詳しい技術仕様を公表していますか？",
+          "t": 233.12
+        },
+        {
+          "speaker": "Alex",
+          "en": "Not yet. While the groundbreaking is official, TSMC has kept the specific chip technology nodes and individual budgets for Phase 5 private for now.",
+          "ja": "まだ公表していません。着工自体は公式なものですが、TSMCは第5期工場の具体的なプロセス世代や個別の予算を今のところ非公開にしています。",
+          "t": 238.24
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, TSMC is building a giant chip hub in America despite shifting politics.",
+          "ja": "要するに、政治状況の変化に関わらず、TSMCは米国に巨大な半導体拠点を築きつつあるのですね。",
+          "t": 247.91
+        },
+        {
+          "speaker": "Alex",
+          "en": "Precisely. It secures advanced chips close to big American tech buyers.",
+          "ja": "まさにその通りです。米国の大手テック顧客の近くで最先端チップを確保できます。",
+          "t": 254.1
+        }
+      ],
+      "lang": "en",
+      "t": 159.14
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "TSMCが米アリゾナ州フェニックスで第5工場の起工式を行いました。敷地全体で最大12棟、総投資額2650億ドルにのぼる巨大プロジェクトで、1万人以上の直接雇用を見込みます。政権交代による政治的な主張の違いはありますが、最先端半導体を米国内で製造する動きは着実に加速しています。",
+          "en": "",
+          "lang": "ja",
+          "t": 259.5
+        }
+      ],
+      "t": 259.5
+    },
+    {
+      "kind": "story",
+      "heading_en": "EU Accuses Meta of Violating Digital Rules Over Scam Ads",
+      "heading_ja": "EU、詐欺広告を巡りMetaの規則違反を告発",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now to Europe, where regulators are taking action against Meta. The European Commission says Meta failed to stop millions of fraudulent advertisements on Facebook and Instagram.",
+          "ja": "次は欧州のニュースです。規制当局がMetaに対する法的措置を進めています。欧州委員会は、MetaがFacebookやInstagram上の膨大な詐欺広告を防止できなかったと指摘しました。",
+          "t": 281.87
+        },
+        {
+          "speaker": "Mika",
+          "en": "What kinds of scam ads are users seeing on their feeds?",
+          "ja": "利用者はフィード上でどのような詐欺広告を目にしているのですか？",
+          "t": 293.23
+        },
+        {
+          "speaker": "Alex",
+          "en": "Regulators say users saw fake investment schemes, deepfake videos of public figures, and illegal gambling. These deceptive ads generated billions of views and caused severe financial losses.",
+          "ja": "当局によると、偽の投資話や著名人のディープフェイク動画、違法賭博などです。これらの紛らわしい広告は何十億回も表示され、深刻な金銭被害をもたらしました。",
+          "t": 297.73
+        },
+        {
+          "speaker": "Mika",
+          "en": "What law did Meta break, and how much could they pay in fines?",
+          "ja": "Metaはどの法律に違反し、罰金はいくらになる可能性がありますか？",
+          "t": 309.83
+        },
+        {
+          "speaker": "Alex",
+          "en": "The European Union says Meta breached the Digital Services Act. If these preliminary findings stand, Meta could face fines of up to 6 percent of its annual global turnover.",
+          "ja": "EUはMetaがデジタルサービス法（DSA）に違反したと述べています。この予備的見解が確定すれば、Metaは世界年間売上高の最大6パーセントの罰金を科される可能性があります。",
+          "t": 314.72
+        },
+        {
+          "speaker": "Mika",
+          "en": "Did European officials say Meta has a business reason to allow these ads?",
+          "ja": "欧州の当局者は、Metaがこうした広告を許容するビジネス上の動機があると指摘していますか？",
+          "t": 325.81
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. EU investigators are questioning whether Meta's business model disincentivizes cracking down on fraud, citing past internal estimates showing roughly ten percent of ad revenue came from scams or banned goods.",
+          "ja": "はい。EUの調査員は、広告収入の約10％が詐欺や禁止商品に由来していたとする過去の社内推計を挙げ、Metaのビジネスモデルが詐欺対策を消極的にさせていないかを追及しています。",
+          "t": 331.32
+        },
+        {
+          "speaker": "Mika",
+          "en": "How did Meta respond to these charges?",
+          "ja": "Metaはこの告発にどう反論したのですか？",
+          "t": 344.71
+        },
+        {
+          "speaker": "Alex",
+          "en": "Meta firmly rejected the claims. Meta said it took down more than 159 million scam ads over the last year, with 92 percent removed before user reports.",
+          "ja": "Metaは主張を断固として拒絶しました。過去1年間で1億5900万件以上の詐欺広告を削除し、その92パーセントはユーザーからの報告前に削除したと反論しています。",
+          "t": 348.25
+        },
+        {
+          "speaker": "Mika",
+          "en": "What did Europe's top tech chief say to Meta directly?",
+          "ja": "欧州の技術担当トップはMetaに直接何と求めましたか？",
+          "t": 358.15
+        },
+        {
+          "speaker": "Alex",
+          "en": "EU Tech Chief Henna Virkkunen stressed that people must be able to use social platforms without fear of financial tricks, urging Meta to step up protections.",
+          "ja": "EUの技術政策責任者Henna Virkkunen氏は、人々が金銭詐欺の恐怖なくSNSを使えるようにすべきだと強調し、保護措置を強化するようMetaに求めました。",
+          "t": 362.6
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Europe wants social platforms held strictly responsible for ad fraud.",
+          "ja": "要するに、欧州は広告詐欺に関してソーシャル企業に厳しい責任を求めているわけですね。",
+          "t": 372.84
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. Regulators want systems that protect ordinary users from financial harm.",
+          "ja": "はい。規制当局は一般利用者を金銭被害から保護する仕組みを求めています。",
+          "t": 378.91
+        }
+      ],
+      "lang": "en",
+      "t": 281.87
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "欧州委員会は、FacebookやInstagramで深刻な投資詐欺やディープフェイク広告を防げなかったとして、Metaがデジタルサービス法（DSA）に違反しているとする予備的見解を発表しました。違反が確定すれば年間売上高の最大6％の制裁金が科される可能性がありますが、Meta側は断固反論しています。",
+          "en": "",
+          "lang": "ja",
+          "t": 385.1
+        }
+      ],
+      "t": 385.1
+    },
+    {
+      "kind": "story",
+      "heading_en": "AI Datacenters Drive Severe Memory Chip Squeeze",
+      "heading_ja": "AIデータセンター需要でメモリーチップ不足が深刻化",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our fourth tech story looks at memory chips. A global shortage of dynamic random-access memory, or DRAM, is forecast to last through 2027 because of huge AI datacenter builds.",
+          "ja": "4つ目のテックニュースはメモリーチップについてです。巨大なAIデータセンターの建設により、DRAMの世界的供給不足が2027年まで続くと予測されています。",
+          "t": 411.1
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why are AI datacenters taking so much memory?",
+          "ja": "なぜAIデータセンターはそこまで大量のメモリを消費するのですか？",
+          "t": 423.19
+        },
+        {
+          "speaker": "Alex",
+          "en": "AI computers need high-bandwidth memory to process massive training runs. Goldman Sachs says datacenter power demand will jump from 35 gigawatts in 2027 to 57 gigawatts in 2028.",
+          "ja": "AIコンピュータは膨大な学習を処理するために広帯域メモリを必要とします。Goldman Sachsによれば、データセンターの電力規模は2027年の35ギガワットから2028年には57ギガワットに急増します。",
+          "t": 427.42
+        },
+        {
+          "speaker": "Mika",
+          "en": "Does that mean regular computers and smartphones will get more expensive?",
+          "ja": "ということは、普通のパソコンやスマートフォンも高くなるのでしょうか？",
+          "t": 439.64
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. Research firm IDC reported that memory prices rose 20 to 30 percent this quarter. That will increase retail device prices for consumers worldwide.",
+          "ja": "はい。調査会社IDCは、今四半期のメモリ価格が20〜30パーセント上昇したと報告しました。これにより世界中の消費者が買う端末価格が上がることになります。",
+          "t": 445.56
+        },
+        {
+          "speaker": "Mika",
+          "en": "What did chip makers like AMD say about this trend?",
+          "ja": "AMDなどのチップメーカーはこの動向について何と言っていますか？",
+          "t": 456.2
+        },
+        {
+          "speaker": "Alex",
+          "en": "AMD Chief Technology Officer Mark Papermaster said weaker consumer PC sales actually free up more memory chips for high-margin AI servers.",
+          "ja": "AMDの最高技術責任者Mark Papermaster氏は、消費者向けPCの販売減によって、利益率の高いAIサーバー用のメモリチップをより多く確保できると語りました。",
+          "t": 460.8
+        },
+        {
+          "speaker": "Mika",
+          "en": "Are hardware companies prioritizing data centers over gamers and shoppers now?",
+          "ja": "ハードウェア企業は今や、ゲーマーや消費者よりもデータセンターを優先しているのですか？",
+          "t": 470.65
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. AMD chief executive Lisa Su stated that AMD is now a data center-first company, leading architecture updates on enterprise chips before consumer personal computers.",
+          "ja": "はい。AMDのLisa Su最高経営責任者は同社が現在データセンター優先の企業であると述べており、消費者向けPCよりも企業向けチップで設計刷新を先行させています。",
+          "t": 476.88
+        },
+        {
+          "speaker": "Mika",
+          "en": "Do analysts agree on when this memory crunch will finally ease?",
+          "ja": "アナリストたちはこのメモリ不足がいつ解消するかについて見解が一致していますか？",
+          "t": 488.61
+        },
+        {
+          "speaker": "Alex",
+          "en": "Forecasts diverge. While Micron predicts memory supplies will remain tight through 2028, Goldman Sachs models suggest factory capacity could catch up by 2028, lowering DRAM costs.",
+          "ja": "見通しは分かれています。Micronは2028年まで供給逼迫が続くと予想する一方、Goldman Sachsの試算では工場の生産能力が2028年までに追いつき、DRAM価格が下がる可能性を示唆しています。",
+          "t": 493.93
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, AI server demand is making ordinary gadgets pricier.",
+          "ja": "要するに、AIサーバーの需要が一般の電子機器の値上がりを招いているのですね。",
+          "t": 506.27
+        },
+        {
+          "speaker": "Alex",
+          "en": "That is right. Component makers are focusing their factories entirely on AI infrastructure.",
+          "ja": "その通りです。部品メーカーは工場を全面的にAIインフラ向けに集中させています。",
+          "t": 511.77
+        }
+      ],
+      "lang": "en",
+      "t": 411.1
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "AIデータセンターの急激な増設により、DRAMなどのメモリーチップ不足が2027年まで続く見込みです。今四半期だけでメモリ価格は20〜30％上昇しており、パソコンやスマホの価格にも影響が出ています。半導体各社は利益率の高いAIサーバー向けメモリの供給を最優先する姿勢を強めています。",
+          "en": "",
+          "lang": "ja",
+          "t": 518.78
+        }
+      ],
+      "t": 518.78
+    },
+    {
+      "kind": "story",
+      "heading_en": "Amazon Books 120 Rocket Flights for Kuiper Satellites",
+      "heading_ja": "Amazon、衛星網Kuiper展開へ120回の大型ロケット発注",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "For our final tech story, Amazon announced a record agreement to buy 120 heavy rocket flights from Blue Origin. They will carry satellites for Amazon Leo, formerly known as Project Kuiper.",
+          "ja": "最後のテックニュースとして、AmazonがBlue Originから120回分の大型ロケット打ち上げを購入する記録的な契約を発表しました。Project Kuiperとして知られていた衛星網Amazon Leo向けです。",
+          "t": 543.76
+        },
+        {
+          "speaker": "Mika",
+          "en": "How many satellites will those 120 flights put into space?",
+          "ja": "その120回の打ち上げで、何基の衛星が宇宙に運ばれるのですか？",
+          "t": 555.7
+        },
+        {
+          "speaker": "Alex",
+          "en": "Amazon plans to launch more than 5,000 next-generation satellites into low Earth orbit. The flights on Blue Origin's giant New Glenn rockets will start in 2029.",
+          "ja": "Amazonは5,000基以上の次世代衛星を地球低軌道に打ち上げる計画です。Blue Originの巨大なNew Glennロケットによる打ち上げは2029年に始まります。",
+          "t": 560.35
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why does Amazon need its own satellite fleet when SpaceX has Starlink?",
+          "ja": "SpaceXのStarlinkがあるのに、なぜAmazonは自前の衛星網を必要としているのですか？",
+          "t": 570.72
+        },
+        {
+          "speaker": "Alex",
+          "en": "Amazon wants to deliver high-speed broadband to hundreds of millions of customers and mobility services. They want an independent global network, rather than relying on a rival.",
+          "ja": "Amazonは何億人もの顧客や移動体サービスに高速ブロードバンドを届けたいと考えています。ライバルに頼るのではなく、独自のグローバルネットワークを求めているのです。",
+          "t": 576.04
+        },
+        {
+          "speaker": "Mika",
+          "en": "Has Amazon faced launch problems before this agreement?",
+          "ja": "この合意の前、Amazonは打ち上げのトラブルに直面していたのでしょうか？",
+          "t": 587.37
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. Earlier this month, a Vulcan rocket carrying 40 Amazon satellites suffered a failure and was destroyed. This new mega-deal secures long-term launch capacity.",
+          "ja": "はい。今月初め、Amazonの衛星40基を積んだVulcanロケットが打ち上げ失敗により破壊されました。今回の巨大契約は長期的な打ち上げ枠を確保するものです。",
+          "t": 591.85
+        },
+        {
+          "speaker": "Mika",
+          "en": "What kind of rockets will Blue Origin use for these missions?",
+          "ja": "Blue Originはこれらのミッションにどのようなロケットを使用するのですか？",
+          "t": 602.33
+        },
+        {
+          "speaker": "Alex",
+          "en": "The agreement includes 50 flights on the existing New Glenn rocket and 70 missions on an upgraded version that features nine booster engines and bigger payload space.",
+          "ja": "合意には、既存のNew Glennロケットによる50回の飛行と、9基のブースターエンジンとより広い積載スペースを備えた改良型による70回のミッションが含まれます。",
+          "t": 607.15
+        },
+        {
+          "speaker": "Mika",
+          "en": "When does Amazon expect its internet service to go live for consumers?",
+          "ja": "Amazonは一般向けのインターネットサービスをいつ開始する予定ですか？",
+          "t": 617.86
+        },
+        {
+          "speaker": "Alex",
+          "en": "Amazon currently has 432 satellites in orbit, which is enough to begin initial customer service rollouts in the coming weeks.",
+          "ja": "Amazonは現在軌道上に432基の衛星を保有しており、数週間以内に初期の顧客向けサービス展開を開始するのに十分な数となっています。",
+          "t": 623.18
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Amazon is locking in rocket rides to challenge Starlink.",
+          "ja": "要するに、AmazonはStarlinkに対抗するためにロケットの打ち上げ枠を押さえたのですね。",
+          "t": 631.59
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly. The commercial space race between tech titans is expanding fast.",
+          "ja": "その通りです。テック巨人同士の商業宇宙開発競争が急速に広がっています。",
+          "t": 636.91
+        }
+      ],
+      "lang": "en",
+      "t": 543.76
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "Amazonは、衛星通信網Amazon Leoの次世代衛星5,000基以上を打ち上げるため、Blue Originと120回分のNew Glennロケット発注契約を結びました。打ち上げは2029年開始予定です。先行するSpaceXのStarlinkに対抗し、確実な打ち上げ手段を自前で囲い込む狙いがあります。",
+          "en": "",
+          "lang": "ja",
+          "t": 642.41
+        }
+      ],
+      "t": 642.41
+    },
+    {
+      "kind": "health",
+      "heading_en": "Google Launches Open Medical AI Model MedGemma 2",
+      "heading_ja": "Google、医療特化型OpenAIモデル「MedGemma 2」を発表",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now, our digital health story. Google Research officially released MedGemma 2, an advanced open foundation model built specifically for healthcare clinicians and medical software developers.",
+          "ja": "それでは、デジタルヘルスのニュースです。Google Researchは、医療従事者やソフトウェア開発者向けに設計された高度なオープン基盤モデルMedGemma 2を正式公開しました。",
+          "t": 667.11
+        },
+        {
+          "speaker": "Mika",
+          "en": "How is MedGemma 2 different from general chatbots like ChatGPT?",
+          "ja": "MedGemma 2は、ChatGPTのような一般的なチャットボットとどこが違うのですか？",
+          "t": 679.16
+        },
+        {
+          "speaker": "Alex",
+          "en": "MedGemma 2 goes beyond simple text answers. It can check medical records, cite official guidelines, calculate clinical scores, and flag missing patient information directly inside hospital workflows.",
+          "ja": "MedGemma 2は単純な文章回答にとどまりません。電子カルテの確認、公式ガイドラインの引用、臨床スコアの計算、不足している患者情報の指摘などを病院の業務内で直接行えます。",
+          "t": 684.09
+        },
+        {
+          "speaker": "Mika",
+          "en": "Does it keep private patient health records secure?",
+          "ja": "患者のプライベートな診療記録の安全性は保たれるのでしょうか？",
+          "t": 696.65
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, that is the key breakthrough. Google made two versions. One is a 26-billion-parameter model, and the other is a small version that runs entirely offline on tablets or laptops.",
+          "ja": "はい、それこそが重要な進展です。Googleは2つの版を用意しました。260億パラメータのモデルと、タブレットやPC上で完全にオフライン動作する軽量版です。",
+          "t": 700.91
+        },
+        {
+          "speaker": "Mika",
+          "en": "That means hospitals can run AI tools without sending sensitive patient data to external clouds.",
+          "ja": "つまり、病院は外部のクラウドに機密データを送信することなくAIツールを動かせるわけですね。",
+          "t": 712.4
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly. For health systems everywhere, local deployment protects strict patient privacy while reducing software costs.",
+          "ja": "その通りです。各地の医療体制にとって、オンプレミス運用は厳格なプライバシーを守りながらソフトウェアコストを抑えられます。",
+          "t": 719.18
+        },
+        {
+          "speaker": "Mika",
+          "en": "How widely adopted was the original version of this medical AI model?",
+          "ja": "この医療用AIモデルの初代バージョンはどのくらい広く普及したのですか？",
+          "t": 727.25
+        },
+        {
+          "speaker": "Alex",
+          "en": "Since its 2025 release, developers downloaded the original MedGemma over ten million times and created more than one thousand custom tools for clinics in Kenya, Uganda, and India.",
+          "ja": "2025年の公開以来、開発者はオリジナルのMedGemmaを1,000万回以上ダウンロードし、ケニア、ウガンダ、インドの診療所向けに1,000以上の独自ツールを作成しました。",
+          "t": 732.52
+        },
+        {
+          "speaker": "Mika",
+          "en": "Can it also connect with standard hospital databases like electronic health records?",
+          "ja": "電子カルテのような標準的な病院データベースとも連携できるのですか？",
+          "t": 743.95
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. It natively supports universal medical record formats called FHIR, allowing doctor tools to query past treatment histories quickly and accurately.",
+          "ja": "はい。FHIRと呼ばれる標準医療記録フォーマットにネイティブ対応しており、医師用ツールが過去の治療歴を迅速かつ正確に照会できます。",
+          "t": 750.06
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, MedGemma 2 brings secure clinical AI right to the hospital bedside.",
+          "ja": "要するに、MedGemma 2は安全な臨床AIを病床の現場に直接届けるものですね。",
+          "t": 759.93
+        },
+        {
+          "speaker": "Alex",
+          "en": "Indeed. It gives doctors smart assistance while keeping sensitive data under institutional control.",
+          "ja": "本当にそうですね。機密データを施設内で管理しながら、医師に賢いサポートを提供します。",
+          "t": 765.87
+        }
+      ],
+      "lang": "en",
+      "t": 667.11
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "health",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "Googleが医療従事者向けのOpenAIモデルMedGemma 2を公開しました。電子カルテの参照やガイドライン引用など臨床現場の支援に特化しています。外部クラウドを使わずに病院内の端末で完結して動かせる軽量版も用意されており、厳格な患者の個人情報を守りながら安全に活用できる点が大きな特徴です。",
+          "en": "",
+          "lang": "ja",
+          "t": 773.27
+        }
+      ],
+      "t": 773.27
+    },
+    {
+      "kind": "world",
+      "heading_en": "Japan and US Reaffirm Cooperation on Yen Slump",
+      "heading_ja": "日米財務トップ、急速な円安を受け連携を確認",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now, a look at the world beyond tech. Top financial leaders from Japan and the United States held an urgent virtual meeting after the Japanese yen slumped near 161 yen per dollar.",
+          "ja": "ここからは、テック以外の世界ニュースです。日本の円が対ドルで一時1ドル161円付近まで急落したことを受け、日米の財務責任者が緊急のオンライン会談を行いました。",
+          "t": 797.71
+        },
+        {
+          "speaker": "Mika",
+          "en": "Who attended the meeting, and what did they say about the market?",
+          "ja": "会談には誰が出席し、為替市場について何と述べたのですか？",
+          "t": 809.38
+        },
+        {
+          "speaker": "Alex",
+          "en": "Japan Finance Minister Satsuki Katayama spoke for 25 minutes with US Treasury Secretary Scott Bessent. Katayama warned that Tokyo would not hesitate to take firm and decisive action.",
+          "ja": "片山さつき財務大臣が米国のScott Bessent財務長官と25分間協議しました。片山大臣は、日本政府として断固たる措置をとることをためらわないと警告しました。",
+          "t": 814.52
+        },
+        {
+          "speaker": "Mika",
+          "en": "Did the United States agree to support currency stability?",
+          "ja": "米国側も為替の安定を支持することに同意したのでしょうか？",
+          "t": 826.36
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. Secretary Bessent reaffirmed strong confidence in the bilateral alliance and agreed to maintain close communication. Traders see this as a strong signal that market intervention could happen soon.",
+          "ja": "はい。Bessent長官は日米同盟への強い信頼を再確認し、緊密な連絡を維持することで一致しました。市場関係者は、為替介入が近く実施される強力なシグナルと受け止めています。",
+          "t": 831.11
+        },
+        {
+          "speaker": "Mika",
+          "en": "Have Japan and the US spent money together before to defend the yen?",
+          "ja": "日米は以前にも円を下支えするために共同で資金を投じたことがあるのですか？",
+          "t": 844.04
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. Earlier this year, Tokyo and Washington executed historic joint currency interventions totaling roughly 97 billion dollars, or over fifteen trillion yen.",
+          "ja": "はい。今年初め、東京とワシントンはおよそ970億ドル、15兆円以上という歴史的な共同為替介入を実施しました。",
+          "t": 849.36
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, finance officials are drawing a clear red line against reckless currency speculation.",
+          "ja": "要するに、財務当局は無謀な為替投機に対して明確なレッドラインを引いているのですね。",
+          "t": 859.82
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly. They want global markets to know that coordinated intervention is ready if the slide continues.",
+          "ja": "その通りです。下落が続く場合には協調介入の準備があることを世界市場に知らしめようとしています。",
+          "t": 866.91
+        }
+      ],
+      "lang": "en",
+      "t": 797.71
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "片山さつき財務大臣と米国のScott Bessent財務長官がオンラインで緊急協議を行いました。円相場が1ドル161円近辺まで下落する中、双方は為替市場での緊密な連携を確認し、片山大臣は行き過ぎた動きに対して断固たる措置をとる姿勢を改めて強調しました。",
+          "en": "",
+          "lang": "ja",
+          "t": 874.29
+        }
+      ],
+      "t": 874.29
+    },
+    {
+      "kind": "world",
+      "heading_en": "Russian Bombardment Hits Central Kyiv Shopping Center",
+      "heading_ja": "ロシア軍がキーウ中心部を空爆、商業施設に着弾",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Turning to Ukraine, Russian forces launched daytime missile and drone strikes against Kyiv for the third consecutive day. One attack hit a busy shopping centre in the northern Obolon district.",
+          "ja": "ウクライナ情勢です。ロシア軍がキーウに対して3日連続となる日中のミサイルおよびドローン攻撃を行いました。北部オボロン地区の混雑したショッピングセンターに直撃しました。",
+          "t": 895.18
+        },
+        {
+          "speaker": "Mika",
+          "en": "That is devastating. What are the casualty numbers from the strike?",
+          "ja": "痛ましいことです。この攻撃による死傷者の数はどのくらいですか？",
+          "t": 907.59
+        },
+        {
+          "speaker": "Alex",
+          "en": "Local police and Mayor Vitali Klitschko confirmed that four people were killed and twelve were injured in the mall attack. Over the three-day wave, at least 33 civilians died across Ukraine.",
+          "ja": "現地警察とVitali Klitschko市長は、モールへの攻撃で4人が死亡、12人が負傷したと発表しました。この3日間の攻撃全体で、ウクライナ全土で少なくとも33人の民間人が死亡しました。",
+          "t": 912.85
+        },
+        {
+          "speaker": "Mika",
+          "en": "How are international allies responding to this escalation?",
+          "ja": "国際社会の同盟国はこの激化にどう対応していますか？",
+          "t": 925.15
+        },
+        {
+          "speaker": "Alex",
+          "en": "Germany summoned Russia's ambassador after shockwaves damaged diplomatic buildings. UK Foreign Secretary Ed Miliband warned that Russia is showing a clear pattern of intensifying hostile activity across Europe.",
+          "ja": "外交施設に被害が出たことを受け、ドイツはロシア大使を呼び出しました。英国のEd Miliband外相は、ロシアが欧州全域で敵対的な破壊活動を強める明確なパターンを示していると警告しました。",
+          "t": 929.95
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why are these new Russian drones so difficult for Kyiv to shoot down?",
+          "ja": "なぜこれらの新しいロシア製ドローンはキーウで撃墜するのがこれほど難しいのですか？",
+          "t": 943.39
+        },
+        {
+          "speaker": "Alex",
+          "en": "Military advisers explain that jet-powered Geran-5 drones fly at over 200 miles per hour, evading radar by descending low into city streets after high-altitude flights.",
+          "ja": "軍事顧問らによると、ジェット推進式のGeran-5ドローンは時速200マイル以上で飛行し、高高度を飛んだ後に市街地の低空へ降下することでレーダーを回避するからです。",
+          "t": 948.77
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, advanced drone technology is putting Ukrainian civilians in acute danger.",
+          "ja": "要するに、進化したドローン技術がウクライナの一般市民を深刻な危険にさらしているのですね。",
+          "t": 959.81
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. European allies warn that air defense shortages are reaching a critical turning point.",
+          "ja": "はい。欧州の同盟諸国は、防空網の不足が決定的な重大局面に達していると警告しています。",
+          "t": 966.22
+        }
+      ],
+      "lang": "en",
+      "t": 895.18
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "ウクライナの首都キーウで3日連続の激しい空爆があり、商業施設の屋根にドローンが直撃して4人が死亡、12人が負傷しました。3日間で全国の民間人死者は少なくとも33人に達し、ドイツや英国など欧州各国はロシアの攻撃激化を強く非難しています。",
+          "en": "",
+          "lang": "ja",
+          "t": 973.3
+        }
+      ],
+      "t": 973.3
+    },
+    {
+      "kind": "world",
+      "heading_en": "Norway Ruling Party Ousts Nobel Peace Prize Chair",
+      "heading_ja": "ノルウェー与党、ノーベル平和賞委員長を異例の交代",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In Norway, the ruling Labour Party made an unprecedented move by ousting the sitting chair of the Norwegian Nobel Peace Prize Committee, Jørgen Watne Frydnes.",
+          "ja": "ノルウェーでは、与党労働党が現職のノーベル平和賞委員会委員長Jørgen Watne Frydnes氏を交代させるという異例の決定を下しました。",
+          "t": 993.02
+        },
+        {
+          "speaker": "Mika",
+          "en": "Has a sitting chair ever lost their post like this before?",
+          "ja": "現職の委員長がこのように職を追われることは過去にあったのですか？",
+          "t": 1003.61
+        },
+        {
+          "speaker": "Alex",
+          "en": "No, never. In the 125-year history of the Nobel Peace Prize, every chair seeking a customary second term was reappointed. Instead, lawmakers nominated theologian Sturla Stålsett.",
+          "ja": "いいえ、一度もありません。125年にわたるノーベル平和賞の歴史で、再任を望んだ委員長は全員承認されてきました。議員らは代わりに神学者のSturla Stålsett氏を指名しました。",
+          "t": 1008.41
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why are critics worried about this sudden leadership change?",
+          "ja": "批評家たちはなぜこの突然のリーダー交代を心配しているのですか？",
+          "t": 1020.15
+        },
+        {
+          "speaker": "Alex",
+          "en": "The Nobel Committee itself warned that replacing Frydnes without clear explanation makes the prestigious prize look vulnerable to party politics. Former US President Donald Trump claimed the move proved political bias.",
+          "ja": "ノーベル委員会自身が、明確な説明なしにFrydnes氏を交代させることは権威ある賞が政党政治の影響下にあるように見えると警告しました。Donald Trump前米大統領は政治的偏向の証拠だと主張しています。",
+          "t": 1025.07
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is the timing of this leadership replacement so sensitive?",
+          "ja": "このリーダー交代の時期はなぜそれほどデリケートなのですか？",
+          "t": 1039.12
+        },
+        {
+          "speaker": "Alex",
+          "en": "The vote happened only days before this year's official ceremony honoring International Criminal Court Judge Navi Pillay, fueling debates over political pressure.",
+          "ja": "この採決が、国際刑事裁判所のNavi Pillay判事を称える今年の公式授賞式のわずか数日前に起きたため、政治的圧力に関する議論を再燃させています。",
+          "t": 1044.16
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, political disputes at home are shaking the global prize's neutral reputation.",
+          "ja": "要するに、国内の政治対立が国際的な賞の中立的な評判を揺るがしているのですね。",
+          "t": 1054.97
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly. Scholars worry that party interference will invite international suspicion.",
+          "ja": "その通りです。学者たちは政党の介入が国際的な疑念を招くことを懸念しています。",
+          "t": 1061.68
+        }
+      ],
+      "lang": "en",
+      "t": 993.02
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "ノルウェー与党の労働党が、ノーベル平和賞委員会のJørgen Watne Frydnes委員長を再任せず、異例の交代を決めました。125年の歴史で現職が拒否された初の事例です。授賞式を直前に控える中、政治介入による選考の中立性の低下を懸念する声が広がっています。",
+          "en": "",
+          "lang": "ja",
+          "t": 1067.99
+        }
+      ],
+      "t": 1067.99
+    },
+    {
+      "kind": "ceo_watch",
+      "heading_en": "Jensen Huang on Nvidia Ethics and Export Compliance",
+      "heading_ja": "Jensen Huang氏、Nvidiaの倫理と輸出管理について証言",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In CEO Watch, former Nvidia head Jensen Huang addressed lawmakers about his recent departure and export controls.",
+          "ja": "CEO Watchです。Nvidiaの元トップJensen Huang氏が、自身の辞任と輸出規制について米議員らに証言しました。",
+          "t": 1089.9
+        },
+        {
+          "speaker": "Mika",
+          "en": "What did he tell lawmakers about leaving the company?",
+          "ja": "辞任について議員らに何と語ったのですか？",
+          "t": 1097.88
+        },
+        {
+          "speaker": "Alex",
+          "en": "Huang testified that the board did not ask him to leave. He stated he resigned because he broke company conduct rules regarding a personal relationship.",
+          "ja": "Huang氏は取締役会から辞任を求められたのではないと証言しました。社内の個人関係に関する行動規範に違反したため自ら辞任したと述べています。",
+          "t": 1102.39
+        },
+        {
+          "speaker": "Mika",
+          "en": "Did he also explain why Nvidia cut off Malaysian data centres?",
+          "ja": "マレーシアのデータセンターへの供給を停止した理由も説明しましたか？",
+          "t": 1112.63
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. Huang said Nvidia stopped supplying operator Megaspeed because it resisted inspections aimed at stopping chip smuggling to China.",
+          "ja": "はい。Huang氏は、中国へのチップ密輸を防ぐための立ち入り検査を拒否したため、事業者Megaspeedへの供給を停止したと説明しました。",
+          "t": 1117.66
+        }
+      ],
+      "lang": "en",
+      "t": 1089.9
+    },
+    {
+      "kind": "phrase",
+      "heading_en": "Phrase of the Day: Break Ground",
+      "heading_ja": "今日のフレーズ：Break ground",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "en": "Now, it is time for our phrase of the day! Today's expression is 'break ground'. We heard Alex say TSMC broke ground on its fifth factory in Arizona.",
+          "ja": "それでは今日のフレーズの時間です！今日の表現は「break ground」です。Alexが、TSMCがアリゾナで第5工場の「break ground」を行ったと言っていましたね。",
+          "t": 1127.31
+        },
+        {
+          "speaker": "Alex",
+          "en": "Literally, to break ground means to start digging the earth for a new building.",
+          "ja": "文字通りの意味は、新しい建物のために地面を掘り始める、つまり「着工・起工する」ということです。",
+          "t": 1136.08
+        },
+        {
+          "speaker": "Mika",
+          "en": "It also means starting an innovative project. For example: 'The Kyoto research team will break ground on a new vaccine study next month.'",
+          "ja": "また、革新的なプロジェクトを「新しく始める・先鞭をつける」という意味でも使われます。例えば「The Kyoto research team will break ground on a new vaccine study next month.（京都の研究チームは来月、新しいワクチン研究に着手します）」のように使えます。",
+          "t": 1141.32
+        }
+      ],
+      "lang": "en",
+      "t": 1127.31
+    },
+    {
+      "kind": "outro",
+      "heading_en": "Weekend Wrap-Up",
+      "heading_ja": "週末の締めくくり",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "That brings us to the end of today's Commute News briefing. We covered big stories from AI cybersecurity to space rockets and currency markets. From all of us on the team, have a very restful, safe, and pleasant weekend.",
+          "ja": "以上で本日のCommute Newsブリーフィングを終了します。AIサイバーセキュリティから宇宙ロケット、為替市場まで幅広いニュースをお届けしました。制作チーム一同より、どうぞ穏やかで安全な良い週末をお過ごしください。",
+          "t": 1149.48
+        },
+        {
+          "speaker": "Mika",
+          "en": "Stay warm, enjoy your time off, and we will see you on Monday morning for your next morning commute!",
+          "ja": "暖かくして休暇を楽しみ、また月曜日の朝の通勤でお会いしましょう！",
+          "t": 1161.82
+        }
+      ],
+      "lang": "en",
+      "t": 1149.48
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "outro",
+      "heading_en": "Japanese",
+      "heading_ja": "日本語",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "以上、Commute Newsでした。良い週末をお過ごしください。いってらっしゃい。",
+          "en": "",
+          "lang": "ja",
+          "t": 1168.12
+        }
+      ],
+      "t": 1168.12
+    }
+  ],
+  "stories": [
+    {
+      "title_en": "Tech Giants and US Agencies Urge Cryptography Overhaul Amid AI Security Threats",
+      "title_ja": "AIによる暗号脅威を受け米当局と大手テック企業が暗号規格の刷新を要請",
+      "summary_ja": "米国家安全保障局（NSA）やApple、Googleなどの大手テック企業が、AIを活用した暗号解読の急速な進歩に対抗するため耐量子暗号への移行加速を求めました。英国当局などは現時点で差し迫った危険はないとしつつも、将来のデータ復号リスクに備える必要があります。",
+      "why_ja": "暗号技術は行政や金融インフラの基盤であり、自治体や公的機関も将来のAI解読リスクを見据えた長期的なシステム更新計画が求められます。",
+      "section": "tech",
+      "topic_key": "ai-cryptography-post-quantum-overhaul",
+      "companies": [
+        "OpenAI",
+        "Google",
+        "Anthropic",
+        "Apple",
+        "Amazon"
+      ],
+      "sources": [
+        {
+          "publisher": "The Register",
+          "title": "CTO at UK cyber-agency: There IS an undisclosed issue with current cryptography, but no immediate threat",
+          "url": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346"
+        },
+        {
+          "publisher": "The Register",
+          "title": "NSA pushes post-quantum cryptography, but quantum computers not the cause",
+          "url": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095"
+        },
+        {
+          "publisher": "AP News",
+          "title": "Tech companies back US call to upgrade digital security systems as AI fears mount",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcjdOTUpyMmFnMFhCYVBoeTR4QW5jTmdOY2FhUXJHQlNPTWRaekdTclZfcnQxdE1VRzZzX2VIYkJNTjV6YjU0VnAweTNRSndSM3daMWRzUTg4dDVzVlFmOUt4dTF1T2JSSGRVWG5kYWFUMmFPelcxMmcwaUc1cGdXTjVrX01KQ2VySU1QX2V5akRkRHdLNkFLeTZsaV9TREdRS2tKdUppTjdjUQ?oc=5"
+        },
+        {
+          "publisher": "Bloomberg",
+          "title": "Anthropic, Apple Join Call to Overhaul Encryption on AI Risk",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMC1KdkRQblJsZ2dZekxIZTJJaWlNbGZpdDl0SXpsSzcyc09MZDFvYXJfQnJpWENXMDFmOFFldzVFVlZuRU0xSzB2ZmlCcU41S3dFYmVwR041TUg3YmxJNGotQXVlaHFmQnl4LVh6YVhhamVQZEhuNDgzN2hSUFNkR3dSOHFXT2xZcENmQnMzWGZZazNGNkhKME5ubnF4V2dFQXdKUF92UlVCRUZOOTlYWU1Raw?oc=5"
+        },
+        {
+          "publisher": "The New York Times",
+          "title": "U.S. Agencies and Tech Giants Urge Cybersecurity Upgrades as A.I. Concerns Grow",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVE9rT2o0YXNja2FLdUdBSnJPTlJ4N09pMFZvM010TVY4VDJUdm5OU2tKVTlxeXRhT21mRjZwOEhGRkhuTjZPVWNHZFo0bXA2SVE0TkhWREVkVVk0N1o2MUxuYURSN01UMzJoMjNXVjdzNlBIc2luZGdENjc0dUw3SHpSNmsyVUU?oc=5"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Tech companies issue urgent call for advanced security over AI threat",
+          "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "The Washington Post",
+          "title": "What a cybersecurity expert is doing to prepare for a digital doomsday",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZXhvVEhrRXRTVWNFS24tSm9sM3hkdXNOTGprNjBDbkZScDNiZVBhcVR0LUYxcjlQSTNiVDdnSV9xTnhpbzdkOFQtbDRleUZ0U2N6Y282SUMzRGdYQlU3cTdHUGVtZEZfemRMM3B0R0g3UWRZeGd4NmNaSnJLcGlHZXVwR3NGWjlwa2o4azZabGVIYTMtZXpIZVlnUmwyaWpiZDlrWFhzQk50YjcxbHc?oc=5"
+        },
+        {
+          "publisher": "The New York Times",
+          "title": "Crypto Prices Plunge on Fears of A.I. Attacks on Foundations of Encryption",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTm12dWRSV3JVQjVmeF9hZEdueXozYV95MXI3X2pscW1ZdkJEQUVwSjdHR3F0MmZmSlBiWW1HendtZFowS0wxUmFPR2Q3Q1JGYjJNVldSOHRUaFVtSWpBRV95MXFTZDlRU19QVVJKT0NPQ25ZYlNWYzNGTmJjMXlWNXZKTEFSRzVpOEE?oc=5"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Big Tech sounds encryption alarm as AI fuels cryptosecurity fears",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "TSMC Breaks Ground on Fifth Arizona Chip Factory Amid US Expansion Push",
+      "title_ja": "TSMC、米アリゾナ州で第5半導体工場を着工",
+      "summary_ja": "半導体受託製造大手のTSMCが米アリゾナ州フェニックスで第5工場の起工式を行いました。敷地全体で総額2650億ドルの設備投資が予定されており、1万人以上のハイテク直接雇用の創出を見込んでいます。",
+      "why_ja": "米国の政策転換や支援策の継続性に関わらず先端半導体の米国内製造が進んでおり、日本の半導体戦略や供給網確保にも大きな影響を与えます。",
+      "section": "tech",
+      "topic_key": "tsmc-arizona-fifth-plant-groundbreaking",
+      "companies": [
+        "TSMC"
+      ],
+      "sources": [
+        {
+          "publisher": "Broadband Breakfast",
+          "title": "Trump Heads to Arizona this Week for a High-Stakes Expansion of TSMC's Computer Chip Factories",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSVdmNG0yT0lXcWlQcFhxNGp6QUZGMG1Pd1JUZks0QW9vaUpiU05NRVU0VUJucmg4N3ZhdWZveFhHdlQyaFFIM2x5ZFJvRDY3RUZuX1RXaVJHS3JQY1NzRFJBaHdCTk45MV8yMEZJSzlwS3YtRnNmbDhTQnRJeG9heHFvX3hvdC1jOVRaZE92TTdDR2trWldrVXc3TVZab3lqRGsxeFc1NXhndWd5d3ZyaVFDYldIb01XT3pYSjNzT1Z2dk0?oc=5"
+        },
+        {
+          "publisher": "WDTV 5",
+          "title": "Trump to attend groundbreaking of TSMC’s fifth Phoenix plant",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeXlUVm1kb1YtOGdxbEVMSkRjRmR4d0hkamlUSXpBQWFsV0NoMnNjS19CcENsMFM2VFIzc0lFVmZOSnh2RVlUSXJZTlF2TDdoTmpSRWN5c1d6OVh5clRBN21SOXBEcmZfQTE1RFB1bm5NZ2tTb2N6cG1zOVYzcWRIc09jUmttWW83MGl6V2JqTdIBowFBVV95cUxPSDU1REtxbEU4OXFsc0NZa0drNDkxVHZnQ2JCcWo4aU9PSUg1V2ZLNjM0dnBmVTBUcjZUd3BhYmJlemRPNFVVTnBENUU1NFFJMDJzcmQxQUxqTzYtT0ZBenJyQ01vM0xyZ1FuV1JYMjdYbFViTjgxWVdLckZrN05JUnEyTjVlNWFWNTRua2tlUFBMeE9QUGJaYXNlVjBKaGxwbUg0?oc=5"
+        },
+        {
+          "publisher": "azcentral.com and The Arizona Republic",
+          "title": "What to know about Trump's complicated relationship with TSMC",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdDd3SWVEd2wybzYwTzZMZGgyOGZhNjJxcWhkSm1XQ0RyOGxnRXVJemY2eWpZcVVNM1JqWHhrWUVOSURzMnNCOVYzUjVpVkNncTBoYlhfbFd1M1VSSEdQRE5STTZDbHNVR011YWZ5empLS1FIQmFkZVh0YzJPM2dDRjFYSVNRb1NDUXZQMFZDWlh4YTJxVWNaenFlRGRjVk9nTjJOYw?oc=5"
+        },
+        {
+          "publisher": "AZ FREE NEWS",
+          "title": "Arizona Leaders To Join President Trump For Multibillion-Dollar TSMC Expansion",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPekFiOWo0ZGlMZUk2WWhEQVh0WlVuZC1mRG5BOXNJMWV5SmozVjIyZWNRNnJzVWJmcnhDMUxEdzhIQlFVTDVOZVo2dFZiSU5GaXdqVVJIREFpM1pxeXJ6bk5PNjdYSU1tY3NTZzhOVGlGT2VSWlVCR21UWlUyaS1aSmdxejBIeUlsdmVOVW80NDhoWHAyLXkwZ21fMGZuTXJEaG56R0pZRGxVTXlzbXc4?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "European Commission Accuses Meta of Violating Digital Services Act Over Scam Ads",
+      "title_ja": "欧州委員会、詐欺広告の放置でMetaをデジタルサービス法違反と告発",
+      "summary_ja": "欧州委員会は、MetaがFacebookやInstagramで深刻な金銭被害をもたらす詐欺広告やディープフェイク広告を適切に排除しなかったとして予備的見解を発表しました。違反が確定した場合、年間世界売上高の最大6％という巨額の制裁金が科される可能性があります。",
+      "why_ja": "生成AIによる投資詐欺広告へのプラットフォーム責任追及は、日本を含む各国のオンライン詐欺対策や法規制のモデルケースとなります。",
+      "section": "tech",
+      "topic_key": "eu-dsa-meta-scam-ads-investigation",
+      "companies": [
+        "Meta"
+      ],
+      "sources": [
+        {
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "title": "EU regulator calls on Meta to overhaul how it handles scam ads on Facebook and Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZFNnOGRlZks1V1BBdUJhcE1rT1JRV0JPNnk3RmVqMW9uZkJkLXF4ZVFEU1h1MERGUWowNS1KbjNNWXNqa29ENlFMUDg0alhlbU5DX3VPa0ZUaDA3T2w5THNPTGNKRzRjSzhjSngzR0xDVDlDbGszdHUyMjFkUEVWTWVlODJQa0h6RFpjczVrZV9sN0V6YmliVk9sZk1aN3RCNUHSAacBQVVfeXFMTWFBQkNMUlpqSUxzM2RFTXE0V1JESXZ5MklPWDRDanB6bHVsT3hyMHNOZzhlWk91UzVUMkdCTVRUVFo4M0F4RU9JWVdWeUVfaTJzSjJ3NUl6NWxoMUh3MzBFTzEtdnVfNkxUMVBmbEtqc2ljOTlJN3NLSHg1QVpwLTFMWG9fTFFxOWo0NTBKc2RTVDFYNzQxY2tyNWV5cmlHeklVelBRU1k?oc=5"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Meta faces fines as EU accuses it of failing to protect Facebook, Instagram users from scammers",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLURrR1R2RWFoQmJ4MjFCV1E5VDhvRjlMdEd0MzVWMFluUkdPWlo1a2lCME5RTnhmNmFQaV9IeFZSNzF3MS1kWXAtU2hNTnlIWURRcVBoUTI1M3NyUEktLVg1aXo2WVdjRnBsN2NOZDN0Z1JpQnhRR1VUVDQ4VksxVkRhQVdKblR1SS1yeHRjY0dLd01vLXFwVUdWemd5ZWhYYzRiQmN4Q0xLTVBPZ2s2eHlMaGVzVzNaVzNDeG93ZUMxSElZT1ZfaHpFU3g5dw?oc=5"
+        },
+        {
+          "publisher": "The New York Times",
+          "title": "Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbDVpNXhtb19Ca1dvR0I2Z1E5RFpLTU4wVkRoaE5DSmUyeXB1eFlaZTRTRU5icEhhNk9Qbl8tSUoyQkZTNmc3MlB1VVpnY2x5NkRVTlIwcTh4WGJaeGZMX1JOMHNObFpPNGl6R3FsV0dvSi04LXRwTUpkN2FRUHlQMEd0QnQtd0RDbG1MTGpNcw?oc=5"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "EU accuses Meta of failing to protect users of its sites from scam ads",
+          "url": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads"
+        }
+      ]
+    },
+    {
+      "title_en": "Global Memory Squeeze Forecast to Persist Through 2027 as AI Datacenters Absorb Supply",
+      "title_ja": "AIデータセンター需要でメモリーチップ不足が2027年まで継続の見通し",
+      "summary_ja": "AIインフラ向けの広帯域メモリ需要が急増したことで、DRAMの供給逼迫が2027年まで続く見込みです。今四半期だけでメモリ価格は20〜30％上昇しており、民生用パソコンやスマートフォンの出荷や価格にも影響を及ぼしています。",
+      "why_ja": "AIサーバーへの部品集中は一般ハードウェアの調達コスト上昇を招くため、行政機関や企業のIT更新予算計画に直接的な影響を与えます。",
+      "section": "tech",
+      "topic_key": "memory-chip-shortage-ai-demand",
+      "companies": [
+        "Micron",
+        "AMD",
+        "Intel",
+        "Nvidia"
+      ],
+      "sources": [
+        {
+          "publisher": "The Register",
+          "title": "PC and phone buyers face another two years of memory misery",
+          "url": "https://www.theregister.com/personal-tech/2026/12/03/pc-and-phone-buyers-face-another-two-years-of-memory-misery/5314342"
+        },
+        {
+          "publisher": "Tom's Hardware",
+          "title": "AMD CTO says high RAM prices ‘will free up more memory for servers’ as desktop PC market declines",
+          "url": "https://www.tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage"
+        },
+        {
+          "publisher": "Barron's",
+          "title": "Micron Stock Gets an Upgrade From Goldman. Why the Memory Boom Will Roll On.",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPUzJnU0RvMVhTSi1EeGZ4WE5aVmdfQy1XX2U1Q3Z6M2FDSGozUlc4NVctVWVNc3pGcVlhQlFXcWVuM252RTNqUDBUSXJEN3VGRlZhdUF4ZDhBb2FFTC1GeEVBeE5VRl9FOTBQR1pHUXI3ZUk0ZmxZ?oc=5"
+        },
+        {
+          "publisher": "MarketWatch",
+          "title": "Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT3dmRDhQSmt0U1Z4NDJBa0Z4YlhuWV91SDEzSEw3X1NKMDN6SWw4TDVhLW56UF9WdkNKUnFsVTRuX3NGVV9VOVZiVEljWVFQa0wtUDRQODVxVHppWVJOeHlBeVhfd3NkLTdINHI2a3NlSnVOV2pZWktudFhCU2xHVTRRZ3NKVmF1NkFtbTNVUnRrcDF6WGwwRjZGM0RoMnRPcHJ3aFQyMGxZazBIR0p3d191ejZkR29PcWJ1TnV5WGJ1cG8?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Amazon Books Record 120-Launch Blue Origin Contract for Kuiper Satellite Network",
+      "title_ja": "Amazon、衛星網展開に向けBlue Originと120回のロケット打ち上げ契約を締結",
+      "summary_ja": "Amazonは低軌道衛星ブロードバンドAmazon Leo向けに、Blue Originの大型ロケットNew Glennを120回打ち上げる契約を結びました。5,000基以上の次世代衛星を軌道に投入し、2029年から打ち上げを開始する予定です。",
+      "why_ja": "SpaceXのStarlinkに対抗する大規模な通信インフラ網の構築が進んでおり、災害時の通信確保や遠隔地通信の選択肢拡大につながります。",
+      "section": "tech",
+      "topic_key": "amazon-blue-origin-kuiper-launches",
+      "companies": [
+        "Amazon",
+        "Blue Origin",
+        "SpaceX",
+        "United Launch Alliance"
+      ],
+      "sources": [
+        {
+          "publisher": "The Register",
+          "title": "Amazon's mega-order from Blue Origin: 120 New Glenn launches",
+          "url": "https://www.theregister.com/offbeat/2026/12/03/amazons-mega-order-from-blue-origin-120-new-glenn-launches/5314320"
+        },
+        {
+          "publisher": "Ars Technica",
+          "title": "Amazon just broke its own record for the largest launch contract in history",
+          "url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/"
+        }
+      ]
+    },
+    {
+      "title_en": "Google Unveils MedGemma 2 as Open Foundation Model for Healthcare AI Agents",
+      "title_ja": "Google、医療現場向けOpenAI基盤モデル「MedGemma 2」を発表",
+      "summary_ja": "Google Researchは臨床現場向けに特化したオープンモデルMedGemma 2をリリースしました。電子カルテの参照や医療スコア算出を支援するほか、施設内のローカル端末でオフライン動作可能なモデルを用意し、患者プライバシー保護とAI活用を両立させています。",
+      "why_ja": "外部クラウドに患者データを送らず病院内で安全に稼働できる設計は、地方自治体の公立病院や地域医療情報ネットワークのDX推進において極めて実用的な選択肢となります。",
+      "section": "health",
+      "topic_key": "google-medgemma-2-health-ai-model",
+      "companies": [
+        "Google"
+      ],
+      "sources": [
+        {
+          "publisher": "Google Blog",
+          "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
+          "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+        },
+        {
+          "publisher": "Google Research",
+          "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTjNqeVVSRWNYVTNkQ3JySXRtbmFuX3BGMGRyaHdaUE9aYldVVzlKYlFtTWFEQ3ljRWtWczk1TDBwbnFmcm5aaEt4MjZhSml4bWtUUU5semV5eFltQmlCOGhOQ241bGMyZFF2M0NNN0xYd0JQUDBYcC1iMlFCVGwxbnFsSE1zNkplVmpHdVVfNGhFQWUwMHJQRnE2eW5Tb2c2UU5hNE1mak4?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "US and Japan Finance Chiefs Affirm FX Cooperation as Yen Weakens Further",
+      "title_ja": "日米財務トップが円安加速を受け為替連携を確認",
+      "summary_ja": "円相場が1ドル161円近辺まで下落する中、日本の片山さつき財務大臣と米国のScott Bessent財務長官が緊急のオンライン会談を行いました。日本側は行き過ぎた動きに対する断固たる措置を示唆し、米国側も緊密な連携と強固な同盟関係を再確認しました。",
+      "why_ja": "円安の長期化は輸入品価格の高騰を通じて地方自治体の光熱費や公共調達コストを圧迫するため、地域経済の動向を左右する重要要素です。",
+      "section": "world",
+      "topic_key": "us-japan-fx-yen-cooperation",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "WSJ",
+          "title": "Treasury’s Bessent, Japan Finance Minister Katayama Discuss Yen Outlook",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaWtFSE0tR2F2OXY2alVJRTZvNXVOZW03N2xOYWkxd2Y5RWo4QlFOZW5YTmhxVl9hbG9yLUYyeVhFV0VoLXhYWF8zMDU1bmNBcFVBd09Tb0RDNXBpenBXLXNTdWxEM2RzYzRpZW1wckRyS0tlaG5IWV9tbk9QQnFfa0ZjcExSU01yRVN1ZzVNT1JOQWw5UlhNMC03eVZqM2oxbDd5T1dzQ2JHZk15R3drYXNjMXR5WTBPQm5SX0R6cw?oc=5"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Japan, US finance chiefs reaffirm FX cooperation as yen slumps",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWDFKTG1JOHNZcG5LaFd5MnhhcTBtSVFWSlpoTkhxbmNZblJSTzB1UHR6Vk9Ed2dxanIySFpVNzFodEVlTXhIeF9QcXFmVU1SRkJnYXR3ZXVpT0JZVlB4cUJ2YTE1N21tNnI2QTdUTUVSUm80cDExQW93bEJNX2poeTNNZjR2UU9ITGpDa2IxVnVuTjE0MFRmQnFxNzZwU3FhLW8wLTh6Y0lyQk1GNHJKWXk3c3JRXzNrUVZSSUd1RQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Russia Strikes Central Kyiv in Third Consecutive Day of Heavy Aerial Bombardment",
+      "title_ja": "ロシア軍がキーウを3日連続で空爆、商業施設が被災",
+      "summary_ja": "ロシア軍はキーウに対して3日連続となる激しい日中空爆を実施し、北部オボロン地区のショッピングセンターに着弾して4人が死亡、12人が負傷しました。3日間でウクライナ全土で少なくとも33人の民間人が死亡し、欧州各国がロシアの行為を強く非難しています。",
+      "why_ja": "防空システムの消耗と民間施設への攻撃激化は欧州の安全保障環境を一層不安定化させ、国際的なエネルギーやサプライチェーンにも影を落とします。",
+      "section": "world",
+      "topic_key": "russia-kyiv-strikes-escalation",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
+          "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "‘Clear pattern of intensifying Russian malign activity across Europe,’ warns UK foreign secretary – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Four killed in Russian attack on Kyiv shopping centre",
+          "url": "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre?traffic_source=rss"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Watch: Moment drone strike hits near Kyiv Opera House",
+          "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title_en": "Norway's Ruling Party Ousts Nobel Peace Prize Chair in Unprecedented Shake-Up",
+      "title_ja": "ノルウェー与党、ノーベル平和賞委員長を異例の交代",
+      "summary_ja": "ノルウェー与党の労働党は、慣例となっている2期目の再任を行わず、ノーベル平和賞委員会のJørgen Watne Frydnes委員長を交代させました。125年の歴史で現職が拒否された前例はなく、平和賞授賞式を直前に控えて選考の政治的独立性をめぐる議論が紛糾しています。",
+      "why_ja": "権威ある国際機関の意思決定プロセスに国内政治が介入したとの批判は、国際的な調停や規範形成への信頼感にも影響を与えます。",
+      "section": "world",
+      "topic_key": "norway-nobel-peace-prize-chair-ouster",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Norway’s ruling party ousts Nobel peace prize chief in unprecedented move",
+          "url": "https://www.theguardian.com/world/2026/dec/03/norway-ousts-nobel-peace-prize-head-jrgen-watne-frydnes-handing-donald-trump-politcal-bias-ammunition"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Amid Trump attacks, Nobel Prize panel shake-up puts Israel critic in charge",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/3/amid-trump-attacks-norway-nobel-panel-shakeup-puts-israel-critic-in-charge?traffic_source=rss"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Norway ousts Nobel Peace Prize chair in rare move",
+          "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "Politico",
+          "title": "Trump relishes Nobel Peace Prize committee chair’s downfall",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbHNJckIyZXNjakswcnNOSlVZLWM2TllsbDNVVWRJcTZZVWJ4M25oTTdQRTRHM01JVUJFV0RqcERkRWM4U2VLYk00WVByZDRrSVVmLU5ZdXhvSlNBRy00OVZKd1Y4RHROLU93LThTNEFOeGlVN3pvSWhVaElKU210YjE0cDhnemFzczNz?oc=5"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "overhaul",
+      "meaning_ja": "徹底的に見直す、刷新する",
+      "note_ja": "制度や技術、システム全体を根本から改修・更新するときによく使われる動詞・名詞です。",
+      "example_en": "United States security agencies and major tech companies want a fast upgrade to digital encryption."
+    },
+    {
+      "term": "encryption",
+      "meaning_ja": "暗号化",
+      "note_ja": "データを第三者に読まれないように保護する技術。解読はdecryptionと言います。",
+      "example_en": "The United States National Security Agency, or NSA, warned that new AI tools can break common security codes much faster than expected."
+    },
+    {
+      "term": "break ground",
+      "meaning_ja": "着工する、起工式を行う",
+      "note_ja": "物理的な工事の開始のほか、新しい分野を切り拓く比喩表現としても多用されます。",
+      "example_en": "TSMC broke ground on its fifth semiconductor factory in Phoenix, Arizona."
+    },
+    {
+      "term": "pledge",
+      "meaning_ja": "固く約束する、公約する",
+      "note_ja": "巨額の投資や公約を正式に表明するビジネスや政治の場面で頻出します。",
+      "example_en": "TSMC has pledged a total capital investment of 265 billion dollars across a huge 902-acre site."
+    },
+    {
+      "term": "fraudulent",
+      "meaning_ja": "詐欺的な、不正な",
+      "note_ja": "法律や規約に反して騙し取る意図を持つ行為を指すフォーマルな形容詞です。",
+      "example_en": "The European Commission says Meta failed to stop millions of fraudulent advertisements on Facebook and Instagram."
+    },
+    {
+      "term": "breach",
+      "meaning_ja": "違反する、破る",
+      "note_ja": "法律や契約、安全基準に違反した際によく使われる公式な単語です。",
+      "example_en": "The European Union says Meta breached the Digital Services Act."
+    },
+    {
+      "term": "shortage",
+      "meaning_ja": "不足",
+      "note_ja": "物資や人材、部品などが足りない状態を表す標準的な名詞です。",
+      "example_en": "A global shortage of dynamic random-access memory, or DRAM, is forecast to last through 2027 because of huge AI datacenter builds."
+    },
+    {
+      "term": "broadband",
+      "meaning_ja": "高速通信網、ブロードバンド",
+      "note_ja": "大量のデータを高速で伝送できる通信回線のこと。",
+      "example_en": "Amazon wants to deliver high-speed broadband to hundreds of millions of customers and mobility services."
+    },
+    {
+      "term": "offline",
+      "meaning_ja": "オフラインで、ネット非接続で",
+      "note_ja": "インターネットや外部サーバーと接続せずに、端末単体で動くことを示します。",
+      "example_en": "One is a 26-billion-parameter model, and the other is a small version that runs entirely offline on tablets or laptops."
+    },
+    {
+      "term": "slump",
+      "meaning_ja": "急落する、落ち込む",
+      "note_ja": "通貨価値や株価、業績などが急激に低下したときに用いられる表現です。",
+      "example_en": "Top financial leaders from Japan and the United States held an urgent virtual meeting after the Japanese yen slumped near 161 yen per dollar."
+    },
+    {
+      "term": "consecutive",
+      "meaning_ja": "連続した",
+      "note_ja": "何日も途切れずに続く事象を説明する際に便利な語です。",
+      "example_en": "Turning to Ukraine, Russian forces launched daytime missile and drone strikes against Kyiv for the third consecutive day."
+    },
+    {
+      "term": "oust",
+      "meaning_ja": "追放する、退陣させる",
+      "note_ja": "地位や権力の座から人を退かせる政治的な場面で頻出する動詞です。",
+      "example_en": "In Norway, the ruling Labour Party made an unprecedented move by ousting the sitting chair of the Norwegian Nobel Peace Prize Committee, Jørgen Watne Frydnes."
+    }
+  ],
+  "phrase_of_the_day": {
+    "phrase": "break ground",
+    "meaning_ja": "着工する、起工式を行う；（比喩的に）新分野を切り拓く",
+    "example_en": "The Kyoto research team will break ground on a new vaccine study next month.",
+    "example_ja": "京都の研究チームは来月、新しいワクチン研究に着手します。"
+  }
+}
