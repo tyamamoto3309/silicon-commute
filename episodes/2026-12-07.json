@@ -1,0 +1,1157 @@
+{
+  "date": "2026-12-07",
+  "published": "2026-12-07T07:44:35+09:00",
+  "title_en": "WhatsApp Adds Group Chats in EU and YouTube Curbs AI Music",
+  "title_ja": "欧州WhatsAppのグループ相互接続とYouTubeのAI楽曲制限",
+  "summary_ja": "EUの規制を受けてWhatsAppが他社アプリとのグループチャット連携を開始し、YouTubeは完全生成AI楽曲への収益分配停止を発表しました。デジタルヘルスではオープンソース電子カルテOpenEMRの脆弱性を突く攻撃が報告され、即時更新が呼びかけられています。国際ニュースではイスラエルでの連立政権合意、サウジアラビアでのドローン攻撃、コンゴ民主共和国でのエボラ対策妨害を取り上げます。",
+  "duration": 1132.7,
+  "audio": {
+    "file": "2026-12-07.mp3",
+    "bytes": 9062689,
+    "release_tag": "ep-2026-12-07"
+  },
+  "word_count": 2042,
+  "ja_chars": 1486,
+  "hosts": [
+    "Alex",
+    "Mika"
+  ],
+  "models": {
+    "select": "gemini-3.8-flash",
+    "write": "gemini-3.8-flash",
+    "revise": "gemini-3.8-flash",
+    "tts": "gemini-3.8-flash-tts"
+  },
+  "segments": [
+    {
+      "kind": "intro",
+      "heading_en": "Morning Briefing for Monday, December 7",
+      "heading_ja": "12月7日 月曜日の朝のブリーフィング",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Good morning, it is Monday, December 7. This is Commute News. Welcome to a new week of technology, health, and global updates.",
+          "ja": "おはようございます。12月7日月曜日、Commute Newsです。今週もテクノロジー、ヘルスケア、世界の最新ニュースをお届けします。",
+          "t": 0.0
+        },
+        {
+          "speaker": "Mika",
+          "en": "Good morning, everyone! Today, WhatsApp adds group chats with rival messaging apps in Europe.",
+          "ja": "みなさん、おはようございます！本日は、欧州のWhatsAppが他社メッセージアプリとのグループチャットを開始した話題です。",
+          "t": 8.17
+        },
+        {
+          "speaker": "Mika",
+          "en": "In digital health, attackers target a widely used electronic medical record system called OpenEMR.",
+          "ja": "デジタルヘルスでは、広く使われている電子カルテシステムOpenEMRを狙った攻撃を取り上げます。",
+          "t": 14.55
+        },
+        {
+          "speaker": "Mika",
+          "en": "And in world news, a political breakthrough in Israel could soon end Benjamin Netanyahu's time in power.",
+          "ja": "そして国際ニュースでは、イスラエルでBenjamin Netanyahu首相の退任につながる連立合意が成立しました。",
+          "t": 21.21
+        },
+        {
+          "speaker": "Alex",
+          "en": "We have lots of important stories to cover, so let us begin with our top tech developments.",
+          "ja": "重要な話題が盛りだくさんですので、まずは注目のテックニュースから始めましょう。",
+          "t": 28.19
+        }
+      ],
+      "lang": "en",
+      "t": 0.0
+    },
+    {
+      "kind": "story",
+      "heading_en": "WhatsApp Starts Third-Party Group Chats in Europe",
+      "heading_ja": "WhatsApp、欧州で他社アプリとのグループチャットを開始",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Meta announced on December 4 that WhatsApp is rolling out third-party group chats for users in Europe.",
+          "ja": "Metaは12月4日、欧州のユーザー向けにWhatsAppで他社アプリとのグループチャット機能の提供を開始したと発表しました。",
+          "t": 34.47
+        },
+        {
+          "speaker": "Mika",
+          "en": "Third-party group chats? Does that mean WhatsApp users can talk to people on different apps?",
+          "ja": "他社グループチャットですか？WhatsAppのユーザーが別のアプリを使っている人と会話できるということでしょうか？",
+          "t": 41.34
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, exactly. A WhatsApp user can now start or join a group with users on supported outside apps. The first supported partner is Balsio, formerly known as BirdyChat.",
+          "ja": "その通りです。WhatsAppユーザーは、対応する外部アプリのユーザーとグループを作成または参加できるようになりました。最初のパートナーは旧BirdyChatのBalsioです。",
+          "t": 47.67
+        },
+        {
+          "speaker": "Alex",
+          "en": "Users can share text, photos, videos, files, and voice messages across these different networks.",
+          "ja": "利用者は異なるネットワーク間でテキスト、写真、動画、ファイル、音声メッセージを共有できます。",
+          "t": 57.95
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is Meta building this feature now? Is it required by law?",
+          "ja": "なぜMetaは今この機能を開発しているのですか？法律で義務付けられているのでしょうか？",
+          "t": 64.49
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. Meta built this under the European Union Digital Markets Act, or DMA. The DMA requires major platforms to allow interoperability so smaller competitors can connect.",
+          "ja": "はい。MetaはEUのデジタル市場法（DMA）に基づいてこれを構築しました。DMAは、小規模な競合他社が接続できるよう、巨大プラットフォームに相互接続性を義務付けています。",
+          "t": 69.15
+        },
+        {
+          "speaker": "Alex",
+          "en": "Meta rolled out one-to-one chats last year, and groups are the next step. Outside apps must support the same level of end-to-end encryption to keep messages safe.",
+          "ja": "Metaは昨年1対1チャットを導入しており、グループはその次の段階です。メッセージの安全を守るため、外部アプリも同等のエンドツーエンド暗号化を維持しなければなりません。",
+          "t": 79.64
+        },
+        {
+          "speaker": "Alex",
+          "en": "Importantly, connecting with outside apps is completely optional. Users can turn the setting on or off whenever they want.",
+          "ja": "重要な点として、外部アプリとの接続は完全に任意です。ユーザーはいつでも設定をオンまたはオフに切り替えられます。",
+          "t": 89.76
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, European regulations are forcing giant messaging apps to open their doors to smaller rivals.",
+          "ja": "要するに、欧州の規制によって巨大メッセージアプリが小規模な競合他社に門戸を開かされているわけですね。",
+          "t": 97.72
+        },
+        {
+          "speaker": "Alex",
+          "en": "That is right. It breaks the closed ecosystem of Big Tech apps in Europe.",
+          "ja": "その通りです。欧州における巨大テック企業の閉鎖的なエコシステムを打破する動きです。",
+          "t": 104.8
+        }
+      ],
+      "lang": "en",
+      "t": 34.47
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "日本語でおさらいします。MetaはEUのデジタル市場法（DMA）に従い、欧州のWhatsAppで他社メッセージアプリとのグループチャット機能の提供を開始しました。最初の連携先はBalsioです。巨大プラットフォームの囲い込みを崩し、異なるサービス間の相互接続を義務付ける欧州の厳格な規制方針が、実際のアプリ機能として形になった重要な事例です。",
+          "en": "",
+          "lang": "ja",
+          "t": 110.11
+        }
+      ],
+      "t": 110.11
+    },
+    {
+      "kind": "story",
+      "heading_en": "YouTube Cuts Royalty Payouts for Fully AI Music",
+      "heading_ja": "YouTube、完全生成AIの楽曲への収益分配を停止",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "On December 6, YouTube announced big policy changes regarding artificial intelligence music.",
+          "ja": "12月6日、YouTubeは人工知能で作成された音楽に関する大きな方針変更を発表しました。",
+          "t": 136.89
+        },
+        {
+          "speaker": "Alex",
+          "en": "YouTube is cutting off fully AI-generated music tracks from subscription royalty payouts. This affects platforms like YouTube Music and YouTube Premium.",
+          "ja": "YouTubeは完全生成AIの楽曲をサブスクリプションの著作権使用料の分配対象から除外します。これはYouTube MusicやYouTube Premiumに影響します。",
+          "t": 143.26
+        },
+        {
+          "speaker": "Mika",
+          "en": "Are they removing these songs completely from the video platform?",
+          "ja": "それらの曲は動画プラットフォーム上から完全に削除されるのでしょうか？",
+          "t": 152.9
+        },
+        {
+          "speaker": "Alex",
+          "en": "No, they stopped short of removing the music. Fully AI songs can stay on the platform, and YouTube did not announce any cuts to advertising revenue. However, these songs will no longer receive money from subscription pools.",
+          "ja": "いいえ、楽曲の削除まではしていません。完全なAI楽曲もプラットフォーム上に残せますし、広告収入のカットも発表されていません。しかし、それらの曲がサブスクリプションの収益プールからお金を受け取ることはなくなります。",
+          "t": 157.8
+        },
+        {
+          "speaker": "Mika",
+          "en": "What is the reason behind this distinction?",
+          "ja": "この区別の背後にはどのような理由があるのですか？",
+          "t": 171.3
+        },
+        {
+          "speaker": "Alex",
+          "en": "YouTube explained that when music fans pay for a subscription, that money should benefit the human artists who create the music. The company also said it will prioritize high-quality music made by humans in its recommendation feed.",
+          "ja": "YouTubeは、音楽ファンがサブスクリプション料金を支払う際、そのお金は音楽を制作する人間のアーティストに利益をもたらすべきだと説明しました。同社はまた、おすすめフィードで人間が作った高品質な音楽を優先すると述べています。",
+          "t": 175.0
+        },
+        {
+          "speaker": "Mika",
+          "en": "What happens if an unauthorized AI copies the voice of a famous singer?",
+          "ja": "もし無許可のAIが有名な歌手の声を模倣した場合はどうなるのですか？",
+          "t": 188.93
+        },
+        {
+          "speaker": "Alex",
+          "en": "YouTube launched a new AI likeness detection tool for singing voices. Human artists who opt in can scan YouTube and flag deceptive vocal imitations to request their immediate removal.",
+          "ja": "YouTubeは歌声向けの新たなAI肖像検知ツールを導入しました。利用登録した人間のアーティストはYouTube上をスキャンし、欺瞞的な偽の歌声を検知して即時削除を申請できます。",
+          "t": 194.16
+        },
+        {
+          "speaker": "Alex",
+          "en": "Michael Nash, the Chief Digital Officer of Universal Music Group, praised this decision as a very meaningful step to protect human talent. Other streaming services like Deezer and Tidal have also acted against fully AI music, with Tidal banning millions of such tracks.",
+          "ja": "Universal Music GroupのMichael Nash最高デジタル責任者は、人間の才能を守る非常に意義深い一歩としてこの決定を称賛しました。DeezerやTidalといった他の配信サービスも完全AI楽曲への対応を進めており、Tidalは何百万もの楽曲を禁止しています。",
+          "t": 205.48
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, streaming platforms are protecting music subscription royalties so human creators do not lose money to computer software.",
+          "ja": "要するに、ストリーミングプラットフォームは、人間のクリエイターがコンピューターソフトウェアに収入を奪われないよう、サブスクリプションの音楽印税を保護しているのですね。",
+          "t": 221.49
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly. Platforms are drawing a clear financial boundary between human musicians and automated computer tracks.",
+          "ja": "まさにその通りです。各プラットフォームは、生身の音楽家と自動生成されたコンピューター楽曲の間に明確な金銭的境界線を引いています。",
+          "t": 230.2
+        }
+      ],
+      "lang": "en",
+      "t": 136.89
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "YouTubeは、完全にAIで生成された楽曲をサブスクリプションの収益分配対象から除外すると発表しました。楽曲自体の削除は行いませんが、人間のアーティストの権利を守るため、偽の歌声を検知して削除要請できるツールも導入します。AI生成コンテンツの急増に対し、クリエイターへの対価をどのように守るかという配信業界の大きな転換点となります。",
+          "en": "",
+          "lang": "ja",
+          "t": 237.66
+        }
+      ],
+      "t": 237.66
+    },
+    {
+      "kind": "story",
+      "heading_en": "Intel Foundry Customers Consider Buying Company Stock",
+      "heading_ja": "Intelの顧客、製造ライン確保のため出資を検討",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Intel Chief Financial Officer David Zinsner revealed an interesting development at a technology conference.",
+          "ja": "Intelの最高財務責任者であるDavid Zinsner氏が、テクノロジー会議で興味深い動向を明らかにしました。",
+          "t": 263.57
+        },
+        {
+          "speaker": "Alex",
+          "en": "Some customers of Intel Foundry are looking at making equity investments in Intel to secure future chip production capacity.",
+          "ja": "Intel Foundryの一部の顧客が、将来のチップ製造枠を確保するためにIntelへの株式出資を検討しているとのことです。",
+          "t": 270.75
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why would chip buyers want to buy stock in Intel instead of simply paying for factory orders?",
+          "ja": "なぜチップの買い手は通常の工場発注代金を支払うだけでなく、Intelの株式を購入しようとしているのですか？",
+          "t": 278.86
+        },
+        {
+          "speaker": "Alex",
+          "en": "Developing advanced microchips requires massive capital. Right now, only three companies in the world can build leading-edge chips: Intel, TSMC, and Samsung. Global demand for advanced silicon exceeds what these factories can build.",
+          "ja": "最先端の半導体開発には莫大な資金が必要です。現在、世界で最先端チップを製造できる企業はIntel、TSMC、Samsungの3社しかありません。先端半導体への世界的な需要は、これらの工場が製造できる供給量を超えています。",
+          "t": 285.29
+        },
+        {
+          "speaker": "Alex",
+          "en": "While TSMC accepts cash prepayments, Intel is newer to contract manufacturing. Customers who wonder about production defect density and factory yields feel more secure directly investing equity in Intel to help fund its capacity.",
+          "ja": "TSMCは現金の事前支払いを受け入れていますが、Intelは受託製造において新参です。欠陥密度や歩留まりを気にする顧客は、製造能力拡大の資金を支えるためにIntelへ直接株式投資する方が確実だと感じています。",
+          "t": 299.28
+        },
+        {
+          "speaker": "Mika",
+          "en": "Does Intel actually need cash from these outside customers?",
+          "ja": "Intelは実際にそれらの外部顧客からの現金を必要としているのでしょうか？",
+          "t": 313.11
+        },
+        {
+          "speaker": "Alex",
+          "en": "Zinsner made it clear that Intel does not need to raise money. Intel ended the third quarter with 54 billion dollars in cash and has access to a 15 billion dollar credit line, giving it almost 70 billion dollars in total liquidity.",
+          "ja": "Zinsner氏は、Intelに資金調達の必要はないと明言しました。Intelは第3四半期末で540億ドルの現金を保有し、150億ドルの融資枠もあるため、合計で約700億ドルの流動性を確保しています。",
+          "t": 317.68
+        },
+        {
+          "speaker": "Alex",
+          "en": "However, Intel plans to spend around 20 billion dollars on capital expenditures in 2026 to expand fabs in Arizona, Oregon, Ohio, Ireland, and Israel. Zinsner noted that customer investments in upcoming nodes like 18A and 14A could be attractive if structured correctly.",
+          "ja": "しかし、Intelはアリゾナ、オレゴン、オハイオ、アイルランド、イスラエルの工場を拡張するため、2026年に約200億ドルの設備投資を予定しています。Zinsner氏は、18Aや14Aといった次世代ノードへの顧客出資は適切な枠組みであれば魅力的になり得ると述べました。",
+          "t": 331.62
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, leading-edge chip capacity is so scarce that major tech companies want to become partial owners to guarantee their chip supply.",
+          "ja": "要するに、最先端チップの製造枠が極めて不足しているため、大手テック企業は自社の供給を保証するために一部株主になることを望んでいるわけですね。",
+          "t": 347.62
+        },
+        {
+          "speaker": "Alex",
+          "en": "That is exactly right. Chip factory space has become one of the most strategic assets on earth.",
+          "ja": "まさにその通りです。半導体工場の製造枠は、世界で最も戦略的な資産の一つとなっています。",
+          "t": 357.11
+        }
+      ],
+      "lang": "en",
+      "t": 263.57
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "IntelのCFOであるDavid Zinsner氏は、同社の受託製造部門の顧客が、将来の製造枠を確保するためにIntelへの出資を検討していると明かしました。Intelは現金など十分な資金を保有していますが、最先端半導体の製造能力を確実に押さえるため、顧客側が資本参加という異例の手段を模索するほど半導体争奪戦が激化しています。",
+          "en": "",
+          "lang": "ja",
+          "t": 364.23
+        }
+      ],
+      "t": 364.23
+    },
+    {
+      "kind": "story",
+      "heading_en": "California Requires Human Help Over AI Chatbots by 2027",
+      "heading_ja": "カリフォルニア州、2027年からAI対応に人間の待機を義務付け",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "California has enacted a new consumer protection law that puts strict limits on automated AI chatbots.",
+          "ja": "カリフォルニア州は、自動化されたAIチャットボットに厳しい制限を課す新たな消費者保護法を成立させました。",
+          "t": 392.17
+        },
+        {
+          "speaker": "Alex",
+          "en": "Starting January 1, 2027, large companies operating in California must give customers the statutory right to speak with a real human agent.",
+          "ja": "2027年1月1日より、カリフォルニア州で事業を行う大企業は、顧客に対して本物の人間の担当者と話す法的権利を保障しなければなりません。",
+          "t": 399.71
+        },
+        {
+          "speaker": "Mika",
+          "en": "Which businesses fall under this mandate, and how quickly must they provide a human?",
+          "ja": "どの企業がこの義務の対象となり、どれくらい迅速に人間を配置しなければならないのですか？",
+          "t": 409.44
+        },
+        {
+          "speaker": "Alex",
+          "en": "The law applies only to large corporations that generate at least 500 million dollars in annual revenue. When a customer asks to bypass a chatbot, the company must connect them to a live human within 15 minutes, or schedule a phone call within one business day.",
+          "ja": "この法律は年間売上高が少なくとも5億ドル以上の大企業にのみ適用されます。顧客がチャットボットの回避を求めた場合、企業は15分以内に生身の人間に接続するか、1営業日以内に通話を予約設定しなければなりません。",
+          "t": 415.91
+        },
+        {
+          "speaker": "Mika",
+          "en": "Are there other rules regarding how chatbots talk to consumers?",
+          "ja": "チャットボットが消費者にどう対応するかについて、他にもルールはあるのですか？",
+          "t": 432.89
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. Businesses cannot represent that a chatbot is a human. The software must display a clear and conspicuous disclosure informing users that the chatbot is artificially generated.",
+          "ja": "はい。企業はチャットボットが人間であるかのように偽ってはなりません。ソフトウェアは、チャットボットが人工的に生成されたものであることを利用者に明確かつ目立つように開示する必要があります。",
+          "t": 438.12
+        },
+        {
+          "speaker": "Alex",
+          "en": "The bill was written by Assemblymember Rick Chavez Zbur, who noted that consumers everywhere complain about being trapped in automated loops without ever reaching a real person for urgent issues.",
+          "ja": "この法案はRick Chavez Zbur州下院議員によって作成されました。同議員は、緊急の問題がある際に本物の人間にたどり着けず自動ループに閉じ込められることへの不満が至る所で起きていると指摘しました。",
+          "t": 450.29
+        },
+        {
+          "speaker": "Alex",
+          "en": "This is the first state-level legislation in America to set strict response deadlines when companies replace support teams with generative AI bots.",
+          "ja": "これは、企業がサポートチームを生成AIボットに置き換える動きに対し、厳格な対応期限を定めた全米初の州法です。",
+          "t": 463.35
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, California is protecting consumers by guaranteeing that robots cannot completely lock people out of human help.",
+          "ja": "要するに、カリフォルニア州はロボットによって人間への相談窓口が完全に閉ざされてしまわないよう保証し、消費者を保護しているわけですね。",
+          "t": 473.56
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, it creates a powerful legal standard that ensures real human assistance remains accessible.",
+          "ja": "はい、本物の人間によるサポートが利用可能な状態を維持させる強力な法的基準を打ち立てています。",
+          "t": 482.47
+        }
+      ],
+      "lang": "en",
+      "t": 392.17
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "カリフォルニア州で新法が成立し、2027年1月から年間売上高5億ドル以上の大企業に対し、顧客が求めた場合に15分以内に人間の窓口へつなぐか翌営業日までに電話対応することが義務付けられます。また、AIであることを隠すことも禁止されます。顧客対応を安易にAIに全置換する動きに法的な歯止めをかける初の試みです。",
+          "en": "",
+          "lang": "ja",
+          "t": 489.65
+        }
+      ],
+      "t": 489.65
+    },
+    {
+      "kind": "story",
+      "heading_en": "Micron Leaves Smartphone Storage to Focus on AI Data Centers",
+      "heading_ja": "Micron、スマホ向けNAND事業から撤退しAIデータセンターへ集中",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Micron Technology has confirmed that it has largely exited the smartphone flash memory business.",
+          "ja": "Micron Technologyは、スマートフォン向けフラッシュメモリ事業からほぼ完全に撤退したことを認めました。",
+          "t": 516.11
+        },
+        {
+          "speaker": "Alex",
+          "en": "Speaking at the UBS Global Technology and AI Conference, Chief Executive Sanjay Mehrotra stated that Micron is reallocating its production to high-capacity enterprise storage for AI data centers.",
+          "ja": "UBSのグローバル・テクノロジー＆AIカンファレンスで、Sanjay Mehrotra最高経営責任者は、MicronがAIデータセンター向けの大容量エンタープライズストレージに生産を再配分していると述べました。",
+          "t": 523.09
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why would Micron walk away from the huge global market for smartphone memory?",
+          "ja": "なぜMicronはスマートフォン用メモリという巨大な世界市場から撤退してしまうのですか？",
+          "t": 535.78
+        },
+        {
+          "speaker": "Alex",
+          "en": "Because data center storage is far more profitable. Mehrotra explained that data center solid-state drives represent the high-growth, high-margin part of the memory industry, with margins on advanced enterprise lines reaching up to 88 percent.",
+          "ja": "データセンター向けストレージの方がはるかに利益率が高いからです。Mehrotra氏は、データセンター向けSSDがメモリ業界において高成長・高利益率の分野であり、先端企業向け製品のマージンは最大88%に達すると説明しました。",
+          "t": 541.67
+        },
+        {
+          "speaker": "Alex",
+          "en": "Micron previously ended its retail Crucial consumer brand in 2025, and it has already signed 26 multi-year supply contracts to deliver enterprise storage drives for AI data racks through 2030.",
+          "ja": "Micronは以前、2025年に一般向けのCrucialブランドを終了しており、すでに2030年までAIデータラック向けに企業用ストレージを納入する26件の複数年供給契約を締結しています。",
+          "t": 557.13
+        },
+        {
+          "speaker": "Mika",
+          "en": "Does this mean Micron will not sell any components to smartphone brands like Apple anymore?",
+          "ja": "これは、MicronがAppleのようなスマートフォンブランドに部品を一切販売しなくなるという意味でしょうか？",
+          "t": 569.65
+        },
+        {
+          "speaker": "Alex",
+          "en": "No, Micron will continue producing fast mobile DRAM, including LPDDR5X and LPDDR6 chips. But it has halted future smartphone NAND storage development, including next-generation UFS 5.0 chips.",
+          "ja": "いいえ、MicronはLPDDR5XやLPDDR6チップを含む高速モバイルDRAMの製造は継続します。しかし、次世代UFS 5.0チップを含むスマートフォン向けNANDストレージの開発は中止しました。",
+          "t": 576.34
+        },
+        {
+          "speaker": "Alex",
+          "en": "This exit concentrates the mobile flash market into just five remaining global suppliers: Samsung, SK hynix, Kioxia, SanDisk, and YMTC.",
+          "ja": "この撤退により、モバイルフラッシュ市場はSamsung、SK hynix、Kioxia、SanDisk、YMTCという残るわずか5社の世界的な供給元に集約されます。",
+          "t": 588.8
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, soaring demand for artificial intelligence infrastructure is pulling factory capacity away from mobile consumer electronics.",
+          "ja": "要するに、人工知能インフラへの需要急増が、工場の生産能力を民生用モバイル機器から奪い取っているわけですね。",
+          "t": 598.03
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly. AI enterprise demand is rewriting the manufacturing priorities of the global memory industry.",
+          "ja": "その通りです。AI関連の企業需要が、世界的なメモリ業界の製造優先順位を塗り替えています。",
+          "t": 607.44
+        }
+      ],
+      "lang": "en",
+      "t": 516.11
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "Micron Technologyは、スマートフォン向けNAND型フラッシュメモリ事業からほぼ撤退し、工場能力を高収益なAIデータセンター向けSSDに全面シフトしたと表明しました。スマホ向けDRAMの供給は維持されますが、ストレージの供給元がKioxiaやSamsungなど5社に絞られることになり、AI需要が民生機器のサプライチェーンを再編しています。",
+          "en": "",
+          "lang": "ja",
+          "t": 614.76
+        }
+      ],
+      "t": 614.76
+    },
+    {
+      "kind": "health",
+      "heading_en": "Hackers Attack OpenEMR Electronic Health Record Software",
+      "heading_ja": "オープンソース電子カルテOpenEMRを狙うサイバー攻撃",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now, our digital health story. Security researchers warn that automated hackers are actively exploiting newly uncovered bugs in OpenEMR software.",
+          "ja": "それでは、デジタルヘルスニュースです。セキュリティ研究者は、自動化されたハッカーがOpenEMRソフトウェアの新たに発見された欠陥を積極的に悪用していると警告しています。",
+          "t": 643.78
+        },
+        {
+          "speaker": "Alex",
+          "en": "OpenEMR is a widely installed open-source electronic health records and medical practice management system used by clinics and healthcare networks worldwide.",
+          "ja": "OpenEMRは、世界中の診療所や医療ネットワークで広く導入されているオープンソースの電子健康記録および医療管理システムです。",
+          "t": 653.59
+        },
+        {
+          "speaker": "Mika",
+          "en": "How quickly did these attacks begin, and what are the intruders attempting to do?",
+          "ja": "それらの攻撃はどれほど迅速に始まり、侵入者は何を試みているのですか？",
+          "t": 664.09
+        },
+        {
+          "speaker": "Alex",
+          "en": "Cybersecurity firm VulnCheck reported that automated attacks began on November 9, exactly 24 hours after an initial batch of vulnerabilities was disclosed. Honeypots recorded over one thousand attack attempts across November.",
+          "ja": "サイバーセキュリティ企業のVulnCheckは、脆弱性の最初のグループが公表されてからわずか24時間後の11月9日に自動攻撃が始まったと報告しました。おとりシステムでは11月中に1,000回以上の攻撃の試みが記録されました。",
+          "t": 670.2
+        },
+        {
+          "speaker": "Alex",
+          "en": "The intruders are targeting critical vulnerabilities like command injection in the backup system. They are stealing medical database credentials, executing arbitrary software code, and installing backdoor webshells and SSH keys.",
+          "ja": "侵入者はバックアップ機能におけるコマンド注入など極めて深刻な脆弱性を狙っています。彼らは医療データベースの認証情報を窃取し、任意のプログラムコードを実行して、裏口となるウェブシェルやSSHキーを設置しています。",
+          "t": 684.62
+        },
+        {
+          "speaker": "Mika",
+          "en": "What actions must healthcare organizations take right now to protect patient information?",
+          "ja": "患者の情報を守るために、医療機関は今すぐどのような対策を取るべきでしょうか？",
+          "t": 699.22
+        },
+        {
+          "speaker": "Alex",
+          "en": "Clinic administrators are urged to upgrade to OpenEMR version 8.5.0 immediately, which patches the targeted flaws. Security experts also strongly advise medical facilities to stop exposing electronic record servers directly to the public internet.",
+          "ja": "診療所の管理者は、標的となった欠陥を修正するOpenEMRバージョン8.5.0へ直ちに更新するよう強く求められています。セキュリティ専門家はまた、電子カルテサーバーを公開インターネットに直接晒すのをやめるよう医療機関に助言しています。",
+          "t": 705.8
+        },
+        {
+          "speaker": "Alex",
+          "en": "Researchers noted that official government advisory lists had not yet added these bugs, so hospitals cannot rely solely on federal alert feeds.",
+          "ja": "研究者は、政府の公式な警戒リストにこれらのバグがまだ掲載されていないと指摘しており、病院は公的な警告通知だけに頼ることはできません。",
+          "t": 721.49
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, automated cybercriminals strike medical record software within hours, making immediate patching essential to protect patient privacy.",
+          "ja": "要するに、自動化されたサイバー犯罪者は数時間以内に医療記録ソフトを攻撃するため、患者のプライバシーを守るには即座の修正プログラム適用が不可欠なのですね。",
+          "t": 731.18
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, rapid patching is the frontline defense for preserving sensitive healthcare data.",
+          "ja": "はい、迅速な修正適用こそが機微な医療データを保護するための最前線の防壁です。",
+          "t": 741.11
+        }
+      ],
+      "lang": "en",
+      "t": 643.78
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "health",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "世界中の医療機関で使われるオープンソース電子カルテOpenEMRの深刻な脆弱性を突くサイバー攻撃が急増しています。欠陥の公表からわずか24時間で自動化された攻撃が始まり、患者情報の漏洩や改ざんの危険が生じています。セキュリティ専門家は、直ちに最新版8.5.0へ更新し、外部ネットから切り離すよう強く求めています。",
+          "en": "",
+          "lang": "ja",
+          "t": 747.96
+        }
+      ],
+      "t": 747.96
+    },
+    {
+      "kind": "world",
+      "heading_en": "Eisenkot Clinches Coalition to Form New Israeli Government",
+      "heading_ja": "イスラエルでアイゼンコット氏が連立合意、政権交代へ",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now, turning to world news. In Israel, opposition leader and Yashar party chief Gadi Eisenkot has reached an agreement to form a new emergency coalition government.",
+          "ja": "それでは、国際ニュースに目を向けましょう。イスラエルでは、野党指導者でヤシャール党の党首であるGadi Eisenkot氏が、新たな緊急連立政権の樹立で合意に達しました。",
+          "t": 774.79
+        },
+        {
+          "speaker": "Alex",
+          "en": "Eisenkot formally notified Israeli President Isaac Herzog late on Sunday, meeting the deadline to form a government. This breakthrough paves the way to end Benjamin Netanyahu's extended tenure as prime minister.",
+          "ja": "Eisenkot氏は政権樹立期限を迎えた日曜深夜、Isaac Herzog大統領に正式に合意を報告しました。この打開策により、Benjamin Netanyahu首相の長期政権が終わる道が開かれました。",
+          "t": 786.16
+        },
+        {
+          "speaker": "Mika",
+          "en": "How was Eisenkot able to secure a majority after weeks of political deadlock?",
+          "ja": "数週間にわたる政治的膠着状態の後、Eisenkot氏はどのようにして過半数を確保できたのですか？",
+          "t": 800.35
+        },
+        {
+          "speaker": "Alex",
+          "en": "Negotiations broke open when all six lawmakers from Naftali Bennett's Together faction broke with their leader and entered direct talks with Eisenkot. Over the weekend, Eisenkot also held intensive talks with ultra-Orthodox parties, including United Torah Judaism, to build the 61 seats required in the Knesset.",
+          "ja": "Naftali Bennett元首相の会派「Together」の議員全6名が党首と決別し、Eisenkot氏との直接交渉に入ったことで交渉が大きく動きました。週末にかけてEisenkot氏はクネセトで必要な61議席を固めるため、ユナイテッド・トーラ・ユダヤ教を含む超正統派政党とも集中的な協議を行いました。",
+          "t": 806.48
+        },
+        {
+          "speaker": "Mika",
+          "en": "What is the final step before this new government takes office?",
+          "ja": "この新政権が正式に発足する前の最終段階は何ですか？",
+          "t": 826.68
+        },
+        {
+          "speaker": "Alex",
+          "en": "The diverse coalition still has to survive a formal swearing-in confidence vote in the Israeli parliament later this week. In short, Eisenkot has built the numbers needed to potentially close the Netanyahu political era.",
+          "ja": "この多様な勢力による連立政権は、今週後半にイスラエル議会で予定されている正式な就任信任投票を乗り切る必要があります。要するに、Eisenkot氏はネタニヤフ政治時代の幕を閉じる可能性のある必要な議席数を固めました。",
+          "t": 831.98
+        }
+      ],
+      "lang": "en",
+      "t": 774.79
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "イスラエルの野党党首Gadi Eisenkot氏は、新連立政権の樹立で合意に達したと大統領に報告しました。これにより、長年権力を握ってきたBenjamin Netanyahu首相の退陣が確実視されています。他会派からの合流を得て過半数の支持を取り付けた形ですが、多岐にわたる政党の結束を保ち議会投票を通過できるかが焦点です。",
+          "en": "",
+          "lang": "ja",
+          "t": 846.71
+        }
+      ],
+      "t": 846.71
+    },
+    {
+      "kind": "world",
+      "heading_en": "Houthi Drone Hits Riyadh Tower in Major Cross-Border Attack",
+      "heading_ja": "フーシ派のドローンがリヤドの高層タワーを直撃",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In Saudi Arabia, an unmanned aerial drone launched by Yemen Houthi rebels struck the iconic Al Faisaliah Tower in the capital city, Riyadh, on Sunday.",
+          "ja": "サウジアラビアにおいて、日曜日にイエメンの反政府勢力フーシ派が発射した無人ドローンが、首都リヤドの名所アル・ファイサリヤ・タワーを直撃しました。",
+          "t": 874.51
+        },
+        {
+          "speaker": "Alex",
+          "en": "The drone exploded against the east-facing exterior of the 267-meter skyscraper. Saudi civil defense confirmed minor damage, and coalition spokesman Colonel Turki al-Maliki stated there were no casualties.",
+          "ja": "ドローンは高さ267メートルの超高層ビルの東向きの外壁に衝突し爆発しました。サウジ市民防衛隊は軽微な被害を確認し、連合軍報道官のTurki al-Maliki大佐は死傷者はいないと発表しました。",
+          "t": 885.04
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why did Houthi forces launch this cross-border strike against a commercial skyscraper?",
+          "ja": "なぜフーシ派部隊は商業用超高層ビルを狙ってこの越境攻撃を行ったのですか？",
+          "t": 898.87
+        },
+        {
+          "speaker": "Alex",
+          "en": "Houthi military spokesman Yahya Saree stated the strike was retaliation for Saudi coalition air attacks against fuel facilities in Sanaa. The Houthis had warned tower employees to evacuate a day earlier and had threatened to hit landmark buildings and Aramco headquarters.",
+          "ja": "フーシ派軍事報道官のYahya Saree氏は、この攻撃はサナアの燃料施設に対するサウジ連合軍の空爆への報復であると述べました。フーシ派は前日にタワーの従業員に退去を警告しており、ランドマークビルやAramco本社を攻撃すると脅迫していました。",
+          "t": 905.54
+        },
+        {
+          "speaker": "Alex",
+          "en": "Gulf Cooperation Council officials strongly condemned the strike as an act of terrorism. In short, this direct hit on a Riyadh commercial landmark marks a dangerous escalation in regional cross-border warfare.",
+          "ja": "湾岸協力会議の高官はこの攻撃をテロ行為として強く非難しました。要するに、リヤドの商業ランドマークへのこの直撃は、地域における越境武力衝突の危険なエスカレーションを示しています。",
+          "t": 923.4
+        }
+      ],
+      "lang": "en",
+      "t": 874.51
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "サウジアラビアの首都リヤドで、イエメンの反政府勢力フーシ派の無人機が有名高層ビル「アル・ファイサリヤ・タワー」に衝突し、軽微な損害を与えました。けが人は報告されていませんが、フーシ派は空爆への報復を主張しています。湾岸主要都市の民間施設が直接標的とされたことで、地域情勢の緊張が一段と高まっています。",
+          "en": "",
+          "lang": "ja",
+          "t": 937.92
+        }
+      ],
+      "t": 937.92
+    },
+    {
+      "kind": "world",
+      "heading_en": "Armed Attacks Hamper Ebola Response in DR Congo, WHO Warns",
+      "heading_ja": "WHO、武装攻撃がコンゴのエボラ封じ込めを阻害と警告",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "The World Health Organization warns that escalating violence in the Democratic Republic of the Congo is severely sabotaging efforts to contain a deadly Ebola outbreak.",
+          "ja": "世界保健機関（WHO）は、コンゴ民主共和国で激化する暴力行為が、致死性のエボラ出血熱の封じ込め活動を深刻に妨害していると警告しました。",
+          "t": 963.34
+        },
+        {
+          "speaker": "Alex",
+          "en": "WHO Director-General Tedros Adhanom Ghebreyesus announced that two logistics workers transporting vital medical supplies were killed in an armed ambush in the eastern provinces.",
+          "ja": "WHOのTedros事務局長は、東部州で極めて重要な医療物資を輸送していた物流作業員2名が武装待ち伏せ攻撃によって殺害されたと発表しました。",
+          "t": 974.69
+        },
+        {
+          "speaker": "Mika",
+          "en": "How dangerous is this current outbreak, and why is containment so difficult?",
+          "ja": "今回の流行はどれほど危険で、なぜ封じ込めがこれほど難しいのですか？",
+          "t": 986.64
+        },
+        {
+          "speaker": "Alex",
+          "en": "This is the fastest-growing Ebola outbreak on record, causing over 12,000 infections and more than 6,000 deaths. It is driven by the rare Bundibugyo strain, which currently has no approved commercial vaccine or medical treatment.",
+          "ja": "これは記録上最も急速に拡大しているエボラの流行であり、1万2000人以上の感染者と6000人以上の死者を出しています。承認された市販ワクチンや治療法が現時点で存在しない、希少なブンディブギョ株によって引き起こされています。",
+          "t": 992.61
+        },
+        {
+          "speaker": "Alex",
+          "en": "Relentless armed fighting across Ituri and North Kivu forces medical teams to restrict movements and pull out of vulnerable communities. In short, violence against healthcare workers threatens to push this unprecedented health crisis completely out of control.",
+          "ja": "イトゥリ州や北キブ州で続く激しい武力衝突により、医療チームは移動を制限され、脆弱な地域からの撤退を余儀なくされています。要するに、医療従事者への暴力行為は、この前例のない保健危機を完全に制御不能に陥らせる恐れがあります。",
+          "t": 1007.63
+        }
+      ],
+      "lang": "en",
+      "t": 963.34
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "WHOのTedros事務局長は、コンゴ民主共和国東部でエボラ支援物資を運ぶ作業員2名が武装勢力に殺害されたと発表しました。感染者1万2000人、死者6000人を超える過去最悪ペースの流行が続く中、医療スタッフへの治安脅威が封じ込め活動を危機に陥れています。国際的な保健安全保障上の重大な危機です。",
+          "en": "",
+          "lang": "ja",
+          "t": 1024.47
+        }
+      ],
+      "t": 1024.47
+    },
+    {
+      "kind": "ceo_watch",
+      "heading_en": "CEO Watch: Intel, Micron, and Universal Music",
+      "heading_ja": "CEOウォッチ：Intel、Micron、Universal Music",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In CEO Watch, Intel Chief Financial Officer David Zinsner clarified Intel's cash situation, saying: 'We do not need to raise money.' But he noted customer equity interest could be appealing.",
+          "ja": "CEOウォッチです。IntelのDavid Zinsner CFOは「当社には資金調達の必要はありません」と財務の健全性を強調しつつ、顧客による出資の提案は魅力的になり得ると述べました。",
+          "t": 1049.58
+        },
+        {
+          "speaker": "Alex",
+          "en": "At Micron, Chief Executive Sanjay Mehrotra explained their smartphone exit: 'Last year we de-emphasized mobile NAND, and we are pretty much out of mobile NAND at this time.'",
+          "ja": "MicronのSanjay Mehrotra CEOはスマホ撤退について、「昨年モバイルNANDの優先度を下げ、現時点でほぼ撤退しました」と語りました。",
+          "t": 1062.29
+        },
+        {
+          "speaker": "Alex",
+          "en": "And Universal Music Group Chief Digital Officer Michael Nash praised YouTube's new rules: 'YouTube is taking a very meaningful step by excluding fully AI-generated tracks from subscription payouts.'",
+          "ja": "そしてUniversal Music GroupのMichael Nash CDOは、「YouTubeが完全AI生成曲を収益分配から除外したことは極めて意義深い一歩です」と評価しました。",
+          "t": 1074.0
+        }
+      ],
+      "lang": "en",
+      "t": 1049.58
+    },
+    {
+      "kind": "phrase",
+      "heading_en": "Phrase of the Day: Stopped Short Of",
+      "heading_ja": "今日のフレーズ：stopped short of（〜することまではしなかった）",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "en": "Today's phrase is: stopped short of.",
+          "ja": "今日のフレーズは、stopped short of です。",
+          "t": 1087.63
+        },
+        {
+          "speaker": "Mika",
+          "en": "To stop short of something means you decided not to go that far. You took an action, but you held back from a more extreme step.",
+          "ja": "stop short of somethingとは、そこまでは行かないと決めること、つまりある行動は取ったものの、より極端な措置は控えたことを意味します。",
+          "t": 1090.58
+        },
+        {
+          "speaker": "Mika",
+          "en": "In our music story, YouTube demonetized AI songs, but stopped short of removing them from the platform.",
+          "ja": "本日の音楽のニュースでは、YouTubeはAI楽曲の収益化を停止しましたが、プラットフォームからの削除まではしませんでした。",
+          "t": 1097.99
+        },
+        {
+          "speaker": "Mika",
+          "en": "Another example: The company cut travel budgets, but stopped short of firing employees.",
+          "ja": "別の例文です。「その会社は出張旅費を削減しましたが、従業員の解雇にまでは踏み切りませんでした。」",
+          "t": 1104.18
+        }
+      ],
+      "lang": "en",
+      "t": 1087.63
+    },
+    {
+      "kind": "outro",
+      "heading_en": "Sign-off",
+      "heading_ja": "番組の終わりのご挨拶",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Technology regulations, semiconductor investments, and artificial intelligence continue to reshape our digital tools and global markets every single day.",
+          "ja": "テクノロジーの規制、半導体への投資、そして人工知能は、毎日私たちのデジタルツールや世界市場を大きく塗り替えています。",
+          "t": 1109.6
+        },
+        {
+          "speaker": "Alex",
+          "en": "Thank you very much for listening to Commute News this morning. Have a safe, productive journey, and we will see you right here on tomorrow's commute.",
+          "ja": "今朝もCommute Newsをお聴きいただき誠にありがとうございました。どうぞ安全で実りある通勤を。また明日の通勤時間にここでお会いしましょう。",
+          "t": 1118.22
+        }
+      ],
+      "lang": "en",
+      "t": 1109.6
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "outro",
+      "heading_en": "Japanese",
+      "heading_ja": "日本語",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "以上、Commute Newsでした。今週も気をつけて、いってらっしゃい。",
+          "en": "",
+          "lang": "ja",
+          "t": 1126.69
+        }
+      ],
+      "t": 1126.69
+    }
+  ],
+  "stories": [
+    {
+      "title_en": "WhatsApp Rolls Out Third-Party Group Chats in Europe Under DMA",
+      "title_ja": "WhatsApp、欧州デジタル市場法に基づき他社アプリとのグループチャットを解禁",
+      "summary_ja": "MetaはEUのデジタル市場法（DMA）の要件に従い、欧州のWhatsAppユーザーを対象に他社メッセージアプリとのグループチャット機能の展開を開始しました。最初の提携アプリはBalsioで、同水準のエンドツーエンド暗号化を維持しつつ、写真や音声の共有が可能です。利用は完全に任意となっており、設定でいつでもオン・オフが切り替えられます。",
+      "why_ja": "巨大テック企業のメッセージングにおける閉鎖的な囲い込みを打破し、異なるサービス間の相互接続を義務付ける独占禁止規制の実効性を示す重要な転換点です。",
+      "section": "tech",
+      "topic_key": "meta-whatsapp-dma-group-interoperability",
+      "companies": [
+        "Meta",
+        "WhatsApp",
+        "Balsio"
+      ],
+      "sources": [
+        {
+          "publisher": "Meta Newsroom",
+          "title": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
+          "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/"
+        }
+      ]
+    },
+    {
+      "title_en": "YouTube Strips AI-Generated Music of Royalty Payouts and Adds Voice Shield",
+      "title_ja": "YouTube、完全生成AI楽曲を収益分配から除外し歌声の模倣検知を導入",
+      "summary_ja": "YouTubeは、完全にAIによって生成された楽曲をサブスクリプション収益（YouTube MusicやPremium）の分配対象から除外する新方針を発表しました。楽曲自体の削除は行わないものの、人間のクリエイターに対価を優先配分する狙いがあります。あわせてアーティストが自身の歌声を模倣したAI音声を検知し削除要請できるツールも公開しました。",
+      "why_ja": "AI生成コンテンツの氾濫から人間のアーティストの著作権と収益プールを守る業界標準の確立につながる動きです。",
+      "section": "tech",
+      "topic_key": "youtube-ai-music-demonetization-royalties",
+      "companies": [
+        "Google",
+        "YouTube",
+        "Universal Music Group",
+        "Tidal",
+        "Deezer"
+      ],
+      "sources": [
+        {
+          "publisher": "The Verge",
+          "title": "YouTube is demonetizing AI music",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+        }
+      ]
+    },
+    {
+      "title_en": "Intel Foundry Customers Weigh Direct Equity Stakes to Lock In Chip Capacity",
+      "title_ja": "Intelの受託製造顧客、将来の生産枠確保のため出資を検討",
+      "summary_ja": "IntelのDavid Zinsner CFOは、ファウンドリ事業の一部の顧客が、将来の先端半導体の製造枠を確保するためにIntelへの直接出資を検討していることを明らかにしました。Intelは手元に十分な流動性資金があるため緊急の資金調達は不要としながらも、魅力的な条件であれば応じる姿勢を示しています。Intelは2026年に約200億ドルの設備投資を計画しています。",
+      "why_ja": "先端半導体の製造能力が世界的に逼迫する中、顧客企業が巨額投資を共同負担して生産枠を確実に押さえるという新たなビジネスモデルの台頭を示唆しています。",
+      "section": "tech",
+      "topic_key": "intel-foundry-customer-equity-investments",
+      "companies": [
+        "Intel",
+        "TSMC",
+        "Samsung"
+      ],
+      "sources": [
+        {
+          "publisher": "Tom's Hardware",
+          "title": "Intel Foundry customers mulling equity investments, CFO reveals",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered"
+        }
+      ]
+    },
+    {
+      "title_en": "California Mandates Live Human Customer Support Over AI Chatbots by 2027",
+      "title_ja": "カリフォルニア州、2027年よりAIチャットボットに代わる人間の対応を企業に義務付け",
+      "summary_ja": "カリフォルニア州で新法が成立し、2027年1月1日より売上高5億ドル以上の大企業に対し、顧客からの要求後15分以内の人間対応または1営業日以内の通話予約を義務付けます。企業がチャットボットを人間と偽ることは禁止され、AIであることの明示が求められます。チャットボットのループ対応に対する消費者の強い不満を受けた立法です。",
+      "why_ja": "顧客対応窓口を生成AIへ全面的に自動化する企業への法規制として全米初であり、今後のグローバルな消費者保護基準に影響を与える可能性があります。",
+      "section": "tech",
+      "topic_key": "california-ai-customer-service-human-mandate",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "Ars Technica",
+          "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+          "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
+        }
+      ]
+    },
+    {
+      "title_en": "Micron Exits Smartphone Storage to Focus Manufacturing on AI Data Centers",
+      "title_ja": "Micron、スマホ向けNANDストレージから撤退しAIデータセンター需要に集中",
+      "summary_ja": "Micron TechnologyのSanjay Mehrotra CEOは、スマートフォン向け3D NANDフラッシュ事業からほぼ完全に撤退したと発表しました。AIデータセンター向けの企業用SSDの需要急増と高い利益率を背景に、限られた製造能力をサーバー向けストレージへ全面再配分しています。なお、スマホ向け高速DRAMの供給は継続されます。",
+      "why_ja": "AIインフラへの爆発的需要が半導体工場の供給能力を奪い、民生用スマートフォンのサプライチェーン集約を加速させる構造変化を示しています。",
+      "section": "tech",
+      "topic_key": "micron-mobile-nand-exit-datacenter-focus",
+      "companies": [
+        "Micron",
+        "Samsung",
+        "SK hynix",
+        "Kioxia",
+        "Apple"
+      ],
+      "sources": [
+        {
+          "publisher": "Tom's Hardware",
+          "title": "Micron exits mobile NAND storage business for smartphones after dropping its Crucial retail sales",
+          "url": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6"
+        },
+        {
+          "publisher": "Yahoo Finance",
+          "title": "Micron Technology (MU) Leaves Mobile NAND To Focus On AI Data Center SSDs",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT2EwM3pDN1Q3a1JDUWVOZnJyTTJuWXhDQVA1QzRTSHZlMkpNOXFaU0ZWMEFSRm5nR1J3RENFUG1vaEg1ZU9ZR0tlT1ZkVGpXSnJfWDM4TUJaTjJndy1ibDM0bGZzWDJUNmM5YXptQXhMcWxVNHZHQTlYOWpjZFl2bHpoWF9UTlFLeHFtbkx2X0hNMmhreFNPamVFQk9fN1E?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Hackers Exploit Zero-Day Vulnerabilities in OpenEMR Healthcare Software",
+      "title_ja": "電子カルテOpenEMRのゼロデイ脆弱性を突くサイバー攻撃が急増",
+      "summary_ja": "広く利用されているオープンソース電子カルテOpenEMRにおいて、公開からわずか24時間で脆弱性を突く自動攻撃が開始されたことが判明しました。攻撃者はデータベース認証情報を窃取し、サーバーを遠隔制御するバックドアを設置しています。セキュリティ研究者は患者の機密医療記録を守るため、最新版8.5.0への即時更新を呼びかけています。",
+      "why_ja": "地域医療やクリニックの基幹となる電子カルテが標的となっており、医療情報セキュリティの管理体制および迅速なパッチ適用の重要性を浮き彫りにしています。",
+      "section": "health",
+      "topic_key": "openemr-cyberattacks-vulnerability-exploit",
+      "companies": [
+        "VulnCheck"
+      ],
+      "sources": [
+        {
+          "publisher": "The Register",
+          "title": "Attackers batter open source medical record system a day after bugs disclosed",
+          "url": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810"
+        }
+      ]
+    },
+    {
+      "title_en": "Eisenkot Reaches Coalition Deal to Form Israeli Government and Unseat Netanyahu",
+      "title_ja": "イスラエルでアイゼンコット氏が連立政権合意、ネタニヤフ政権終焉へ",
+      "summary_ja": "イスラエルの野党ヤシャール党のGadi Eisenkot党首は、大統領に対し新政権樹立に必要な連立合意に達したと報告しました。元首相Naftali Bennett氏の会派から6名が離脱合流したことで膠着状態が打破されました。議会での信任投票を経て発足すれば、長年続いたBenjamin Netanyahu首相の長期政権に終止符が打たれます。",
+      "why_ja": "中東情勢の緊張が続く中、イスラエルの対外外交方針や安全保障戦略の重大な転換点となる可能性があります。",
+      "section": "world",
+      "topic_key": "israel-eisenkot-coalition-netanyahu",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
+          "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Eisenkot announces new government in Israel",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss"
+        },
+        {
+          "publisher": "NPR",
+          "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Israel coalition live: Eisenkot reaches agreement to form new government",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
+          "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "title_en": "Houthi Drone Strikes Landmark Riyadh Skyscraper in Direct Cross-Border Hit",
+      "title_ja": "イエメンのフーシ派ドローンがサウジ首都リヤドの高層タワーを直撃",
+      "summary_ja": "イエメンの反政府勢力フーシ派が発射した無人ドローンが、サウジアラビアの首都リヤドにあるアル・ファイサリヤ・タワーを直撃しました。ガラス張りの外壁に軽微な被害が出たものの、負傷者は報告されていません。フーシ派はサナアへの空爆に対する報復と主張しており、事前に退去警告を出していました。",
+      "why_ja": "サウジ首都中枢の民間シンボル施設が直接被弾したことで、湾岸地域の商業およびエネルギーインフラへの地政学リスクが再燃しています。",
+      "section": "world",
+      "topic_key": "houthi-drone-strike-riyadh-skyscraper",
+      "companies": [
+        "Aramco"
+      ],
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Houthi drone strikes iconic Riyadh tower",
+          "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss"
+        },
+        {
+          "publisher": "NPR",
+          "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+        }
+      ]
+    },
+    {
+      "title_en": "WHO Warns DRC Violence Is Paralyzing Ebola Containment as Aid Workers Killed",
+      "title_ja": "WHO、武装襲撃による作業員殺害でコンゴのエボラ封じ込めが危機と警告",
+      "summary_ja": "世界保健機関（WHO）のテドロス事務局長は、コンゴ民主共和国東部でエボラ支援物資を輸送していた作業員2名が武装襲撃により殺害されたと発表しました。感染者1万2000人以上、死者6000人を超える過去最悪ペースの流行が続く中、激化する戦闘と医療従事者への攻撃が封じ込め活動を麻痺させています。",
+      "why_ja": "承認されたワクチンがないブンディブギョ株の流行下で現場対応が阻害されており、国際的な感染拡大防止に向けた治安確保が急務となっています。",
+      "section": "world",
+      "topic_key": "dr-congo-ebola-outbreak-who-violence-alert",
+      "companies": [
+        "WHO"
+      ],
+      "sources": [
+        {
+          "publisher": "STAT News",
+          "title": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
+          "url": "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/?utm_campaign=rss"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "NSW resident isolating as possible first Ebola case in Australia",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+          "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "interoperability",
+      "meaning_ja": "相互接続性、相互運用性",
+      "note_ja": "異なるシステムやアプリが互いに連携してデータをやり取りできる能力のこと。",
+      "example_en": "The DMA requires major platforms to allow interoperability so smaller competitors can connect."
+    },
+    {
+      "term": "opt in",
+      "meaning_ja": "参加を選択する、利用登録する",
+      "note_ja": "初期状態では不参加で、ユーザーが自分の意思で参加・有効化すること。",
+      "example_en": "Human artists who opt in can scan YouTube and flag deceptive voice copies for removal."
+    },
+    {
+      "term": "royalty payouts",
+      "meaning_ja": "著作権使用料の支払い、印税分配",
+      "note_ja": "コンテンツの再生回数などに応じて権利保持者に支払われる分配金。",
+      "example_en": "YouTube is cutting off fully AI-generated music tracks from subscription royalty payouts."
+    },
+    {
+      "term": "equity investment",
+      "meaning_ja": "株式出資、資本参加",
+      "note_ja": "会社の株式を取得する形で行う投資のこと。",
+      "example_en": "Some customers of Intel Foundry are looking at making equity investments in Intel to secure future chip production capacity."
+    },
+    {
+      "term": "capital expenditure",
+      "meaning_ja": "設備投資（CapEx）",
+      "note_ja": "工場や機械設備など、長期的な資産の購入や改良に使われる支出。",
+      "example_en": "However, Intel plans to spend about 20 billion dollars on capital expenditures in 2026."
+    },
+    {
+      "term": "enact",
+      "meaning_ja": "（法律を）成立させる、制定する",
+      "note_ja": "議会などが新しい法律を正式に通過させて有効にすること。",
+      "example_en": "California has enacted a new consumer protection law that puts strict limits on automated AI chatbots."
+    },
+    {
+      "term": "disclosure",
+      "meaning_ja": "開示、公表",
+      "note_ja": "消費者や投資家に対して重要な事実を包み隠さず知らせること。",
+      "example_en": "Also, chatbots must provide clear disclosure that they are artificially generated."
+    },
+    {
+      "term": "profit margin",
+      "meaning_ja": "利益率、マージン",
+      "note_ja": "売上高に占める利益の割合。企業の採算性を示す指標。",
+      "example_en": "Micron makes much higher profit margins on enterprise solid-state drives than on phone chips."
+    },
+    {
+      "term": "vulnerability",
+      "meaning_ja": "脆弱性、セキュリティ上の欠陥",
+      "note_ja": "プログラムやシステムにおいて、不正アクセスの原因となり得る弱点。",
+      "example_en": "Hackers started targeting software vulnerabilities just 24 hours after they were publicly disclosed."
+    },
+    {
+      "term": "coalition",
+      "meaning_ja": "連立、連立政権",
+      "note_ja": "単独過半数を持たない政党同士が組んで政府を組織すること。",
+      "example_en": "In Israel, opposition leader Gadi Eisenkot has announced the formation of a new coalition government."
+    },
+    {
+      "term": "retaliation",
+      "meaning_ja": "報復、意趣返し",
+      "note_ja": "相手から受けた攻撃や損害に対してやり返す行為。",
+      "example_en": "A Houthi spokesman claimed the attack was retaliation for recent coalition air attacks on Sanaa."
+    },
+    {
+      "term": "derail",
+      "meaning_ja": "（計画や取り組みを）脱線させる、挫折させる",
+      "note_ja": "本来順調に進むはずの計画を行き詰まらせること。",
+      "example_en": "The World Health Organization warns that rising violence in the Democratic Republic of the Congo is derailing the Ebola response."
+    }
+  ],
+  "phrase_of_the_day": {
+    "phrase": "stopped short of",
+    "meaning_ja": "〜することまではしなかった、〜の一歩手前でとどまった",
+    "example_en": "The company cut travel budgets, but stopped short of firing employees.",
+    "example_ja": "その会社は出張旅費を削減しましたが、従業員の解雇にまでは踏み切りませんでした。"
+  }
+}
