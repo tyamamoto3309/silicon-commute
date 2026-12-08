@@ -1,0 +1,1388 @@
+{
+  "date": "2026-12-08",
+  "published": "2026-12-08T13:56:30+09:00",
+  "title_en": "Tesla-SpaceX Merger Ends, Chip Tool Crunch, and Epic AI Connectors",
+  "title_ja": "TeslaとSpaceXの統合断念、半導体製造装置の不足、Epicの医療AI連携",
+  "summary_ja": "TeslaとSpaceXの巨大統合交渉が企業評価額の不一致により終了し、半導体業界ではTSMCが製造装置の納入遅れを公に指摘しました。医療分野では電子カルテ大手のEpicが外部AIエージェントへの接続規格の導入を発表しました。世界情勢では日本の実質GDP改定値の下方修正や、英国の16歳未満を対象としたSNS規制方針が注目されています。",
+  "duration": 1227.4,
+  "audio": {
+    "file": "2026-12-08.mp3",
+    "bytes": 9819838,
+    "release_tag": "ep-2026-12-08"
+  },
+  "word_count": 2266,
+  "ja_chars": 1062,
+  "hosts": [
+    "Alex",
+    "Mika"
+  ],
+  "models": {
+    "select": "gemini-3.8-flash",
+    "write": "gemini-3.8-flash",
+    "revise": "gemini-3.8-flash",
+    "tts": "gemini-3.8-flash-tts"
+  },
+  "segments": [
+    {
+      "kind": "intro",
+      "heading_en": "Tuesday Morning Headlines",
+      "heading_ja": "火曜朝のヘッドライン",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Good morning! It is Tuesday, December 8, and you are listening to Commute News. I am Alex, and with me as always is Mika.",
+          "ja": "おはようございます！12月8日火曜日、Commute Newsをお届けします。Alexです。そしていつものようにMikaと一緒にお送りします。",
+          "t": 0.0
+        },
+        {
+          "speaker": "Mika",
+          "en": "Good morning, Alex, and good morning to everyone commuting right now! What big stories are leading our news today?",
+          "ja": "Alex、おはようございます。そして今通勤中の皆さん、おはようございます！今日のトップニュースは何でしょうか？",
+          "t": 7.55
+        },
+        {
+          "speaker": "Alex",
+          "en": "We have huge headlines in technology, healthcare, and global politics.",
+          "ja": "テクノロジー、医療、そして国際政治で大きなヘッドラインが入っています。",
+          "t": 14.74
+        },
+        {
+          "speaker": "Alex",
+          "en": "First, Tesla and SpaceX have officially terminated their multi-trillion-dollar merger negotiations.",
+          "ja": "まず、TeslaとSpaceXが数兆ドル規模の合併交渉を正式に打ち切りました。",
+          "t": 19.65
+        },
+        {
+          "speaker": "Mika",
+          "en": "We also have updates on global chip manufacturing, hospital software systems, and new digital safety rules.",
+          "ja": "さらに、世界的な半導体製造、病院のソフトウェアシステム、そして新たなデジタル安全規制に関する最新情報もあります。",
+          "t": 26.07
+        },
+        {
+          "speaker": "Alex",
+          "en": "Let us get right into the details of each story.",
+          "ja": "それでは、各ニュースの詳細に迫っていきましょう。",
+          "t": 32.89
+        }
+      ],
+      "lang": "en",
+      "t": 0.0
+    },
+    {
+      "kind": "story",
+      "heading_en": "Tesla and SpaceX End Merger Talks",
+      "heading_ja": "TeslaとSpaceXが合併交渉を終了",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our top tech story centers on Elon Musk's two biggest companies, Tesla and SpaceX.",
+          "ja": "トップのテックニュースは、Elon Musk氏の2大企業であるTeslaとSpaceXに関するものです。",
+          "t": 36.67
+        },
+        {
+          "speaker": "Alex",
+          "en": "On Monday, Tesla disclosed in a regulatory filing that negotiations to merge with SpaceX have officially ended.",
+          "ja": "月曜日、Teslaは規制当局への提出書類で、SpaceXとの合併交渉が正式に終了したことを明らかにしました。",
+          "t": 42.2
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why did these two massive companies decide to walk away from the deal?",
+          "ja": "なぜこの2つの巨大企業は取引から手を引くことを決めたのですか？",
+          "t": 49.24
+        },
+        {
+          "speaker": "Alex",
+          "en": "The special board committees representing both companies could not reach an agreement on business terms, especially corporate valuation.",
+          "ja": "両社の取締役会を代表する特別委員会が、事業条件、特に企業評価額について合意に達することができませんでした。",
+          "t": 54.15
+        },
+        {
+          "speaker": "Alex",
+          "en": "Valuation means deciding exactly how much each company is worth in stock and cash.",
+          "ja": "評価額とは、株式や現金で各企業が正確にどれほどの価値を持つかを決めることです。",
+          "t": 62.48
+        },
+        {
+          "speaker": "Alex",
+          "en": "Because they failed to agree, Tesla dissolved the special board committee it created in October and dismissed its advisors.",
+          "ja": "合意に至らなかったため、Teslaは10月に設置した取締役会の特別委員会を解散し、アドバイザーを解任しました。",
+          "t": 68.01
+        },
+        {
+          "speaker": "Mika",
+          "en": "How big would this combined company have been?",
+          "ja": "もし統合していたら、どれほどの規模の企業になっていたのでしょうか？",
+          "t": 75.67
+        },
+        {
+          "speaker": "Alex",
+          "en": "The proposed all-stock deal would have combined SpaceX, valued at 1.8 trillion dollars, and Tesla, valued at 1.62 trillion dollars.",
+          "ja": "提案されていた全株式での取引は、評価額1兆8000億ドルのSpaceXと1兆6200億ドルのTeslaを統合するものでした。",
+          "t": 79.34
+        },
+        {
+          "speaker": "Alex",
+          "en": "Together, they would have created a single mega-entity worth approximately 3.4 trillion dollars.",
+          "ja": "合わせると、約3兆4000億ドル相当の単一の巨大組織が誕生するはずでした。",
+          "t": 87.41
+        },
+        {
+          "speaker": "Alex",
+          "en": "Musk wanted to unite his electric car, humanoid robot, satellite network, and rocket projects under one roof.",
+          "ja": "Musk氏は、電気自動車、人型ロボット、衛星網、ロケット事業を1つの傘下に集約することを望んでいました。",
+          "t": 93.66
+        },
+        {
+          "speaker": "Mika",
+          "en": "Were there regulatory obstacles beyond the price disagreements?",
+          "ja": "価格の不一致以外にも規制上の障害はあったのですか？",
+          "t": 100.6
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. A merger would have raised serious defense complications, potentially forcing Tesla to divest its operations in China due to SpaceX's sensitive military contracts with the United States government.",
+          "ja": "はい。合併は防衛上の深刻な複雑さを招き、SpaceXが米国政府と機密性の高い軍事契約を結んでいるため、Teslaが中国事業の売却を迫られる可能性がありました。",
+          "t": 105.15
+        },
+        {
+          "speaker": "Mika",
+          "en": "How did investors react to the news on Wall Street?",
+          "ja": "ウォール街の投資家はこのニュースにどう反応しましたか？",
+          "t": 116.89
+        },
+        {
+          "speaker": "Alex",
+          "en": "Tesla shares dropped by about 9% to 10% after the announcement, while SpaceX stock edged up about 1.5%.",
+          "ja": "発表後、Tesla株は約9%から10%下落した一方、SpaceX株は約1.5%わずかに上昇しました。",
+          "t": 120.82
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in summary, valuation disputes and complex regulatory hurdles have permanently shelved the largest tech consolidation in history.",
+          "ja": "要するに、評価額の対立と複雑な規制の壁によって、史上最大のテック統合が完全に棚上げされたわけですね。",
+          "t": 127.44
+        },
+        {
+          "speaker": "Alex",
+          "en": "That is right. Both companies will continue pursuing artificial intelligence and manufacturing on separate corporate balance sheets.",
+          "ja": "その通りです。両社は別々の企業財務の中で、人工知能と製造の開発を継続していくことになります。",
+          "t": 135.61
+        }
+      ],
+      "lang": "en",
+      "t": 36.67
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "日本語でおさらいします。TeslaとSpaceXは企業評価額の算定で折り合えず、推定3.4兆ドル規模の合併交渉を正式に終了しました。10月に設置された特別委員会は解散され、発表を受けてTeslaの株価は約9%下落しました。",
+          "en": "",
+          "lang": "ja",
+          "t": 144.18
+        }
+      ],
+      "t": 144.18
+    },
+    {
+      "kind": "story",
+      "heading_en": "LG Energy Solution Hit by Cyberattack",
+      "heading_ja": "LG Energy Solutionにサイバー攻撃",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Next, a major cybersecurity incident has disrupted global electric vehicle manufacturing.",
+          "ja": "次は、世界的な電気自動車の製造を混乱させた大規模なサイバーセキュリティ事件についてです。",
+          "t": 162.43
+        },
+        {
+          "speaker": "Alex",
+          "en": "South Korean battery manufacturer LG Energy Solution had to pause production across all 15 of its factories worldwide after detecting an external cyber intrusion early Sunday.",
+          "ja": "韓国の電池メーカーLG Energy Solutionは、日曜未明に外部からのサイバー侵入を検知した後、世界15カ所すべての工場で生産停止を余儀なくされました。",
+          "t": 168.84
+        },
+        {
+          "speaker": "Mika",
+          "en": "How large of a financial impact does this shutdown represent for the company?",
+          "ja": "この操業停止は、同社にとってどれほどの金銭的影響をもたらすのでしょうか？",
+          "t": 180.08
+        },
+        {
+          "speaker": "Alex",
+          "en": "The halted manufacturing sites account for roughly 5.8 billion dollars in annual revenue, which represents about 32.4% of the firm's total yearly sales.",
+          "ja": "停止した製造拠点は年間約58億ドルの売上高を占めており、これは同社の年間総売上の約32.4%に相当します。",
+          "t": 185.81
+        },
+        {
+          "speaker": "Mika",
+          "en": "Which automotive brands depend directly on batteries from these plants?",
+          "ja": "これらの工場のバッテリーに直接依存している自動車ブランドはどこですか？",
+          "t": 195.76
+        },
+        {
+          "speaker": "Alex",
+          "en": "LG Energy Solution is a primary tier-one supplier for major global automakers, most notably General Motors and Tesla.",
+          "ja": "LG Energy Solutionは世界的な主要自動車メーカー、特にGeneral MotorsやTeslaにとっての第1次サプライヤーです。",
+          "t": 201.16
+        },
+        {
+          "speaker": "Alex",
+          "en": "Any prolonged factory outage risks causing immediate assembly delays for electric cars in North America and overseas.",
+          "ja": "工場の操業停止が長引けば、北米や海外でのEV組み立てラインに即座に遅れが生じるリスクがあります。",
+          "t": 209.14
+        },
+        {
+          "speaker": "Mika",
+          "en": "How quickly has the manufacturer managed to recover its assembly lines?",
+          "ja": "同社はどれくらいの早さで組み立てラインを復旧させているのですか？",
+          "t": 217.12
+        },
+        {
+          "speaker": "Alex",
+          "en": "Recovery moved quickly. By Monday afternoon, seven factories located in the United States—across Michigan, Arizona, Tennessee, Ohio, and Georgia—had resumed partial operations.",
+          "ja": "復旧は迅速に進みました。月曜午後までに、ミシガン、アリゾナ、テネシー、オハイオ、ジョージアにある米国内の7工場が部分的な稼働を再開しました。",
+          "t": 222.51
+        },
+        {
+          "speaker": "Alex",
+          "en": "By Tuesday morning, 13 of the 15 global production sites had completed system recovery and restarted output.",
+          "ja": "そして火曜朝までに、世界15の生産拠点のうち13拠点がシステム復旧を完了し、生産を再開しました。",
+          "t": 233.81
+        },
+        {
+          "speaker": "Alex",
+          "en": "Meanwhile, IT subsidiary LG CNS reported that its virtual desktop environments detected the initial breach, but confirmed no personal or customer data was compromised.",
+          "ja": "一方、IT子会社のLG CNSは自社の仮想デスクトップ環境で最初の侵入を検知したものの、個人情報や顧客情報の流出は確認されなかったと報告しました。",
+          "t": 241.29
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in brief, a fast IT response helped prevent lasting factory damage, but the incident highlights how fragile industrial supply networks remain.",
+          "ja": "要するに、迅速なIT対応によって長期的な工場被害は防げたものの、この事件は産業サプライチェーンがいかに脆弱であるかを浮き彫りにしたわけですね。",
+          "t": 252.08
+        },
+        {
+          "speaker": "Alex",
+          "en": "Precisely. Industrial networks are critical targets, and factory downtime can immediately disrupt international vehicle supply chains.",
+          "ja": "まさにその通りです。産業ネットワークは重大な標的であり、工場の稼働停止は国際的な自動車供給網を即座に混乱させかねません。",
+          "t": 261.69
+        }
+      ],
+      "lang": "en",
+      "t": 162.43
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "LG Energy Solutionがサイバー攻撃を受け、世界15カ所の電池工場で生産を一時停止しました。同社はTeslaやGMの主要サプライヤーで、影響額は売上の約32.4%にあたる58億ドルに達しましたが、火曜朝までに13拠点が復旧しています。",
+          "en": "",
+          "lang": "ja",
+          "t": 270.63
+        }
+      ],
+      "t": 270.63
+    },
+    {
+      "kind": "story",
+      "heading_en": "TSMC Points to Tool Shortages for Chip Bottleneck",
+      "heading_ja": "TSMC、半導体不足の原因に製造装置の遅れを指摘",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our third story highlights growing friction inside the global semiconductor supply chain.",
+          "ja": "3つ目のニュースは、世界の半導体サプライチェーン内部で高まる摩擦に焦点を当てます。",
+          "t": 291.3
+        },
+        {
+          "speaker": "Alex",
+          "en": "At a groundbreaking event for Fab 21 Phase 5 in Arizona, TSMC Chairman and CEO C.C. Wei delivered an unusually direct message to his audience.",
+          "ja": "アリゾナ州で行われたFab 21第5期の起工式で、TSMCのC.C. Wei会長兼CEOが聴衆に向けて異例の直接的なメッセージを送りました。",
+          "t": 297.73
+        },
+        {
+          "speaker": "Alex",
+          "en": "He told visiting chip customers that TSMC has no extra silicon wafers to share with them, and he put the blame squarely on toolmakers.",
+          "ja": "彼は来訪したチップ顧客に対し、TSMCには分け与える余剰のシリコンウエハーがないと伝え、その責任はひとえに製造装置メーカーにあると名指ししました。",
+          "t": 307.15
+        },
+        {
+          "speaker": "Mika",
+          "en": "Did he name specific manufacturing equipment companies during his speech?",
+          "ja": "彼はスピーチの中で具体的な装置メーカーの名前を挙げたのですか？",
+          "t": 316.12
+        },
+        {
+          "speaker": "Alex",
+          "en": "He certainly did. Wei singled out ASML Chief Executive Christophe Fouquet, telling the audience to remember his face.",
+          "ja": "まさにその通りです。Wei氏はASMLのChristophe Fouquet最高経営責任者を名指しし、彼の顔を覚えておくよう聴衆に言いました。",
+          "t": 321.64
+        },
+        {
+          "speaker": "Alex",
+          "en": "He also identified senior executives from Lam Research and Applied Materials, telling customers not to squeeze TSMC, but to talk to the equipment makers instead.",
+          "ja": "彼はまた、Lam ResearchやApplied Materialsの幹部も名指しし、TSMCを締め上げるのではなく、装置メーカーと直接交渉するよう顧客に告げました。",
+          "t": 329.65
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why are equipment vendors struggling so much to deliver machines on time?",
+          "ja": "なぜ装置ベンダーは機械を納期通りに納品するのにこれほど苦労しているのですか？",
+          "t": 340.14
+        },
+        {
+          "speaker": "Alex",
+          "en": "Semiconductor manufacturing tools require intricate parts from hundreds of secondary suppliers, making it difficult to ramp up production quickly.",
+          "ja": "半導体製造装置は何百社もの下請け部品を必要とする複雑なものであり、急速な増産が非常に困難だからです。",
+          "t": 345.67
+        },
+        {
+          "speaker": "Alex",
+          "en": "Dutch lithography giant ASML ended 2025 with an order backlog of 38.8 billion euros, warning that machine supplies will lag customer demand through 2028.",
+          "ja": "オランダの露光装置大手ASMLは2025年末時点で388億ユーロの受注残を抱え、装置供給が2028年まで顧客需要に追いつかないと警告しています。",
+          "t": 355.31
+        },
+        {
+          "speaker": "Alex",
+          "en": "Applied Materials also carries a 15 billion dollar backlog, while Lam Research holds over 2.6 billion dollars in deferred revenue.",
+          "ja": "Applied Materialsも150億ドルの受注残を抱えており、Lam Researchは26億ドル以上の前受収益を計上しています。",
+          "t": 365.35
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, the key takeaway is that the global AI compute bottleneck is being caused by machinery production, not fab construction.",
+          "ja": "つまり重要なポイントは、世界のAI計算能力のボトルネックは工場の建設ではなく、製造機械の生産遅延によって引き起こされているということですね。",
+          "t": 374.1
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly. Foundries can build cleanrooms, but they cannot process wafers without complex lithography tools delivered on schedule.",
+          "ja": "その通りです。ファウンドリはクリーンルームを建設できても、複雑な露光装置が予定通り納入されなければウエハーを加工することはできません。",
+          "t": 382.5
+        }
+      ],
+      "lang": "en",
+      "t": 291.3
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "TSMCのC.C. Wei CEOはアリゾナでの式典で、ウエハー不足の原因はASMLなどの製造装置の納入遅れにあると公に指摘しました。ASMLの受注残は388億ユーロに達しており、AI需要に装置生産が追いつかない現状が鮮明になっています。",
+          "en": "",
+          "lang": "ja",
+          "t": 391.13
+        }
+      ],
+      "t": 391.13
+    },
+    {
+      "kind": "story",
+      "heading_en": "China Drafts Export Rules on Memory Chip Tech",
+      "heading_ja": "中国、メモリ半導体技術の輸出規制案を発表",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our fourth story covers significant semiconductor trade policy developments coming out of Beijing.",
+          "ja": "4つ目のニュースは、北京から出された半導体貿易政策に関する重大な動きを取り上げます。",
+          "t": 410.66
+        },
+        {
+          "speaker": "Alex",
+          "en": "China has published draft export control regulations that would mandate government approval to export proprietary 3D NAND flash memory design and wafer-bonding techniques.",
+          "ja": "中国は、独自の3D NANDフラッシュメモリ設計およびウエハー接合技術の輸出に政府の承認を義務付ける輸出管理規制案を公表しました。",
+          "t": 417.6
+        },
+        {
+          "speaker": "Mika",
+          "en": "What specific technological know-how is targeted under these proposed restrictions?",
+          "ja": "この提案された規制の下で、どのような特定の技術ノウハウが標的にされているのですか？",
+          "t": 428.65
+        },
+        {
+          "speaker": "Alex",
+          "en": "The draft targets wafer-bonding architectures like the Xtacking method pioneered by Chinese memory manufacturer YMTC.",
+          "ja": "この草案は、中国のメモリメーカーYMTCが開発したXtacking方式のようなウエハー接合アーキテクチャを対象としています。",
+          "t": 434.74
+        },
+        {
+          "speaker": "Alex",
+          "en": "This method manufactures memory cells and logic circuitry on separate silicon wafers before fusing them together.",
+          "ja": "この手法は、メモリセルと制御ロジック回路を別々のシリコンウエハー上に製造した上で、それらを貼り合わせる技術です。",
+          "t": 442.75
+        },
+        {
+          "speaker": "Alex",
+          "en": "This bonding design is essential as flash memory architectures stack beyond 300 and 400 layers to achieve massive storage capacity for AI datacenters.",
+          "ja": "AIデータセンター向けの大容量ストレージを実現するため、フラッシュメモリが300層や400層を超えて積層化する中で、この接合設計は不可欠となっています。",
+          "t": 450.54
+        },
+        {
+          "speaker": "Mika",
+          "en": "How will this rule affect major international memory producers outside China?",
+          "ja": "この規則は中国国外の大手国際メモリメーカーにどのような影響を与えるのでしょうか？",
+          "t": 460.41
+        },
+        {
+          "speaker": "Alex",
+          "en": "South Korean memory giants Samsung Electronics and SK hynix reportedly negotiated patent licensing arrangements with YMTC to avoid legal battles over their upcoming generation of high-layer solid-state drives.",
+          "ja": "韓国のメモリ大手Samsung ElectronicsとSK hynixは、次世代の高積層SSDを巡る法的紛争を回避するため、YMTCと特許ライセンス契約を交渉したと報じられています。",
+          "t": 466.16
+        },
+        {
+          "speaker": "Alex",
+          "en": "If Beijing enacts the rule, those technology licensing agreements could require direct approval from Chinese authorities.",
+          "ja": "もし中国政府がこの規則を制定すれば、それらの技術ライセンス契約は中国当局の直接の承認が必要になる可能性があります。",
+          "t": 479.36
+        },
+        {
+          "speaker": "Alex",
+          "en": "Importantly, the proposed restrictions apply specifically to design technology and patents, leaving physical flash memory chips and completed consumer solid-state drives exempt.",
+          "ja": "重要な点として、この規制案は設計技術や特許に限定されており、物理的なフラッシュメモリチップや完成品の消費者向けSSDは対象外となっています。",
+          "t": 487.59
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, China is establishing strong intellectual property leverage over next-generation memory standards.",
+          "ja": "つまり、中国は次世代メモリの標準技術に関して強力な知的財産の影響力を築こうとしているのですね。",
+          "t": 498.98
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, exactly. It gives Beijing a powerful regulatory lever in future semiconductor negotiations with the United States and Asian partners.",
+          "ja": "その通りです。これにより中国政府は、米国やアジアの提携国との今後の半導体交渉において強力な規制手段を握ることになります。",
+          "t": 506.15
+        }
+      ],
+      "lang": "en",
+      "t": 410.66
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "中国政府は、YMTCの技術を含む3D NANDメモリのウエハー接合技術に関する輸出規制案を発表しました。完成品は対象外ですが、特許契約を結ぶ韓国のSamsung ElectronicsやSK hynixの次世代製品戦略に影響を与える可能性があります。",
+          "en": "",
+          "lang": "ja",
+          "t": 515.79
+        }
+      ],
+      "t": 515.79
+    },
+    {
+      "kind": "story",
+      "heading_en": "Tech Giants Form AI Agent Consortium",
+      "heading_ja": "米テック大手、AIエージェントの相互接続規格で連合結成",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our final enterprise tech story focuses on a major standardization alliance for artificial intelligence software.",
+          "ja": "最後のエンタープライズ・テックニュースは、人工知能ソフトウェアの大規模な標準化提携に焦点を当てます。",
+          "t": 535.87
+        },
+        {
+          "speaker": "Alex",
+          "en": "Industry leaders Nvidia, Microsoft, OpenAI, and Notion have united to launch an open industry consortium.",
+          "ja": "業界をリードするNvidia、Microsoft、OpenAI、Notionが結集し、オープンな業界コンソーシアムを立ち上げました。",
+          "t": 543.51
+        },
+        {
+          "speaker": "Alex",
+          "en": "Their joint objective is to establish universal interoperability standards for autonomous AI agents across different enterprise platforms.",
+          "ja": "彼らの共通の目的は、異なる企業向けプラットフォーム間で自律型AIエージェントが連携するための普遍的な相互運用規格を確立することです。",
+          "t": 550.72
+        },
+        {
+          "speaker": "Mika",
+          "en": "What capabilities do these autonomous AI agents actually possess in everyday business settings?",
+          "ja": "これらの自律型AIエージェントは、日常のビジネス現場で実際にどのような能力を発揮するのですか？",
+          "t": 559.74
+        },
+        {
+          "speaker": "Alex",
+          "en": "Unlike simple chatbots that merely answer questions, autonomous agents can independently carry out complex, multi-step business workflows.",
+          "ja": "単に質問に答えるだけの単純なチャットボットとは異なり、自律型エージェントは複雑で複数工程にわたる業務フローを自力で実行できます。",
+          "t": 566.39
+        },
+        {
+          "speaker": "Alex",
+          "en": "They can schedule meetings, update customer databases, and retrieve financial spreadsheets across separate corporate tools without human intervention.",
+          "ja": "人間の介入なしに、会議のスケジュール設定、顧客データベースの更新、独立した企業ツールをまたいだ財務シートの取得などを行うことができます。",
+          "t": 575.42
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is establishing an open industry standard so crucial right now?",
+          "ja": "なぜ今、オープンな業界標準を確立することがこれほど重要なのでしょうか？",
+          "t": 585.12
+        },
+        {
+          "speaker": "Alex",
+          "en": "Without common communication standards, software systems become isolated data silos, forcing businesses into proprietary walled gardens.",
+          "ja": "共通の通信規格がなければ、ソフトウェアシステムは孤立したデータのサイロとなり、企業は特定の閉ざされた環境への囲い込みを余儀なくされます。",
+          "t": 590.21
+        },
+        {
+          "speaker": "Alex",
+          "en": "This new alliance aims to act like an engineering body for agent software, allowing an agent running on Microsoft Copilot to coordinate effortlessly with Notion workspace tools.",
+          "ja": "この新連合はエージェントソフトウェアの標準化団体のように機能することを目指しており、Microsoft Copilot上で動作するエージェントがNotionのツールと円滑に連動できるようにします。",
+          "t": 599.13
+        },
+        {
+          "speaker": "Alex",
+          "en": "The group published an open letter inviting external enterprise software developers and artificial intelligence labs worldwide to adopt their technical framework.",
+          "ja": "同グループは公開書簡を発表し、世界中の外部企業向けソフトウェア開発者やAI研究所に対して、この技術仕様の採用を呼びかけました。",
+          "t": 610.32
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, the consortium wants to ensure software bots can exchange data freely rather than locking customers into one vendor.",
+          "ja": "つまり、コンソーシアムは顧客を1社に縛り付けるのではなく、ソフトウェアロボット同士が自由にデータをやり取りできるようにしたいのですね。",
+          "t": 620.68
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly. Universal protocols will prevent fragmentation and let autonomous tools collaborate smoothly across entire corporate technology stacks.",
+          "ja": "その通りです。普遍的なプロトコルによってシステムの分断が防がれ、企業全体のテクノロジースタック間で自律ツールがスムーズに連携できるようになります。",
+          "t": 628.71
+        }
+      ],
+      "lang": "en",
+      "t": 535.87
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "NvidiaやMicrosoft、OpenAI、Notionが、自律型AIエージェントの相互接続を標準化する連合を結成しました。異なるベンダーのAI同士が連携して業務を自動化できる共通規格を作り、業務ツールの分断を防ぐ狙いがあります。",
+          "en": "",
+          "lang": "ja",
+          "t": 638.07
+        }
+      ],
+      "t": 638.07
+    },
+    {
+      "kind": "health",
+      "heading_en": "Epic Opens Electronic Health Records to Outside AI",
+      "heading_ja": "Epic、電子カルテを外部AIエージェントに開放へ",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Turning now to our digital health coverage, electronic health records giant Epic Systems is fundamentally opening up its software platform.",
+          "ja": "続いてデジタルヘルスのニュースです。電子カルテ大手のEpic Systemsが、自社のソフトウェアプラットフォームを根本的に開放しようとしています。",
+          "t": 656.96
+        },
+        {
+          "speaker": "Alex",
+          "en": "Epic announced it will introduce Model Context Protocol, or MCP, server capabilities to its core software starting in the first quarter of 2027.",
+          "ja": "Epicは、2027年第1四半期から中核ソフトウェアにModel Context Protocol（MCP）サーバー機能を導入すると発表しました。",
+          "t": 666.04
+        },
+        {
+          "speaker": "Mika",
+          "en": "What exactly is the Model Context Protocol in simple terms?",
+          "ja": "Model Context Protocolとは、わかりやすく言うと具体的にどのようなものですか？",
+          "t": 675.4
+        },
+        {
+          "speaker": "Alex",
+          "en": "MCP is an open technical standard originally introduced by Anthropic that acts essentially like a universal USB port for artificial intelligence models.",
+          "ja": "MCPは元々Anthropicが導入したオープンな技術標準で、人工知能モデルにとっての万能なUSB端子のように機能するものです。",
+          "t": 680.05
+        },
+        {
+          "speaker": "Alex",
+          "en": "It gives outside software agents a structured, authenticated way to interface directly with Epic's massive clinical database.",
+          "ja": "これにより、外部のソフトウェアエージェントがEpicの膨大な臨床データベースと直接通信するための構造化された認証手順が提供されます。",
+          "t": 689.86
+        },
+        {
+          "speaker": "Mika",
+          "en": "What will third-party medical AI agents be allowed to do with patient records?",
+          "ja": "サードパーティの医療AIエージェントは、患者の記録に対してどのような操作を許可されるのですか？",
+          "t": 698.17
+        },
+        {
+          "speaker": "Alex",
+          "en": "During the initial rollout, external AI agents will have strictly read-only access to doctor notes, clinical encounter summaries, and diagnostic charts.",
+          "ja": "初期の導入期間中、外部のAIエージェントは医師のカルテ記述、診療サマリー、診断チャートへの厳格な「読み取り専用」アクセスのみが許可されます。",
+          "t": 703.87
+        },
+        {
+          "speaker": "Alex",
+          "en": "This read-only safeguard ensures patient safety and privacy while developers test their algorithms.",
+          "ja": "この読み取り専用という安全策により、開発者がアルゴリズムを検証する間、患者の安全性とプライバシーが確実に保護されます。",
+          "t": 713.68
+        },
+        {
+          "speaker": "Alex",
+          "en": "Epic also designed bidirectional connectors, allowing its internal clinical assistants, named Emmie, Art, and Penny, to reach outside applications.",
+          "ja": "Epicはまた双方向コネクタを設計し、Emmie、Art、Pennyと名付けられた社内の臨床アシスタントが外部アプリケーションへアクセスできるようにしました。",
+          "t": 720.55
+        },
+        {
+          "speaker": "Mika",
+          "en": "How does this reduce administrative stress for busy hospital doctors?",
+          "ja": "これは、多忙な病院の医師にとって事務的なストレスをどのように軽減するのでしょうか？",
+          "t": 730.07
+        },
+        {
+          "speaker": "Alex",
+          "en": "It eliminates what clinicians describe as swivel-chair work, where physicians constantly switch between different screens, portals, and windows to copy patient information.",
+          "ja": "医師が患者情報を転記するために複数の画面、ポータル、ウィンドウを絶えず行き来する、いわゆる「回転イスの作業」を解消してくれます。",
+          "t": 735.28
+        },
+        {
+          "speaker": "Alex",
+          "en": "Healthcare systems will be able to install developer-built connectors directly from the Epic Showroom marketplace starting in March 2027.",
+          "ja": "医療機関は2027年3月から、Epic Showroomというマーケットプレイスから開発者が作成したコネクタを直接導入できるようになります。",
+          "t": 746.19
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, Epic is maintaining strong security standards while letting doctors access specialized clinical tools right inside their main charts.",
+          "ja": "つまりEpicは強固な安全基準を保ちつつ、医師がメインのカルテ画面から直接、専門的な診療ツールを利用できるようにしているのですね。",
+          "t": 755.17
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. It balances rigorous medical data governance with modern software flexibility for hospitals.",
+          "ja": "はい。病院にとっての厳格な医療データ統治と、最新ソフトウェアの柔軟性を両立させる取り組みです。",
+          "t": 764.14
+        }
+      ],
+      "lang": "en",
+      "t": 656.96
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "health",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "電子カルテ大手のEpicが、2027年初頭から外部AIエージェントに診療録を開放する方針を示しました。共通接続規格MCPを採用し、当初は閲覧専用で安全性を確保しつつ、医師が別画面へ移る手間を減らす業務効率化を目指します。",
+          "en": "",
+          "lang": "ja",
+          "t": 771.35
+        }
+      ],
+      "t": 771.35
+    },
+    {
+      "kind": "world",
+      "heading_en": "Japan Downgrades Q3 GDP Contraction",
+      "heading_ja": "日本の7〜9月期GDP、マイナス0.8%へ下方修正",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Shifting to our international coverage, the Japanese government has released revised economic figures for the third quarter of 2026.",
+          "ja": "国際ニュースに移ります。日本政府は2026年第3四半期の改定経済数値を発表しました。",
+          "t": 790.36
+        },
+        {
+          "speaker": "Alex",
+          "en": "According to official Cabinet Office data, Japan's real gross domestic product contracted at an annualized rate of 0.8% between July and September.",
+          "ja": "内閣府の公式データによると、日本の実質国内総生産は7〜9月期において年率換算で0.8%の縮小となりました。",
+          "t": 799.63
+        },
+        {
+          "speaker": "Mika",
+          "en": "That contraction is noticeably worse than the preliminary reading, is it not?",
+          "ja": "その縮小幅は、速報値と比べて明らかに悪化していますよね？",
+          "t": 809.79
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, it represents a substantial downward revision from the initial estimate of a mild 0.1% decline.",
+          "ja": "はい、当初のわずか0.1%減という速報値から大幅な下方修正となりました。",
+          "t": 815.81
+        },
+        {
+          "speaker": "Alex",
+          "en": "On a quarter-on-quarter basis, total economic output fell by 0.2%.",
+          "ja": "前期比ベースでは、経済全体の生産高は0.2%減少しました。",
+          "t": 823.19
+        },
+        {
+          "speaker": "Mika",
+          "en": "What specific factors pulled Japan's economic performance down during this period?",
+          "ja": "この期間中、どのような具体的要因が日本の経済実績を押し下げたのですか？",
+          "t": 828.56
+        },
+        {
+          "speaker": "Alex",
+          "en": "Weak foreign demand severely hurt net exports, which subtracted 0.7 percentage points from headline growth, while corporate inventory reductions added extra downward pressure.",
+          "ja": "低調な外需が純輸出を直撃し、総合成長率を0.7ポイント押し下げたほか、企業の在庫削減がさらなる下方圧力を加えました。",
+          "t": 834.88
+        },
+        {
+          "speaker": "Alex",
+          "en": "In addition, private domestic consumption dropped 0.2%, as household spending fell year-over-year amid stubborn living costs.",
+          "ja": "加えて、根強い生活費の高騰の中で家計消費が前年比で落ち込み、民間の国内消費も0.2%減少しました。",
+          "t": 846.69
+        },
+        {
+          "speaker": "Mika",
+          "en": "Will this economic contraction derail the Bank of Japan's plans to raise interest rates?",
+          "ja": "この景気後退によって、日本銀行の利上げ計画は頓挫するのでしょうか？",
+          "t": 855.54
+        },
+        {
+          "speaker": "Alex",
+          "en": "Most institutional economists believe rate hikes will continue. They expect the central bank to lift its policy rate to 1.5% shortly to manage persistent underlying inflation.",
+          "ja": "ほとんどの金融アナリストは利上げが継続するとみています。持続的な基調インフレに対処するため、日銀はまもなく政策金利を1.5%へ引き上げると予想しています。",
+          "t": 862.21
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, domestic demand remains soft, but monetary normalization appears to stay on track.",
+          "ja": "つまり、内需は依然として軟調ですが、金融正常化の流れは維持されているようですね。",
+          "t": 874.02
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly. Policy makers are navigating weak global trade while gradually tightening borrowing costs.",
+          "ja": "その通りです。政策決定者たちは、世界貿易の弱さに直面しながらも、借入コストの段階的な引き締めを進めています。",
+          "t": 880.57
+        }
+      ],
+      "lang": "en",
+      "t": 790.36
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "日本の7〜9月期の実質GDP改定値は、年率換算でマイナス0.8%へ下方修正されました。輸出の低迷や在庫減少が主因ですが、市場では物価高への対応として日銀が近く追加利上げに踏み切るとの見方が根強く維持されています。",
+          "en": "",
+          "lang": "ja",
+          "t": 887.9
+        }
+      ],
+      "t": 887.9
+    },
+    {
+      "kind": "world",
+      "heading_en": "UK to Ban Social Media for Under-16s",
+      "heading_ja": "英国、16歳未満のSNS利用禁止を2027年5月に開始へ",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our second world story takes us to the United Kingdom, where the government has announced a sweeping ban on social media for teenagers.",
+          "ja": "世界のニュース2本目は英国からで、政府が10代の若者を対象とした包括的なSNS利用禁止令を発表しました。",
+          "t": 906.27
+        },
+        {
+          "speaker": "Alex",
+          "en": "Starting on May 26, 2027, children under the age of 16 will be legally prohibited from holding accounts on major social media platforms across the country.",
+          "ja": "2027年5月26日より、英国内で16歳未満の子どもが主要なSNSプラットフォームのアカウントを保有することが法律で禁止されます。",
+          "t": 915.72
+        },
+        {
+          "speaker": "Mika",
+          "en": "Which online digital services will be swept into the ban?",
+          "ja": "どのようなオンライン・デジタルサービスがこの禁止令の対象に含まれるのですか？",
+          "t": 926.34
+        },
+        {
+          "speaker": "Alex",
+          "en": "The regulation covers any platform featuring infinite scrolling feeds, recommendation algorithms, autoplay videos, or personalized content streams.",
+          "ja": "この規制は、無限スクロールフィード、おすすめアルゴリズム、動画の自動再生、パーソナライズされた配信を備えたあらゆるプラットフォームを対象としています。",
+          "t": 931.18
+        },
+        {
+          "speaker": "Alex",
+          "en": "The Department for Culture, Media and Sport estimates between 100 and 150 online services will be affected, including TikTok, YouTube, Instagram, Snapchat, and X.",
+          "ja": "デジタル・文化・メディア・スポーツ省は、TikTok、YouTube、Instagram、Snapchat、Xなど、100から150のサービスが対象になると試算しています。",
+          "t": 941.34
+        },
+        {
+          "speaker": "Mika",
+          "en": "What penalties will tech firms face if they fail to verify users' ages properly?",
+          "ja": "テクノロジー企業がユーザーの年齢を適切に確認しなかった場合、どのような罰則が科されますか？",
+          "t": 952.38
+        },
+        {
+          "speaker": "Alex",
+          "en": "Communications regulator Ofcom will enforce severe penalties. Companies could face fines reaching up to 18 million pounds or 10% of their worldwide qualifying turnover.",
+          "ja": "通信規制当局のOfcomが厳しい罰則を執行します。企業は最大1800万ポンド、または世界売上高の10%に達する罰金を科される可能性があります。",
+          "t": 958.58
+        },
+        {
+          "speaker": "Alex",
+          "en": "However, essential communications tools like WhatsApp, educational apps, audio streamers, and multiplayer video games remain completely exempt from the age restrictions.",
+          "ja": "ただし、WhatsAppのような必須の通信ツールや学習用アプリ、音楽配信、マルチプレイヤーゲームは年齢制限から完全に除外されます。",
+          "t": 969.97
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, British ministers are taking a much broader approach than Australia to keep algorithmic feeds away from young teens.",
+          "ja": "つまり、英国の閣僚たちは若い若者からアルゴリズムによる配信を遠ざけるため、オーストラリアよりもはるかに広い範囲の規制に踏み切ったわけですね。",
+          "t": 981.43
+        },
+        {
+          "speaker": "Alex",
+          "en": "That is right. Prime Minister Andy Burnham described the strict policy as giving childhood back to children.",
+          "ja": "その通りです。Andy Burnham首相はこの厳格な方針について、子どもたちに子ども時代を取り戻すためのものだと説明しました。",
+          "t": 989.99
+        }
+      ],
+      "lang": "en",
+      "t": 906.27
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "英国政府は、2027年5月より16歳未満のSNS利用を禁止する方針を示しました。無限スクロールや推薦機能を持つ100から150のサービスが対象で、違反企業には最大で世界売上高の10%にのぼる重い罰金が科される見通しです。",
+          "en": "",
+          "lang": "ja",
+          "t": 998.29
+        }
+      ],
+      "t": 998.29
+    },
+    {
+      "kind": "world",
+      "heading_en": "German Mainstream Parties Unite in State Vote",
+      "heading_ja": "ドイツ主要政党、極右AfDの州首相就任阻止へ団結",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our final global story comes from eastern Germany, where traditional political parties are making a unified stand in the state parliament of Saxony-Anhalt.",
+          "ja": "最後の国際ニュースはドイツ東部からです。伝統的な政党がザクセン＝アンハルト州議会において一致団結した姿勢を見せています。",
+          "t": 1017.23
+        },
+        {
+          "speaker": "Alex",
+          "en": "On Tuesday, lawmakers gather for a crucial secret ballot to elect the regional state premier, testing the nation's democratic firewall against the far right.",
+          "ja": "火曜日、議員たちは州首相を選出する重要な秘密投票に臨み、極右勢力に対する国の民主主義の「防波堤」が試されることになります。",
+          "t": 1027.82
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is this regional leadership vote attracting so much national and international attention?",
+          "ja": "なぜこの地方首長の選出投票が、国内外からこれほど注目を集めているのですか？",
+          "t": 1038.52
+        },
+        {
+          "speaker": "Alex",
+          "en": "The anti-immigration Alternative for Germany, or AfD, captured 44% of the vote in September's state election, winning 39 seats in the 83-seat chamber.",
+          "ja": "反移民を掲げる「ドイツのための選択肢（AfD）」が9月の州議選で44%の票を獲得し、83議席中39議席を占めたからです。",
+          "t": 1045.46
+        },
+        {
+          "speaker": "Alex",
+          "en": "Its candidate, Ulrich Siegmund, requires only three additional votes from rival factions to achieve the absolute majority needed to become state leader.",
+          "ja": "同党の候補者Ulrich Siegmund氏は、州首相就任に必要な絶対過半数に達するまでに、他会派からわずかあと3票を必要としています。",
+          "t": 1055.76
+        },
+        {
+          "speaker": "Alex",
+          "en": "If he wins, Siegmund would become Germany's first far-right state premier since the end of the Second World War in 1945.",
+          "ja": "もし勝利すれば、Siegmund氏は1945年の第二次世界大戦終結以来、ドイツで初となる極右の州首相となります。",
+          "t": 1066.17
+        },
+        {
+          "speaker": "Mika",
+          "en": "How are the centrist and progressive parties countering the AfD's push for power?",
+          "ja": "中道政党や革新政党は、AfDの権力掌握の動きにどのように対抗しているのですか？",
+          "t": 1074.7
+        },
+        {
+          "speaker": "Alex",
+          "en": "The center-right Christian Democratic Union, the Social Democrats, and the Green Party agreed to unite behind a single compromise candidate, caretaker Interior Minister Tamara Zieschang.",
+          "ja": "中道右派のキリスト教民主同盟（CDU）、社会民主党（SPD）、緑の党は、現暫定内相のTamara Zieschang氏という単一の妥協候補の擁立で合意しました。",
+          "t": 1080.93
+        },
+        {
+          "speaker": "Alex",
+          "en": "Because the vote is conducted by secret ballot, party leaders are closely watching whether any rebel lawmakers break ranks.",
+          "ja": "無記名投票で行われるため、各党幹部は造反議員が出ないかどうかを固唾をのんで見守っています。",
+          "t": 1093.34
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, the vote represents a critical test of whether Germany's post-war political consensus can hold against populist gains.",
+          "ja": "つまりこの投票は、ポピュリズムの台頭に対してドイツの戦後政治の合意形成が持ちこたえられるかどうかの重大な試金石なのですね。",
+          "t": 1102.05
+        },
+        {
+          "speaker": "Alex",
+          "en": "Precisely. The outcome will set the political tone for German federal elections ahead.",
+          "ja": "まさにその通りです。この結果は、今後のドイツ連邦選挙に向けた政治的基調を決定づけることになります。",
+          "t": 1110.7
+        }
+      ],
+      "lang": "en",
+      "t": 1017.23
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "ドイツ東部のザクセン＝アンハルト州で、主要政党が統一候補を擁立し、極右政党AfDの州首相誕生を阻止する構えです。AfDは9月の選挙で第1党となっており、戦後初となる極右州首長を巡り緊張が高まっています。",
+          "en": "",
+          "lang": "ja",
+          "t": 1117.23
+        }
+      ],
+      "t": 1117.23
+    },
+    {
+      "kind": "ceo_watch",
+      "heading_en": "Executive Statements on Infrastructure and Outages",
+      "heading_ja": "CEO動向：インフラと障害を巡る発言",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now let us turn to CEO Watch for notable executive statements.",
+          "ja": "続いて、注目すべき経営者の発言をお伝えするCEO動向です。",
+          "t": 1134.74
+        },
+        {
+          "speaker": "Alex",
+          "en": "TSMC Chief Executive C.C. Wei confronted equipment leaders about wafer shortages, warning his audience that there is no free lunch in chip manufacturing.",
+          "ja": "TSMCのC.C. Wei最高経営責任者は製造装置各社のトップに対しウエハー不足について詰め寄り、半導体製造にただ飯はないと聴衆に警告しました。",
+          "t": 1139.85
+        },
+        {
+          "speaker": "Mika",
+          "en": "Meanwhile, Elon Musk declared that future Starlink V4 satellites will beat undersea cables, responding to security concerns raised by JPMorgan Chase CEO Jamie Dimon regarding global finance networks.",
+          "ja": "一方、Elon Musk氏は、JPMorgan ChaseのJamie Dimon CEOが提起した国際金融網における海底ケーブルの安全性懸念に応え、将来のStarlink V4衛星が海底ケーブルを打ち負かすと表明しました。",
+          "t": 1150.32
+        },
+        {
+          "speaker": "Alex",
+          "en": "And Allstate's CEO stated internally that their recent tech shutdown was necessary and done intentionally amid security threats.",
+          "ja": "さらにAllstateのCEOは社内向けに、最近のシステム停止はセキュリティ上の脅威の中で必要かつ意図的に行われたものだと述べました。",
+          "t": 1163.5
+        }
+      ],
+      "lang": "en",
+      "t": 1134.74
+    },
+    {
+      "kind": "phrase",
+      "heading_en": "Phrase of the Day: Off the Table",
+      "heading_ja": "今日のフレーズ：Off the table",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "en": "Today's business phrase of the day is 'off the table.'",
+          "ja": "今日のビジネスフレーズは「off the table」です。",
+          "t": 1172.95
+        },
+        {
+          "speaker": "Alex",
+          "en": "We used this idiom earlier when explaining how Tesla and SpaceX terminated their consolidation discussions.",
+          "ja": "先ほどTeslaとSpaceXが統合協議を終了したことを説明した際、このイディオムを使いました。",
+          "t": 1176.78
+        },
+        {
+          "speaker": "Mika",
+          "en": "When a proposal, deal, or topic is off the table, it means it is no longer being considered, offered, or negotiated.",
+          "ja": "提案や取引、議題が「off the table」であるとは、もはや検討も提示も交渉もされていない、つまり白紙に戻ったことを意味します。",
+          "t": 1183.19
+        },
+        {
+          "speaker": "Alex",
+          "en": "Here is an everyday workplace example: 'After reviewing our department budget, the office relocation plan is completely off the table.'",
+          "ja": "職場で使える例文です。「部署の予算を見直した結果、オフィスの移転計画は完全に白紙になりました。」",
+          "t": 1190.04
+        },
+        {
+          "speaker": "Mika",
+          "en": "It is a very handy phrase for negotiations and project reviews.",
+          "ja": "交渉やプロジェクトの振り返りでとても重宝する表現ですね。",
+          "t": 1197.8
+        }
+      ],
+      "lang": "en",
+      "t": 1172.95
+    },
+    {
+      "kind": "outro",
+      "heading_en": "Tuesday Wrap-Up and Sign-Off",
+      "heading_ja": "火曜日のまとめと挨拶",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "From mega-mergers and chip machinery to hospital data and international safety laws, global technology relies on strong infrastructure and disciplined coordination.",
+          "ja": "巨大企業の合併や半導体装置から、医療データや各国の安全法制に至るまで、世界のテクノロジーは強固なインフラと規律ある連携に支えられています。",
+          "t": 1202.08
+        },
+        {
+          "speaker": "Mika",
+          "en": "Thank you so much for joining us this morning on Commute News.",
+          "ja": "今朝もCommute Newsをお聴きいただき、本当にありがとうございました。",
+          "t": 1211.25
+        },
+        {
+          "speaker": "Alex",
+          "en": "Have a wonderful, productive day, stay safe, and we will catch you again tomorrow morning!",
+          "ja": "実りある素晴らしい一日をお過ごしください。気をつけて、また明日の朝お会いしましょう！",
+          "t": 1215.47
+        }
+      ],
+      "lang": "en",
+      "t": 1202.08
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "outro",
+      "heading_en": "Japanese",
+      "heading_ja": "日本語",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "以上、Commute Newsでした。今日も一日、気をつけていってらっしゃい。",
+          "en": "",
+          "lang": "ja",
+          "t": 1221.05
+        }
+      ],
+      "t": 1221.05
+    }
+  ],
+  "stories": [
+    {
+      "title_en": "Tesla and SpaceX Terminate Merger Negotiations",
+      "title_ja": "TeslaとSpaceX、評価額の相違により合併交渉を終了",
+      "summary_ja": "TeslaはSpaceXとの合併交渉を正式に打ち切り、10月に設置した特別委員会を解散しました。両社取締役会は企業評価額の算定で折り合えず、推定3.4兆ドル規模の統合計画は白紙となりました。発表を受けてTeslaの株価は約9%下落しました。",
+      "why_ja": "EV・AI・宇宙事業を単一コングロマリットへ統合するMusk氏の試みが頓挫したことで、個別事業のガバナンスと資本配分が再点検されます。",
+      "section": "tech",
+      "topic_key": "tesla-spacex-merger-talks-collapsed",
+      "companies": [
+        "Tesla",
+        "SpaceX"
+      ],
+      "sources": [
+        {
+          "publisher": "TechCrunch",
+          "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+        },
+        {
+          "publisher": "Ars Technica",
+          "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
+          "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title_en": "LG Energy Solution Halts Global Factories Following Cyberattack",
+      "title_ja": "LG Energy Solution、サイバー攻撃を受け世界工場で一時生産停止",
+      "summary_ja": "韓国の電池大手LG Energy Solutionがサイバー攻撃を検知し、世界15カ所の工場で生産を一時全面的に停止しました。年間売上の約32.4%に相当する58億ドル規模の拠点が影響を受けましたが、米国内7拠点を含む13工場が順次復旧しています。",
+      "why_ja": "TeslaやGMなど主要自動車メーカーのサプライチェーンにおける重要インフラとしての脆弱性とサイバーリスクの深刻さが浮き彫りになりました。",
+      "section": "tech",
+      "topic_key": "lg-energy-solution-cyberattack-disruption",
+      "companies": [
+        "LG Energy Solution",
+        "Tesla",
+        "General Motors",
+        "LG CNS"
+      ],
+      "sources": [
+        {
+          "publisher": "TechCrunch",
+          "title": "LG’s battery business resumes partial production after cyberattack",
+          "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/"
+        },
+        {
+          "publisher": "The Register",
+          "title": "LG battery biz pulls plug on factories worldwide after cyberattack",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932"
+        }
+      ]
+    },
+    {
+      "title_en": "TSMC Points to Equipment Maker Delays for Chip Shortages",
+      "title_ja": "TSMC、半導体ウエハー不足の原因として装置メーカーの遅延を指摘",
+      "summary_ja": "TSMCのC.C. Wei CEOはアリゾナ工場の式典で、余剰ウエハーがない現状を説明し、ASMLなど製造装置メーカーの納品遅れが最大の要因であると公に指摘しました。ASMLは388億ユーロの受注残を抱え、供給不足が2028年まで続く見通しを示しています。",
+      "why_ja": "AIインフラの拡張ペースが最先端ファウンドリの投資速度ではなく、露光装置など製造ツールのサプライチェーン制約に縛られている現実を示しています。",
+      "section": "tech",
+      "topic_key": "tsmc-equipment-suppliers-capacity-shortage",
+      "companies": [
+        "TSMC",
+        "ASML",
+        "Applied Materials",
+        "Lam Research"
+      ],
+      "sources": [
+        {
+          "publisher": "Tom's Hardware",
+          "title": "'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/remember-his-face-tsmc-leader-puts-ceos-of-asml-lam-research-and-applied-materials-on-the-spot-for-global-compute-shortage-points-out-that-fab-chipmaking-tool-shortages-are-root-cause-of-maxed-out-wafer-supply"
+        }
+      ]
+    },
+    {
+      "title_en": "China Drafts Export Restrictions on 3D NAND Bonding Tech",
+      "title_ja": "中国、3D NANDメモリ接合技術の輸出規制案を公表",
+      "summary_ja": "中国商務省は、YMTCのXtacking技術に代表される3D NANDフラッシュメモリのウエハー接合設計技術を輸出規制対象とする草案を公表しました。完成品チップは対象外ですが、300層超の次世代積層技術で特許契約を結ぶ韓国勢に影響を及ぼす可能性があります。",
+      "why_ja": "半導体特許や設計知財を地政学的な対抗手段として活用する中国政府の姿勢を示しており、日韓のメモリサプライチェーン戦略に直結します。",
+      "section": "tech",
+      "topic_key": "china-3d-nand-bonding-export-restrictions",
+      "companies": [
+        "YMTC",
+        "Samsung Electronics",
+        "SK hynix"
+      ],
+      "sources": [
+        {
+          "publisher": "Tom's Hardware",
+          "title": "China’s draft export rule threatens Samsung and SK hynix’s reported patent licensing deals with country's premier flash fab",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-draft-export-rule-threatens-samsung-and-sk-hynixs-reported-patent-licensing-deals-with-countrys-premier-flash-fab-exporting-3d-nand-wafer-bonding-tech-would-need-beijings-approval"
+        }
+      ]
+    },
+    {
+      "title_en": "Tech Giants Form Industry Consortium for AI Agent Standards",
+      "title_ja": "米テック大手各社、AIエージェントの相互接続規格で業界連合を設立",
+      "summary_ja": "Nvidia、Microsoft、OpenAI、Notionは、自律型AIエージェントが複数プラットフォーム間で連携動作するための共通相互接続規格を策定するコンソーシアムを発足させました。公開書簡を通じ、外部の開発者や企業へ規格への参画を呼びかけています。",
+      "why_ja": "エンタープライズ領域でタスク自動化エージェントが普及する中、独自規格による囲い込みを防ぎデータ連携を標準化する動きです。",
+      "section": "tech",
+      "topic_key": "ai-agent-interoperability-consortium",
+      "companies": [
+        "Nvidia",
+        "Microsoft",
+        "OpenAI",
+        "Notion"
+      ],
+      "sources": [
+        {
+          "publisher": "The Register",
+          "title": "AI giants try to solve problem of too many agent standards by creating yet another standards group",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/07/ai-giants-try-to-solve-problem-of-too-many-agent-standards-by-creating-yet-another-standards-group/5315144"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Epic Opens Electronic Health Records to Third-Party AI Agents",
+      "title_ja": "Epic、電子カルテシステムを外部AIエージェントに開放へ",
+      "summary_ja": "電子カルテ大手のEpicは、2027年第1四半期よりModel Context Protocol（MCP）を採用し、外部AIエージェントに診療記録へのアクセスを開放すると発表しました。当初は閲覧専用とし、医療従事者が画面を行き来する作業負担の軽減を図ります。",
+      "why_ja": "電子カルテのデータ主権を保ちつつ外部AIツールを安全に組み込む新たな医療ITプラットフォームの標準モデルとなり得ます。",
+      "section": "health",
+      "topic_key": "epic-systems-ai-agent-ehr-interoperability",
+      "companies": [
+        "Epic Systems"
+      ],
+      "sources": [
+        {
+          "publisher": "Fierce Healthcare",
+          "title": "Epic opens the door to third-party AI agents as competition over clinical workflows grows",
+          "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/epic-opens-door-third-party-ai-agents-competition-over-clinical-workflows"
+        }
+      ]
+    },
+    {
+      "title_en": "Japan Downgrades Third-Quarter GDP Contraction to 0.8%",
+      "title_ja": "日本の7〜9月期GDP改定値、年率マイナス0.8%に下方修正",
+      "summary_ja": "内閣府が発表した2026年7〜9月期の実質GDP改定値は、年率換算で0.8%減となり速報値の0.1%減から下方修正されました。純輸出の減少や民間在庫の減少が寄与したものの、日銀による利上げシナリオには大きな変更はないと見られています。",
+      "why_ja": "外需鈍化と個人消費の弱さが確認される一方、持続的インフレへの対応として金融正常化路線が維持されるかが焦点です。",
+      "section": "world",
+      "topic_key": "japan-q3-gdp-contraction-exports",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "WSJ",
+          "title": "Japan Economy Shrank More Than Initially Thought in Third Quarter",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRElTZHFKQlI3d01oY0dOZHMwVXJUXzFmX1Q3OUR1dUxGeDRYdllFNTRiU2R1bmczODJSUGZYeHZ0QnVXVjJSYm5mN2J6QTNIYVhDQ3BxTm52M3BlNWVpX1RwVUkwWno5a3dwdG9VWkpRQ25BS0NDb21QYnNjS2xUbk1XUjJuSzdqZnhsTnhqSUVGUEFPQnlDbXBXT3RSV2dRcDhJVg?oc=5"
+        },
+        {
+          "publisher": "Japan Wire by Kyodo News",
+          "title": "Japan economy downgraded to 0.8% contraction in July-Sept.",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jeHhPaFNiT2kzYWNwTmtwRGZhbjh3QjBuSHNSX2loU01fWHpuVnhVemhNOVpEdXdVMURmMFdMc09UX0stdVdhQm13Wmtic0l6bGIxcUhYY3pmZw?oc=5"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Japan's Q3 GDP contraction widens on weak exports, inventories",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdktveG9CZWlSWjAwdWFmRVpHdVdTOFpSV1JlRGVWa1pWRjhjSDlSQmlPWERJUkE3QmEzMnYyeG5JTkF1Q2RRV2lzcDVaS0FQajNTUWlrV1JFOEZMSFNOSkVCV1F1NlR0ZlJjRzlpOFU3UGQ0cDJBS1FaVHZ5U1FFSHZYT1liUnNRbXAzeWRMbG9rVFlsaW9Ccg?oc=5"
+        },
+        {
+          "publisher": "Bloomberg.com",
+          "title": "Japan’s Economic Contraction Confirmed on Weak Net Exports",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUFVkTFRwT240T3UyNXlsdjhsU1ZkS2dpdkk2Y0lNRkJfMUN5UGZOb3hHQ1BFTF9WNjA3b0o0ZmEycFVNME41ZWcwR3ZiMFowTG1Eekl6NVc2TkxPZ2EwMkZsVk1pOGR0UXIwdFlDenZXRmxiUVZRUHNZelVyTVd0MEg5Ykx1M25KNVVvSTNXZE1YYS03R3J3VWdfMjNMSEtHb3JtamNNVUdBbTFtcUE?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "UK to Enforce Social Media Ban for Under-16s in May 2027",
+      "title_ja": "英国、2027年5月から16歳未満のSNS利用禁止を義務付けへ",
+      "summary_ja": "英国政府は、2027年5月26日より16歳未満のSNS利用を禁止する法規制を施行すると発表しました。無限スクロールやアルゴリズム推薦を備えた100〜150のサービスが対象となり、違反企業には全世界売上高の最大10%の罰金が科されます。",
+      "why_ja": "豪州に続く青少年デジタル保護の厳格化であり、グローバルITプラットフォームの設計変更や年齢確認技術の導入を加速させます。",
+      "section": "world",
+      "topic_key": "uk-under-16-social-media-ban",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "UK to enforce under-16 social media ban from May 2027",
+          "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "UK under-16s social media ban could apply to 150 online services",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services"
+        }
+      ]
+    },
+    {
+      "title_en": "German Mainstream Parties Unite to Block Far-Right AfD in State Vote",
+      "title_ja": "ドイツ主要政党、東部州議会で極右AfDの首相就任阻止へ結束",
+      "summary_ja": "ドイツ東部ザクセン＝アンハルト州の首長選出投票を前に、キリスト教民主同盟（CDU）、社会民主党（SPD）、緑の党が統一候補としてTamara Zieschang氏を支持することで合意しました。9月選挙で第1党となったAfD候補の当選を阻止する狙いです。",
+      "why_ja": "戦後ドイツで初となる極右州首相の誕生を阻止できるかが試されており、連邦政治における「防波堤（ファイアウォール）」の有効性が問われます。",
+      "section": "world",
+      "topic_key": "germany-afd-saxony-anhalt-premiership-firewall",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "German parties back unified candidate in state vote to block far-right AfD",
+          "url": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd?traffic_source=rss"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Far-right AfD on verge of governing first German state as vote for premier looms",
+          "url": "https://www.theguardian.com/world/2026/dec/07/far-right-afd-germany-saxony-anhalt-state-premier-vote"
+        },
+        {
+          "publisher": "NPR",
+          "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+          "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "valuation",
+      "meaning_ja": "企業評価額、査定価値",
+      "note_ja": "企業や資産の金銭的価値を見積もること。M&Aや投資で頻出します。",
+      "example_en": "They could not agree on valuation."
+    },
+    {
+      "term": "dissolve",
+      "meaning_ja": "解散する、解消する",
+      "note_ja": "委員会や組織、議会などを公式に終了・解散させる際に用いられます。",
+      "example_en": "Tesla dissolved the special board committee it set up in October."
+    },
+    {
+      "term": "halt",
+      "meaning_ja": "停止する、中断する",
+      "note_ja": "活動や製造ラインを一時的または恒久的に止めることを表します。",
+      "example_en": "The battery maker had to halt production across all 15 global factories on Sunday."
+    },
+    {
+      "term": "wafer",
+      "meaning_ja": "ウエハー（半導体基盤）",
+      "note_ja": "半導体チップを作るための円盤状のシリコン薄板のことです。",
+      "example_en": "At a new factory event in Arizona, he said TSMC has no extra silicon wafers."
+    },
+    {
+      "term": "order backlog",
+      "meaning_ja": "受注残、繰り越し注文",
+      "note_ja": "注文を受けたものの、まだ納品できていない未処理の業務・注文残高のことです。",
+      "example_en": "ASML has an order backlog of 38.8 billion euros."
+    },
+    {
+      "term": "wafer-bonding",
+      "meaning_ja": "ウエハー接合",
+      "note_ja": "別々に製造した2枚のシリコン基板を物理的に貼り合わせる高度な半導体技術です。",
+      "example_en": "The rule targets wafer-bonding know-how developed by Chinese memory maker YMTC."
+    },
+    {
+      "term": "interoperability",
+      "meaning_ja": "相互運用性、相互接続性",
+      "note_ja": "異なるシステムや機器、ソフトウェアが互いに円滑に連携して動作できる能力です。",
+      "example_en": "Their goal is to create shared technical standards for autonomous AI agents."
+    },
+    {
+      "term": "read-only",
+      "meaning_ja": "読み取り専用の",
+      "note_ja": "データを参照することはできるが、変更や書き込みができない権限設定のことです。",
+      "example_en": "At first, this access will be read-only to keep patient data safe."
+    },
+    {
+      "term": "annualized rate",
+      "meaning_ja": "年率換算",
+      "note_ja": "四半期などの短期間の数値を、仮に1年間続いた場合の値に換算した割合のことです。",
+      "example_en": "Real gross domestic product shrank at an annualized rate of 0.8%."
+    },
+    {
+      "term": "infinite scrolling",
+      "meaning_ja": "無限スクロール",
+      "note_ja": "ページをスクロールすると次々と自動的に新しいコンテンツが読み込まれるウェブの仕組みです。",
+      "example_en": "The ban applies to platforms with infinite scrolling feeds or recommendation algorithms."
+    },
+    {
+      "term": "mainstream party",
+      "meaning_ja": "主流政党、中道主要政党",
+      "note_ja": "極端な主張を掲げず、政権運営の中核を担ってきた伝統的な既成政党のことです。",
+      "example_en": "Three mainstream political parties united to block the far-right Alternative for Germany, or AfD."
+    }
+  ],
+  "phrase_of_the_day": {
+    "phrase": "off the table",
+    "meaning_ja": "検討から外れて、白紙に戻って、選択肢にない",
+    "example_en": "After reviewing our department budget, the office relocation plan is completely off the table.",
+    "example_ja": "部署の予算を見直した結果、オフィスの移転計画は完全に白紙になりました。"
+  }
+}
