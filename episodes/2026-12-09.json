@@ -1,0 +1,1424 @@
+{
+  "date": "2026-12-09",
+  "published": "2026-12-09T10:47:01+09:00",
+  "title_en": "EU Targets Cloud Giants, and Anthropic Restricts Code Math",
+  "title_ja": "EUが大手クラウドを規制指定、Anthropicは暗号研究を制限",
+  "summary_ja": "EUがAWSとAzureをデジタル市場法のゲートキーパーに指定し、クラウド間のデータ移行ルールを義務付けました。AnthropicはAIによる暗号解読リスクを防ぐため、Claudeの利用規約を改定して研究を制限しました。また、米医療連盟による自律型AI指針や、ドイツ東部で戦後初となる極右州首相の選出など世界の重要動向を解説します。",
+  "duration": 1289.2,
+  "audio": {
+    "file": "2026-12-09.mp3",
+    "bytes": 10314267,
+    "release_tag": "ep-2026-12-09"
+  },
+  "word_count": 2166,
+  "ja_chars": 1435,
+  "hosts": [
+    "Alex",
+    "Mika"
+  ],
+  "models": {
+    "select": "gemini-3.8-flash",
+    "write": "gemini-3.8-flash",
+    "revise": "gemini-3.8-flash",
+    "tts": "gemini-3.8-flash-tts"
+  },
+  "segments": [
+    {
+      "kind": "intro",
+      "heading_en": "Welcome to Commute News",
+      "heading_ja": "番組オープニング",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Good morning, it is Wednesday, December 9. Welcome to Commute News, your quick daily brief on technology, business, and global headlines.",
+          "ja": "おはようございます。12月9日水曜日、Commute Newsへようこそ。テクノロジー、ビジネス、そして世界の重要ニュースを毎朝コンパクトにお届けします。",
+          "t": 0.0
+        },
+        {
+          "speaker": "Mika",
+          "en": "Good morning! We have a packed program for your morning trip today. Here are our top three developing stories.",
+          "ja": "おはようございます！ 今朝の通勤時間も充実した内容をお届けします。まずは注目すべきトップニュース3本です。",
+          "t": 9.96
+        },
+        {
+          "speaker": "Mika",
+          "en": "First, the European Union designates Amazon and Microsoft as cloud gatekeepers under landmark competition rules.",
+          "ja": "第1に、欧州連合が画期的な競争ルールに基づき、AmazonとMicrosoftをクラウドのゲートキーパーに指定しました。",
+          "t": 18.26
+        },
+        {
+          "speaker": "Mika",
+          "en": "Next, medical licensing boards in the United States propose strict clinical safety standards for autonomous healthcare artificial intelligence.",
+          "ja": "続いて、米国の医師免許管理組織の連合会が、自律型医療AIに対する厳格な臨床安全基準を提言しました。",
+          "t": 26.68
+        },
+        {
+          "speaker": "Mika",
+          "en": "And in world news, a far-right politician wins a historic state leadership vote in eastern Germany.",
+          "ja": "そして国際ニュースでは、ドイツ東部の州首相選挙で極右政治家が歴史的な勝利を収めました。",
+          "t": 37.01
+        },
+        {
+          "speaker": "Alex",
+          "en": "We will also cover new product releases from Google, AMD's robotics expansion, and a record global forecast for chipmaking equipment.",
+          "ja": "さらにGoogleの新製品発表、AMDのロボット分野拡大、半導体製造装置の世界的な記録的予測についてもお伝えします。",
+          "t": 44.63
+        },
+        {
+          "speaker": "Alex",
+          "en": "Let us dive right into our first tech story.",
+          "ja": "それでは早速、最初のテックニュースから見ていきましょう。",
+          "t": 54.34
+        }
+      ],
+      "lang": "en",
+      "t": 0.0
+    },
+    {
+      "kind": "story",
+      "heading_en": "EU Designates AWS and Azure as DMA Cloud Gatekeepers",
+      "heading_ja": "EU、AWSとAzureをデジタル市場法ゲートキーパーに指定",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "The European Commission has officially designated Amazon Web Services and Microsoft Azure as gatekeepers under the Digital Markets Act.",
+          "ja": "欧州委員会は、Amazon Web ServicesとMicrosoft Azureをデジタル市場法に基づくゲートキーパーに正式指定しました。",
+          "t": 58.58
+        },
+        {
+          "speaker": "Alex",
+          "en": "Under European law, a gatekeeper is a dominant tech platform that controls access between business users and end customers.",
+          "ja": "欧州の法令においてゲートキーパーとは、法人利用者と最終顧客の間のアクセスを握る支配的なプラットフォームを指します。",
+          "t": 68.42
+        },
+        {
+          "speaker": "Alex",
+          "en": "Together with Google Cloud, AWS and Azure currently control roughly 70 percent of Europe's entire cloud infrastructure market.",
+          "ja": "Google Cloudと合わせると、AWSとAzureは現在、欧州のクラウドインフラ市場全体の約70パーセントを占めています。",
+          "t": 77.52
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why did European regulators decide to target these cloud giants now?",
+          "ja": "なぜ欧州の規制当局は今、これらクラウド大手を標的にしたのでしょうか？",
+          "t": 86.8
+        },
+        {
+          "speaker": "Alex",
+          "en": "European officials want to dismantle vendor lock-in. That is when corporate customers find it too expensive or difficult to switch providers.",
+          "ja": "欧州当局はいわゆるベンダーロックインを解体したいのです。これは企業顧客が他社へ乗り換えるのを難しくする仕組みです。",
+          "t": 92.52
+        },
+        {
+          "speaker": "Alex",
+          "en": "Both companies now have six months to open their systems, enable interoperability, and ensure smooth data portability.",
+          "ja": "両社には6か月の猶予が与えられ、システムの開放、相互運用性の確保、スムーズなデータ移行の実現が義務付けられます。",
+          "t": 102.72
+        },
+        {
+          "speaker": "Alex",
+          "en": "Executive Vice President Teresa Ribera stated that cloud services must compete on merit so European businesses enjoy fairer prices.",
+          "ja": "テレサ・リベラ上級副委員長は、欧州企業が公正な価格を享受できるよう、実力で競争すべきだと述べました。",
+          "t": 111.51
+        },
+        {
+          "speaker": "Mika",
+          "en": "What will happen if Amazon or Microsoft fails to comply by the deadline?",
+          "ja": "もしAmazonやMicrosoftが期限までに従わなかった場合、どうなるのですか？",
+          "t": 121.1
+        },
+        {
+          "speaker": "Alex",
+          "en": "Non-compliance carries severe fines of up to 10 percent of their global annual turnover.",
+          "ja": "不服従の場合は、世界年間売上高の最大10パーセントという巨額の制裁金が科される可能性があります。",
+          "t": 127.07
+        },
+        {
+          "speaker": "Alex",
+          "en": "AWS announced that it plans to appeal the decision, arguing that it overlaps with the existing EU Data Act.",
+          "ja": "AWSはこの決定を不服として控訴する意向を表明し、既存のEUデータ法と重複していると主張しました。",
+          "t": 134.01
+        },
+        {
+          "speaker": "Alex",
+          "en": "Microsoft warned that the Commission is ignoring Google's growing AI cloud strength, which could distort fair competition.",
+          "ja": "Microsoftは、欧州委員会がGoogleのAIクラウドの台頭を無視しており、公正な競争を歪める恐れがあると反論しました。",
+          "t": 142.13
+        },
+        {
+          "speaker": "Alex",
+          "en": "This is a historic milestone because it marks the very first time cloud infrastructure has been placed under Digital Markets Act enforcement.",
+          "ja": "クラウドインフラ基盤がデジタル市場法の執行対象となるのは史上初めてであり、歴史的な節目となります。",
+          "t": 151.16
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Europe is forcing Amazon and Microsoft to let corporate clients switch clouds without financial or technical penalties.",
+          "ja": "要するに、欧州はAmazonとMicrosoftに対し、企業顧客が不利益なく自由にクラウドを乗り換えられるよう義務付けたのですね。",
+          "t": 161.37
+        },
+        {
+          "speaker": "Alex",
+          "en": "That is exactly right.",
+          "ja": "その通りです。",
+          "t": 171.08
+        }
+      ],
+      "lang": "en",
+      "t": 58.58
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "日本語でおさらいします。欧州委員会はAmazonのAWSとMicrosoftのAzureをデジタル市場法上の「ゲートキーパー」に指定しました。欧州市場の約70%を握る両社に対し、顧客の囲い込みを排して他社クラウドへのデータ移行や相互運用性を確保するよう義務付けました。6か月の履行猶予があり、違反時には世界売上高の最大10%の罰金が科されます。",
+          "en": "",
+          "lang": "ja",
+          "t": 174.42
+        }
+      ],
+      "t": 174.42
+    },
+    {
+      "kind": "story",
+      "heading_en": "Anthropic Restricts Claude From Cryptography Research",
+      "heading_ja": "Anthropic、暗号研究におけるClaudeの利用を制限",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Artificial intelligence startup Anthropic has updated its official usage policy to restrict Claude from conducting advanced cryptography research.",
+          "ja": "AIスタートアップのAnthropicは公式利用規約を改定し、高度な暗号研究におけるClaudeの利用を制限しました。",
+          "t": 202.82
+        },
+        {
+          "speaker": "Alex",
+          "en": "Under the new policy, users are strictly forbidden from using Claude to discover new methods to break web encryption or solve underlying mathematical defenses.",
+          "ja": "新方針のもとでは、ウェブ暗号を解読する新たな手法の発見や、背後にある防御数学を突破する目的での利用が固く禁じられます。",
+          "t": 212.74
+        },
+        {
+          "speaker": "Alex",
+          "en": "Modern cryptography uses complex math algorithms to protect sensitive personal records, financial transactions, and secure messaging worldwide.",
+          "ja": "現代の暗号化技術は複雑な数学的アルゴリズムを用い、世界中の機密個人情報や金融取引、安全な通信を守っています。",
+          "t": 223.42
+        },
+        {
+          "speaker": "Mika",
+          "en": "What prompted Anthropic to put this dramatic restriction in place right now?",
+          "ja": "なぜAnthropicは今、このような抜本的な制限を設けるに至ったのでしょうか？",
+          "t": 233.17
+        },
+        {
+          "speaker": "Alex",
+          "en": "Recent unreleased frontier AI models from both Anthropic and OpenAI demonstrated startling mathematical reasoning abilities.",
+          "ja": "AnthropicとOpenAIの未公開の最新AIモデルが、驚くべき数学的推論能力を発揮したためです。",
+          "t": 239.03
+        },
+        {
+          "speaker": "Alex",
+          "en": "During safety testing, both labs discovered theoretical weaknesses in widely used encryption systems, including elliptic curve standards.",
+          "ja": "安全性テストの中で、両社は楕円曲線暗号を含む広く普及した暗号方式に理論的な弱点を発見しました。",
+          "t": 247.68
+        },
+        {
+          "speaker": "Alex",
+          "en": "While the labs confirmed these findings do not pose an immediate public danger, Anthropic acted proactively to prevent malicious exploitation.",
+          "ja": "これらの知見が直ちに社会的危険をもたらすものではないと確認されたものの、Anthropicは悪用を未然に防ぐため先手を打ちました。",
+          "t": 257.08
+        },
+        {
+          "speaker": "Mika",
+          "en": "Will this rule stop regular software developers from building secure apps?",
+          "ja": "このルールによって、一般のソフトウェア開発者が安全なアプリを作れなくなる心配はありませんか？",
+          "t": 266.77
+        },
+        {
+          "speaker": "Alex",
+          "en": "Not at all. The company estimates this restriction will affect less than 0.006 percent of advanced sessions.",
+          "ja": "全くありません。同社は、この制限が影響を与えるのは高度なセッションの0.006パーセント未満にとどまると見積もっています。",
+          "t": 272.51
+        },
+        {
+          "speaker": "Alex",
+          "en": "Programmers can still use Claude to implement standard encryption, fix software bugs, or develop quantum computing algorithms.",
+          "ja": "プログラマーは今後も標準的な暗号の実装やコードの不具合修正、量子計算アルゴリズムの開発にClaudeを利用できます。",
+          "t": 280.23
+        },
+        {
+          "speaker": "Alex",
+          "en": "Anthropic co-founder Sam McCandlish explained that safeguards must keep pace as machine intelligence rapidly advances in advanced mathematics.",
+          "ja": "Anthropic共同創業者のサム・マッキャンドリッシュ氏は、高度な数学において機械の知能が急速に進化する中、安全柵も歩調を合わせる必要があると説明しました。",
+          "t": 289.0
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Anthropic is locking down Claude to ensure powerful algorithmic reasoning cannot be used to unravel foundational internet security.",
+          "ja": "要するに、Anthropicは強力なアルゴリズム推論がネットの根幹の安全を脅かすことのないよう、Claudeに鍵をかけたのですね。",
+          "t": 298.69
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly.",
+          "ja": "その通りです。",
+          "t": 308.55
+        }
+      ],
+      "lang": "en",
+      "t": 202.82
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "AnthropicはAIモデルClaudeの利用規約を改定し、普及している暗号の解読や基礎数学の研究への利用を禁止しました。自社やOpenAIの検証で暗号システムの弱点が見つかったことを受けた予防策です。一般の開発者がアプリに暗号を実装する作業には影響せず、対象セッションは0.006%未満にとどまります。",
+          "en": "",
+          "lang": "ja",
+          "t": 310.47
+        }
+      ],
+      "t": 310.47
+    },
+    {
+      "kind": "story",
+      "heading_en": "Google Launches Nano Banana 3 AI Image Model",
+      "heading_ja": "Google、レイヤー編集対応の画像AI「Nano Banana 3」を発表",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Google has officially unveiled Nano Banana 3, describing it as its most capable and precise image generation model to date.",
+          "ja": "Googleは、同社史上最も高機能で精密な画像生成モデルとされる「Nano Banana 3」を正式に発表しました。",
+          "t": 336.34
+        },
+        {
+          "speaker": "Alex",
+          "en": "The new model is rolling out globally across consumer Google Search, Google Pics, and enterprise services through the Gemini API.",
+          "ja": "この新モデルは、一般向けのGoogle検索やGoogle Picsに加え、Gemini APIを通じた法人向けサービスへと世界中で順次展開されています。",
+          "t": 344.4
+        },
+        {
+          "speaker": "Alex",
+          "en": "It supports native high-resolution image creation and allows users to upscale visuals up to 8K resolution.",
+          "ja": "ネイティブの高解像度画像生成に対応しており、最大8K解像度までのアップスケーリングが可能です。",
+          "t": 352.79
+        },
+        {
+          "speaker": "Mika",
+          "en": "How does Nano Banana 3 solve the editing headaches people experience with earlier AI tools?",
+          "ja": "Nano Banana 3は、従来のAIツールで利用者が悩まされていた編集上の問題をどのように解決したのですか？",
+          "t": 359.92
+        },
+        {
+          "speaker": "Alex",
+          "en": "Earlier models suffered from model drift, meaning any small adjustment would accidentally recreate the whole image from scratch.",
+          "ja": "従来のモデルはモデルドリフトと呼ばれる現象を抱えており、わずかな修正を加えるだけでも画像全体が勝手に作り直されてしまっていました。",
+          "t": 366.24
+        },
+        {
+          "speaker": "Alex",
+          "en": "Nano Banana 3 understands independent visual layers, allowing creators to isolate and modify a single object without changing the rest.",
+          "ja": "Nano Banana 3は独立した視覚レイヤーを認識するため、制作者は他の部分を変えずに特定の物体だけを切り離して修正できます。",
+          "t": 374.57
+        },
+        {
+          "speaker": "Alex",
+          "en": "It also brings major improvements in character consistency, prompt comprehension, and native transparent background generation.",
+          "ja": "また、キャラクターの容姿の一貫性や指示の理解力、背景透過画像の直接生成においても大幅な進化を遂げています。",
+          "t": 383.29
+        },
+        {
+          "speaker": "Mika",
+          "en": "What specific features make this useful for corporate design and marketing teams?",
+          "ja": "企業の制作チームやマーケティング担当者にとって、具体的にどのような機能が役立つのでしょうか？",
+          "t": 391.56
+        },
+        {
+          "speaker": "Alex",
+          "en": "Enterprise designers can export layered SVG vector files featuring live, fully editable text and exact brand HEX color codes.",
+          "ja": "企業のデザイナーは、直接編集可能な文字情報や正確なブランド用16進数カラーコードを保持したまま、レイヤー付きSVG形式で書き出せます。",
+          "t": 397.34
+        },
+        {
+          "speaker": "Alex",
+          "en": "It also includes batch editing tools that let business teams process up to five graphics simultaneously.",
+          "ja": "さらに、最大5枚のグラフィックを同時に一括編集できるビジネス向けツールも備わっています。",
+          "t": 405.51
+        },
+        {
+          "speaker": "Alex",
+          "en": "Google is embedding these professional graphic capabilities directly into everyday search and digital notebook applications.",
+          "ja": "Googleはこうした本格的なグラフィック機能を、日常の検索窓やデジタルノートアプリへと直接組み込んでいます。",
+          "t": 412.53
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Google is turning generative art into a structured, layer-by-layer workflow built for professional enterprise precision.",
+          "ja": "要するに、Googleは画像生成AIを、企業のプロ業務に耐えうる精密なレイヤー構造の作業環境へと進化させたのですね。",
+          "t": 420.65
+        },
+        {
+          "speaker": "Alex",
+          "en": "That is right.",
+          "ja": "その通りです。",
+          "t": 429.3
+        }
+      ],
+      "lang": "en",
+      "t": 336.34
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "Googleは最新画像モデルNano Banana 3を発表し、検索やGeminiなどで提供を始めました。画像をレイヤー単位で認識できるため、全体を作り直すことなく特定の部分だけを精密に編集できます。透過背景や文字編集が可能なベクター出力にも対応し、企業の販促物制作やデザイン業務の大幅な効率化が期待されます。",
+          "en": "",
+          "lang": "ja",
+          "t": 431.43
+        }
+      ],
+      "t": 431.43
+    },
+    {
+      "kind": "story",
+      "heading_en": "AMD Acquires Robotec.ai to Boost Physical AI",
+      "heading_ja": "AMD、ロボット工学シミュレーションのRobotec.aiを買収",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "American semiconductor giant AMD has announced the acquisition of Robotec.ai, a specialized robotics simulation software startup based in Warsaw, Poland.",
+          "ja": "米半導体大手のAMDは、ポーランドのワルシャワを拠点とするロボットシミュレーション専門の新興企業Robotec.aiの買収を発表しました。",
+          "t": 455.58
+        },
+        {
+          "speaker": "Alex",
+          "en": "While the financial terms were kept private, the purchase reflects AMD's aggressive push into robotics and autonomous digital twins.",
+          "ja": "買収額などの財務条件は非公表ですが、この買収はロボット工学と自律型デジタルツインに対するAMDの積極的な攻勢を反映しています。",
+          "t": 465.28
+        },
+        {
+          "speaker": "Alex",
+          "en": "Robotec.ai specializes in open simulation frameworks that allow developers to test autonomous mobile robots and industrial vehicles safely inside virtual environments.",
+          "ja": "Robotec.aiは、自律移動ロボットや産業車両を仮想環境内で安全にテストできるオープンシミュレーション基盤の開発に特化しています。",
+          "t": 473.83
+        },
+        {
+          "speaker": "Mika",
+          "en": "What exactly is physical AI, and why has it become such a massive priority for AMD?",
+          "ja": "そもそも「フィジカルAI」とは何であり、なぜAMDにとって最優先事項となっているのですか？",
+          "t": 484.28
+        },
+        {
+          "speaker": "Alex",
+          "en": "Physical AI refers to intelligent machine models that directly sense, calculate, and manipulate real-world physical objects in factories and streets.",
+          "ja": "フィジカルAIとは、工場や街路において現実世界の物体を直接感知し、計算して操作する高度な知能モデルを指します。",
+          "t": 490.16
+        },
+        {
+          "speaker": "Alex",
+          "en": "AMD senior executive Salil Raje explained that robotics engineers must carefully balance processing speed and power consumption between local sensors and centralized computers.",
+          "ja": "AMD幹部のサリル・ラジェ氏は、ロボット開発者は現場のセンサーと集中コンピューターの間で処理速度と消費電力を巧みに調整する必要があると述べました。",
+          "t": 499.64
+        },
+        {
+          "speaker": "Alex",
+          "en": "By owning Robotec.ai's simulation stack, AMD lets developers optimize those complex hardware trade-offs directly on AMD silicon.",
+          "ja": "Robotec.aiのシミュレーション環境を傘下に収めることで、AMDは開発者が自社製半導体上でそうした複雑な妥協点を最適化できるようにします。",
+          "t": 510.59
+        },
+        {
+          "speaker": "Mika",
+          "en": "Is this move designed to challenge Nvidia's dominance in robotics software?",
+          "ja": "この動きは、ロボット向けソフトウェアにおけるNvidiaの独占に対抗するためのものですか？",
+          "t": 518.92
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, absolutely. Nvidia currently leads the market with its Omniverse industrial simulation ecosystem.",
+          "ja": "まさにその通りです。現在Nvidiaは、産業向けシミュレーション基盤であるOmniverseで市場を独占的にリードしています。",
+          "t": 524.37
+        },
+        {
+          "speaker": "Alex",
+          "en": "This acquisition comes just three weeks after AMD completed its 8.2-billion-dollar acquisition of spatial intelligence company World Labs.",
+          "ja": "今回の買収は、AMDが空間知能企業World Labsを82億ドルで買収完了したわずか3週間後に行われました。",
+          "t": 531.28
+        },
+        {
+          "speaker": "Alex",
+          "en": "AMD is clearly building an end-to-end hardware and simulation platform for next-generation automated machinery.",
+          "ja": "AMDは次世代の自動化機械を見据え、半導体からシミュレーションまでを包括する基盤を着実に構築しています。",
+          "t": 540.16
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, AMD is assembling simulation software tools to give engineers an alternative to Nvidia for building smart robots.",
+          "ja": "要するに、AMDは賢いロボットを開発するエンジニアに向けて、Nvidiaに対抗する選択肢を提供すべくシミュレーション技術を揃えているのですね。",
+          "t": 547.57
+        },
+        {
+          "speaker": "Alex",
+          "en": "Precisely.",
+          "ja": "その通りです。",
+          "t": 555.84
+        }
+      ],
+      "lang": "en",
+      "t": 455.58
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "半導体大手AMDは、ポーランドのロボットシミュレーション企業Robotec.aiを買収しました。買収額は非公表です。AMDは先日82億ドルで買収したWorld Labsに続き、現実世界を動かすフィジカルAI分野への投資を加速させています。先行するNvidiaに対抗し、自社チップ上でロボット開発を行える環境の整備を急ぎます。",
+          "en": "",
+          "lang": "ja",
+          "t": 558.2
+        }
+      ],
+      "t": 558.2
+    },
+    {
+      "kind": "story",
+      "heading_en": "Global Chip Equipment Spending Projected to Hit $279 Billion",
+      "heading_ja": "世界半導体製造装置市場、2028年に2790億ドルへ",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Worldwide investments in semiconductor manufacturing equipment are projected to reach a record 279 billion dollars by 2028.",
+          "ja": "世界の半導体製造装置に対する投資額は、2028年までに過去最高の2790億ドルに達すると予測されています。",
+          "t": 586.98
+        },
+        {
+          "speaker": "Alex",
+          "en": "The forecast was released by global industry association SEMI during the SEMICON Japan industry conference in Tokyo.",
+          "ja": "この予測は、東京で開催された国際展示会「SEMICON Japan」において、半導体業界団体SEMIにより発表されました。",
+          "t": 596.2
+        },
+        {
+          "speaker": "Alex",
+          "en": "For 2026 alone, total equipment sales are expected to hit 182 billion dollars, marking an enormous 35.1 percent surge over 2025.",
+          "ja": "2026年単年だけでも装置売上高は1820億ドルに達し、2025年比で35.1パーセントという驚異的な急成長を記録する見込みです。",
+          "t": 604.97
+        },
+        {
+          "speaker": "Mika",
+          "en": "What specific segments of chip manufacturing are driving this massive wave of spending?",
+          "ja": "半導体製造の具体的にどの分野が、この巨額な設備投資の波を牽引しているのでしょうか？",
+          "t": 614.5
+        },
+        {
+          "speaker": "Alex",
+          "en": "Wafer fab equipment, which fabricates the microscopic circuits on silicon wafers, accounts for the overwhelming bulk of new purchases.",
+          "ja": "シリコン基板上に微細な回路を形成するウェーハファブ装置が、新規購入の圧倒的なシェアを占めています。",
+          "t": 621.47
+        },
+        {
+          "speaker": "Alex",
+          "en": "SEMI forecasts that fab equipment sales will expand by 34.1 percent this year alone to reach nearly 157 billion dollars.",
+          "ja": "SEMIの予測によると、ファブ製造装置の売上高は今年だけでも34.1パーセント拡大し、約1570億ドルに達する見通しです。",
+          "t": 631.37
+        },
+        {
+          "speaker": "Alex",
+          "en": "The industry group projects that capital outlays will climb further to 240 billion dollars in 2027 before reaching the 2028 peak.",
+          "ja": "設備投資額は2027年に2400億ドルへと一段と拡大し、2028年のピークを迎えると試算されています。",
+          "t": 640.39
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why are semiconductor manufacturers building so many brand-new chip fabrication plants?",
+          "ja": "なぜ半導体メーカー各社はこれほど多くの新しい製造工場を建設しているのですか？",
+          "t": 649.98
+        },
+        {
+          "speaker": "Alex",
+          "en": "The global boom in generative artificial intelligence requires unprecedented volumes of advanced high-bandwidth memory and cutting-edge processors.",
+          "ja": "生成AIの世界的な普及により、かつてない規模の最先端広帯域メモリや高性能プロセッサが必要とされているためです。",
+          "t": 656.95
+        },
+        {
+          "speaker": "Alex",
+          "en": "Simultaneously, sovereign semiconductor subsidy programs across the United States, Europe, and East Asia are subsidizing domestic fabrication plants.",
+          "ja": "同時に、米国、欧州、東アジア各地で展開されている半導体支援策が、国内工場の建設に多額の公的資金を投じています。",
+          "t": 667.66
+        },
+        {
+          "speaker": "Alex",
+          "en": "SEMI chief executive Ajit Manocha highlighted that the chip equipment sector has entered a broad-based, multi-year structural investment cycle.",
+          "ja": "SEMI最高経営責任者のアジット・マノチャ氏は、半導体装置業界が複数年にわたる裾野の広い構造的投資サイクルに入ったと強調しました。",
+          "t": 678.49
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, soaring AI computational requirements and national factory subsidies are guaranteeing record-breaking chip equipment orders.",
+          "ja": "要するに、AIの計算需要の増大と各国の工場助成金が重なり、製造装置の受注が過去最高を更新し続けているのですね。",
+          "t": 688.95
+        },
+        {
+          "speaker": "Alex",
+          "en": "That is the bottom line.",
+          "ja": "その通り、要点はそこです。",
+          "t": 699.09
+        }
+      ],
+      "lang": "en",
+      "t": 586.98
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "国際半導体製造装置材料協会（SEMI）は、世界の半導体製造装置の売上高が2026年に前年比35.1%増の1820億ドルとなり、2028年には過去最高の2790億ドルに達するとの予測を東京で発表しました。生成AIインフラ向けの旺盛な需要と各国政府の工場誘致策が、5年連続の最高更新を後押ししています。",
+          "en": "",
+          "lang": "ja",
+          "t": 702.14
+        }
+      ],
+      "t": 702.14
+    },
+    {
+      "kind": "health",
+      "heading_en": "Medical Boards Call for Strict Oversight of Autonomous Clinical AI",
+      "heading_ja": "米医療連盟、自律型臨床AIに対する厳格な監督を提言",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Turning to digital health, the Federation of State Medical Boards in the United States has published landmark draft regulatory guidelines.",
+          "ja": "デジタルヘルスに目を移すと、米国の州医事委員会連合会（FSMB）が画期的な規制指針案を公表しました。",
+          "t": 729.19
+        },
+        {
+          "speaker": "Alex",
+          "en": "The national group is demanding strict regulatory oversight and legal accountability for artificial intelligence tools that perform medical functions autonomously.",
+          "ja": "同連盟は、自律的に医療行為を行う人工知能ツールに対して、厳格な監督と法的責任の明確化を求めています。",
+          "t": 738.4
+        },
+        {
+          "speaker": "Alex",
+          "en": "Today, healthcare software can independently diagnose complex diseases, recommend prescription drugs, and renew patient medications without direct clinician intervention.",
+          "ja": "現在では、医師の直接の介在なしに、複雑な疾患の診断や処方薬の推奨、服薬の更新を自律的にこなす医療ソフトウェアが登場しています。",
+          "t": 749.02
+        },
+        {
+          "speaker": "Mika",
+          "en": "What is the core regulatory principle that these medical regulators are putting forward?",
+          "ja": "医療規制当局が掲げている根本的な規制原則とはどのようなものですか？",
+          "t": 760.04
+        },
+        {
+          "speaker": "Alex",
+          "en": "The federation insists that whenever and wherever medicine is practiced, artificial intelligence must satisfy the exact same standard of care expected of a licensed human doctor.",
+          "ja": "同連盟は、医療が行われるいかなる場所でも、AIは免許を持つ人間の医師と同等の医療水準を満たさなければならないと主張しています。",
+          "t": 766.43
+        },
+        {
+          "speaker": "Alex",
+          "en": "Their framework outlines eleven foundational principles, requiring validated clinical safety data before deployment, ongoing real-time monitoring, and complete patient disclosure.",
+          "ja": "指針案は11の基本原則を掲げており、導入前の確かな臨床安全性データの提示、導入後のリアルタイム監視、患者への十分な説明を義務付けています。",
+          "t": 777.9
+        },
+        {
+          "speaker": "Alex",
+          "en": "Crucially, regulators demand unmistakable accountability establishing exactly who is liable among software developers and hospital administrators when a patient suffers harm.",
+          "ja": "極めて重要な点として、患者に健康被害が生じた際、ソフトウェア開発者や病院管理者の誰が責任を負うのかという法的責任の明確化を求めています。",
+          "t": 789.43
+        },
+        {
+          "speaker": "Mika",
+          "en": "How do regulators plan to balance patient safety against the need to expand care in underserved rural areas?",
+          "ja": "地方の医療過疎地におけるアクセス拡大の必要性と、患者の安全確保のバランスをどのように取る計画ですか？",
+          "t": 800.67
+        },
+        {
+          "speaker": "Alex",
+          "en": "The draft acknowledges that automated diagnosis could bring vital care to rural towns, but warns that vulnerable populations face the highest danger from faulty tools.",
+          "ja": "指針案は自動診断が過疎地の医療を補完し得ると認めつつも、不完全なツールによって最も危険に晒されるのは社会的弱者だと警告しています。",
+          "t": 808.19
+        },
+        {
+          "speaker": "Alex",
+          "en": "The federation has proposed a shared multi-state registration system to help vetted health tools operate legally across state lines.",
+          "ja": "連盟は、検証済みの医療ツールが州境を越えて適法に利用できるよう、統一的な州間登録システムの構築を提案しました。",
+          "t": 819.04
+        },
+        {
+          "speaker": "Alex",
+          "en": "Public comments remain open through February 2027 before state medical delegates vote on final rules in April.",
+          "ja": "パブリックコメントは2027年2月まで受け付けられ、同年4月に各州の代表者による採決が行われる予定です。",
+          "t": 827.91
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, medical boards are insisting that artificial intelligence cannot practice medicine without meeting the strict legal responsibilities of a doctor.",
+          "ja": "要するに、医事委員会はAIであっても医師と同等の厳格な法的責任を果たさない限り医療行為は認められないと主張しているのですね。",
+          "t": 835.54
+        },
+        {
+          "speaker": "Alex",
+          "en": "That is the exact message.",
+          "ja": "まさにその通りのメッセージです。",
+          "t": 845.94
+        }
+      ],
+      "lang": "en",
+      "t": 729.19
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "health",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "米国の医師免許を統括する州医事委員会連合会は、病気の診断や処方更新を自動で行う臨床AIに関する規制草案を発表しました。AIに対しても人間の医師と同等の医療基準を課し、導入前の安全性検証や継続的な監視、被害発生時の明確な責任所在を求めています。医療過疎地での普及と患者保護のバランスが焦点です。",
+          "en": "",
+          "lang": "ja",
+          "t": 848.82
+        }
+      ],
+      "t": 848.82
+    },
+    {
+      "kind": "world",
+      "heading_en": "Far-Right AfD Wins First German State Premiership",
+      "heading_ja": "ドイツ東部州首相選、極右AfD候補が戦後初当選",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In European politics, Ulrich Siegmund of the Alternative for Germany party was elected state premier of Saxony-Anhalt on Tuesday.",
+          "ja": "欧州の政治動向です。火曜日、ドイツのための選択肢（AfD）のウルリヒ・ジークムント氏がザクセン・アンハルト州の州首相に選出されました。",
+          "t": 872.51
+        },
+        {
+          "speaker": "Alex",
+          "en": "This historic vote marks the first time that a far-right political party will head a German state government since the second world war in 1945.",
+          "ja": "この歴史的な投票により、1945年の第二次世界大戦終結以来、初めて極右政党がドイツの州政府を率いることになります。",
+          "t": 881.21
+        },
+        {
+          "speaker": "Alex",
+          "en": "Siegmund secured an absolute majority of 44 votes on the second parliamentary ballot, despite his party holding only 39 legislative seats.",
+          "ja": "ジークムント氏は議会の第2回投票で過半数の44票を獲得しましたが、同党の議席数は39議席にとどまっていました。",
+          "t": 890.76
+        },
+        {
+          "speaker": "Mika",
+          "en": "How did he achieve victory when traditional democratic parties had pledged never to work with the far right?",
+          "ja": "主流派の民主政党が極右とは絶対に協力しないと誓っていたのに、彼はどのようにして勝利したのですか？",
+          "t": 899.97
+        },
+        {
+          "speaker": "Alex",
+          "en": "At least five lawmakers from mainstream centrist parties broke discipline during the secret ballot, completely shattering Germany's post-war political firewall.",
+          "ja": "無記名投票において主流派中道政党の少なくとも5人の議員が造反し、ドイツが戦後維持してきた政治的な「防火壁」を完全に打ち破りました。",
+          "t": 907.49
+        },
+        {
+          "speaker": "Alex",
+          "en": "German Chancellor Friedrich Merz called the election a profound turning point for the nation, while insisting national democratic institutions remain resilient.",
+          "ja": "ドイツのフリードリヒ・メルツ首相はこの選挙結果を国家にとっての「重大な転換点」と呼びつつ、国の民主的制度は強靭であると強調しました。",
+          "t": 917.94
+        },
+        {
+          "speaker": "Alex",
+          "en": "Migrant advocacy organizations immediately appealed for federal protection, citing Siegmund's campaign pledges to mandate classroom segregation and redirect integration funding.",
+          "ja": "移民支援団体は、教室内での隔離や統合予算の削減を掲げるジークムント氏の公約を挙げ、連邦政府による保護を直ちに要請しました。",
+          "t": 928.39
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, secret defections among mainstream German lawmakers have allowed a far-right leader to claim executive power for the first time in modern history.",
+          "ja": "要するに、主流派議員の秘密裏の造反により、現代史で初めて極右の指導者が行政のトップに就く事態となったのですね。",
+          "t": 939.81
+        },
+        {
+          "speaker": "Alex",
+          "en": "Indeed, it is an unprecedented political development.",
+          "ja": "実に前代未聞の政治的事態です。",
+          "t": 950.26
+        }
+      ],
+      "lang": "en",
+      "t": 872.51
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "ドイツ東部ザクセン・アンハルト州の議会で、極右政党AfDのウルリヒ・ジークムント氏が州首相に選出されました。第二次世界大戦後、極右が州トップに就くのは初めてです。主流政党が極右と組まない「防火壁」を掲げていたものの、無記名投票で造反者が出ました。メルツ首相は国の重大な転換点だとして警戒感を強めています。",
+          "en": "",
+          "lang": "ja",
+          "t": 955.12
+        }
+      ],
+      "t": 955.12
+    },
+    {
+      "kind": "world",
+      "heading_en": "US Senate Clears Path for Saudi Nuclear Agreement",
+      "heading_ja": "米上院、サウジとの30年原子力協定を容認へ",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In Washington, the United States Senate has cleared the procedural path for a landmark thirty-year civil nuclear technology agreement with Saudi Arabia.",
+          "ja": "米ワシントンにおいて、上院はサウジアラビアとの30年間にわたる画期的な民生用原子力技術協定を前進させる手続きを容認しました。",
+          "t": 979.27
+        },
+        {
+          "speaker": "Alex",
+          "en": "A bipartisan motion to block the pact failed in a razor-thin 49 to 50 vote, handing the Trump administration an important foreign policy victory.",
+          "ja": "協定を阻止する超党派の決議案は49対50という極めて僅差で否決され、トランプ政権に重要な外交上の勝利をもたらしました。",
+          "t": 989.09
+        },
+        {
+          "speaker": "Alex",
+          "en": "The agreement allows American contractors to compete for tens of billions of dollars in commercial reactor construction projects across the kingdom.",
+          "ja": "この協定により、米国の建設・原子力企業はサウジ国内における数百億ドル規模の商業炉建設プロジェクトの受注を競うことが可能になります。",
+          "t": 998.52
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why are nonproliferation advocates and several lawmakers voicing serious alarm over this deal?",
+          "ja": "なぜ核不拡散の支持者や複数の議員は、この協定に対して強い懸念を表明しているのですか？",
+          "t": 1008.11
+        },
+        {
+          "speaker": "Alex",
+          "en": "Unlike past nuclear agreements with regional partners, this pact does not require Riyadh to permanently renounce domestic uranium enrichment or fuel reprocessing.",
+          "ja": "中東の近隣諸国と過去に結んだ協定とは異なり、今回の合意はサウジに国内ウラン濃縮や使用済み燃料再処理の永久放棄を義務付けていません。",
+          "t": 1014.72
+        },
+        {
+          "speaker": "Alex",
+          "en": "Democratic Senator Jeff Merkley warned that opening any path to domestic fuel enrichment could trigger a dangerous Middle Eastern nuclear arms race.",
+          "ja": "民主党のジェフ・マークリー上院議員は、国内濃縮への道を開くことは中東での危険な核軍拡競争の引き金になりかねないと警告しました。",
+          "t": 1025.09
+        },
+        {
+          "speaker": "Alex",
+          "en": "However, Republican committee leaders argued the partnership establishes transparent safeguards while preventing Saudi leaders from purchasing nuclear technology from China or Russia.",
+          "ja": "しかし共和党の指導層は、協定が透明な監視措置を設けており、サウジ指導部が中国やロシアから原子力技術を調達する事態を防げると反論しました。",
+          "t": 1034.68
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, the Senate narrowly rejected efforts to block the deal, opening massive commercial opportunities despite persistent proliferation debates.",
+          "ja": "要するに、核拡散への懸念が残る中でも、上院が決議案を僅差で退けたことで巨額の商機が切り開かれたのですね。",
+          "t": 1046.22
+        },
+        {
+          "speaker": "Alex",
+          "en": "That summarizes the debate perfectly.",
+          "ja": "議論の核心を完璧にまとめています。",
+          "t": 1056.04
+        }
+      ],
+      "lang": "en",
+      "t": 979.27
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "米上院はサウジアラビアとの民生用原子力技術協定を阻止する決議案を、49対50の僅差で否決しました。これによりトランプ政権による30年間の原子力協力が進む見通しです。サウジ国内での将来的なウラン濃縮を認める懸念から軍拡競争を警戒する声がある一方、米企業の巨額受注や中露接近阻止を利点とする見解も出ています。",
+          "en": "",
+          "lang": "ja",
+          "t": 1059.48
+        }
+      ],
+      "t": 1059.48
+    },
+    {
+      "kind": "world",
+      "heading_en": "Cyberattacks Disrupt Australia's Retail Supply Chain",
+      "heading_ja": "豪小売大手Woolworthsにサイバー攻撃、通販停止",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In Australia, supermarket giant Woolworths suspended its nationwide e-commerce, home delivery, and click-and-collect operations after detecting expanding malicious cyber activity.",
+          "ja": "オーストラリアにおいて、スーパー大手のWoolworthsは悪質なサイバー活動の拡大を検知し、全国のネット通販、宅配、店頭受取サービスを停止しました。",
+          "t": 1083.63
+        },
+        {
+          "speaker": "Alex",
+          "en": "While physical brick-and-mortar stores remain open for cash and card shoppers, all online systems were taken offline, forcing widespread customer order refunds.",
+          "ja": "店頭での対面販売は現金やカードで継続しているものの、全オンラインシステムが遮断され、ネット注文客への広範な返金措置が取られています。",
+          "t": 1094.95
+        },
+        {
+          "speaker": "Alex",
+          "en": "Chief executive Amanda Bardwell publicly apologized as technicians and government agencies investigate an earlier database breach exposing millions of loyalty accounts.",
+          "ja": "数百万人分のポイント会員情報が流出した先日の情報漏洩を受け、技術者と政府機関が調査を進める中、アマンダ・バードウェルCEOが公式に謝罪しました。",
+          "t": 1105.21
+        },
+        {
+          "speaker": "Mika",
+          "en": "Are other critical infrastructure services in Australia being hit by similar cyber incidents?",
+          "ja": "オーストラリア国内の他の重要インフラ企業も、同様のサイバー攻撃の被害に遭っているのでしょうか？",
+          "t": 1115.91
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. State-owned postal carrier Australia Post disclosed a parallel breach that compromised personal contact records for five million citizens.",
+          "ja": "はい。国営のオーストラリア郵便公社も並行して攻撃を受け、市民500万人分の個人連絡先データが流出したことを公表しました。",
+          "t": 1122.46
+        },
+        {
+          "speaker": "Alex",
+          "en": "A prominent national healthcare and fertility service also revealed that sensitive patient records and banking details were accessed by unauthorized intruders.",
+          "ja": "さらに国内有数の不妊治療医療機関でも、患者の機密記録や銀行口座情報が不正アクセスにより流出したことが明らかになりました。",
+          "t": 1131.78
+        },
+        {
+          "speaker": "Alex",
+          "en": "The Australian Signals Directorate and federal cyber coordinators are actively investigating the disruptions as millions prepare for peak holiday grocery deliveries.",
+          "ja": "何百万人もの国民が年末商戦の食料品配達を控える中、豪信号局と連邦サイバー調整官が本格的な捜査に当たっています。",
+          "t": 1141.98
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, severe cyber intrusions have shut down digital grocery delivery and compromised millions of citizen records across Australia.",
+          "ja": "要するに、深刻なサイバー攻撃によってネット通販の配送が停止し、豪州全土で何百万人もの個人情報が脅かされているのですね。",
+          "t": 1152.52
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly.",
+          "ja": "その通りです。",
+          "t": 1161.62
+        }
+      ],
+      "lang": "en",
+      "t": 1083.63
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "豪スーパー最大手のWoolworthsは、社内システムへの不正アクセスを検知し、通販サイトや宅配サービスを全面停止しました。実店舗は営業を続けていますが、ネット注文は返金対応となっています。豪州では郵便公社でも500万人分の情報流出が起きており、年末商戦の重要インフラを狙ったサイバー攻撃への警戒が強まっています。",
+          "en": "",
+          "lang": "ja",
+          "t": 1163.9
+        }
+      ],
+      "t": 1163.9
+    },
+    {
+      "kind": "ceo_watch",
+      "heading_en": "CEO Watch: Skydance Eyes YouTube Scale",
+      "heading_ja": "CEO動向：Skydance共同CEO「YouTubeと競える」",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In executive remarks today, Skydance co-CEO Ynon Kreiz delivered a remarkably bold projection at the UBS Global Media and Communications Conference.",
+          "ja": "本日の経営者の発言です。Skydanceの共同CEOであるYnon Kreiz氏が、UBSグローバル・メディア通信カンファレンスで極めて大胆な見通しを語りました。",
+          "t": 1187.29
+        },
+        {
+          "speaker": "Alex",
+          "en": "Kreiz told financial analysts, 'We believe we can compete with YouTube in terms of eyeballs.'",
+          "ja": "Kreiz氏は金融アナリストらを前に、「視聴者の獲得という点において、私たちはYouTubeと十分に競争できると信じている」と宣言しました。",
+          "t": 1196.3
+        },
+        {
+          "speaker": "Alex",
+          "en": "He argued that newly consolidated entertainment studios can combine premium film assets with digital platforms to capture mainstream viewers at massive global internet scale.",
+          "ja": "同氏は、新たに統合されたエンターテインメントスタジオが上質な映画資産とデジタル配信を融合させることで、世界規模の巨大なネット視聴者を獲得できると主張しました。",
+          "t": 1202.45
+        },
+        {
+          "speaker": "Mika",
+          "en": "Challenging YouTube's billions of daily active viewers is an exceptionally ambitious target for any studio chief.",
+          "ja": "毎日何十億人もの視聴者を抱えるYouTubeに対抗するというのは、映画スタジオの首脳としては極めて野心的な目標ですね。",
+          "t": 1212.81
+        },
+        {
+          "speaker": "Alex",
+          "en": "It certainly is, and entertainment investors will be watching closely.",
+          "ja": "まさにその通りであり、エンタメ業界の投資家たちも熱い視線を注いでいます。",
+          "t": 1220.0
+        }
+      ],
+      "lang": "en",
+      "t": 1187.29
+    },
+    {
+      "kind": "phrase",
+      "heading_en": "Phrase of the Day: The Bottom Line",
+      "heading_ja": "今日のフレーズ：The bottom line（要点・結論）",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "en": "Today's featured English phrase is 'the bottom line.'",
+          "ja": "今日取り上げる注目の英語フレーズは『the bottom line』です。",
+          "t": 1224.95
+        },
+        {
+          "speaker": "Mika",
+          "en": "Alex used it earlier when summarizing our report on global semiconductor equipment investments.",
+          "ja": "Alexが先ほど、世界半導体製造装置の投資予測ニュースを総括する際に使っていましたね。",
+          "t": 1229.01
+        },
+        {
+          "speaker": "Mika",
+          "en": "Originally referring to the final financial figure on an accounting balance sheet, it now means the fundamental truth, primary conclusion, or most essential point of any complex discussion.",
+          "ja": "元々は会計決算書の最下行にある最終損益を指す言葉でしたが、現在では議論における根本的な事実、最重要の結論、肝心な要点を意味します。",
+          "t": 1235.27
+        },
+        {
+          "speaker": "Mika",
+          "en": "For instance: 'The bottom line is that our hospital must upgrade cybersecurity before launching autonomous AI.'",
+          "ja": "例えば、「要するに、自律型AIを導入する前に当院はサイバーセキュリティを向上させなければならない」のように使います。",
+          "t": 1246.41
+        },
+        {
+          "speaker": "Alex",
+          "en": "It is an indispensable, punchy expression for corporate presentations and team meetings.",
+          "ja": "企業のプレゼンテーションや会議を簡潔にまとめる上で欠かせない、説得力ある表現ですね。",
+          "t": 1253.5
+        }
+      ],
+      "lang": "en",
+      "t": 1224.95
+    },
+    {
+      "kind": "outro",
+      "heading_en": "Sign-Off",
+      "heading_ja": "エンディング",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "That brings us to the end of today's episode of Commute News.",
+          "ja": "本日のCommute Newsはここまでです。",
+          "t": 1259.39
+        },
+        {
+          "speaker": "Alex",
+          "en": "From cloud gatekeeper laws to clinical AI rules, technology is demanding stronger public safeguards and clear accountability.",
+          "ja": "クラウド規制から臨床AIの指針まで、テクノロジーの進歩には強固な安全基準と責任の明確化が求められています。",
+          "t": 1263.87
+        },
+        {
+          "speaker": "Alex",
+          "en": "Thank you for spending part of your busy morning with us. Have a safe journey and a highly productive day ahead.",
+          "ja": "お忙しい朝のひとときをお付き合いいただきありがとうございました。道中気をつけて、実りある一日をお過ごしください。",
+          "t": 1271.68
+        },
+        {
+          "speaker": "Mika",
+          "en": "We will see you right back here tomorrow morning!",
+          "ja": "また明日の通勤時間にお会いしましょう！",
+          "t": 1278.82
+        }
+      ],
+      "lang": "en",
+      "t": 1259.39
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "outro",
+      "heading_en": "Japanese",
+      "heading_ja": "日本語",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "以上、Commute Newsでした。今日も気をつけて、いってらっしゃい。",
+          "en": "",
+          "lang": "ja",
+          "t": 1282.67
+        }
+      ],
+      "t": 1282.67
+    }
+  ],
+  "stories": [
+    {
+      "title_en": "EU Designates AWS and Azure as DMA Cloud Gatekeepers",
+      "title_ja": "EU、AWSとAzureをデジタル市場法のゲートキーパーに指定",
+      "summary_ja": "欧州委員会はAmazonのAWSとMicrosoftのAzureをデジタル市場法（DMA）のゲートキーパーに指定しました。6か月の履行期間内に他社クラウドとの相互運用性やデータ移行性を担保することが求められます。違反した場合には世界年間売上高の最大10%という巨額の罰金が科される見通しです。",
+      "why_ja": "クラウドインフラがDMAの直接規制対象となる初の事例であり、企業のクラウド移行コスト低減やマルチクラウド戦略の推進を促す重要な政策転換です。",
+      "section": "tech",
+      "topic_key": "eu-dma-cloud-gatekeepers-aws-azure",
+      "companies": [
+        "Amazon",
+        "Microsoft",
+        "Google"
+      ],
+      "sources": [
+        {
+          "publisher": "The Register",
+          "title": "Brussels slaps AWS and Azure with cloud gatekeeper status",
+          "url": "https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa25VNVRiQ25vMXkzUjBYMVZXZTBXZ3RVdzlUMVJJWU41anljSExhSlpvWlk2bEstcjFHNWM2STFqVV81Y1hnUzRJVnpTWDlDcDVCNmpma1dGLW81MjhIbmVXYUxaTUJmRzV0clpWQW5QQUVGX0Frem16WXg3Y0ZrbG1NcGRqYThIMXNpRmJCN0xrbUxhakdNZE1IZHpwLURCUHBwSDhYN0Q2a1JT?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Anthropic Restricts Claude From Cryptography Research",
+      "title_ja": "Anthropic、暗号解読につながるClaudeの利用を制限",
+      "summary_ja": "AnthropicはAIモデルの数学的推論能力の向上に伴い、ウェブ暗号の解読や基礎数学の研究にClaudeを利用することを禁止しました。OpenAIとAnthropicの事前検証で現行の暗号方式に弱点が見つかったことを受けた安全対策です。一般的な暗号の実装や開発には影響しません。",
+      "why_ja": "フロンティアAIモデルの推論能力が既存の暗号インフラを脅かすリスクに先手を打った形であり、今後のAIガバナンスとサイバー防衛の重要指針となります。",
+      "section": "tech",
+      "topic_key": "anthropic-claude-cryptography-ban",
+      "companies": [
+        "Anthropic",
+        "OpenAI"
+      ],
+      "sources": [
+        {
+          "publisher": "The Register",
+          "title": "Anthropic forbids Claude from being used to conjure hostile math",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/08/anthropic-forbids-claude-from-being-used-to-conjure-hostile-math/5315434"
+        },
+        {
+          "publisher": "The Verge",
+          "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "Making sense of Silicon Valley’s fears of broken web encryption",
+          "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+        }
+      ]
+    },
+    {
+      "title_en": "Google Launches Nano Banana 3 AI Image Model",
+      "title_ja": "Google、レイヤー単位の編集に対応した画像AI「Nano Banana 3」を発表",
+      "summary_ja": "Googleは画像生成・編集モデルNano Banana 3を発表し、検索やGeminiエコシステムで提供を開始しました。画像を独立したレイヤーとして認識することで、特定のパーツだけを変更する精密な編集を可能にします。透明背景や編集可能な文字ベクターデータの出力にも対応しています。",
+      "why_ja": "画像全体を再生成せずにパーツ単位で調整できるため、企業のマーケティングやプロのデザイン実務におけるAI活用を大幅に実用化します。",
+      "section": "tech",
+      "topic_key": "google-nano-banana-3-image-model",
+      "companies": [
+        "Google"
+      ],
+      "sources": [
+        {
+          "publisher": "Google Blog",
+          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+        },
+        {
+          "publisher": "Google Blog",
+          "title": "Create comics with Gemini Notebook.",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/"
+        },
+        {
+          "publisher": "Google Blog",
+          "title": "Nano Banana 3 comes to Google Pics, bringing layer-based editing and sharper visuals.",
+          "url": "https://blog.google/products-and-platforms/products/workspace/nano-banana-google-pics/"
+        },
+        {
+          "publisher": "Google Blog",
+          "title": "Nano Banana 3 brings precise creative control to your images",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        },
+        {
+          "publisher": "Google Blog",
+          "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+        },
+        {
+          "publisher": "Google Blog",
+          "title": "Bringing Nano Banana 3 to Google Flow",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
+        },
+        {
+          "publisher": "Ars Technica",
+          "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+          "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+        },
+        {
+          "publisher": "Google Cloud",
+          "title": "Introducing Nano Banana 3: Precision and control over every image, at enterprise scale",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZWZObHR5WlUtZnVCUmRkQkRVay1ONFRpSVNUTHpQZ3Q0WkFfNnNFZzF6OFh1ZnRPMHlINktvZVBsSHU2dEVJSWNtdUxUX2x4UmJqU3RicTF0RGxsbVFDS2syeHRXejhGMTlPT09SMUdoQ2c5OFNUSEFrTjYyN01XR2FtTFg2czlHUmx3?oc=5"
+        },
+        {
+          "publisher": "The Verge",
+          "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdkN4dmtaX0J5cV9TSjJYWVlVc2RoUzhJSU1CMHpFalZ4ODhrRWlYa1pHZDJHeHBWYUVmMGVsSko4LW5BSUFCVjljSHhycWs0QlJoeEI2cnRVbGktdjJ4U3JZdGtfMHNjQWs1QVEteVRVREowdEhGc0FnWVhMR1RPZmJXZkltbWNOY2RYTQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "AMD Acquires Robotec.ai to Boost Physical AI",
+      "title_ja": "AMD、ロボットシミュレーションのRobotec.aiを買収",
+      "summary_ja": "AMDはポーランドのロボティクスシミュレーション企業Robotec.aiの買収を発表しました。自律型ロボットやデジタルツインの検証ソフトウェアを取り込み、自社チップ上での動作検証環境を整備します。先日のWorld Labs買収に続くフィジカルAIへの大型投資です。",
+      "why_ja": "先行するNvidiaのOmniverseに対抗し、産業用ロボットや自動運転の開発環境でAMDエコシステムの競争力を高める狙いがあります。",
+      "section": "tech",
+      "topic_key": "amd-acquires-robotec-ai",
+      "companies": [
+        "AMD",
+        "Robotec.ai",
+        "NVIDIA"
+      ],
+      "sources": [
+        {
+          "publisher": "THE ELEC, Korea Electronics Industry Media",
+          "title": "AMD Acquires Robotics Simulation Firm Robotec.ai",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TUXRxQ2d0NmlNVHhRVEQzTkZvQzYyS2JCNWVUNF9WZzhoS05nVS1EM2JCTHpjY25aXzlXN3FSUl8ySjVWUmhFTmp4U3FrbnlFMTZmTk5HZDI2M0lzckZ0RnhDQ25wWjg?oc=5"
+        },
+        {
+          "publisher": "The Fast Mode",
+          "title": "AMD Acquires Robotec.ai to Expand Physical AI and Robotics Simulation Capabilities",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS2hLU3NCYTY4YTN1TTMycGRxQjhVYlJDTEVZTWp0LWlHcUhGQ20xTC1lem9WYS1EMjMtWkF1M0h5LVVkRm1kUTlzLWV4QmF2bDA3M3I0NTc0MFR4U1BCa090YjhRV0F1c2d4R1hhakdKT0dOblNWSUhFY1ZoWWxxRHc3dUlveFViY3Jjb2tiWk80eXRpb1UzWE8tT3IzTU8tSUJxZTMxLVVqQjN4dUZXV1Z0YXE2bWJ4MTlYeWE0TFZOS3ZuVHlSRkVaMVBlYWxCSlVj?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Global Chip Equipment Spending Projected to Hit $279 Billion",
+      "title_ja": "世界半導体製造装置市場、2028年に2790億ドル到達へ",
+      "summary_ja": "業界団体のSEMIは、世界の半導体製造装置市場が2026年に1820億ドルに達し、2028年には2790億ドルの最高記録を更新するとの予測を公表しました。ウェーハファブ装置が成長の中心となっています。AI向け半導体需要の急増と各国の設備誘致が投資を押し上げています。",
+      "why_ja": "日本を含む世界各地でのファブ建設ラッシュを裏付けるデータであり、中長期的な半導体サプライチェーンの設備投資動向を示す指標です。",
+      "section": "tech",
+      "topic_key": "semi-global-fab-equipment-forecast-2028",
+      "companies": [
+        "SEMI"
+      ],
+      "sources": [
+        {
+          "publisher": "The Malaysian Reserve",
+          "title": "Global Semiconductor Equipment Sales Projected to Reach a Record of $279 Billion in 2028, SEMI Reports",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObXZkd0R4OXVLOFZPN2hiUjl4UUYxRHF1R0hfWlpBMldyOExOMEs5YTdZdjhuYkt5RU40b1QybVRQODhIZmRkR2NMckVQSkVSaTcyTHFOR0tfMURxQWdEZjZvMGkzTmRETEJpYnRJcGxiM005SzNNZHJqdUR2R3IxVkFpbk43d0tKZm5XeWUtbm5QcmIyRTRRLUx0ZDVQbk1LQmFleW1mdS02cmZhVGpMQkJNWHp5SEIweXI0TEhTMS16WTJDcFdjUlc4bjVqWnhRZUlXT20xdW1xRTd5?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Medical Boards Call for Strict Oversight of Autonomous Clinical AI",
+      "title_ja": "米医療連盟、自律型臨床AIに対する厳格な監督指針案を公表",
+      "summary_ja": "米国の州医事委員会連合会（FSMB）は、診断や処方更新を自動で行う臨床AIに関する規制草案を発表しました。AIに対しても免許を持つ医師と同等の医療基準を課し、事前の安全性検証や継続的な監視、有害事象時の法的責任の明確化を提言しています。",
+      "why_ja": "医師不足地域でのAI普及と医療安全の担保をどう両立させるかという政策課題に直結し、日本の医療DX政策や法整備にも大きな示唆を与えます。",
+      "section": "health",
+      "topic_key": "fsmb-autonomous-clinical-ai-oversight",
+      "companies": [
+        "FSMB"
+      ],
+      "sources": [
+        {
+          "publisher": "Fierce Healthcare",
+          "title": "Medical boards group calls for tighter oversight, accountability for autonomous clinical AI",
+          "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/state-medical-boards-call-physician-level-standards-autonomous-clinical-ai"
+        }
+      ]
+    },
+    {
+      "title_en": "Far-Right AfD Wins First German State Premiership",
+      "title_ja": "ドイツ東部州首相選、極右AfD候補が戦後初めて当選",
+      "summary_ja": "ドイツ東部ザクセン・アンハルト州の議会で、極右政党AfDのウルリヒ・ジークムント氏が州首相に選出されました。第二次世界大戦後、極右が州政府トップに就くのは初の事態です。主流派政党の議員が秘密投票で造反し、戦後の政治的協調協定が決壊しました。",
+      "why_ja": "ドイツ戦後政治のタブーとされてきた極右排除の合意が崩壊したことを示し、欧州全体の移民政策や政治情勢に大きな波紋を広げています。",
+      "section": "world",
+      "topic_key": "germany-afd-saxony-anhalt-premiership-firewall",
+      "companies": [
+        "AfD"
+      ],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "German migrant organisations call for protection as far-right premier elected",
+          "url": "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Far-right politician elected as German state premier for first time since 1945",
+          "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
+        },
+        {
+          "publisher": "NPR",
+          "title": "A far-right party will lead a German state for the first time since the Nazi era",
+          "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
+        }
+      ]
+    },
+    {
+      "title_en": "US Senate Clears Path for Saudi Nuclear Agreement",
+      "title_ja": "米上院、サウジアラビアとの民生用原子力協定を容認へ",
+      "summary_ja": "米上院はサウジアラビアとの30年間にわたる民生用原子力協力を阻止する決議案を49対50の僅差で否決しました。トランプ政権の原子力合意が発効に向かいます。ウラン濃縮への懸念から核拡散リスクを指摘する声がある一方、米企業の受注拡大や中露抑止の観点から支持されています。",
+      "why_ja": "中東における核不拡散体制や地域バランスに影響を与えるとともに、米国のインフラ輸出戦略に関わる重要な政治判断です。",
+      "section": "world",
+      "topic_key": "us-saudi-civil-nuclear-agreement-senate",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "What happens next as Senate fails to block Trump’s US-Saudi nuclear deal?",
+          "url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "title_en": "Cyberattacks Disrupt Australia's Retail Supply Chain",
+      "title_ja": "オーストラリアの小売・物流大手を標的にしたサイバー攻撃が拡大",
+      "summary_ja": "豪スーパー最大手のWoolworthsが社内システムの不審な活動を受けてネット通販や宅配サービスを全面停止しました。実店舗での対面販売は継続していますが、ネット利用者への返金が行われています。豪州では郵便公社でも500万人規模の個人情報流出が起きています。",
+      "why_ja": "食品流通や郵便といった重要社会インフラのデジタル依存リスクを露呈しており、サプライチェーンセキュリティの強化が喫緊の課題となっています。",
+      "section": "world",
+      "topic_key": "australia-cyberattacks-woolworths-auspost",
+      "companies": [
+        "Woolworths",
+        "Australia Post"
+      ],
+      "sources": [
+        {
+          "publisher": "The Register",
+          "title": "Supermarket chain takes itself offline after seeing criminal activity ‘across additional systems’",
+          "url": "https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
+          "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+          "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "gatekeeper",
+      "meaning_ja": "門番、支配的な事業者（市場アクセスを握る巨大企業）",
+      "note_ja": "EUのデジタル市場法（DMA）などで使われる専門的な法規制用語です。",
+      "example_en": "Under European law, a gatekeeper is a dominant tech platform that controls access between business users and end customers."
+    },
+    {
+      "term": "vendor lock-in",
+      "meaning_ja": "ベンダーの囲い込み（他社への乗り換えが困難な状態）",
+      "note_ja": "特定のベンダーの技術に依存して他へ移行しにくくなる状態を指します。",
+      "example_en": "European officials want to dismantle vendor lock-in."
+    },
+    {
+      "term": "data portability",
+      "meaning_ja": "データ移行性、データポータビリティ",
+      "note_ja": "ユーザーが自らのデータを別のサービスへ簡単に持ち出せる権利や仕組みです。",
+      "example_en": "Both companies now have six months to open their systems, enable interoperability, and ensure smooth data portability."
+    },
+    {
+      "term": "malicious",
+      "meaning_ja": "悪意のある、有害な",
+      "note_ja": "ITセキュリティで悪質な攻撃や不正な意図を指す時によく使われます。",
+      "example_en": "While the labs confirmed these findings do not pose an immediate public danger, Anthropic acted proactively to prevent malicious exploitation."
+    },
+    {
+      "term": "from scratch",
+      "meaning_ja": "最初から、ゼロから",
+      "note_ja": "何もない初めの段階から作り直すことを意味する日常的なイディオムです。",
+      "example_en": "Earlier models suffered from model drift, meaning any small adjustment would accidentally recreate the whole image from scratch."
+    },
+    {
+      "term": "digital twin",
+      "meaning_ja": "デジタルツイン（仮想空間上の再現モデル）",
+      "note_ja": "現実世界の物理システムをコンピュータ上に精緻に再現して検証する技術です。",
+      "example_en": "While the financial terms were kept private, the purchase reflects AMD's aggressive push into robotics and autonomous digital twins."
+    },
+    {
+      "term": "subsidize",
+      "meaning_ja": "補助金を出す、助成する",
+      "note_ja": "政府が重要産業を支援するために公的資金を支出する際に用いられます。",
+      "example_en": "Simultaneously, sovereign semiconductor subsidy programs across the United States, Europe, and East Asia are subsidizing domestic fabrication plants."
+    },
+    {
+      "term": "standard of care",
+      "meaning_ja": "標準治療水準、医療基準",
+      "note_ja": "医師や医療機関が遵守すべき一般的な治療・注意の質的基準を指す法律・医療用語です。",
+      "example_en": "The federation insists that whenever and wherever medicine is practiced, artificial intelligence must satisfy the exact same standard of care expected of a licensed human doctor."
+    },
+    {
+      "term": "accountability",
+      "meaning_ja": "説明責任、法的責任の所在",
+      "note_ja": "損害や医療過誤が生じた際に誰が責任を負うかという文脈で使われます。",
+      "example_en": "Crucially, regulators demand unmistakable accountability establishing exactly who is liable among software developers and hospital administrators when a patient suffers harm."
+    },
+    {
+      "term": "firewall",
+      "meaning_ja": "防火壁、協調拒否の防壁（政治的な不連携合意）",
+      "note_ja": "ITの防御壁だけでなく、政治で極端な勢力との連立を拒む戦後の取り決めも指します。",
+      "example_en": "At least five lawmakers from mainstream centrist parties broke discipline during the secret ballot, completely shattering Germany's post-war political firewall."
+    },
+    {
+      "term": "razor-thin",
+      "meaning_ja": "極めて僅差の、紙一重の",
+      "note_ja": "議会採決や選挙で票差がごくわずかであることを描写する定番の表現です。",
+      "example_en": "A bipartisan motion to block the pact failed in a razor-thin 49 to 50 vote, handing the Trump administration an important foreign policy victory."
+    },
+    {
+      "term": "suspend",
+      "meaning_ja": "一時停止する、中断する",
+      "note_ja": "サービスや業務を一時的に止める時に公的発表で多用されます。",
+      "example_en": "In Australia, supermarket giant Woolworths suspended its nationwide e-commerce, home delivery, and click-and-collect operations after detecting expanding malicious cyber activity."
+    }
+  ],
+  "phrase_of_the_day": {
+    "phrase": "the bottom line",
+    "meaning_ja": "要点、一番大切な結論、肝心な点",
+    "example_en": "The bottom line is that our hospital must upgrade cybersecurity before launching autonomous AI.",
+    "example_ja": "要するに、自律型AIを導入する前に当院はサイバーセキュリティを向上させなければならないということです。"
+  }
+}
