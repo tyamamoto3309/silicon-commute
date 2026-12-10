@@ -1,0 +1,1522 @@
+{
+  "date": "2026-12-10",
+  "published": "2026-12-10T15:12:31+09:00",
+  "title_en": "Nvidia Discloses Risks as Fed Hikes Rates and Canada Pivots",
+  "title_ja": "NVIDIAが事業リスクを開示、米利下げ見送り利上げとカナダの独自外交",
+  "summary_ja": "NVIDIAが遅れていた四半期報告書を提出し、巨額の役員報酬放棄と内部統制の弱点を公表しました。デジタルヘルスでは、自律型医療AIの規制管轄をめぐり米政府とFDAが制度構築を急いでいます。世界情勢では、米連邦準備制度理事会がインフレ抑制のため利上げを決定し、カナダが対米依存を減らす新外交方針を発表しました。",
+  "duration": 1306.0,
+  "audio": {
+    "file": "2026-12-10.mp3",
+    "bytes": 10448854,
+    "release_tag": "ep-2026-12-10"
+  },
+  "word_count": 2285,
+  "ja_chars": 1268,
+  "hosts": [
+    "Alex",
+    "Mika"
+  ],
+  "models": {
+    "select": "gemini-3.8-flash",
+    "write": "gemini-3.8-flash",
+    "revise": "gemini-3.8-flash",
+    "tts": "gemini-3.8-flash-tts"
+  },
+  "segments": [
+    {
+      "kind": "intro",
+      "heading_en": "Thursday Morning Briefing",
+      "heading_ja": "木曜朝のヘッドライン",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Good morning, it is Thursday, December 10. Welcome to Commute News, your daily briefing on global business, technology, and health.",
+          "ja": "おはようございます。12月10日木曜日、Commute Newsです。世界のビジネス、テクノロジー、ヘルスの重要ニュースを毎朝お届けします。",
+          "t": 0.0
+        },
+        {
+          "speaker": "Mika",
+          "en": "Good morning, Alex. I am ready to explore today's top stories.",
+          "ja": "おはようございます、Alex。今朝のトップニュースもしっかり掘り下げていきましょう。",
+          "t": 8.26
+        },
+        {
+          "speaker": "Mika",
+          "en": "We begin in technology, where Nvidia filed its delayed quarterly report, admitted internal control weaknesses, and cut its chief executive's salary to one dollar.",
+          "ja": "まずはテクノロジーです。NVIDIAが遅れていた四半期報告書を提出し、内部統制の不備を認めるとともにCEOの給与を1ドルに削減しました。",
+          "t": 12.87
+        },
+        {
+          "speaker": "Mika",
+          "en": "Next in digital health, United States federal and state health officials are debating how to regulate autonomous clinical artificial intelligence tools.",
+          "ja": "続いてデジタルヘルスでは、米国の連邦および州の保健当局が、自律型臨床AIツールの規制の枠組みをめぐって議論を交わしています。",
+          "t": 22.77
+        },
+        {
+          "speaker": "Mika",
+          "en": "And in world news, the Federal Reserve raised interest rates to fight inflation, defying direct political pressure from the White House.",
+          "ja": "そして国際ニュースでは、米連邦準備制度理事会がホワイトハウスからの直接的な政治的圧力を退け、インフレ抑制のため利上げを決定しました。",
+          "t": 32.14
+        },
+        {
+          "speaker": "Alex",
+          "en": "We have plenty of essential developments to discuss this morning. Let us get started.",
+          "ja": "今朝も知っておくべき重要な動きが揃っています。それでは早速見ていきましょう。",
+          "t": 40.67
+        }
+      ],
+      "lang": "en",
+      "t": 0.0
+    },
+    {
+      "kind": "story",
+      "heading_en": "Nvidia Reports Internal Weaknesses and Cuts CEO Salary",
+      "heading_ja": "NVIDIAが内部統制の不備を報告、CEOの給与を1ドルに減額",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Nvidia finally filed its delayed quarterly report with the United States Securities and Exchange Commission yesterday.",
+          "ja": "NVIDIAは昨日、遅れていた四半期報告書を米証券取引委員会にようやく正式提出しました。",
+          "t": 46.49
+        },
+        {
+          "speaker": "Alex",
+          "en": "The company officially admitted material weaknesses in its internal financial reporting controls.",
+          "ja": "同社は財務報告に関する内部統制に重大な不備があったことを公式に認めました。",
+          "t": 54.06
+        },
+        {
+          "speaker": "Alex",
+          "en": "Senior executives failed to set an appropriate tone regarding company policies and personal relationships.",
+          "ja": "経営陣が社内規則や個人の人間関係に関して適切な規範を示せていませんでした。",
+          "t": 60.52
+        },
+        {
+          "speaker": "Alex",
+          "en": "For example, the board is examining undisclosed relationships, including the marriage of a former sales executive to a leader at Supermicro.",
+          "ja": "例えば取締役会は、元営業幹部とSupermicro幹部との結婚など、未開示の人間関係を精査しています。",
+          "t": 67.46
+        },
+        {
+          "speaker": "Mika",
+          "en": "What specifically happened to Chief Executive Jensen Huang during this turbulent period?",
+          "ja": "この混乱した期間中、最高経営責任者のJensen Huang氏には具体的に何があったのですか。",
+          "t": 76.19
+        },
+        {
+          "speaker": "Alex",
+          "en": "Jensen Huang forfeited 189 million dollars in unvested stock awards after briefly resigning last month.",
+          "ja": "Jensen Huang氏は先月一時的に辞任した際、未確定の株式報酬1億8900万ドル分を放棄しました。",
+          "t": 82.18
+        },
+        {
+          "speaker": "Alex",
+          "en": "When he returned as chief executive, Nvidia reduced his annual base salary to just one dollar.",
+          "ja": "彼がCEOに復帰した際、NVIDIAは彼の年間基本給をわずか1ドルに引き下げました。",
+          "t": 88.96
+        },
+        {
+          "speaker": "Alex",
+          "en": "In addition, Huang will receive zero cash bonuses and no new equity awards through fiscal 2028.",
+          "ja": "さらに、Huang氏は2028年度末まで現金ボーナスも新たな株式報酬も一切受け取りません。",
+          "t": 95.26
+        },
+        {
+          "speaker": "Mika",
+          "en": "What legal risks and international trade issues did the filing disclose to investors?",
+          "ja": "提出書類では、投資家に向けてどのような法的リスクや国際貿易上の問題が開示されたのですか。",
+          "t": 101.61
+        },
+        {
+          "speaker": "Alex",
+          "en": "Nvidia warned that government penalties regarding past chip shipments to Taiwan are reasonably possible and could be material.",
+          "ja": "NVIDIAは、台湾への過去の半導体出荷に関する政府の制裁金が十分にあり得、重大な影響を及ぼす可能性があると警告しました。",
+          "t": 107.44
+        },
+        {
+          "speaker": "Alex",
+          "en": "The company is facing ongoing investigations from the Justice Department and Commerce Department.",
+          "ja": "同社は米司法省や商務省による継続的な調査に直面しています。",
+          "t": 115.43
+        },
+        {
+          "speaker": "Alex",
+          "en": "Although Nvidia generated 2.4 billion dollars selling allowed chips to China, it suffered a 400 million dollar loss on excess inventory.",
+          "ja": "NVIDIAは認可された対中半導体販売で24億ドルを売り上げたものの、余剰在庫で4億ドルの損失を出しました。",
+          "t": 121.89
+        },
+        {
+          "speaker": "Alex",
+          "en": "Chinese firms rejected the slower chips, while new United States export license rules expanded to Southeast Asian nations.",
+          "ja": "中国企業が性能を落としたチップの採用を見送る一方、米国の輸出許可規制は東南アジア諸国にも拡大しました。",
+          "t": 130.42
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Nvidia ended its filing delay, but severe compliance and legal risks remain unresolved?",
+          "ja": "つまり要約すると、NVIDIAは書類提出の遅延を解消したものの、厳しいコンプライアンスと法的リスクは依然未解決ということですね。",
+          "t": 138.2
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly. The report removed immediate filing uncertainty, yet regulatory probes continue to hang over the chip giant.",
+          "ja": "その通りです。報告書の提出で当面の不透明感は解消されたものの、当局の調査は半導体大手に重くのしかかり続けています。",
+          "t": 144.87
+        }
+      ],
+      "lang": "en",
+      "t": 46.49
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "日本語でおさらいします。NVIDIAは遅れていた四半期報告書を米当局に提出し、財務報告の内部統制に重大な不備があったと認めました。復帰したJensen Huang CEOの給与は1ドルに引き下げられ、1億8900万ドルの株式報酬が失効しました。台湾向け取引をめぐる調査で多額の制裁金が科されるリスクも警告しています。",
+          "en": "",
+          "lang": "ja",
+          "t": 152.84
+        }
+      ],
+      "t": 152.84
+    },
+    {
+      "kind": "story",
+      "heading_en": "ASML Warns of Harm From Proposed US Chip Restrictions",
+      "heading_ja": "ASML、米国の半導体規制法案がもたらすサプライチェーン混乱を警告",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Dutch semiconductor equipment giant ASML issued a formal warning against proposed legislation advancing in the United States Congress.",
+          "ja": "オランダの半導体製造装置大手ASMLは、米議会で進められている法案に対して公式な警告を発しました。",
+          "t": 179.3
+        },
+        {
+          "speaker": "Alex",
+          "en": "The bipartisan measure is called the MATCH Act, and lawmakers included its provisions in the National Defense Authorization Act.",
+          "ja": "超党派の法案は「MATCH法」と呼ばれ、議員らはその条項を国防権限法に盛り込みました。",
+          "t": 188.62
+        },
+        {
+          "speaker": "Alex",
+          "en": "It would penalize foreign allies that do not adopt comparable export curbs within 150 days.",
+          "ja": "150日以内に同等の輸出規制を導入しない米国の同盟国に対し、二次的な制裁を科す内容です。",
+          "t": 197.58
+        },
+        {
+          "speaker": "Mika",
+          "en": "Which specific chipmaking technologies does this American bill target in overseas markets?",
+          "ja": "この米国の法案は、海外市場におけるどの具体的な半導体製造技術を標的にしているのですか。",
+          "t": 204.38
+        },
+        {
+          "speaker": "Alex",
+          "en": "The bill seeks to prohibit both sales and maintenance servicing of deep ultraviolet, or DUV, lithography machines in China.",
+          "ja": "この法案は、中国における深紫外線（DUV）露光装置の販売と保守点検サービスの両方を禁止しようとしています。",
+          "t": 211.12
+        },
+        {
+          "speaker": "Alex",
+          "en": "Advanced extreme ultraviolet tools are already banned, but lawmakers now view older DUV systems as a critical chokepoint.",
+          "ja": "最先端の極端紫外線装置はすでに禁止されていますが、議員らは旧世代のDUV装置も重要なチョークポイントと見なしています。",
+          "t": 219.79
+        },
+        {
+          "speaker": "Alex",
+          "en": "Lithography machines use focused light beams to print microscopic circuit patterns onto silicon wafers.",
+          "ja": "露光装置は、集光した光を使って微細な回路パターンをシリコンウェハー上に焼き付ける装置です。",
+          "t": 228.34
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is ASML warning so strongly against these maintenance and servicing restrictions?",
+          "ja": "ASMLはなぜ、この保守点検サービスの規制に対してこれほど強く警告しているのですか。",
+          "t": 235.84
+        },
+        {
+          "speaker": "Alex",
+          "en": "ASML warns that cutting off service could cause severe unintended consequences and damage trust among Western allies.",
+          "ja": "ASMLは、保守サービスの停止が深刻で意図せぬ結果を招き、西側同盟国間の信頼を損なうと警告しています。",
+          "t": 242.29
+        },
+        {
+          "speaker": "Alex",
+          "en": "Chief Financial Officer Roger Dassen warned that losing oversight of tools already operating inside China could trigger intellectual property theft.",
+          "ja": "Roger Dassen最高財務責任者は、中国で稼働中の装置に対する監視を失うと知的財産が盗まれる危険があると警告しました。",
+          "t": 250.61
+        },
+        {
+          "speaker": "Alex",
+          "en": "Furthermore, China represents about 20 percent of ASML's revenue, with analysts estimating 16 percent of total sales is now at risk.",
+          "ja": "さらに、中国はASMLの売上高の約20％を占めており、アナリストは総売上高の最大16％がリスクに晒されると試算しています。",
+          "t": 260.75
+        },
+        {
+          "speaker": "Alex",
+          "en": "Dutch Prime Minister Rob Jetten called the measure extremely unwise, and Dutch trade ministers are actively lobbying Washington to defend national sovereignty.",
+          "ja": "オランダのRob Jetten首相はこの措置を極めて賢明でないと批判し、貿易相らは自国の主権を守るためワシントンで活発なロビー活動を行っています。",
+          "t": 269.94
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, ASML fears expanding American trade controls will harm European companies and disrupt chip equipment maintenance?",
+          "ja": "つまり要約すると、ASMLは米国の貿易規制拡大が欧州企業に打撃を与え、装置の保守点検を混乱させると恐れているのですね。",
+          "t": 280.73
+        },
+        {
+          "speaker": "Alex",
+          "en": "Precisely. European leaders view Washington's unilateral rules as a direct overreach that threatens allied business relationships.",
+          "ja": "まさにその通りです。欧州首脳陣は、米国の単独主義的な規則を同盟国のビジネス関係を脅かす行き過ぎた越境行為と見ています。",
+          "t": 289.63
+        }
+      ],
+      "lang": "en",
+      "t": 179.3
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "半導体露光装置の世界的大手ASMLは、米議会で進む輸出規制「MATCH法案」に強い懸念を表明しました。同法案は中国での露光装置の保守点検などを制限するもので、ASMLの売上高の最大16％がリスクに直面します。オランダ政府も自国の主権に関わる問題として法案の修正を求めています。",
+          "en": "",
+          "lang": "ja",
+          "t": 298.71
+        }
+      ],
+      "t": 298.71
+    },
+    {
+      "kind": "story",
+      "heading_en": "Rapidus Expands 2nm Alliance and Launches Digital Twin",
+      "heading_ja": "Rapidus、2ナノ連合を37社に拡大しデジタルツインを発表",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In Japan, state-backed semiconductor foundry Rapidus made a major announcement at the Semicon Japan trade show in Tokyo.",
+          "ja": "日本では、国が支援する半導体ファウンドリのRapidusが東京のセミコン・ジャパンで重要な発表を行いました。",
+          "t": 322.46
+        },
+        {
+          "speaker": "Alex",
+          "en": "Rapidus announced that its corporate partnership alliance, called Rapidus CORE, expanded from 17 to 37 member companies.",
+          "ja": "Rapidusは「Rapidus CORE」と呼ばれる企業連携アライアンスを17社から37社に拡大したと発表しました。",
+          "t": 330.62
+        },
+        {
+          "speaker": "Alex",
+          "en": "The expanding roster includes global industry leaders such as Arm, Synopsys, Cadence, AWS Japan, and Microsoft Japan.",
+          "ja": "拡大した加盟企業には、Arm、Synopsys、Cadence、AWSジャパン、日本Microsoftなど世界的な業界リーダーが含まれます。",
+          "t": 338.78
+        },
+        {
+          "speaker": "Mika",
+          "en": "What new software technology platform did Rapidus unveil at the conference?",
+          "ja": "Rapidusはそのカンファレンスで、どのような新しいソフトウェア技術プラットフォームを発表したのですか。",
+          "t": 346.78
+        },
+        {
+          "speaker": "Alex",
+          "en": "Rapidus introduced a digital-twin fabrication system named DREAM.",
+          "ja": "Rapidusは「DREAM」と名付けられたデジタルツイン製造システムを発表しました。",
+          "t": 352.41
+        },
+        {
+          "speaker": "Alex",
+          "en": "A digital twin is a sophisticated computer simulation that faithfully mirrors an actual physical manufacturing plant.",
+          "ja": "デジタルツインとは、実際の物理的な製造工場を忠実に再現する高度なコンピューターシミュレーションです。",
+          "t": 357.47
+        },
+        {
+          "speaker": "Alex",
+          "en": "DREAM replicates the upcoming Chitose fab in Hokkaido, allowing engineers to test and optimize chip designs before physical fabrication begins.",
+          "ja": "DREAMは北海道千歳市に建設中の工場を再現し、実際の製造が始まる前に技術者が半導体設計を検証・最適化できるようにします。",
+          "t": 365.46
+        },
+        {
+          "speaker": "Mika",
+          "en": "How is Rapidus progressing with its production timeline for cutting-edge two-nanometer chips?",
+          "ja": "最先端の2ナノ半導体の生産スケジュールに関して、Rapidusの進捗はどうなっているのですか。",
+          "t": 374.92
+        },
+        {
+          "speaker": "Alex",
+          "en": "The company faced schedule adjustments, pushing mass production of advanced two-nanometer AI chips back to fiscal 2028.",
+          "ja": "同社はスケジュール調整を余儀なくされ、最先端の2ナノAI半導体の量産目標を2028年度へと後ろ倒しにしました。",
+          "t": 381.56
+        },
+        {
+          "speaker": "Alex",
+          "en": "However, Rapidus still plans to fabricate standard two-nanometer logic chips on pilot lines by late fiscal 2027.",
+          "ja": "しかしRapidusは、2027年度後半までにパイロットラインで標準的な2ナノロジック半導体を製造する計画を維持しています。",
+          "t": 389.67
+        },
+        {
+          "speaker": "Alex",
+          "en": "In contrast, industry leader TSMC achieved commercial two-nanometer manufacturing late last year.",
+          "ja": "対照的に、業界首位のTSMCはすでに昨年末に2ナノプロセスの商用生産を達成しています。",
+          "t": 397.38
+        },
+        {
+          "speaker": "Alex",
+          "en": "Analysts note that Rapidus is using rapid digital simulations to win customer design contracts while fab construction proceeds.",
+          "ja": "アナリストは、Rapidusが工場の建設を進める一方で、設計受託を勝ち取るために高速なデジタルシミュレーションを活用していると指摘しています。",
+          "t": 404.25
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Rapidus is leveraging digital twins to attract design partners despite manufacturing delays?",
+          "ja": "つまり要約すると、Rapidusは製造スケジュールの遅れがある中でも、設計パートナーを引きつけるためにデジタルツインを活用しているのですね。",
+          "t": 412.8
+        },
+        {
+          "speaker": "Alex",
+          "en": "That is correct. Digital modeling offers fast testing cycles to help Japan build credibility in advanced semiconductor fabrication.",
+          "ja": "その通りです。デジタルモデルによる迅速な検証サイクルを提供することで、日本が先端半導体製造において信頼性を確立しようとしています。",
+          "t": 420.18
+        }
+      ],
+      "lang": "en",
+      "t": 322.46
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "最先端半導体の国産化を目指すRapidusは、連携パートナー企業を37社に拡大し、北海道千歳の工場を仮想空間に再現するデジタルツイン「DREAM」を発表しました。AI半導体の量産目標は2028年度にずれ込む見通しですが、仮想シミュレーションの導入で顧客の設計期間短縮を狙います。",
+          "en": "",
+          "lang": "ja",
+          "t": 428.96
+        }
+      ],
+      "t": 428.96
+    },
+    {
+      "kind": "story",
+      "heading_en": "Broadcom Raises AI Sales Outlook and Sets $20B Buyback",
+      "heading_ja": "Broadcom、AI売上高見通しを引き上げ200億ドルの自社株買いを発表",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "American chipmaker Broadcom announced outstanding financial results and significantly upgraded its long-term guidance yesterday.",
+          "ja": "米半導体大手Broadcomは昨日、目覚ましい財務決算を発表し、長期の業績見通しを大幅に上方修正しました。",
+          "t": 451.49
+        },
+        {
+          "speaker": "Alex",
+          "en": "The company raised its fiscal 2027 artificial intelligence semiconductor revenue forecast to 125 billion dollars.",
+          "ja": "同社は2027年度の人工知能半導体の売上高予測を1250億ドルに引き上げました。",
+          "t": 460.1
+        },
+        {
+          "speaker": "Alex",
+          "en": "That represents an impressive ten billion dollar increase above its previous official guidance.",
+          "ja": "これは従来の公式見通しを100億ドルも上回る大幅な増額です。",
+          "t": 467.87
+        },
+        {
+          "speaker": "Mika",
+          "en": "What is powering this tremendous surge in customer demand for Broadcom's silicon?",
+          "ja": "Broadcomの半導体に対するこの凄まじい顧客需要の急増は、何が牽引しているのですか。",
+          "t": 474.63
+        },
+        {
+          "speaker": "Alex",
+          "en": "Broadcom manufactures custom AI processors, known as XPUs, as well as high-speed networking chips for major cloud providers.",
+          "ja": "Broadcomは大手クラウド事業者向けに、「XPU」と呼ばれるカスタムAIプロセッサや高速ネットワーク用半導体を製造しています。",
+          "t": 480.59
+        },
+        {
+          "speaker": "Alex",
+          "en": "Unlike general graphics processors, custom chips are tailored specifically for individual tech giants training complex frontier models.",
+          "ja": "汎用のグラフィックスプロセッサとは異なり、カスタム半導体は複雑なフロンティアモデルを訓練する巨大IT企業各社のために専用設計されます。",
+          "t": 488.98
+        },
+        {
+          "speaker": "Alex",
+          "en": "Chief Executive Hock Tan explained that computing demand from frontier model builders continues to exceed Broadcom's manufacturing capacity.",
+          "ja": "Hock Tan最高経営責任者は、フロンティアモデル構築企業からの計算需要が同社の製造能力を引き続き上回っていると説明しました。",
+          "t": 497.99
+        },
+        {
+          "speaker": "Alex",
+          "en": "Tan announced Broadcom will deliver custom chips in high volume to four major AI customers in 2027 and expand to five next-generation designs in 2028.",
+          "ja": "Tan氏は、Broadcomが2027年に大手AI顧客4社向けにカスタムチップを大量出荷し、2028年には次世代設計5種へと拡大すると発表しました。",
+          "t": 507.27
+        },
+        {
+          "speaker": "Mika",
+          "en": "How is Broadcom returning its growing cash reserves back to company shareholders?",
+          "ja": "Broadcomは積み上がる潤沢な現金をどのように株主へ還元しているのですか。",
+          "t": 517.12
+        },
+        {
+          "speaker": "Alex",
+          "en": "Broadcom's board authorized a new 20 billion dollar share repurchase program running through the end of 2027.",
+          "ja": "Broadcomの取締役会は、2027年末までを期限とする新たな200億ドルの自社株買いプログラムを承認しました。",
+          "t": 523.09
+        },
+        {
+          "speaker": "Alex",
+          "en": "The company generated 13.34 billion dollars in quarterly free cash flow, representing a 79 percent jump compared to last year.",
+          "ja": "同社の四半期フリーキャッシュフローは133億4000万ドルに達し、前年比で79％の急増となりました。",
+          "t": 530.63
+        },
+        {
+          "speaker": "Alex",
+          "en": "Broadcom shares rose more than three percent in after-hours trading following the optimistic earnings release.",
+          "ja": "この強気の決算発表を受けて、Broadcomの株価は時間外取引で3％以上上昇しました。",
+          "t": 539.13
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, massive spending on custom AI silicon is delivering record cash flow and revenue for Broadcom?",
+          "ja": "つまり要約すると、カスタムAI半導体への巨額投資がBroadcomに記録的なキャッシュフローと売上高をもたらしているのですね。",
+          "t": 546.73
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly. As tech giants invest heavily in customized AI infrastructure, Broadcom is capturing enormous revenue across the industry.",
+          "ja": "その通りです。IT大手が独自仕様のAI基盤に巨額の資金を投じる中、Broadcomは業界全体で莫大な収益を取り込んでいます。",
+          "t": 554.22
+        }
+      ],
+      "lang": "en",
+      "t": 451.49
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "米Broadcomは好決算を発表し、2027年度のAI半導体売上高見通しを1250億ドルへと上方修正しました。大手IT企業向けのカスタムAI半導体需要が供給能力を上回っており、潤沢なキャッシュフローを原資に200億ドルの自社株買いも発表しました。",
+          "en": "",
+          "lang": "ja",
+          "t": 563.45
+        }
+      ],
+      "t": 563.45
+    },
+    {
+      "kind": "story",
+      "heading_en": "Critical Microsoft Server Vulnerability Under Active Attack",
+      "heading_ja": "Microsoftのサーバーに深刻な脆弱性、悪用攻撃が急拡大",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Cybersecurity defenders worldwide are responding urgently to active attacks targeting a critical flaw in Microsoft server software.",
+          "ja": "世界中のサイバーセキュリティ防御担当者が、Microsoftのサーバーソフトに存在する深刻な欠陥を突いた攻撃に緊急対処しています。",
+          "t": 584.19
+        },
+        {
+          "speaker": "Alex",
+          "en": "The vulnerability is tracked as NemesIIS, carrying a maximum-severity score of 9.8 out of ten.",
+          "ja": "この脆弱性は「NemesIIS」と呼ばれ、10点満点中9.8という最悪レベルの危険度スコアが付けられています。",
+          "t": 593.25
+        },
+        {
+          "speaker": "Alex",
+          "en": "It resides in the compilation engine of classic ASP.NET applications running on Microsoft's Internet Information Services web servers.",
+          "ja": "これはMicrosoftのIISウェブサーバー上で稼働する、従来のASP.NETアプリケーションのコンパイルエンジンに存在します。",
+          "t": 600.16
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why did mass attacks break out so rapidly across the internet?",
+          "ja": "なぜこれほど大規模な攻撃がインターネット上で急速に発生したのですか。",
+          "t": 609.4
+        },
+        {
+          "speaker": "Alex",
+          "en": "Automated attacks erupted within hours of disclosure because researchers published technical proof-of-concept exploit code online.",
+          "ja": "研究者が技術的な実証攻撃コードをオンライン上に公開したため、情報開示からわずか数時間で自動化された攻撃が急増しました。",
+          "t": 614.45
+        },
+        {
+          "speaker": "Alex",
+          "en": "This flaw allows unauthenticated remote attackers to execute arbitrary code and seize complete control of vulnerable servers without passwords.",
+          "ja": "この欠陥により、認証されていない遠隔の攻撃者がパスワードなしで任意のコードを実行し、脆弱なサーバーを完全に乗っ取ることが可能になります。",
+          "t": 623.45
+        },
+        {
+          "speaker": "Alex",
+          "en": "Security company Huntress confirmed that attackers already compromised over 1,500 servers across more than 1,400 organizations worldwide.",
+          "ja": "セキュリティ企業のHuntressは、世界中の1400以上の組織で1500台を超えるサーバーがすでに攻撃者によって侵害されたことを確認しました。",
+          "t": 633.21
+        },
+        {
+          "speaker": "Mika",
+          "en": "Can system administrators protect their networks simply by downloading Microsoft's official security patch?",
+          "ja": "システム管理者は、Microsoftの公式セキュリティパッチを適用するだけでネットワークを保護できますか。",
+          "t": 642.62
+        },
+        {
+          "speaker": "Alex",
+          "en": "Security firms emphasize that installing the software patch alone is not enough to stop active intruders.",
+          "ja": "セキュリティ各社は、ソフトウェアパッチをインストールするだけでは侵入者を完全に阻止できないと強調しています。",
+          "t": 650.29
+        },
+        {
+          "speaker": "Alex",
+          "en": "Threat actors have been stealing internal ASP.NET machine keys, allowing them to maintain persistent backdoors even after servers are patched.",
+          "ja": "攻撃者は内部のASP.NETマシンキーを盗み出しており、パッチ適用後もアクセスを維持できるバックドアを確保しています。",
+          "t": 657.84
+        },
+        {
+          "speaker": "Alex",
+          "en": "Organizations must rotate their encryption keys, restart all IIS worker processes, and inspect their systems for unauthorized background execution files.",
+          "ja": "組織は暗号化キーを更新し、すべてのIISワーカープロセスを再起動した上で、不正なバックグラウンド実行ファイルがないか点検する必要があります。",
+          "t": 667.54
+        },
+        {
+          "speaker": "Alex",
+          "en": "Health organizations and government agencies have issued urgent alerts advising administrators to secure their exposed web infrastructure immediately.",
+          "ja": "医療機関や政府機関は緊急警告を発令し、外部に公開されているウェブインフラを直ちに保護するよう管理者に呼びかけています。",
+          "t": 677.88
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, NemesIIS requires both software patching and key rotation to eliminate persistent attacker access?",
+          "ja": "つまり要約すると、NemesIISへの対処には、攻撃者の恒久的なアクセスを断つためのパッチ適用と暗号キー更新の両方が必須ということですね。",
+          "t": 688.04
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly. Organizations must take complete remediation steps today to prevent intruders from maintaining hidden footholds inside their networks.",
+          "ja": "その通りです。組織は攻撃者が社内ネットワーク内に隠れた足場を維持するのを防ぐため、今日中に完全な修復手順を踏む必要があります。",
+          "t": 696.0
+        }
+      ],
+      "lang": "en",
+      "t": 584.19
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "Microsoftのウェブサーバーソフトに深刻な脆弱性「NemesIIS」が見つかり、世界中で悪用攻撃が急増しています。すでに1400以上の組織で被害が確認されました。修正プログラムの適用だけでなく、暗号鍵の再生成やプロセスの再起動を行わないと不正侵入が続く恐れがあります。",
+          "en": "",
+          "lang": "ja",
+          "t": 705.75
+        }
+      ],
+      "t": 705.75
+    },
+    {
+      "kind": "health",
+      "heading_en": "US Health Officials Debate Autonomous Clinical AI Rules",
+      "heading_ja": "米保健当局、自律型AI医療ツールの規制管轄で議論",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now, our digital health story.",
+          "ja": "さて、ここからはデジタルヘルスのニュースです。",
+          "t": 729.14
+        },
+        {
+          "speaker": "Alex",
+          "en": "United States federal and state health officials are struggling to address a regulatory void surrounding autonomous clinical artificial intelligence.",
+          "ja": "米国の連邦および州の保健当局は、自律型臨床人工知能をめぐる規制の空白に対処しようと苦心しています。",
+          "t": 732.15
+        },
+        {
+          "speaker": "Alex",
+          "en": "Autonomous clinical tools are artificial intelligence systems capable of independently diagnosing diseases and adjusting medications without a doctor in the loop.",
+          "ja": "自律型臨床ツールとは、医師が関与することなく、病気の診断や処方の調整を自立して行うことができるAIシステムのことです。",
+          "t": 741.66
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is there such significant confusion regarding who holds legal authority over these autonomous medical systems?",
+          "ja": "これらの自律型医療システムを法的に誰が監督するのかについて、なぜこれほどの大きな混乱が生じているのですか。",
+          "t": 751.88
+        },
+        {
+          "speaker": "Alex",
+          "en": "The dispute stems from overlapping jurisdictions between state governments and federal agencies.",
+          "ja": "この対立は、州政府と連邦機関の間における管轄権の重複に起因しています。",
+          "t": 759.47
+        },
+        {
+          "speaker": "Alex",
+          "en": "Traditionally, individual states regulate the practice of medicine and license human physicians.",
+          "ja": "伝統的に、個々の州政府が医療行為を規制し、人間の医師に対する免許発行を管轄してきました。",
+          "t": 766.09
+        },
+        {
+          "speaker": "Alex",
+          "en": "Meanwhile, the federal Food and Drug Administration regulates medical software and diagnostic devices.",
+          "ja": "一方で、連邦政府の食品医薬品局（FDA）は医療用ソフトウェアや診断機器を規制しています。",
+          "t": 772.7
+        },
+        {
+          "speaker": "Alex",
+          "en": "When an AI program begins making independent clinical decisions, regulators cannot agree whether it is acting as a medical device or practicing medicine.",
+          "ja": "AIプログラムが独自の臨床判断を下し始めると、規制当局はそれが医療機器として機能しているのか、それとも医療行為を行っているのか見解を一致させられません。",
+          "t": 779.64
+        },
+        {
+          "speaker": "Mika",
+          "en": "What steps is the federal government taking to organize oversight for this emerging technology?",
+          "ja": "連邦政府はこの新興テクノロジーの監督体制を整えるためにどのような措置を講じていますか。",
+          "t": 789.37
+        },
+        {
+          "speaker": "Alex",
+          "en": "Representatives from the White House, the FDA, and state agencies met in Utah to untangle this regulatory puzzle.",
+          "ja": "ホワイトハウス、FDA、州当局の代表者らがユタ州に集まり、この複雑な規制のパズルを解きほぐすための会合を持ちました。",
+          "t": 795.93
+        },
+        {
+          "speaker": "Alex",
+          "en": "Furthermore, the FDA appointed Jared Seehafer as its first-ever deputy commissioner of technology to manage health software regulation.",
+          "ja": "さらに、FDAは医療ソフトウェア規制を統括するため、初代の技術担当次長にJared Seehafer氏を任命しました。",
+          "t": 803.47
+        },
+        {
+          "speaker": "Alex",
+          "en": "Seehafer emphasized that current agency policy treats artificial intelligence as a tool to support medical experts, rather than replacing doctors entirely.",
+          "ja": "Seehafer次長は、現在の当局方針として、AIは医師を完全に代替するものではなく医療専門家を支援するツールとして位置づけていると強調しました。",
+          "t": 812.21
+        },
+        {
+          "speaker": "Alex",
+          "en": "Healthcare systems in Japan and around the world are observing these American debates closely as clinical algorithms enter hospitals.",
+          "ja": "臨床アルゴリズムの病院導入が進む中、日本をはじめ世界中の医療関係者が米国のこうした議論を注視しています。",
+          "t": 822.05
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, health authorities are working to establish regulatory boundaries before autonomous diagnostic algorithms operate unsupervised?",
+          "ja": "つまり要約すると、保健当局は自律型診断アルゴリズムが無人で運用される前に、規制の境界線を確立しようと急いでいるのですね。",
+          "t": 830.69
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, precisely. Ensuring strict clinical safety standards is vital before artificial intelligence takes on autonomous patient care responsibilities.",
+          "ja": "まさにその通りです。人工知能が自律的に患者のケアを担うようになる前に、厳格な臨床安全基準を確立することが不可欠です。",
+          "t": 839.76
+        }
+      ],
+      "lang": "en",
+      "t": 729.14
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "health",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "米国の保健当局と各州政府は、医師を介さずに診断を行う自律型医療AIの規制方針をめぐり協議を行いました。医療行為を管轄する州と医療機器を審査するFDAの境界が曖昧になっており、FDAは初の技術担当次長を置いて、医師を支援するAIの安全基準作りを進めています。",
+          "en": "",
+          "lang": "ja",
+          "t": 849.21
+        }
+      ],
+      "t": 849.21
+    },
+    {
+      "kind": "world",
+      "heading_en": "Federal Reserve Raises Interest Rates to Tame Inflation",
+      "heading_ja": "米FRBが追加利上げ、2027年も引き締め継続を示唆",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now, a look at the world beyond tech.",
+          "ja": "それでは、テック以外の世界情勢に目を向けましょう。",
+          "t": 869.47
+        },
+        {
+          "speaker": "Alex",
+          "en": "The United States Federal Reserve raised its benchmark interest rate yesterday, voting unanimously for a 25-basis-point increase.",
+          "ja": "米連邦準備制度理事会（FRB）は昨日、全会一致で25ベーシスポイントの利上げを決定しました。",
+          "t": 872.86
+        },
+        {
+          "speaker": "Alex",
+          "en": "The federal funds rate now sits in a target range between 4.00 and 4.25 percent.",
+          "ja": "フェデラルファンド金利の誘導目標レンジは4.00％から4.25％となりました。",
+          "t": 881.27
+        },
+        {
+          "speaker": "Mika",
+          "en": "Did the central bank proceed with this rate increase despite fierce political opposition from the White House?",
+          "ja": "中央銀行は、ホワイトハウスからの激しい政治的反対があったにもかかわらず利上げに踏み切ったのですか。",
+          "t": 887.01
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. President Donald Trump publicly demanded rate cuts on social media and sent messages calling the hike very unfair.",
+          "ja": "はい。Donald Trump大統領はSNS上で利下げを公然と要求し、利上げを極めて不当と呼ぶメッセージを送っていました。",
+          "t": 894.39
+        },
+        {
+          "speaker": "Alex",
+          "en": "However, Fed Chair Kevin Warsh stressed that central bank policymakers acted independently to conquer persistent inflation.",
+          "ja": "しかしFRBのKevin Warsh議長は、根強いインフレを克服するために政策担当者が独立して行動したと強調しました。",
+          "t": 902.26
+        },
+        {
+          "speaker": "Alex",
+          "en": "United States consumer prices rose 3.8 percent in the year through October, nearly double the central bank's two percent target.",
+          "ja": "米国の10月までの1年間の消費者物価上昇率は3.8％に達し、中央銀行の目標である2％のほぼ2倍となっています。",
+          "t": 910.35
+        },
+        {
+          "speaker": "Alex",
+          "en": "Furthermore, updated economic projections indicate the Fed expects two or three additional rate hikes during 2027.",
+          "ja": "さらに、最新の経済見通しではFRBが2027年中にさらに2〜3回の追加利上げを想定していることが示されました。",
+          "t": 918.71
+        },
+        {
+          "speaker": "Alex",
+          "en": "Higher American interest rates continue to strengthen the dollar, placing sustained downward pressure on the Japanese yen.",
+          "ja": "米国の金利高がドル高を後押しし、日本円に対して継続的な下落圧力をかけています。",
+          "t": 926.31
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, the Fed prioritized fighting sticky inflation over political demands for cheaper borrowing costs?",
+          "ja": "つまり要約すると、FRBは借入コスト引き下げを求める政治的要望よりも、高止まりするインフレとの戦いを優先したのですね。",
+          "t": 934.34
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly. The central bank signaled that tightening will continue into next year until consumer prices fully stabilize.",
+          "ja": "その通りです。中央銀行は、消費者物価が完全に安定するまで来年にかけて金融引き締めを継続することを示唆しました。",
+          "t": 941.77
+        }
+      ],
+      "lang": "en",
+      "t": 869.47
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "米FRBは政策金利を0.25％引き上げ、4.00％から4.25％としました。物価上昇率が3.8％と目標の2％を大きく上回る中、Trump大統領の利下げ圧力を退けて全会一致で決定しました。2027年も追加利上げを示唆しており、円安基調や世界金融市場への影響が注目されます。",
+          "en": "",
+          "lang": "ja",
+          "t": 950.04
+        }
+      ],
+      "t": 950.04
+    },
+    {
+      "kind": "world",
+      "heading_en": "Canada Launches Foreign Policy Shift Away From US Reliance",
+      "heading_ja": "カナダ、対米依存からの脱却を掲げる新外交方針「ノーススター」を発表",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Canada released a landmark foreign policy framework yesterday known as the North Star strategy.",
+          "ja": "カナダ政府は昨日、「ノーススター」戦略として知られる画期的な外交方針の大枠を発表しました。",
+          "t": 972.35
+        },
+        {
+          "speaker": "Alex",
+          "en": "This represents Ottawa's first comprehensive update to its international relations doctrine in more than twenty years.",
+          "ja": "これはオタワにとって、20年以上ぶりとなる包括的な対外関係ドクトリンの刷新となります。",
+          "t": 979.22
+        },
+        {
+          "speaker": "Alex",
+          "en": "The strategy outlines a historic pivot to reduce Canada's heavy economic dependence on the United States.",
+          "ja": "この戦略は、米国に対するカナダの重い経済的依存を減らす歴史的な転換を概説しています。",
+          "t": 987.41
+        },
+        {
+          "speaker": "Mika",
+          "en": "What specific commercial goals has Prime Minister Mark Carney established under this new doctrine?",
+          "ja": "Mark Carney首相はこの新たなドクトリンの下で、どのような具体的な貿易目標を設定したのですか。",
+          "t": 994.85
+        },
+        {
+          "speaker": "Alex",
+          "en": "Prime Minister Carney established a formal target to double Canadian exports to non-American markets by 2035.",
+          "ja": "Carney首相は、2035年までに米国以外の市場へのカナダの輸出額を倍増させる正式な目標を設定しました。",
+          "t": 1001.9
+        },
+        {
+          "speaker": "Alex",
+          "en": "Currently, the United States purchases more than 70 percent of Canada's total exported goods.",
+          "ja": "現在、カナダの全輸出商品の70％以上を米国が購入しています。",
+          "t": 1009.57
+        },
+        {
+          "speaker": "Alex",
+          "en": "Foreign Affairs Minister Anita Anand stated that the global order has fractured and trade routes have become tools of coercion.",
+          "ja": "Anita Anand外務大臣は、国際秩序は決裂し、貿易ルートが他国への威圧手段に変わってしまったと述べました。",
+          "t": 1016.33
+        },
+        {
+          "speaker": "Alex",
+          "en": "Relations deteriorated after Washington imposed tariffs, criticized Canadian defense spending, and suggested Canada become the fifty-first American state.",
+          "ja": "米国が関税を課し、カナダの防衛費を批判し、さらにはカナダを米国の51番目の州にすることを口にしたことで関係が悪化しました。",
+          "t": 1025.04
+        },
+        {
+          "speaker": "Alex",
+          "en": "In response, Canada is pursuing closer associate ties with the European Union and re-engaging trade negotiations with India.",
+          "ja": "これに対応し、カナダは欧州連合との準加盟関係の構築を進め、インドとの通商交渉を再開しています。",
+          "t": 1035.29
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Canada is actively diversifying its global trade to protect national sovereignty?",
+          "ja": "つまり要約すると、カナダは国家主権を守るために世界貿易の多角化を積極的に推進しているのですね。",
+          "t": 1043.82
+        },
+        {
+          "speaker": "Alex",
+          "en": "Absolutely. Ottawa is determined to build strategic resilience by expanding diplomatic and trade partnerships across the globe.",
+          "ja": "その通りです。オタワは世界中に外交および貿易のパートナーシップを広げることで、戦略的な強靱性を築く決意を固めています。",
+          "t": 1050.69
+        }
+      ],
+      "lang": "en",
+      "t": 972.35
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "カナダ政府は20年ぶりとなる外交戦略「ノーススター」を発表し、米国への過度な依存から脱却する方針を示しました。2035年までに非米国向け輸出を倍増させる目標を掲げ、欧州連合やインドなどとの関係強化を進めます。米国の関税圧力や発言を受けた自立的な戦略転換です。",
+          "en": "",
+          "lang": "ja",
+          "t": 1059.4
+        }
+      ],
+      "t": 1059.4
+    },
+    {
+      "kind": "world",
+      "heading_en": "China Unveils Autonomous Drones and Combat Robots at Zhuhai",
+      "heading_ja": "中国、珠海航空ショーで無人戦闘機や人型ロボット兵士を公開",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "China showcased an extensive lineup of uncrewed military hardware and robotics at the Zhuhai Airshow this week.",
+          "ja": "中国は今週、珠海航空ショーで無人軍事装備やロボット工学の大規模なラインナップを披露しました。",
+          "t": 1080.78
+        },
+        {
+          "speaker": "Alex",
+          "en": "State defense contractor Norinco debuted Dasheng, a full-scale bipedal humanoid combat robot weighing seventy kilograms.",
+          "ja": "国営防衛請負企業のNorincoは、体重70キロの本格的な二足歩行型人型戦闘ロボット「大聖（ダーション）」を初公開しました。",
+          "t": 1088.57
+        },
+        {
+          "speaker": "Alex",
+          "en": "During demonstrations, the robot crawled under barriers and transmitted tactical commands to four-legged robotic wolves equipped with munitions.",
+          "ja": "実演中、ロボットは障害物の下をほふく前進し、弾薬を搭載した4足歩行の「ロボット狼」に戦術指示を送信しました。",
+          "t": 1096.87
+        },
+        {
+          "speaker": "Mika",
+          "en": "Are these autonomous robot soldiers ready for active deployment on real battlefields today?",
+          "ja": "これらの自律型ロボット兵士は、今日すぐに実際の戦場に配備できる状態にあるのですか。",
+          "t": 1106.55
+        },
+        {
+          "speaker": "Alex",
+          "en": "No. Norinco representatives acknowledged that humanoid combat robots remain several years away from operational military deployment.",
+          "ja": "いいえ。Norincoの担当者は、人型戦闘ロボットの実戦配備にはまだ数年かかると認めています。",
+          "t": 1113.19
+        },
+        {
+          "speaker": "Alex",
+          "en": "Military analysts pointed out that battery duration, rugged field durability, and real-time situational artificial intelligence remain major hurdles.",
+          "ja": "軍事アナリストは、バッテリー持続時間、野戦での耐久性、リアルタイムの状況判断AIが依然として大きな障害だと指摘しています。",
+          "t": 1122.19
+        },
+        {
+          "speaker": "Alex",
+          "en": "However, China also revealed operational drone swarms, anti-submarine helicopters, and uncrewed stealth fighter prototypes.",
+          "ja": "しかし中国は、実戦的な群生ドローン、対潜ヘリコプター、無人ステルス戦闘機の試作機なども公開しました。",
+          "t": 1132.15
+        },
+        {
+          "speaker": "Alex",
+          "en": "Despite spending far less than the United States on defense, China's manufacturing power is rapidly narrowing the technological gap.",
+          "ja": "防衛費で米国を大幅に下回っているにもかかわらず、中国の製造能力は技術格差を急速に縮めています。",
+          "t": 1140.63
+        },
+        {
+          "speaker": "Alex",
+          "en": "Analysts observe that these connected autonomous systems present complex multi-domain challenges for military planners throughout the Pacific region.",
+          "ja": "アナリストらは、これら相互接続された自律システムが、太平洋地域の防衛計画担当者に多領域での複雑な課題を突きつけていると分析しています。",
+          "t": 1149.62
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, China is demonstrating serious long-term advances in robotic and uncrewed warfare?",
+          "ja": "つまり要約すると、中国はロボット兵器や無人戦の分野で長期的な重大な進歩を示しているということですね。",
+          "t": 1159.58
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. The exhibition clearly highlights Beijing's focus on low-cost mass production of intelligent, uncrewed military platforms.",
+          "ja": "はい。今回の展示は、知能化された無人軍事プラットフォームの低コスト大量生産に中国が注力していることを如実に物語っています。",
+          "t": 1166.51
+        }
+      ],
+      "lang": "en",
+      "t": 1080.78
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "中国で開催中の珠海航空ショーで、人型戦闘ロボット「大聖」や4足歩行ロボット、無人ステルス戦闘機などが公開されました。人型ロボットの実戦配備には電源やAIの面で年単位の時間がかかるとみられますが、無人機や自律兵器の分野で中国が西側との技術格差を縮めている実態が示されました。",
+          "en": "",
+          "lang": "ja",
+          "t": 1175.67
+        }
+      ],
+      "t": 1175.67
+    },
+    {
+      "kind": "ceo_watch",
+      "heading_en": "CEO Watch: Technology and Media Leaders",
+      "heading_ja": "CEOウォッチ：IT・メディア首脳の発言",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now for CEO Watch, tracking strategic statements from corporate leaders.",
+          "ja": "続いては企業のトップリーダーによる戦略的発言を追う「CEOウォッチ」です。",
+          "t": 1197.23
+        },
+        {
+          "speaker": "Alex",
+          "en": "Nothing chief Carl Pei stated his company must accelerate internal processes to become truly AI-native.",
+          "ja": "Nothingのカール・ペイCEOは、真にAIネイティブな企業になるために社内プロセスを加速させる必要があると述べました。",
+          "t": 1202.57
+        },
+        {
+          "speaker": "Alex",
+          "en": "Pei emphasized that Nothing aims to be far more than just an ordinary challenger in wearable artificial intelligence hardware.",
+          "ja": "ペイ氏は、NothingがウェアラブルAIハードウェアの単なる普通の挑戦者にとどまらないことを目指していると強調しました。",
+          "t": 1209.6
+        },
+        {
+          "speaker": "Mika",
+          "en": "Meanwhile, YouTube Chief Executive Neal Mohan announced the rollout of dynamic video thumbnails.",
+          "ja": "一方、YouTubeのニール・モーハン最高経営責任者は、動的動画サムネイルの導入を発表しました。",
+          "t": 1217.91
+        },
+        {
+          "speaker": "Mika",
+          "en": "Mohan explained that creators can now upload three options, and YouTube will automatically display whichever thumbnail resonates best with specific viewer audiences.",
+          "ja": "モーハンCEOは、クリエイターが3種類の候補をアップロードでき、YouTubeが特定の視聴者層に最も響くサムネイルを自動表示する仕組みだと説明しました。",
+          "t": 1224.56
+        },
+        {
+          "speaker": "Alex",
+          "en": "These leadership moves highlight how consumer tech firms are adopting smart software features to retain user attention.",
+          "ja": "これら首脳陣の動きは、消費財テック企業がユーザーの関心を維持するためにスマートなソフトウェア機能をいかに採用しているかを示しています。",
+          "t": 1235.0
+        }
+      ],
+      "lang": "en",
+      "t": 1197.23
+    },
+    {
+      "kind": "phrase",
+      "heading_en": "Phrase of the Day: In the Loop",
+      "heading_ja": "今日のフレーズ：In the loop",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "en": "Today's phrase of the day is in the loop.",
+          "ja": "今日のフレーズ・オブ・ザ・デイは「in the loop」です。",
+          "t": 1242.92
+        },
+        {
+          "speaker": "Mika",
+          "en": "Earlier in our health segment, Alex mentioned the debate over autonomous medical algorithms operating without a human doctor in the loop.",
+          "ja": "先ほどのヘルスケアのニュースで、Alexが人間の医師が「in the loop」にいない状態で動作する自律型医療アルゴリズムの議論に触れました。",
+          "t": 1246.55
+        },
+        {
+          "speaker": "Mika",
+          "en": "Being in the loop means being actively informed about and involved in an ongoing process, project, or key decision.",
+          "ja": "「in the loop」とは、進行中のプロセス、プロジェクト、または重要な決定に関して、常に最新情報を知らされ、関与している状態を意味します。",
+          "t": 1255.46
+        },
+        {
+          "speaker": "Alex",
+          "en": "Here is a practical workplace example: Please keep the legal department in the loop while we finalize the contract terms.",
+          "ja": "職場で使える実践的な例文です。「契約条件を詰めている間、法務部にも常に情報共有して関与させておいてください。」",
+          "t": 1263.15
+        },
+        {
+          "speaker": "Mika",
+          "en": "You can also say keep me in the loop whenever you want colleagues to share routine progress updates with you.",
+          "ja": "同僚に定期的な進捗状況を共有してほしい時には、「keep me in the loop（私にも随時状況を教えてね）」と気軽に言うこともできます。",
+          "t": 1271.18
+        }
+      ],
+      "lang": "en",
+      "t": 1242.92
+    },
+    {
+      "kind": "outro",
+      "heading_en": "Closing Thoughts",
+      "heading_ja": "エンディング",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "From changing export rules and central bank rate hikes to robotic hardware and sovereign trade policies, nations and businesses are adapting rapidly to geopolitical shifts.",
+          "ja": "輸出規制の改定や中央銀行の利上げから、ロボット兵器や主権を守る貿易政策に至るまで、国家と企業は地政学的変化に急速に適応しています。",
+          "t": 1278.55
+        },
+        {
+          "speaker": "Mika",
+          "en": "Thank you for joining us on Commute News. Stay informed, stay safe, and have a productive day ahead. See you on tomorrow's commute!",
+          "ja": "Commute Newsをお聴きいただきありがとうございました。最新の情報を味方に、安全で実りある一日をお過ごしください。それでは、明日の通勤でお会いしましょう！",
+          "t": 1289.38
+        }
+      ],
+      "lang": "en",
+      "t": 1278.55
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "outro",
+      "heading_en": "Japanese",
+      "heading_ja": "日本語",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "以上、Commute Newsでした。今日も良い一日をお過ごしください。いってらっしゃい。",
+          "en": "",
+          "lang": "ja",
+          "t": 1297.96
+        }
+      ],
+      "t": 1297.96
+    }
+  ],
+  "stories": [
+    {
+      "title_en": "Nvidia Reports Internal Control Weaknesses and Cuts CEO Salary to $1",
+      "title_ja": "NVIDIAが内部統制の不備を開示、復帰したCEOの給与を1ドルに減額",
+      "summary_ja": "NVIDIAが遅延していた四半期財務報告書を米当局に提出しました。幹部陣の個人関係の開示不備など財務報告の内部統制に重大な欠陥があったことを認め、復帰したJensen Huang CEOの給与を1ドルとし約1億8900万ドルの株式報酬が放棄されたことを明らかにしました。また、過去の台湾向け半導体販売をめぐる政府調査で多額の制裁金が科されるリスクも警告しています。",
+      "why_ja": "生成AIブームを牽引する主役企業におけるガバナンスとコンプライアンスの欠如は、世界の半導体サプライチェーンや投資家心理に重大な波及効果を及ぼします。",
+      "section": "tech",
+      "topic_key": "nvidia-delayed-10q-huang-pay-cut",
+      "companies": [
+        "Nvidia",
+        "Supermicro"
+      ],
+      "sources": [
+        {
+          "publisher": "The Register",
+          "title": "Jensen Huang kissed $189 million goodbye when he quit as CEO, embraced $1 salary to return",
+          "url": "https://www.theregister.com/legal/2026/12/10/jensen-huang-kissed-189-million-goodbye-when-he-quit-as-ceo-embraced-1-salary-to-return/5315772"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "Nvidia just issued a slew of new warnings about problems with its business",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+        },
+        {
+          "publisher": "Tom's Hardware",
+          "title": "Nvidia admits company didn’t follow policy reporting relationships as Ajay Puri marriage to Supermicro executive scrutinized",
+          "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-admits-company-didnt-follow-policy-reporting-relationships-as-ajay-puri-marriage-to-supermicro-executive-scrutinized-company-has-delayed-its-quarterly-filing-over-material-weaknesses-in-its-internal-control-over-financial-reporting"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Takeaways from Nvidia's delayed quarterly filing and CEO pay cut",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ3pDeXFxM09md2dYWTlIeXdoS2VZVFF2cWFHOXo3STRMTC1wb3kzVk5OUmVEd3pEVV9IY2ItclcyYjh6VGFnRjJtbXljZDVlTUtvdmpFaGJrY2pLNGNZTDNJRkRuZWJFbDJMWFZxNmo5N0doM0I2aTJSNFMyeTVaa0F3WmFQRUxDd1hMR2JuMzBlRkVpTmpaVW1oN0s0MUhUa1RYbHBHdkJLU0U?oc=5"
+        },
+        {
+          "publisher": "CNBC",
+          "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzTjR6THFhMHlqM0NSSC1mWjZBTnU1Z3FUazNPLWZiV01UcTRCdGpwTWlnMW16MERHRkF3aUF1dGc2SEtfTE9zR0U1NERyZUlzN1lTNG9TaXIySXBVa2p3WUdTTXVyeFA00gFuQVVfeXFMT2Jla0RHODFsdURna2tpWF9ZMmJUVXRGNGZtQ2c1dEUtZVo1aXg2Ui03LU5OTWRIV3BJZjZXWW9RMzNySmQ3Y2oyQ3ZJU2RRQ2Y0ODZiZzV3UGF4emxlZDlLaVBkMU9tUk9pTmxtUFE?oc=5"
+        },
+        {
+          "publisher": "The Hill",
+          "title": "Nvidia board reduced Huang’s base salary to $1 after reinstatement",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yaDVnUUVQRG9wQ283OEdxV2x5ZFQwaENFazBCTmJoMFVvdm5HWk84MkhKeGRQZGxTUGQ4WW00SGtnVmVnQjdQRzZIc2ZlZEtuX2RPOXp1RnZoZkRBYlZHcWF4emNTLXQyWmw5SmJqRS1fcnRu0gF6QVVfeXFMUGxhMnVJYWVHazZGNFNRSXJCc01Sa2d5Y1h0aExGVmF1LUxDeTA2WXB1S1kzMVFmNjNPMlVLZ1FacUlic0NvY3RIVEE3dkVreVp5OFV4S1h4REtMMnZ5OWh3U19NSXJzN0Z1QnEzeHUyRHRNZl9KdUxrR1E?oc=5"
+        },
+        {
+          "publisher": "NPR",
+          "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44dnVLMG9IS2k0a2J4X1dTM0tNc1lybXhsZ0xwSmo1OVJGYlNlMWF3bDBOcWpIMjNvS3FwWTVleGtOR3hfdnRLeFdCVDl1MVRpVWZ5ME1qczQwTXljTmhZR3JlZXFrNXlnWE1HX3I0bEQxeWhhTi1Ub1MyMA?oc=5"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
+          "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "title_en": "ASML Warns of Severe Supply Chain Fallout From Proposed US MATCH Act",
+      "title_ja": "ASML、米国の新輸出規制法案による供給網混乱と主権侵害を警告",
+      "summary_ja": "オランダの半導体露光装置メーカーASMLは、米議会で進む「MATCH法案」に対し、予期せぬ悪影響を招くと警告を発しました。同法案は中国に対する深紫外線（DUV）装置の販売や保守点検の停止を同盟国にも義務付けるもので、ASMLの年間総売上高の最大16％が失われる恐れがあります。オランダ政府も自国の主権を侵害するものとして強く反発しています。",
+      "why_ja": "米国の域外適用を伴う対中半導体規制が同盟国の企業活動や欧州諸国との外交関係に深刻な摩擦を生じさせており、日本の製造装置産業にも直結する課題です。",
+      "section": "tech",
+      "topic_key": "us-china-chip-export-controls-match-act",
+      "companies": [
+        "ASML"
+      ],
+      "sources": [
+        {
+          "publisher": "Tom's Hardware",
+          "title": "ASML warns of ‘unintended consequences’ if US passes tighter export controls",
+          "url": "https://www.tomshardware.com/tech-industry/policy/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls-proposed-rules-threaten-16-percent-of-companys-revenue-from-china"
+        },
+        {
+          "publisher": "Legis1",
+          "title": "Senate Banking Panel to Examine Export Controls as Bills Advance",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tU1VfcmVGZGczVjltRzVhMU1wOFZXbV9Jak5vZFcxMTUtdmU0ckJUNFN5VWtwUjI3YXFjT1pLLTZnM3R6N0x4Z0tmRXJJYUU5TDB1UGVONW0tcFdCdWw4Zld5UEU1YmRsUWQ2X3A3NnRQQWJZZ0Jv?oc=5"
+        },
+        {
+          "publisher": "Bloomberg",
+          "title": "US Export Curbs on Nvidia Chips, ASML Tools Set to Pass Congress",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeU1ZdFlCQ3NzUFItd3lVRkdSdk8xVURaWVlEMUxoQ2JmZWx2RjhzZzB6cXNJV0dwaDFHd1pqbDJTZW5Td2xWeWZMcXVMb3pwRjAtMVd6MmZFZ0RFUkJQZVpqS3h4Z0dURmgyVS16Q3I5QklKRHEzd3JmN0xPSGo5RjlRUERPWW9lUWtGTHhzY04wVlBwaThSTFpWZm42QkNaSjQ0S1ZHNFFKYm9tT3J1OEJSZG5iZw?oc=5"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "ASML warns on US bill that could curb its China sales",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1B4bXY1ZU5BWldaNzIwczUxSFdMMmxGMHpVckg0Z2tpQkRQWHpVNWtVNTdmUzRlZW1oY1VqTHVQV1EzSUFmT0liZGpRZV95ZGRzUHFzcnlGdDViZkF3MzdYS05Pc09tcmVnNHoxaFRZNzVQZWZjYmM4QUdDRmZaUGdvZXpHTktOQTVoR3ZWSTZnZEVoTDdFd0dTb0NZc3c?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Rapidus Expands 2nm Alliance to 37 Partners and Unveils Digital Twin Fab Platform",
+      "title_ja": "Rapidus、2ナノ開発連合を37社に拡大しデジタルツイン工場を発表",
+      "summary_ja": "次世代半導体の国産化を進める日本のRapidusは、セミコン・ジャパンにおいてパートナー企業連合が37社に倍増したと発表しました。ArmやMicrosoft Japanなどが加わったほか、北海道千歳市の工場を仮想空間に再現するデジタルツイン「DREAM」を公開しました。AI半導体の量産目標は2028年度へと延期されたものの、仮想検証環境による開発短縮を訴求しています。",
+      "why_ja": "TSMCが先行する先端ノード開発において、Rapidusがソフトウェア主導の検証速度で設計顧客を取り込めるかが日本の半導体復権の鍵となります。",
+      "section": "tech",
+      "topic_key": "rapidus-2nm-partner-expansion-digital-twin",
+      "companies": [
+        "Rapidus",
+        "Arm",
+        "Synopsys",
+        "Microsoft Japan",
+        "AWS Japan",
+        "TSMC"
+      ],
+      "sources": [
+        {
+          "publisher": "MLQ.ai",
+          "title": "Rapidus widens its 2nm partner group to 37 and unveils a digital twin fab",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNUsyQWRHTy1BSzQzaHRsUFNkY1ZiekJCenpxRkcteG4wM09heGNyNFBqWGtXeXIzc0p1bHBaVWY3OE9RVlM4bHdrSjQ4TFI3M0xieFU1YU1hbkd6SFpiUWpyU3ZERHNYaTNQemZoZ1FneEdick5NMnFINGs3VEdIRzdzcUsxZWwzV2ZacU11aDdqNXdWaEdYNFpn?oc=5"
+        },
+        {
+          "publisher": "MLex",
+          "title": "Japan’s Rapidus unveils AI chipmaking platform",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WbGJxSFUwa3l2RTBiNktuV24wakxmanJlS05nZHhsalJyZEVHY3I4NFJDWUc2TUdsUENnUkxObHNGNURzTTh1YkxUOVNpUVlZQlFUWHN2QzRUZ9IBWkFVX3lxTE9WbGJxSFUwa3l2RTBiNktuV24wakxmanJlS05nZHhsalJyZEVHY3I4NFJDWUc2TUdsUENnUkxObHNGNURzTTh1YkxUOVNpUVlZQlFUWHN2QzRUZw?oc=5"
+        },
+        {
+          "publisher": "digitimes",
+          "title": "Rapidus expands alliance to 37 companies for 2nm mass production",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQTlwanhEc19KbVp6ZF9FZHdFb0cxamplcDhINy0xbnhIWmVHT25MbU9qUDVvenZET21nYUEzSld2cDlZaUFtbXdyOFM0V1VCQmEyS21kcEtuNzlISzlRX1FIa0RLeTBSczRQOGxkS0pmTi1Hd0tSYjdsRTI4UlBDZG11bVU5YmMxNUVV?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Broadcom Raises AI Revenue Forecast and Approves $20 Billion Stock Buyback",
+      "title_ja": "Broadcom、AI売上予測を1250億ドルに引き上げ200億ドルの自社株買いを発表",
+      "summary_ja": "米Broadcomは好調な四半期決算を受け、2027年度のAI半導体売上高見通しを従来予想から100億ドル引き上げて1250億ドルとしました。大手クラウド事業者が自前のカスタムAI半導体や高速ネットワーク半導体の採用を急拡大させていることが背景にあります。フリーキャッシュフローは前年比79％増と急伸し、新たに200億ドルの自社株買い枠を設定しました。",
+      "why_ja": "大手ハイパースケーラーが汎用GPUへの依存を減らし専用カスタム半導体（ASIC）へのシフトを加速させている業界潮流を明確に示しています。",
+      "section": "tech",
+      "topic_key": "broadcom-q4-ai-revenue-forecast-buyback",
+      "companies": [
+        "Broadcom"
+      ],
+      "sources": [
+        {
+          "publisher": "MarketWatch",
+          "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUS1XVU5Pc2RvU3VHMlFtdXB6VzRtbUxORzZPbm1yYXU2d2JTczNiQjhCRHFCMjBxYXVvUGRsZDV5ZFhrVklibm1NQTd1MlhkR3lZWFpuNmtYc2t5UnU0dzJiUlNocE1CbFpvTGpxNTJYNUtfZW9BNVN5Y2pTQm1IajB4U2J4UWhTS0RodDVJRXltOW9FczA2a19KUzhqN0lEZWlrd0xjN3d4SjFD?oc=5"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMW5fSF8xNjdVcFVUTUFKbEhHbUNTNnRWRXNxR3F1NTk4SllBd2Z0T05WMlhPTVMzNDhNNXBQSzVER3hNTXhQNEc3aGpNQjhIRjlwR3BvSFNpLXJ1c1JYc2ZfSGxDU2Q4VnZBUk1pcDBiRXE1c1drSEM5UFhabmRKRDB6YW9ld1VtdUd0T2RWeWxBVWZDcm16M042MGhRWWZSR1Fwc3Z1V1VxdEV5YmFzVA?oc=5"
+        },
+        {
+          "publisher": "Bloomberg",
+          "title": "Broadcom’s Forecast Tops Estimates in Sign of Further AI Inroads",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRnRCeG9lNm5zUktkS1d0VmJMX3c3Z1lPRkVUTlM5d1ZBWUxPQ25adUhXLThmSUtWZzRMLVlVNUlNTzRNNmRWQ253Z1ZqTEs1ekdNN1gtd28tVkJ1SnRIZWxCSTVVdjdhUmFwYlUtRWFHcVA4bHBOVzVCbWtweXB6TVl1Z3R3SW0zRE5wZ01XQ2YzQzdyUVhqREdBUDg3WW1RS0FYS3NHcVRjbUFFeGJiMTFtb3l6Zw?oc=5"
+        },
+        {
+          "publisher": "WSJ",
+          "title": "Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdDhYX0JsYWdSVUkxNVRpM3huZHNoc21tc1BDLW5jRGlSdl9rSmxNOGJUMDZlM0tSeDBIUW90ajJROUswdW9zdjh5Wk1YMW1ERWt0RFBBVnhQY1dLb2dyVjk0Sk5WeEFFcUFtWElqUm9KSkFBR3M0V3IzWWNmdVFGYXVqS3NVYjM0U3BUSWFqUHI0Rjlpc3FsaEJzQzVuZnhoSTlmWFpROThjY0JjeDVGSTZpOWlmQ2N5Qk8wVF9n?oc=5"
+        },
+        {
+          "publisher": "Yahoo Finance",
+          "title": "Broadcom gives upbeat outlook, tops revenue and earnings estimates",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVDBBTzF4NFM1MjhUX21IZGdSRjY1dHJQZWpUeHRlNFB1Q29ud0M4Z0R1MHlHLTNiYnNxeEhqd1FpMEg5LV82Q292T2FHTFJUZTBoal9KVnR6UlBzV2VfUnJfM0U1b1NuV3pPSjlBQ1ZURjk4dGJ5S0NnLWxkLUN1UVFJdG9OM1BybnMtNmU1Q0c3TnI0V1NIT2h4VE91V0tiWl91TWFRbnRsNWNtc25JZUQ0MDlLNS1JWjVYQ3Jwaw?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Critical Microsoft Server Vulnerability NemesIIS Faces Rapid Global Exploitation",
+      "title_ja": "Microsoftのサーバー脆弱性「NemesIIS」に広範な悪用攻撃",
+      "summary_ja": "Microsoftのウェブサーバー環境（IISおよびASP.NET）に存在する危険度9.8の脆弱性「NemesIIS」に対し、パッチ公開直後から自動化された不正侵入攻撃が相次いでいます。すでに1400以上の組織で侵害が確認されました。認証不要で遠隔からコードが実行される危険があり、専門家はパッチ適用だけでなく内部暗号鍵の再生成が必須であると警告しています。",
+      "why_ja": "行政機関や病院、金融機関の業務基盤に広く使われているサーバーが標的となっており、迅速な二重対策を行わなければ深刻なデータ流出につながる恐れがあります。",
+      "section": "tech",
+      "topic_key": "microsoft-nemesiis-vulnerability-active-exploit",
+      "companies": [
+        "Microsoft",
+        "Huntress",
+        "CrowdStrike"
+      ],
+      "sources": [
+        {
+          "publisher": "The Register",
+          "title": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
+          "url": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704"
+        },
+        {
+          "publisher": "American Hospital Association",
+          "title": "Microsoft warns of critical vulnerability impacting platform for building Windows applications",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcGU3Q3lrdUpLYXJVZVNBYVFuQXkwUzdlcDVPWVF0ZV9rdzVCakVPNHNGVVZKZkdOMEhLdlhKa3UwSVRmX3Ayc0FkNVJYa1JsVGRvbWxiM250RzdTMTJSVFZPSGktMTBKTjJqdUNMU19tNjM2V2UzdDM2bFVnWV83a3l2ZmxOUzludHpIUVIySk8wejhrcHdUNGt4N0RST0E3eFFqX2dCenhPanpNd0lvOGJBaktXSlZDTF9sZ0RBYy1VM21nTWhycW1iYTA?oc=5"
+        },
+        {
+          "publisher": "Huntress",
+          "title": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5OHNYeDhJN0U2c1JLZVlNYnNGN2lrXzZ3V0ZIRUFOTV9vMG5TZ3ZrUFFsOWVUektnazgteE9YUGlDMDcyaGZTUUVxaVJlOHZmZHFZNnZGc1NOcDhkZjVORG1TWGNWWVNyeGhNNl8zWQ?oc=5"
+        },
+        {
+          "publisher": "BBC",
+          "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jRk9VYXQydXZjVHRsNWxlaFhwSGdrSlVwWGxrazZCZFpycFk0ZmFSM2ZkNG1KSUFWak5xdUF0S29oaDlhUnFGZ3FhVUFyc25xZHRlb2htc19halk?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "White House and FDA Wrestle With Oversight of Autonomous Clinical AI",
+      "title_ja": "米政府とFDA、自律型医療AIツールの規制の枠組みをめぐり協議",
+      "summary_ja": "米国のホワイトハウス、FDA、および州保健当局は、医師を介さず自律的に診断や投薬判断を行う臨床AIツールの規制管轄について協議を行いました。医療行為を管理する州と医療機器を承認するFDAの間で管轄が重複し混乱が生じています。FDAは初代の技術担当次長を任命し、AIは医師を代替するのではなく支援するツールであるとの基本方針を示しました。",
+      "why_ja": "日本を含む世界各国で医師不足対策としてAI診断ツールの導入が進む中、医師法と医療機器規制の制度的境界をどう再定義するかが公衆衛生政策の焦点となっています。",
+      "section": "health",
+      "topic_key": "fsmb-autonomous-clinical-ai-oversight",
+      "companies": [
+        "FDA"
+      ],
+      "sources": [
+        {
+          "publisher": "STAT News",
+          "title": "STAT+: White House, FDA, and state officials wrestle with ‘puzzle’ of health AI oversight",
+          "url": "https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/?utm_campaign=rss"
+        },
+        {
+          "publisher": "STAT News",
+          "title": "STAT+: The FDA’s new technology chief sees AI, other tools as ‘supporting our experts’",
+          "url": "https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview/?utm_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title_en": "Federal Reserve Hikes Interest Rates to 4.25% Defying White House Pressure",
+      "title_ja": "米FRB、ホワイトハウスの要求に反し利上げ実施、2027年も引き締めへ",
+      "summary_ja": "米連邦準備制度理事会（FRB）は、インフレ率が目標の2％を大きく上回る3.8％で推移していることを受け、政策金利を0.25％引き上げ4.00％〜4.25％とすることを全会一致で決定しました。トランプ大統領による利下げ要求を退けた形です。FRBは2027年も2〜3回の追加利上げが必要になるとの見通しを示しました。",
+      "why_ja": "米国の高金利継続観測は為替市場での円安要因となるほか、世界的な借り入れコストの上昇を通じて新興国経済やハイテク投資に冷え込みをもたらします。",
+      "section": "world",
+      "topic_key": "fed-interest-rate-hike-2027",
+      "companies": [
+        "Federal Reserve"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News",
+          "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "Bloomberg",
+          "title": "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWQwZnRLUEM4RmN1UGtCN19Vc3EtLWlzVzVReXQ4VEhsRXZxUmZjX2dXMUxQZ0d4bklsSmRzUUxQY0tVRy1wT1RvS3MwNDlTT2FIRXBpNHpyRXp0V2JMMk9reEk4SEtPaVEtbzc2NzNZTmJad3hRVG5Kb3VjNF9nN09SUjBpaWcxaGtqR2xfcDlsS1J3?oc=5"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Asia markets choppy after Fed hikes, Nvidia files 10-Q",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Canada Unveils North Star Foreign Policy to Diversify Away From US",
+      "title_ja": "カナダ、対米過度依存からの脱却を目指す新外交方針「ノーススター」を発表",
+      "summary_ja": "カナダ政府は20年ぶりの外交指針改定となる「ノーススター」戦略を公表しました。総輸出の7割以上を米国に依存する現状を改め、2035年までに非米国向け輸出を倍増させる目標を設定しました。米国の関税圧力や主権軽視の発言に対抗し、EUとの準加盟関係の模索やインドとの通商関係の再構築を急いでいます。",
+      "why_ja": "保護主義を強める米国に対し、隣接する同盟国が経済的自立と供給網多角化を国策として推進し始めた動きは、中堅国家の戦略的選択肢として示唆的です。",
+      "section": "world",
+      "topic_key": "canada-north-star-foreign-policy",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
+          "url": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow?traffic_source=rss"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
+          "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us"
+        }
+      ]
+    },
+    {
+      "title_en": "China Showcases Humanoid Combat Robots and Drone Swarms at Zhuhai",
+      "title_ja": "中国、珠海航空ショーで人型戦闘ロボットや無人機群を誇示",
+      "summary_ja": "中国・珠海で開催中の国際航空宇宙博覧会で、国営企業Norincoが二足歩行の人型戦闘ロボット「大聖」や4足歩行ロボット、無人ステルス機を公開しました。人型ロボットの実戦配備には電源や戦闘AIの面で年単位の時間を要するとされるものの、低コストな無人機群の量産力と組み合わせることで米軍との技術格差を着実に狭めています。",
+      "why_ja": "ウクライナ紛争で実証されたドローン戦の重要性を背景に、中国が民生技術の量産力を軍事用無人兵器に転用している現実はアジア太平洋の安全保障環境に直結します。",
+      "section": "world",
+      "topic_key": "china-zhuhai-uncrewed-military-technology",
+      "companies": [
+        "Norinco"
+      ],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
+          "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Humanoid robot soldier wows China air show, but combat use may be years away",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRnNleXp6SnNDUXhqQmVMaHVkMG00TjJwb2JtXzJ6YzRNTDJoakFNMlFnVDVCNmg2TElrU2doSDdEYjE3LTNXdW0tdU1CWUxvUWxGcGR3X19tcjRfN3B1RVQxX3FaNURPaXpxZHRMMEs5S3VZY1RKRzBYMWhzVzNpWGczenNYYTZEbHg2WDFLWHB6bmZvZ2VyeGYwQkRpWUVLZExtUGgzeHh4c0lxZ2x2amVpRnQ2SW5hLWdJ?oc=5"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "internal controls",
+      "meaning_ja": "内部統制",
+      "note_ja": "企業の適正な財務報告や法令遵守を確保するための社内管理体制のこと。",
+      "example_en": "The company admitted material weaknesses in its internal financial reporting controls."
+    },
+    {
+      "term": "forfeit",
+      "meaning_ja": "（権利や報酬などを）放棄する、失う",
+      "note_ja": "違反や契約条件により、受領予定だった権利などを手放す意味でよく用いられます。",
+      "example_en": "Jensen Huang gave up 189 million dollars in stock awards when he resigned."
+    },
+    {
+      "term": "lithography",
+      "meaning_ja": "リソグラフィ、露光（技術）",
+      "note_ja": "半導体製造工程において、光を使って回路パターンをシリコン基板に焼き付ける技術。",
+      "example_en": "Lithography is the process of using light to print tiny circuits onto silicon."
+    },
+    {
+      "term": "unintended consequences",
+      "meaning_ja": "予期せぬ結果、意図せぬ波及効果",
+      "note_ja": "政策や規制を実施した結果として生じる、当初予期していなかった好ましくない影響のこと。",
+      "example_en": "ASML warned this rule could cause harmful unintended consequences across global supply chains."
+    },
+    {
+      "term": "digital twin",
+      "meaning_ja": "デジタルツイン",
+      "note_ja": "現実の工場や設備、システムの物理的状態をコンピューター上の仮想空間で忠実に再現する技術。",
+      "example_en": "A digital twin is a computer simulation that mirrors an actual physical factory."
+    },
+    {
+      "term": "stock buyback",
+      "meaning_ja": "自社株買い",
+      "note_ja": "企業が自ら発行した株式を市場から買い戻す株主還元策の一つ。",
+      "example_en": "Its board of directors authorized a 20 billion dollar stock buyback program."
+    },
+    {
+      "term": "vulnerability",
+      "meaning_ja": "脆弱性、欠陥",
+      "note_ja": "ソフトウェアやネットワークシステムに存在する安全上の弱点やセキュリティホール。",
+      "example_en": "The vulnerability is nicknamed NemesIIS, affecting web servers running classic ASP.NET applications."
+    },
+    {
+      "term": "autonomous",
+      "meaning_ja": "自律的な、無人の",
+      "note_ja": "人間の介入や直接の操作なしに、システム自身が判断して作動する状態を表します。",
+      "example_en": "These software tools can diagnose diseases or prescribe treatments without a doctor present."
+    },
+    {
+      "term": "unanimously",
+      "meaning_ja": "満場一致で、全員一致で",
+      "note_ja": "投票や意思決定において、参加者全員の意見が賛成で一致している状態。",
+      "example_en": "However, Fed Chair Kevin Warsh said the board voted unanimously to fight sticky inflation."
+    },
+    {
+      "term": "coercion",
+      "meaning_ja": "威圧、強制",
+      "note_ja": "経済的・軍事的な圧力によって相手国や他者に特定の行動を強いること。",
+      "example_en": "Foreign Affairs Minister Anita Anand said global trade routes have become tools of coercion."
+    },
+    {
+      "term": "bipedal",
+      "meaning_ja": "二足歩行の",
+      "note_ja": "二本の足で直立して歩行する構造のロボットや生物を指す単語。",
+      "example_en": "State defense firm Norinco demonstrated a full-scale bipedal humanoid combat robot called Dasheng."
+    },
+    {
+      "term": "in the loop",
+      "meaning_ja": "状況を把握して関与している、情報共有を受けている",
+      "note_ja": "意思決定や情報伝達の流れの中に入っていることを示すビジネス頻出の表現。",
+      "example_en": "Earlier, Alex mentioned having a human doctor in the loop when using AI."
+    }
+  ],
+  "phrase_of_the_day": {
+    "phrase": "in the loop",
+    "meaning_ja": "情報共有を受けている、意思決定に関与している",
+    "example_en": "Please keep the project team in the loop during negotiations.",
+    "example_ja": "交渉中はプロジェクトチームに常に情報共有しておいてください。"
+  }
+}
