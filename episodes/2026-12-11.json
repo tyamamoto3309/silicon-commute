@@ -1,0 +1,1260 @@
+{
+  "date": "2026-12-11",
+  "published": "2026-12-11T17:00:13+09:00",
+  "title_en": "Nvidia Hardware Shift, WhatsApp AI Ban, and Israel's New Government",
+  "title_ja": "NVIDIAのハードウェア戦略転換、WhatsAppのAI排除、そしてイスラエル新政権発足",
+  "summary_ja": "NVIDIAはAI半導体の不正流出を防ぐため、クラウド業者へ機器を売却せず自社保有する新方針を米議会で表明しました。医療分野では米医師会とGoogleが管理業務向けの無料AI研修を提供開始し、世界情勢ではイスラエルでGadi Eisenkot新首相が就任しました。",
+  "duration": 1095.9,
+  "audio": {
+    "file": "2026-12-11.mp3",
+    "bytes": 8768256,
+    "release_tag": "ep-2026-12-11"
+  },
+  "word_count": 1848,
+  "ja_chars": 1460,
+  "hosts": [
+    "Alex",
+    "Mika"
+  ],
+  "models": {
+    "select": "gemini-3.8-flash",
+    "write": "gemini-3.8-flash",
+    "revise": "gemini-3.8-flash",
+    "tts": "gemini-3.8-flash-tts"
+  },
+  "segments": [
+    {
+      "kind": "intro",
+      "heading_en": "Friday Morning Headlines",
+      "heading_ja": "金曜朝のヘッドライン",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Good morning, it is Friday, December 11. This is Commute News.",
+          "ja": "おはようございます。12月11日金曜日、Commute Newsです。",
+          "t": 0.0
+        },
+        {
+          "speaker": "Mika",
+          "en": "Good morning, Alex. Today, we look at Nvidia and a big shift in how it delivers AI hardware.",
+          "ja": "アレックス、おはようございます。本日は、NVIDIAによるAIハードウェア提供方法の大きな転換を取り上げます。",
+          "t": 4.82
+        },
+        {
+          "speaker": "Alex",
+          "en": "We also follow a move by Meta to block competing AI assistants on WhatsApp.",
+          "ja": "さらに、MetaがWhatsApp上で競合AIアシスタントを排除する動きもお伝えします。",
+          "t": 11.3
+        },
+        {
+          "speaker": "Mika",
+          "en": "In digital health, the American Medical Association partners with Google to train doctors in AI.",
+          "ja": "デジタルヘルスでは、米医師会がGoogleと提携して医師向けAI研修を実施します。",
+          "t": 16.85
+        },
+        {
+          "speaker": "Alex",
+          "en": "And in world news, a new prime minister takes office in Israel, ending the Netanyahu era.",
+          "ja": "そして国際ニュースでは、イスラエルで新首相が就任し、ネタニヤフ時代が幕を閉じました。",
+          "t": 23.55
+        },
+        {
+          "speaker": "Mika",
+          "en": "Let us get started with today's top tech stories.",
+          "ja": "それでは、本日のトップテックニュースから始めましょう。",
+          "t": 29.87
+        }
+      ],
+      "lang": "en",
+      "t": 0.0
+    },
+    {
+      "kind": "story",
+      "heading_en": "Nvidia Changes AI Sales Strategy After Lawmaker Criticism",
+      "heading_ja": "米議会の批判を受け、NVIDIAがAI販売モデルを刷新",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our top story is Nvidia. CEO Jensen Huang spoke to United States lawmakers in a closed hearing yesterday.",
+          "ja": "トップニュースはNVIDIAです。Jensen Huang最高経営責任者（CEO）は昨日、非公開の米議会公聴会で証言しました。",
+          "t": 33.97
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why were lawmakers questioning him again?",
+          "ja": "なぜ議員たちは再び彼を追及したのですか。",
+          "t": 41.17
+        },
+        {
+          "speaker": "Alex",
+          "en": "They are worried about advanced AI chips being smuggled into China. Lawmakers called the situation a serious counterintelligence catastrophe.",
+          "ja": "最先端AI半導体が中国へ密輸されている問題を懸念しているためです。議員らはこれを深刻な防諜上の大失態と呼びました。",
+          "t": 44.83
+        },
+        {
+          "speaker": "Alex",
+          "en": "Huang announced a major change. Nvidia will no longer sell complete AI computer systems to regional cloud companies.",
+          "ja": "Huang氏は大きな方針転換を発表しました。NVIDIAは地域のクラウド企業に完全なAIシステムを売却するのをやめます。",
+          "t": 54.03
+        },
+        {
+          "speaker": "Alex",
+          "en": "Instead, Nvidia will retain ownership of the hardware for its entire useful lifespan, turning Nvidia into an ongoing infrastructure gatekeeper.",
+          "ja": "代わりにNVIDIAが耐用年数全体を通じてハードウェアの所有権を保持し、継続的な基盤監視者へと転換します。",
+          "t": 61.84
+        },
+        {
+          "speaker": "Alex",
+          "en": "It will rent the computing capacity directly and closely monitor where every unit is and who uses it.",
+          "ja": "計算能力を直接貸し出し、すべての装置の所在と利用者を綿密に監視します。",
+          "t": 71.15
+        },
+        {
+          "speaker": "Mika",
+          "en": "How does keeping ownership actually stop chip smuggling?",
+          "ja": "所有権を持ち続けることで、具体的にどうやって半導体の密輸を防ぐのですか。",
+          "t": 78.13
+        },
+        {
+          "speaker": "Alex",
+          "en": "Huang explained that a cloud provider cannot resell systems it does not own. Nvidia will also conduct physical equipment inspections on site.",
+          "ja": "Huang氏は、クラウド企業は自社が所有していないシステムを転売できないと説明しました。NVIDIAは現地での機器の物理検査も行います。",
+          "t": 82.62
+        },
+        {
+          "speaker": "Alex",
+          "en": "This new policy starts immediately with its latest Vera Rubin AI architecture.",
+          "ja": "この新方針は、最新のVera Rubin（ヴェラ・ルービン）AIアーキテクチャから直ちに適用されます。",
+          "t": 91.82
+        },
+        {
+          "speaker": "Mika",
+          "en": "Did this announcement satisfy lawmakers in Washington?",
+          "ja": "この発表でワシントンの議員たちは納得したのでしょうか。",
+          "t": 97.53
+        },
+        {
+          "speaker": "Alex",
+          "en": "Not entirely. Both Republicans and Democrats still criticized past security oversights and ineffective internal controls. Nvidia shares fell 5.5 percent on Thursday.",
+          "ja": "完全ではありません。共和党と民主党の双方が過去の安全管理の甘さや内部統制の不備を批判しました。木曜のNVIDIA株は5.5パーセント下落しました。",
+          "t": 101.9
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, Nvidia is shifting from a hardware vendor to an active fleet manager to prevent illegal chip diversion.",
+          "ja": "要するに、NVIDIAは不正な半導体流出を防ぐため、ハードウェア販売業者からアクティブなフリート運用者へと転換しています。",
+          "t": 112.43
+        }
+      ],
+      "lang": "en",
+      "t": 33.97
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "日本語でおさらいします。NVIDIAのJensen Huang CEOは米議会で、最先端AIチップの中国への不正流出を防ぐため、地域のクラウド業者にハードウェアを売却せず、自社で所有権を保持し運用を監視する新方針を表明しました。議員側は過去の管理体制を厳しく批判し株価も5.5%下落しましたが、同社のビジネスモデルにおける大きな転換点となります。",
+          "en": "",
+          "lang": "ja",
+          "t": 120.3
+        }
+      ],
+      "t": 120.3
+    },
+    {
+      "kind": "story",
+      "heading_en": "Meta Blocks Competing AI Agents on WhatsApp",
+      "heading_ja": "MetaがWhatsApp上の競合AIエージェントを排除へ",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Next, Meta is removing third-party personal AI assistants from WhatsApp starting December 14.",
+          "ja": "次はMetaの話題です。同社は12月14日から、第三者の個人向けAIアシスタントをWhatsAppから排除します。",
+          "t": 148.02
+        },
+        {
+          "speaker": "Mika",
+          "en": "Which AI companies are affected by this ban?",
+          "ja": "どのAI企業がこの禁止措置の影響を受けるのですか。",
+          "t": 154.7
+        },
+        {
+          "speaker": "Alex",
+          "en": "Startups like Instinct and Twin were told their bots must leave WhatsApp. They received official shutdown notices giving them thirty days to leave.",
+          "ja": "InstinctやTwinなどのスタートアップが対象で、30日以内のサービス停止を求める公式通知を受け取りました。",
+          "t": 158.61
+        },
+        {
+          "speaker": "Alex",
+          "en": "Instinct was recently valued at 10 billion dollars and had millions of active chat users on the messaging platform.",
+          "ja": "Instinctは最近100億ドルの企業評価額を受け、メッセージ基盤上で数百万人のアクティブユーザーを抱えていました。",
+          "t": 168.35
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is Meta banning these popular independent assistants right now?",
+          "ja": "なぜMetaは今、こうした人気のある独立系アシスタントを排除するのですか。",
+          "t": 176.28
+        },
+        {
+          "speaker": "Alex",
+          "en": "Meta wants to promote its own proprietary AI assistant, called Muse. Muse already has over 35 million downloads across several countries.",
+          "ja": "Metaは自社の独自AIアシスタント「Muse」を普及させたい考えです。Museはすでに複数国で3500万回以上のダウンロードを記録しています。",
+          "t": 181.5
+        },
+        {
+          "speaker": "Alex",
+          "en": "However, Meta cannot enforce this ban everywhere. Regulators in Europe, Brazil, and Turkey have acted to keep WhatsApp open to outside competition.",
+          "ja": "しかし、Metaはこの禁止を世界中で適用できるわけではありません。欧州、ブラジル、トルコの規制当局は外部競争に開放するよう介入しています。",
+          "t": 190.67
+        },
+        {
+          "speaker": "Mika",
+          "en": "How are the affected AI startups reacting to this sudden platform cutoff?",
+          "ja": "突然の締め出しに対し、影響を受けたAIスタートアップはどう対応しているのでしょうか。",
+          "t": 200.41
+        },
+        {
+          "speaker": "Alex",
+          "en": "They are launching standalone smartphone apps and rolling out support for Google Messages through modern RCS texting.",
+          "ja": "独自のスマートフォン向けアプリを投入し、最新のRCSメッセージ規格を通じてGoogleメッセージへの対応を進めています。",
+          "t": 205.96
+        },
+        {
+          "speaker": "Alex",
+          "en": "The United Kingdom competition watchdog also opened an antitrust investigation into whether Meta is abusing its market dominance.",
+          "ja": "イギリスの競争監視当局も、Metaが市場支配力を乱用していないか反トラスト法の調査を開始しました。",
+          "t": 214.01
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, Meta is locking down WhatsApp to grow its own AI, prompting major antitrust pushback from regulators worldwide.",
+          "ja": "要するに、Metaは自社AIを育成するためにWhatsAppを囲い込んでおり、世界各国の規制当局から激しい独占禁止法の反発を招いています。",
+          "t": 222.73
+        }
+      ],
+      "lang": "en",
+      "t": 148.02
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "Metaは12月14日から、WhatsApp上でInstinctなどの競合AIエージェントの利用を禁止します。自社のAI「Muse」を拡大させる狙いですが、スタートアップ側は反発し独自アプリへ移行しています。欧州やブラジルなど規制当局が排除を禁じる地域もあるほか、英国当局も反トラスト法違反の疑いで調査を開始しています。",
+          "en": "",
+          "lang": "ja",
+          "t": 231.23
+        }
+      ],
+      "t": 231.23
+    },
+    {
+      "kind": "story",
+      "heading_en": "IEEE Approves Faster 1.6-Terabit Ethernet Standard",
+      "heading_ja": "IEEEが1.6テラビット超高速イーサネット規格を承認",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our third story is a major milestone for datacenter technology. The IEEE has approved a 1.6-terabit Ethernet standard.",
+          "ja": "3つ目はデータセンター技術の重要ニュースです。IEEEが1.6テラビットのイーサネット規格を正式承認しました。",
+          "t": 257.11
+        },
+        {
+          "speaker": "Mika",
+          "en": "That sounds very fast. What is Ethernet in simple terms?",
+          "ja": "とても速そうですね。イーサネットを簡単に説明すると何でしょうか。",
+          "t": 265.21
+        },
+        {
+          "speaker": "Alex",
+          "en": "Ethernet is the universal networking standard of physical cables and communication rules that connects computers together.",
+          "ja": "イーサネットは、コンピューター同士を接続する物理ケーブルと通信規約の世界共通標準規格です。",
+          "t": 269.8
+        },
+        {
+          "speaker": "Alex",
+          "en": "The newly ratified specification is officially named IEEE Std 802.3dj-2026. It passed a final board vote in Dublin, Ireland.",
+          "ja": "今回正式承認された仕様は「IEEE Std 802.3dj-2026」と呼ばれ、アイルランドのダブリンでの理事会採決を通過しました。",
+          "t": 278.13
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why do advanced AI supercomputers urgently need this higher speed?",
+          "ja": "なぜ最先端のAIスーパーコンピューターに今この超高速規格が緊急に必要なのですか。",
+          "t": 286.57
+        },
+        {
+          "speaker": "Alex",
+          "en": "Modern AI training combines tens of thousands of processors working simultaneously. They must constantly share vast streams of calculation data.",
+          "ja": "現代のAI学習は何万個ものプロセッサを同時に連携させます。それらは膨大な計算データの流れを絶え間なく共有しなければなりません。",
+          "t": 291.72
+        },
+        {
+          "speaker": "Alex",
+          "en": "Network bottlenecks delay processing chips. This new 1.6-terabit speed standard eliminates cluster interconnect slowdowns across the datacenter.",
+          "ja": "ネットワークの渋滞は処理チップを停滞させます。この新しい1.6テラビット規格は、データセンター全体のクラスタ間通信の遅延を解消します。",
+          "t": 301.29
+        },
+        {
+          "speaker": "Alex",
+          "en": "It sends 200 gigabits per lane using eight parallel lanes over single-mode optical fiber, reaching up to two kilometers without extra optical fiber lines.",
+          "ja": "シングルモード光ファイバー上で8本の並列レーンを用い、1レーンあたり200ギガビットを伝送し、光回線を増やすことなく最長2キロメートルまで届きます。",
+          "t": 310.86
+        },
+        {
+          "speaker": "Mika",
+          "en": "Does this single standard work reliably across hardware from competing vendors?",
+          "ja": "この単一の標準規格は、競合メーカー各社のハードウェア間で確実に機能しますか。",
+          "t": 321.0
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. Open global standards guarantee that networking gear from different makers can communicate without lock-in.",
+          "ja": "はい。オープンな世界標準規格により、特定企業に縛られることなく異なるメーカーの通信機器がスムーズに対話できます。",
+          "t": 326.89
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, the approved standard establishes high-speed optical connections to power the next generation of massive AI supercomputers.",
+          "ja": "要するに、承認された新規格は次世代の大規模AIスーパーコンピューターを支える超高速光通信基盤を確立します。",
+          "t": 334.65
+        }
+      ],
+      "lang": "en",
+      "t": 257.11
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "国際標準化団体のIEEEが、毎秒1.6テラビットの超高速通信を実現する新規格を正式承認しました。膨大なデータを瞬時にやり取りするAIスーパーコンピューターのネットワーク渋滞を解消する狙いがあります。世界共通の標準規格が整ったことで、通信機器メーカー各社の相互運用とAIインフラの高速化が一層進む見込みです。",
+          "en": "",
+          "lang": "ja",
+          "t": 344.28
+        }
+      ],
+      "t": 344.28
+    },
+    {
+      "kind": "story",
+      "heading_en": "Cloudflare Shuts Down 1.1.1.1 DNS in Belgium",
+      "heading_ja": "Cloudflare、裁判所命令を受けベルギーでDNS提供を停止へ",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Moving on, internet infrastructure provider Cloudflare announced it will withdraw its free public 1.1.1.1 DNS service from Belgium on January 2.",
+          "ja": "続いて、ネット基盤大手のCloudflareが、1月2日にベルギーで無料の公開DNS「1.1.1.1」の提供を停止すると発表しました。",
+          "t": 370.15
+        },
+        {
+          "speaker": "Mika",
+          "en": "What is DNS, and why do ordinary internet users rely on it?",
+          "ja": "DNSとは何ですか。一般のネット利用者はなぜそれを使うのでしょうか。",
+          "t": 380.13
+        },
+        {
+          "speaker": "Alex",
+          "en": "DNS acts like the phonebook of the internet. It translates readable website names like Google into numeric computer IP addresses.",
+          "ja": "DNSはネットの電話帳のように機能します。Googleのような読みやすいサイト名を、数字のコンピューターIPアドレスに変換します。",
+          "t": 385.09
+        },
+        {
+          "speaker": "Alex",
+          "en": "Cloudflare provides 1.1.1.1 as a fast, unfiltered, privacy-focused alternative to default internet service providers worldwide.",
+          "ja": "Cloudflareは、通信会社の初期設定に代わる高速でフィルタリングのないプライバシー重視の選択肢として1.1.1.1を世界で提供しています。",
+          "t": 394.19
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is Cloudflare pulling the entire service out of Belgium instead of complying with local rules?",
+          "ja": "なぜCloudflareは現地の規則に従うのではなく、ベルギーからサービスごと撤退するのですか。",
+          "t": 403.16
+        },
+        {
+          "speaker": "Alex",
+          "en": "A commercial court ordered Cloudflare to block unlicensed soccer streaming websites, threatening a severe penalty of 100,000 euros per day.",
+          "ja": "商事裁判所が違法なサッカー配信サイトの遮断を命じ、日額10万ユーロという巨額の罰金を科すと脅かしたためです。",
+          "t": 410.43
+        },
+        {
+          "speaker": "Alex",
+          "en": "Cloudflare argued that building country-specific blocklists breaks neutral global architecture. It prefers leaving the country over compromising its unfiltered system.",
+          "ja": "Cloudflareは国別の遮断リスト構築は中立的な世界共通の構造を破壊すると主張し、無修正システムを妥協するくらいなら撤退を選びました。",
+          "t": 420.11
+        },
+        {
+          "speaker": "Mika",
+          "en": "Will local institutions and public networks feel the impact when the resolver shuts down?",
+          "ja": "このリゾルバが停止したとき、現地の公共機関やネットワークは影響を受けるのでしょうか。",
+          "t": 431.45
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. Belgian home users, banks, hospitals, and even European Union institutions that configured 1.1.1.1 will drop connection unless they manually reconfigure their routers.",
+          "ja": "はい。1.1.1.1を設定しているベルギーの一般家庭、銀行、病院、さらにはEU機関も、ルーターを手動で再設定しなければ通信が切断されます。",
+          "t": 438.18
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, Cloudflare is abandoning the Belgian market to defend its open DNS principles against aggressive sports copyright rulings.",
+          "ja": "要するに、Cloudflareはスポーツ著作権を巡る強硬な判決に対し、オープンなDNSの原則を守るためベルギー市場からの撤退を決めました。",
+          "t": 449.81
+        }
+      ],
+      "lang": "en",
+      "t": 370.15
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "Cloudflareは、ベルギーでの無料DNSサービス「1.1.1.1」の提供を来年1月2日に停止すると発表しました。裁判所から違法サッカー中継サイトの遮断を命じられ、従わなければ日額10万ユーロの罰金が科される見通しでした。同社はネットの自由と中立性を守るため撤退を選択し、現地利用者に設定変更を呼びかけています。",
+          "en": "",
+          "lang": "ja",
+          "t": 459.32
+        }
+      ],
+      "t": 459.32
+    },
+    {
+      "kind": "story",
+      "heading_en": "Apple HomeView Adds ChatGPT, Claude, and Gemini",
+      "heading_ja": "Apple、スマート画面HomeViewで外部AI対話に対応",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our final tech story is from Apple. The company released HomeView Software Version 27.3, marking its first major device update.",
+          "ja": "テックの最後はAppleです。同社はスマート画面向けに初の大型更新となる「HomeView Software Version 27.3」を配信しました。",
+          "t": 485.99
+        },
+        {
+          "speaker": "Mika",
+          "en": "What new features does this software update bring to the smart display?",
+          "ja": "このソフトウェア更新によって、スマート画面にはどのような新機能がもたらされたのですか。",
+          "t": 494.97
+        },
+        {
+          "speaker": "Alex",
+          "en": "Users can now hold spoken conversations directly with third-party conversational AI chatbots, including OpenAI's ChatGPT, Anthropic's Claude, and Google's Gemini.",
+          "ja": "OpenAIのChatGPT、AnthropicのClaude、GoogleのGeminiなど、外部の対話型AIチャットボットと直接音声で話せるようになりました。",
+          "t": 500.63
+        },
+        {
+          "speaker": "Mika",
+          "en": "Does HomeView have its own standalone App Store to download these chatbot apps?",
+          "ja": "HomeViewには、これらのチャットボットアプリをダウンロードするための専用アプリストアがあるのですか。",
+          "t": 511.68
+        },
+        {
+          "speaker": "Alex",
+          "en": "No, it does not. Supported voice apps appear on the HomeView automatically when connected to an iPhone running iOS 27.3.",
+          "ja": "いいえ、ありません。iOS 27.3を搭載したiPhoneと連携すると、対応する音声アプリがHomeView上に自動で表示されます。",
+          "t": 517.82
+        },
+        {
+          "speaker": "Alex",
+          "en": "Users tap an app icon on the display to begin chatting, using a voice interface adapted from Apple's CarPlay system.",
+          "ja": "利用者は画面上のアプリアイコンをタップして対話を開始します。これはCarPlayシステムから応用された音声画面です。",
+          "t": 526.38
+        },
+        {
+          "speaker": "Alex",
+          "en": "The update also fixes a frustrating HomeKit bug that prevented Siri from unlocking garage doors and secure accessories, while adding a relaxing Soundscapes app.",
+          "ja": "この更新では、Siriが車庫のドアや施錠機器を解除できなかった不具合も修正され、環境音を流すSoundscapesアプリも追加されました。",
+          "t": 534.71
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is Apple embracing outside foundation models so openly on its domestic hardware?",
+          "ja": "なぜAppleは家庭用ハードウェア上で外部の基盤モデルをここまでオープンに受け入れているのですか。",
+          "t": 545.63
+        },
+        {
+          "speaker": "Alex",
+          "en": "It delivers high-end generative AI immediately, keeping consumers happy while Apple engineers continue to polish their own proprietary intelligence services.",
+          "ja": "Appleの技術者が独自のAI機能を磨き上げる間、高度な生成AIを即座に提供して利用者の満足度を維持するためです。",
+          "t": 552.07
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, Apple is letting leading third-party chatbots onto its home display to expand user choice without waiting for Siri to catch up.",
+          "ja": "要するに、AppleはSiriの追いつきを待たずに主要な外部チャットボットを家庭用画面に招き入れ、利用者の選択肢を広げています。",
+          "t": 562.82
+        }
+      ],
+      "lang": "en",
+      "t": 485.99
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "Appleはスマートディスプレイ「HomeView」の初大型アップデートを配信し、ChatGPT、Claude、Google Geminiとの音声対話に対応しました。接続されたiPhoneのアプリを画面上に表示する仕組みで、自社Siriの機能不足を補いながら利用者の利便性を高める現実的な戦略として注目されています。",
+          "en": "",
+          "lang": "ja",
+          "t": 573.07
+        }
+      ],
+      "t": 573.07
+    },
+    {
+      "kind": "health",
+      "heading_en": "AMA and Google Launch Free AI Training for Doctors",
+      "heading_ja": "米医師会とGoogle、医師向け無料AI研修プログラムを提供",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now, our digital health story. The American Medical Association is partnering with Google to offer physician members free access to structured AI training.",
+          "ja": "では、デジタルヘルスです。全米医師会（AMA）がGoogleと提携し、医師会員向けに体系的なAI研修を無料で提供します。",
+          "t": 597.86
+        },
+        {
+          "speaker": "Mika",
+          "en": "That sounds very practical. What specific skills will clinicians learn in this program?",
+          "ja": "とても実践的ですね。医師たちはこのプログラムで具体的にどのような技能を学ぶのですか。",
+          "t": 607.74
+        },
+        {
+          "speaker": "Alex",
+          "en": "The coursework teaches healthcare workers how to use generative AI responsibly for non-clinical administrative workflows in everyday practice.",
+          "ja": "日常診療における非臨床の事務管理業務に、生成AIを責任を持って活用する方法を学びます。",
+          "t": 613.89
+        },
+        {
+          "speaker": "Alex",
+          "en": "Doctors learn techniques for drafting plain-language patient guides from complex medical jargon, summarizing new clinical research papers, and organizing department shift schedules.",
+          "ja": "複雑な医学用語から患者向けの平易な説明文を作成したり、最新の臨床研究論文を要約したり、部署の勤務シフトを調整する技術を学びます。",
+          "t": 623.06
+        },
+        {
+          "speaker": "Mika",
+          "en": "Does this training certificate qualify AI tools to diagnose patients or make critical medical decisions?",
+          "ja": "この研修修了証によって、AIツールが患者を診断したり重要な医療判断を下したりできるようになるのですか。",
+          "t": 634.37
+        },
+        {
+          "speaker": "Alex",
+          "en": "No, absolutely not. The AMA stressed that AI cannot be licensed as a physician and must never replace clinical judgment.",
+          "ja": "いいえ、決してそうではありません。米医師会は、AIは医師免許を取得できず、臨床判断の代わりには決してなり得ないと強調しました。",
+          "t": 641.45
+        },
+        {
+          "speaker": "Alex",
+          "en": "The self-paced curriculum is designed to be completed in under five hours, and doctors can earn up to 5.0 continuing medical education credits.",
+          "ja": "自分のペースで進められるカリキュラムは5時間未満で修了できるよう設計されており、医師は最大5.0単位の継続医学教育クレジットを取得できます。",
+          "t": 649.41
+        },
+        {
+          "speaker": "Mika",
+          "en": "Reducing tedious administrative burdens lets doctors spend more valuable time with patients.",
+          "ja": "退屈な事務負担を減らせば、医師は患者と過ごすより価値のある時間を確保できますね。",
+          "t": 658.63
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly. Medical schools at NYU, Touro University, and the University of Alabama are already offering the curriculum to their faculty and residents.",
+          "ja": "その通りです。ニューヨーク大学、トゥーロ大学、アラバマ大学の医学部でも、すでに教員や研修医向けに提供が始まっています。",
+          "t": 665.06
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, the partnership helps doctors adopt AI to streamline desk chores while keeping medical decision-making firmly in human hands.",
+          "ja": "要するに、この提携は医療判断を人間の手にしっかりと残したまま、机の上の事務仕事を効率化するAI導入を支援しています。",
+          "t": 674.55
+        }
+      ],
+      "lang": "en",
+      "t": 597.86
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "health",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "米医師会（AMA）とGoogleが提携し、医師向けに事務作業を効率化する無料AI講座の提供を始めました。患者向け説明文の作成や文献要約などを5時間未満で学び、継続教育単位も取得できます。AIに診断を行わせるのではなく、煩雑な書類仕事を減らして本来の診療時間を増やす狙いがあり、日本の医療現場にとっても示唆に富む取り組みです。",
+          "en": "",
+          "lang": "ja",
+          "t": 683.56
+        }
+      ],
+      "t": 683.56
+    },
+    {
+      "kind": "world",
+      "heading_en": "Gadi Eisenkot Sworn In as Israel's New Prime Minister",
+      "heading_ja": "イスラエルでアイゼンコット新首相が就任",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now, a look at the world beyond tech. In Israel, former military chief Gadi Eisenkot has been formally sworn in as prime minister.",
+          "ja": "ここからは国際ニュースです。イスラエルで元軍参謀総長のGadi Eisenkot（ガディ・アイゼンコット）氏が正式に首相に就任しました。",
+          "t": 708.94
+        },
+        {
+          "speaker": "Mika",
+          "en": "This vote marks a major historical turning point, formally ending the long political dominance of Benjamin Netanyahu.",
+          "ja": "この採決は、Benjamin Netanyahu（ベンヤミン・ネタニヤフ）氏の長期的な政治支配を終わらせる歴史的な大転換点ですね。",
+          "t": 717.45
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. Parliament approved the incoming government in a narrow 58 to 50 vote late Thursday night, following weeks of post-election deadlock.",
+          "ja": "はい。選挙後の膠着状態を経て、木曜深夜の国会で58対50の僅差により新政権が信任されました。",
+          "t": 725.25
+        },
+        {
+          "speaker": "Alex",
+          "en": "Eisenkot held his first cabinet meeting early today, promising to heal national divisions, mend international alliances, and work for every citizen.",
+          "ja": "Eisenkot氏は本日未明に初閣議を開き、国民の分断を癒やし、国際的な同盟関係を修復し、すべての国民のために働くと誓いました。",
+          "t": 734.2
+        },
+        {
+          "speaker": "Mika",
+          "en": "What does this coalition look like, and what challenges will it face right away?",
+          "ja": "この連立政権はどのような構成で、直ちに直面する課題は何でしょうか。",
+          "t": 743.69
+        },
+        {
+          "speaker": "Alex",
+          "en": "It is a fragile minority coalition joining centrist, left-wing, and ultra-Orthodox parties, facing fierce opposition from Netanyahu's right-wing bloc.",
+          "ja": "中道、左派、超正統派の各党を結んだ脆弱な少数派連立であり、ネタニヤフ氏率いる右派勢力からの激しい抵抗に直面しています。",
+          "t": 749.46
+        },
+        {
+          "speaker": "Alex",
+          "en": "Eisenkot pledged to advance the United States peace framework for post-war Gaza and crack down on extremist settler violence in the West Bank.",
+          "ja": "Eisenkot氏は戦後ガザに関する米国の和平案を進め、ヨルダン川西岸での過激派入植者の暴力を取り締まることを約束しました。",
+          "t": 759.06
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, Eisenkot leads a delicate new government dedicated to soothing internal political divides and repairing frayed relationships abroad.",
+          "ja": "要するに、Eisenkot新首相は国内の政治的亀裂を和らげ、悪化した対外関係を修復することを目指す繊細な新政権を率いています。",
+          "t": 768.23
+        }
+      ],
+      "lang": "en",
+      "t": 708.94
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "イスラエル議会で僅差の信任投票を経て、軍参謀総長出身のGadi Eisenkot氏が第15代首相に就任し、長年のNetanyahu政権に終止符が打たれました。初閣議を開いた新首相は国民融和を呼びかけ、米国との関係修復や停戦案の前進を掲げていますが、議会過半数に届かない少数連立政権のため舵取りには困難が予想されます。",
+          "en": "",
+          "lang": "ja",
+          "t": 778.07
+        }
+      ],
+      "t": 778.07
+    },
+    {
+      "kind": "world",
+      "heading_en": "France Approves 100 Billion Euro Nuclear Reactor Plan",
+      "heading_ja": "フランス、原発6基新設へ1000億ユーロの投資を決定",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Next, France has committed approximately 100 billion euros to construct six next-generation EPR2 nuclear power reactors across the country.",
+          "ja": "続いて、フランスが国内で次世代型原子炉「EPR2」を6基建設するため、約1000億ユーロを投じることを決定しました。",
+          "t": 805.69
+        },
+        {
+          "speaker": "Mika",
+          "en": "That represents Europe's largest civil nuclear energy expansion program in over twenty years.",
+          "ja": "これは欧州における民間原子力開発計画として、過去20年以上で最大の規模を示していますね。",
+          "t": 815.72
+        },
+        {
+          "speaker": "Alex",
+          "en": "French state utility EDF finalized its investment decision across three sites at Penly, Gravelines, and Bugey, aiming to start commercial operations around 2038.",
+          "ja": "フランス電力公社（EDF）はペンリー、グラヴリーヌ、ビュジェの3か所で最終投資決定を下し、2038年頃の営業運転開始を目指します。",
+          "t": 822.93
+        },
+        {
+          "speaker": "Alex",
+          "en": "President Emmanuel Macron stated that secure domestic atomic energy is essential for national industrial sovereignty and the huge electricity demands of modern AI data centers.",
+          "ja": "Emmanuel Macron大統領は、安定した国産原子力は国の産業主権と最新のAIデータセンターが求める膨大な電力需要に不可欠であると述べました。",
+          "t": 834.31
+        },
+        {
+          "speaker": "Mika",
+          "en": "Are there serious financial and regulatory doubts surrounding this massive long-term construction spend?",
+          "ja": "この巨額の長期建設計画に対して、深刻な財政面や規制上の懸念は出ているのでしょうか。",
+          "t": 846.6
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. French state auditors warned about chronic construction budget overruns, while European Union officials are reviewing subsidized state financing structures.",
+          "ja": "はい。フランスの会計検査院は慢性的な予算超過を警告しており、EU当局も補助金を伴う政府金融スキームの妥当性を審査しています。",
+          "t": 854.49
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, France is banking on a 100 billion euro nuclear renaissance to power clean industries and digital infrastructure.",
+          "ja": "要するに、フランスはクリーン産業とデジタルインフラに電力を供給するため、1000億ユーロをかけた原子力の復活に賭けています。",
+          "t": 865.86
+        }
+      ],
+      "lang": "en",
+      "t": 805.69
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "フランス電力公社（EDF）は、次世代型原子炉6基の新設に約1000億ユーロを投じる最終投資決定を下しました。2038年からの順次稼働を目指し、AIデータセンターの電力需要増や脱炭素、産業主権の確立を狙います。一方で莫大な公金投入に伴う財政リスクや費用超過を懸念する声も根強く残っています。",
+          "en": "",
+          "lang": "ja",
+          "t": 875.16
+        }
+      ],
+      "t": 875.16
+    },
+    {
+      "kind": "world",
+      "heading_en": "Putin Vows Ukraine Advance in Marathon Conference",
+      "heading_ja": "プーチン氏、年次記者会見でウクライナ前進を主張",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In Russia, President Vladimir Putin held his annual televised year-end press conference and phone-in on Thursday, answering 88 questions over nearly four hours.",
+          "ja": "ロシアでは木曜日、Vladimir Putin大統領が4時間近くにわたり88問に答える恒例の年末テレビ記者会見と市民対話を行いました。",
+          "t": 900.46
+        },
+        {
+          "speaker": "Mika",
+          "en": "The ongoing war in Ukraine was clearly the primary focus for journalists and the Russian public.",
+          "ja": "現在進行中のウクライナでの戦争が、記者とロシア国民の双方にとって明らかに最大の関心事でしたね。",
+          "t": 911.78
+        },
+        {
+          "speaker": "Alex",
+          "en": "Putin insisted that the conquest of the eastern Donbas region is inevitable, claiming that Ukrainian control of Donetsk had fallen sharply to eight percent.",
+          "ja": "Putin氏は東部ドンバス地方の制圧は不可避だと強調し、ウクライナによるドネツク州の支配率は8パーセントまで急落したと主張しました。",
+          "t": 919.18
+        },
+        {
+          "speaker": "Alex",
+          "en": "He also boasted to the audience that Russia's battlefield tactical nuclear arsenal is many times larger than all NATO nations combined.",
+          "ja": "さらに、ロシアの実戦向け戦術核兵器の保有量はNATO全加盟国の合計を何倍も上回っていると聴衆に誇示しました。",
+          "t": 930.25
+        },
+        {
+          "speaker": "Mika",
+          "en": "Do independent conflict analysts and international monitors corroborate his battlefield claims?",
+          "ja": "民間の軍事紛争アナリストや国際的な監視機関は、彼の戦況に関する主張を裏付けているのですか。",
+          "t": 940.03
+        },
+        {
+          "speaker": "Alex",
+          "en": "No. Independent monitors like the Institute for the Study of War reported that Russian advances were far slower, and Ukraine continues to control twenty percent of Donetsk.",
+          "ja": "いいえ。米戦争研究所などの独立監視機関は、ロシアの前進ペースははるかに遅く、ウクライナが依然としてドネツク州の20%を維持していると報告しています。",
+          "t": 947.37
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, Putin used his marathon public appearance to project inevitable victory despite independent evidence showing grinding, modest territorial shifts.",
+          "ja": "要するに、Putin氏は長時間の会見を利用して勝利の不可避性を誇示しましたが、独立調査の証拠は過酷で小幅な前線移動にとどまっていることを示しています。",
+          "t": 959.42
+        }
+      ],
+      "lang": "en",
+      "t": 900.46
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "ロシアのPutin大統領は約4時間の年次記者会見で、ウクライナ東部ドンバス地方の制圧は不可避だと述べ、軍の優位性を強調しました。またNATOを上回る戦術核の保有を誇示して西側を威嚇しました。しかし独立系の軍事調査機関は、発表された戦果は大幅に誇張されており前線の動きは限定的であると分析しています。",
+          "en": "",
+          "lang": "ja",
+          "t": 971.12
+        }
+      ],
+      "t": 971.12
+    },
+    {
+      "kind": "ceo_watch",
+      "heading_en": "CEO Watch: Jensen Huang on Oversight",
+      "heading_ja": "CEO動向：Jensen Huang氏の責任と言葉",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now for CEO Watch. In his prepared congressional testimony, Nvidia CEO Jensen Huang directly addressed severe security lapses and smuggling concerns.",
+          "ja": "CEO動向です。米議会向けの陳述書で、NVIDIAのJensen Huang CEOは深刻な安全管理の甘さと密輸懸念に直接言及しました。",
+          "t": 994.86
+        },
+        {
+          "speaker": "Alex",
+          "en": "He admitted: The supply chain for chips and computers is vast and complex. That complexity explains how diversion happens. It does not excuse it.",
+          "ja": "彼は「半導体とコンピューターの供給網は広大で複雑だ。その複雑さは流出が起きる理由にはなるが、言い訳にはならない」と認めました。",
+          "t": 1004.52
+        },
+        {
+          "speaker": "Mika",
+          "en": "Huang also took personal blame for past relationships and lax device protocols, telling lawmakers: I should have been more careful. I am sorry.",
+          "ja": "Huang氏は過去の私的関係や甘い端末管理についても個人責任を認め、議員たちに「もっと注意深くなければならなかった。申し訳ない」と述べました。",
+          "t": 1013.97
+        },
+        {
+          "speaker": "Alex",
+          "en": "Huang affirmed that Nvidia will retain ownership of hardware fleets to regain Washington's trust and protect national security.",
+          "ja": "Huang氏はワシントンからの信頼を取り戻し安全保障を守るため、今後はハードウェアの所有権を自社で保持し続けると言明しました。",
+          "t": 1023.3
+        }
+      ],
+      "lang": "en",
+      "t": 994.86
+    },
+    {
+      "kind": "phrase",
+      "heading_en": "Phrase of the Day: Keep in Check",
+      "heading_ja": "本日のフレーズ：keep in check",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "en": "Today's phrase of the day is keep in check.",
+          "ja": "本日のフレーズは「keep in check」です。",
+          "t": 1031.75
+        },
+        {
+          "speaker": "Mika",
+          "en": "In our tech story, independent AI agent startups work hard to keep infrastructure costs in check while growing their user base rapidly.",
+          "ja": "本日のテックニュースでは、独立系AIエージェントのスタートアップが急速に利用者を増やしながら、インフラ費用を「keep in check（抑制）」しようと懸命に取り組んでいました。",
+          "t": 1035.52
+        },
+        {
+          "speaker": "Mika",
+          "en": "To keep something in check means to limit, restrain, or control something carefully so it does not grow out of hand or cause serious problems.",
+          "ja": "「keep something in check」は、手に負えなくなったり深刻な問題を起こしたりしないよう、注意深く制限、抑制、管理することを意味します。",
+          "t": 1044.41
+        },
+        {
+          "speaker": "Alex",
+          "en": "For example: Datacenter operators use automated cooling software to keep their electricity expenses in check during peak computing hours.",
+          "ja": "例文として「データセンター運営者は、計算需要のピーク時に電力コストを抑制するため、自動冷却ソフトウェアを使用しています」のように使えます。",
+          "t": 1053.69
+        }
+      ],
+      "lang": "en",
+      "t": 1031.75
+    },
+    {
+      "kind": "outro",
+      "heading_en": "Friday Wrap-Up and Weekend Wishes",
+      "heading_ja": "金曜のまとめと週末のご挨拶",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "That brings us to the end of our Friday broadcast. Today we saw technology giants and governments rethink physical and digital control, from AI hardware ownership to clinical education.",
+          "ja": "以上で金曜日の放送を終了します。本日はAIハードウェアの所有権から医療教育に至るまで、ハイテク大手や国家が主導権と統制を見直す動きをお伝えしました。",
+          "t": 1062.69
+        },
+        {
+          "speaker": "Mika",
+          "en": "Thank you for listening to Commute News throughout the week. Have a restful and safe weekend, everyone! We look forward to seeing you again for Monday morning's commute.",
+          "ja": "今週もCommute Newsをお聴きいただきありがとうございました。みなさん、どうぞ心安らぐ安全な週末をお過ごしください。月曜日の朝の通勤でまたお会いしましょう。",
+          "t": 1074.36
+        },
+        {
+          "speaker": "Alex",
+          "en": "Take care, and goodbye!",
+          "ja": "お元気で、さようなら！",
+          "t": 1085.13
+        }
+      ],
+      "lang": "en",
+      "t": 1062.69
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "outro",
+      "heading_en": "Japanese",
+      "heading_ja": "日本語",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "以上、Commute Newsでした。今週もお疲れさまでした。良い週末をお過ごしください。",
+          "en": "",
+          "lang": "ja",
+          "t": 1087.8
+        }
+      ],
+      "t": 1087.8
+    }
+  ],
+  "stories": [
+    {
+      "title_en": "Nvidia Shifts to Retaining Cloud Hardware Ownership Amid Smuggling Scrutiny",
+      "title_ja": "NVIDIA、密輸追及を受けクラウド機器の自社所有モデルへ転換",
+      "summary_ja": "NVIDIAのJensen Huang CEOは米議会の非公開公聴会で証言し、中国へのAI半導体密輸を防ぐため地域クラウド企業へ機器を売却せず自社所有とする新方針を表明しました。最新のVera Rubinシステムから即時適用されますが、議員からは過去の安全管理に対する批判が相次ぎました。",
+      "why_ja": "AI半導体の販売形態が単なる機器売却から利用監視付きの所有権保持モデルへと変化し、先端技術の地政学管理が一段と厳格化することを示しています。",
+      "section": "tech",
+      "topic_key": "nvidia-chip-smuggling-house-testimony",
+      "companies": [
+        "Nvidia",
+        "Megaspeed"
+      ],
+      "sources": [
+        {
+          "publisher": "The Register",
+          "title": "Nvidia won’t sell GPUs to ‘regional cloud providers’ - will ship entire systems it owns instead",
+          "url": "https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995"
+        },
+        {
+          "publisher": "The Verge",
+          "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+        },
+        {
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "title": "'Counterintelligence catastrophe': Republicans and Dems speak out after Jensen Huang's classified hearing",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUWFGdHJoT19Tb0xNajlVN1lOcFVGMUlpdzN2bTNTZ3kyMUp0akpoZER1czJQaldONWFRQ2lNdXZpVGxKR1NRT0NkWjZSOGxpWVJMZktWZkswbENFYm1hdGdTbWJXMDdtSWJjN3dyT0ZVcmNBamk5c1A3dkdMUkRScmV4RF9VQ3F1THFDaXlpR05RUGJsT09PTWZBbnd0WEFGbTlfQTUyVXVMd9IBrwFBVV95cUxNeml2WlZjMUdrcXV6ZjUtZUVxNzY3WkV3VUtRZXdLRVlFbDA2UEFRWnd1N19OOFl2cWp0RWlWZnZGX2pvUU51cFh5QnFZWU16RWt0RU5sRDJab21oMjdLRkVXaTc5Z0I0LUh2Smx3RzBsdlZpT01UbmNHVEZvSHV3Y3IycUJaZFl5dWd4b3dqNnQzVE9Na1FMc3JobEZmQ0Jjenc5SmFjaFNLV1BsMGJN?oc=5"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "US lawmakers blast Nvidia despite new move to fight chip smuggling",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title_en": "Meta Blocks Third-Party AI Agents from WhatsApp",
+      "title_ja": "Meta、自社AI拡大を前にWhatsAppから競合AIエージェントを排除",
+      "summary_ja": "Metaは12月14日から、InstinctやTwinなどの競合AIアシスタントによるWhatsApp Business APIの利用を一斉に禁止します。自社のAIアシスタント「Muse」の普及を促す狙いですが、スタートアップ各社は独自アプリの投入を余儀なくされています。",
+      "why_ja": "巨大プラットフォーマーによる囲い込みと反トラスト法を巡る対立が再燃しており、欧州や英国などの規制当局による介入が強まっています。",
+      "section": "tech",
+      "topic_key": "meta-whatsapp-ai-agents-ban",
+      "companies": [
+        "Meta",
+        "Instinct",
+        "Twin"
+      ],
+      "sources": [
+        {
+          "publisher": "TechCrunch",
+          "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+          "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+        },
+        {
+          "publisher": "Engadget",
+          "title": "Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcU5ibEx2OENGdEQ5QVdkQWVDZE1kUmhHaFBrZlViSlhhVWI1c01VVEE0b1BVN1UwX2RES0tCNGhGUlYwMm45cC1sVTA1RFRUeDdkY05OUUhVc05GYWtJc0FmbjUwalQwTXAxSW5LTktwaHVxQ0VFZ3R3Zy1Sazk0RlJvRXRZckhOdzNhNlFNZEhRNDIxMl9nNHF4UnhzOWFxa1pQUDF3MFV1YUEtckdGSFotN1RfZGpVSDdpdg?oc=5"
+        },
+        {
+          "publisher": "Bloomberg.com",
+          "title": "Popular AI Agent Instinct Expands from iMessage to Android and Own App",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVF93anJSVmo3NTJKemdZeUtYMFNaMkJRbHB5UTk3RDNmREVuQjY2VWVwRE01NU1uWHlsVHY0WmRuQ190dGk2SmY5cGJlamNKU1NWdGNDNHJRQV9jSGdOa3FWOVE4aUxuNlY0bmJpV2RyazBlNjZWV1YzaXp5b0N4ZjFCRThQLTh2RFpXalJ3ZlJIcUtEeGFjQXRmaUFpVTMzc2NaV0dUeDZtNmo5bDNTNTNZS0E0Tkxxem1TcmdR?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "IEEE Approves 1.6-Terabit Ethernet Standard for AI Supercomputers",
+      "title_ja": "IEEE、次世代AI計算基盤を支える1.6テラビット・イーサネット規格を承認",
+      "summary_ja": "標準化団体のIEEEは、毎秒1.6テラビットの超高速伝送を規定する新規格「IEEE Std 802.3dj-2026」を正式承認しました。1レーンあたり200Gbpsの信号技術を用い、光ファイバー上で最大2kmの通信を可能にします。",
+      "why_ja": "大規模AIクラスタで深刻化する通信帯域のボトルネックを解消する共通基盤が整い、次世代AIインフラの普及と相互運用性が大きく前進します。",
+      "section": "tech",
+      "topic_key": "ieee-1-6tbps-ethernet-standard",
+      "companies": [
+        "IEEE"
+      ],
+      "sources": [
+        {
+          "publisher": "The Register",
+          "title": "Newly approved P802.3dj standard spins Ethernet to 1.6 terabits per second",
+          "url": "https://www.theregister.com/networks/2026/12/11/newly-approved-p8023dj-standard-spins-ethernet-to-16-terabits-per-second/5316002"
+        }
+      ]
+    },
+    {
+      "title_en": "Cloudflare Shuts Down 1.1.1.1 Public DNS in Belgium Over Court Injunction",
+      "title_ja": "Cloudflare、著作権侵害差し止め命令を受けベルギーで1.1.1.1 DNSを停止へ",
+      "summary_ja": "Cloudflareは、ベルギーの裁判所からサッカー違法中継サイトの遮断命令を受けたことを理由に、2027年1月2日をもって同国での無料DNS「1.1.1.1」の提供を停止すると発表しました。国別の特定遮断リスト導入はネットの構造を破壊すると主張しています。",
+      "why_ja": "著作権保護を目的とした司法命令とオープンな通信インフラの理念が衝突しており、公共インフラや一般ユーザーの接続性への影響が懸念されます。",
+      "section": "tech",
+      "topic_key": "cloudflare-belgium-dns-shutdown",
+      "companies": [
+        "Cloudflare",
+        "DAZN"
+      ],
+      "sources": [
+        {
+          "publisher": "Tom's Hardware",
+          "title": "Cloudflare set to remove 1.1.1.1 DNS resolver from Belgium following complaints from soccer streaming firms",
+          "url": "https://www.tomshardware.com/networking/cloudflare-set-to-remove-1-1-1-1-dns-resolver-from-belgium-following-complaints-from-soccer-streaming-firms-threat-of-daily-100-000-eur-fine-results-in-devices-suddenly-not-working-and-further-internet-balkanization"
+        },
+        {
+          "publisher": "The Register",
+          "title": "Cloudflare to ditch Belgian DNS service rather than play copyright cop",
+          "url": "https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913"
+        }
+      ]
+    },
+    {
+      "title_en": "Apple HomeView First Major Update Integrates ChatGPT, Claude, and Gemini",
+      "title_ja": "Apple、スマート画面HomeViewでChatGPTやClaudeなどの外部AIに対応",
+      "summary_ja": "Appleはスマート画面「HomeView」向けのソフトウェア更新版27.3を配信し、ChatGPT、Claude、Geminiといった外部AIとの直接音声対話を可能にしました。iPhoneからアプリ設定を自動連携させる仕組みを採用しています。",
+      "why_ja": "自社AIの進化を待つだけでなく、他社の有力基盤モデルを家庭用端末に柔軟に取り込むというAppleの現実的なエコシステム戦略が示されています。",
+      "section": "tech",
+      "topic_key": "apple-homeview-third-party-ai",
+      "companies": [
+        "Apple",
+        "OpenAI",
+        "Anthropic",
+        "Google"
+      ],
+      "sources": [
+        {
+          "publisher": "The Verge",
+          "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+        },
+        {
+          "publisher": "9to5Mac",
+          "title": "HomeView adds ChatGPT, Claude, Gemini apps with new update",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcC04akVUdnZrWmd6UDZYMXJ2ck1lVVVnWko3WjRMOHktUGM0NnlVeEUyZnFIT0NlZ1Jrdi1BOFpYUUNEaldhd05qeTVBVEEzOGx6Q0cxVHpfLVBNWmJBR3RrNzhjRnBPQWZobUFFTHhNNk9CdmhXV3NPY0N3eEVHUkVLeXBVakJiNjdHWTdaM3dGdw?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "AMA and Google Offer Free Clinical AI Certification for Continuing Medical Education",
+      "title_ja": "米医師会とGoogle、管理業務を効率化する無料AI教育プログラムを提供",
+      "summary_ja": "米医師会（AMA）はGoogleと組み、医師会員向けに非臨床の管理業務に特化したAI研修の無料提供を開始しました。患者向け説明文の作成や文献要約などを5時間未満で学び、最大5単位の継続医学教育クレジットを獲得できます。",
+      "why_ja": "生成AIを診断そのものではなく事務負担軽減と医師のバーンアウト防止に活用する現実的な臨床ガバナンスの枠組みとして注目されます。",
+      "section": "health",
+      "topic_key": "ama-google-clinical-ai-training",
+      "companies": [
+        "American Medical Association",
+        "Google"
+      ],
+      "sources": [
+        {
+          "publisher": "Google Blog",
+          "title": "The American Medical Association brings our AI training to healthcare professionals.",
+          "url": "https://blog.google/company-news/outreach-and-initiatives/grow-with-google/american-medical-association-ai-certificate/"
+        },
+        {
+          "publisher": "American Medical Association | AMA",
+          "title": "Join the AMA Digital Health & AI Expert Network",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa1NqQlNTaTNtZ05PT0J1R0pfdlJqRERwU0luV29kUmVxZ29xLXc3RUFQanVwSXRGeFhkSTNhdjB1b2puc0l1dk1KZXpGTEdxNDczb2M3SEcxM1dtdjRxMk9jOG5QQnQ0OXdUUTZGaThBMWMwOWNMcjVBVDIxWVBsLVJZRzdkSnJ2a18ybVpjblVkWlQ5ZWhIN1lSVFoxLUp1bWxj?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Gadi Eisenkot Sworn In as Israeli Prime Minister, Concluding Netanyahu Era",
+      "title_ja": "イスラエルでアイゼンコット新首相が就任、ネタニヤフ時代に幕",
+      "summary_ja": "イスラエル国会は58対50の僅差で信任案を可決し、元軍参謀総長のGadi Eisenkot氏が第15代首相に正式就任しました。長期に及んだNetanyahu政権が終焉し、多様な政党を束ねた少数連立政権が初閣議を開きました。",
+      "why_ja": "国内の深刻な分断修復や西岸地区の治安統制、米国との関係改善が期待される一方、議会基盤が脆弱なため政権運営の先行きは不透明です。",
+      "section": "world",
+      "topic_key": "israel-eisenkot-coalition-netanyahu",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "BBC News",
+          "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "World leaders welcome Eisenkot’s election – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Israel’s new PM Eisenkot holds first cabinet meeting",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+          "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+          "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu"
+        },
+        {
+          "publisher": "NPR",
+          "title": "What to know about Israel's new government",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government"
+        },
+        {
+          "publisher": "Axios",
+          "title": "Eisenkot unseats Netanyahu to become Israeli prime minister",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Cem0wdlFIbmFLWEtCNlNHemEzeGtNejRJaU5qanlvM0JCcVRNZm41RzFlcHN6YmtkcEhFeFVBOVR1eU9rVmtIV1kzWTNxWUxsWjhaUUZPZHhDRXlITy1sQXBpUGlSam1scmZqMEJiZU16N2hIaWYxZkc4MW8?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "France Approves 100 Billion Euro Investment for Six New Nuclear Reactors",
+      "title_ja": "フランス、原発6基新設に1000億ユーロを正式投資決定",
+      "summary_ja": "フランス電力公社（EDF）は、国内3か所に次世代原子炉「EPR2」を6基新設する1000億ユーロ規模の最終投資を決定しました。2038年からの送電開始を目指し、AIデータセンターの電力需要や脱炭素を支えます。",
+      "why_ja": "欧州で過去20年以上で最大の原子力回帰計画であり、産業エネルギー主権の確立と巨額の公金投入に伴う財政リスクが議論を呼んでいます。",
+      "section": "world",
+      "topic_key": "france-nuclear-renaissance-edf",
+      "companies": [
+        "EDF",
+        "Eiffage"
+      ],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "France to spend €100bn on nuclear power as EDF gives projects green light",
+          "url": "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light"
+        }
+      ]
+    },
+    {
+      "title_en": "Putin Vows Victory in Eastern Ukraine and Boasts Nuclear Arsenal in Marathon Briefing",
+      "title_ja": "プーチン露大統領、年次会見で東部制圧の不可避性と戦術核優位を主張",
+      "summary_ja": "ロシアのPutin大統領は約4時間の年次記者会見を行い、ウクライナ東部ドンバス地方の完全制圧は不可避であると宣言しました。また、NATO加盟国全体を上回る戦術核を保有していると誇示し、消耗戦の継続を誓いました。",
+      "why_ja": "戦況の進展を誇張して国内結束を促すとともに、核の抑止力を前面に押し出して欧米側の支援疲れと和平譲歩を迫る狙いが鮮明になっています。",
+      "section": "world",
+      "topic_key": "putin-annual-news-conference-2026",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "BBC News",
+          "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "NPR",
+          "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+          "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "retain ownership",
+      "meaning_ja": "所有権を保持する",
+      "note_ja": "製品を顧客に売却して手放すのではなく、自社資産として保有し続ける際に使う表現です。",
+      "example_en": "Instead, Nvidia will retain ownership of the hardware."
+    },
+    {
+      "term": "diversion",
+      "meaning_ja": "不正転用、不正流出",
+      "note_ja": "製品や技術が許可されていない国や目的へと横流しされることを指します。",
+      "example_en": "That explains diversion, but does not excuse it."
+    },
+    {
+      "term": "third-party",
+      "meaning_ja": "第三者の、外部の",
+      "note_ja": "プラットフォームを運営する企業や当事者以外の外部企業を意味します。",
+      "example_en": "Users can now talk directly with third-party AI chatbots, including ChatGPT, Claude, and Google Gemini."
+    },
+    {
+      "term": "bottleneck",
+      "meaning_ja": "障害、遅延の原因、ボトルネック",
+      "note_ja": "システム全体の速度や進行を制限してしまう狭い箇所や原因を指します。",
+      "example_en": "Network bottlenecks slow down these chips."
+    },
+    {
+      "term": "ratify",
+      "meaning_ja": "正式承認する、批准する",
+      "note_ja": "標準化団体や議会などが公式に規格や条約を承認して確定させる動詞です。",
+      "example_en": "It was ratified on December 9 in Dublin, Ireland."
+    },
+    {
+      "term": "withdraw",
+      "meaning_ja": "撤退させる、取り下げる",
+      "note_ja": "特定の地域や市場から製品やサービスを引き揚げる際に使われます。",
+      "example_en": "Moving on, internet infrastructure provider Cloudflare announced it will withdraw its free DNS service from Belgium."
+    },
+    {
+      "term": "mirror",
+      "meaning_ja": "そのまま反映する、ミラーリングする",
+      "note_ja": "一方の機器（スマートフォンなど）の画面やアプリ状態を別の端末に映し出すことです。",
+      "example_en": "The screen mirrors supported AI voice apps automatically from a connected iPhone."
+    },
+    {
+      "term": "administrative tasks",
+      "meaning_ja": "事務管理業務",
+      "note_ja": "診断などの臨床行為ではなく、書類作成やシフト作成などの日常的な事務作業を指します。",
+      "example_en": "The training teaches doctors how to use generative AI for non-clinical administrative tasks in everyday practice."
+    },
+    {
+      "term": "coalition",
+      "meaning_ja": "連立政権、同盟",
+      "note_ja": "複数の政党が提携して政府を構成する政治的な枠組みを指します。",
+      "example_en": "His broad coalition includes centrist, left-wing, and ultra-Orthodox parties, creating a fragile minority in parliament."
+    },
+    {
+      "term": "cost overrun",
+      "meaning_ja": "予算超過、費用超過",
+      "note_ja": "大規模な建設や開発プロジェクトで、当初の想定予算を大幅に超えてしまう状況です。",
+      "example_en": "State auditors warned about cost overruns, and the European Union is examining the financing subsidies carefully."
+    },
+    {
+      "term": "tactical nuclear weapons",
+      "meaning_ja": "戦術核兵器",
+      "note_ja": "都市の全面破壊を狙う戦略核とは異なり、局所的な戦場で軍事目標に対して使われる核兵器を指します。",
+      "example_en": "He also boasted that Russia possesses far more tactical nuclear weapons than NATO alliance members."
+    }
+  ],
+  "phrase_of_the_day": {
+    "phrase": "keep in check",
+    "meaning_ja": "〜を抑制する、〜を抑え込む",
+    "example_en": "We use automated energy tools to keep our datacenter electricity expenses in check.",
+    "example_ja": "データセンターの電気代を抑制するために自動省エネツールを使っています。"
+  }
+}
