@@ -1,0 +1,1466 @@
+{
+  "date": "2026-12-14",
+  "published": "2026-12-14T15:19:44+09:00",
+  "title_en": "Azure Outage, TSMC Market Dominance, and G20 Summit Tensions",
+  "title_ja": "Azure障害、TSMCの市場独占、G20マイアミ首脳会議の緊張",
+  "summary_ja": "Microsoft Azureの大規模障害やTSMCによるファウンドリ市場シェア74%獲得など、世界の主要テック動向を伝えます。ヘルスケア分野では、米退役軍人省の電子カルテ改修を巡る費用増大についてOracleが米議会で釈明しました。世界情勢では、日銀短観の景況感改善、中国北西部の地震被害、マイアミG20サミットの外交摩擦をまとめます。",
+  "duration": 1199.9,
+  "audio": {
+    "file": "2026-12-14.mp3",
+    "bytes": 9600190,
+    "release_tag": "ep-2026-12-14"
+  },
+  "word_count": 2277,
+  "ja_chars": 1141,
+  "hosts": [
+    "Alex",
+    "Mika"
+  ],
+  "models": {
+    "select": "gemini-3.8-flash",
+    "write": "gemini-3.8-flash",
+    "revise": "gemini-3.8-flash",
+    "tts": "gemini-3.8-flash-tts"
+  },
+  "segments": [
+    {
+      "kind": "intro",
+      "heading_en": "Monday Morning Headlines",
+      "heading_ja": "月曜朝の主要ヘッドライン",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Good morning, it is Monday, December 14. This is Commute News.",
+          "ja": "おはようございます。12月14日月曜日、Commute Newsです。",
+          "t": 0.0
+        },
+        {
+          "speaker": "Mika",
+          "en": "Good morning. Here are three main headlines for your morning commute.",
+          "ja": "おはようございます。今朝の通勤で押さえておきたい3大ニュースです。",
+          "t": 4.81
+        },
+        {
+          "speaker": "Mika",
+          "en": "In technology, a major Microsoft Azure cloud outage disrupted airlines and online services worldwide.",
+          "ja": "テック分野では、Microsoft Azureの大規模障害により世界中で航空各社やオンラインサービスが影響を受けました。",
+          "t": 10.01
+        },
+        {
+          "speaker": "Mika",
+          "en": "In digital health, Oracle defends a 17 billion dollar cost increase for a troubled government hospital records project.",
+          "ja": "デジタルヘルスでは、米政府病院向けカルテ事業の170億ドルに上る費用膨張についてOracleが釈明しました。",
+          "t": 16.98
+        },
+        {
+          "speaker": "Mika",
+          "en": "And in world news, Bank of Japan business confidence surged to a 33-year high as world leaders meet at the G20 in Florida.",
+          "ja": "そして国際ニュースでは、世界の首脳がフロリダのG20に集まる中、日銀短観で景況感が33年ぶりの高水準となりました。",
+          "t": 24.94
+        },
+        {
+          "speaker": "Alex",
+          "en": "Let us dive right into our top tech stories.",
+          "ja": "それでは最初のテックニュースから見ていきましょう。",
+          "t": 33.07
+        }
+      ],
+      "lang": "en",
+      "t": 0.0
+    },
+    {
+      "kind": "story",
+      "heading_en": "Microsoft Azure Outage Disrupts Global Flights and Apps",
+      "heading_ja": "Microsoft Azure障害で世界の航空便やアプリに混乱",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our top story is a major cloud breakdown at Microsoft that affected computers across the planet.",
+          "ja": "トップニュースは、世界中のコンピュータに影響を与えたMicrosoftのクラウド大規模障害です。",
+          "t": 36.89
+        },
+        {
+          "speaker": "Alex",
+          "en": "Starting Sunday evening, a failure in Microsoft Azure Storage disrupted cloud systems across up to 58 global regions.",
+          "ja": "日曜夕方から、Microsoft Azure Storageの不具合により世界最大58の地域でクラウドシステムが混乱しました。",
+          "t": 43.58
+        },
+        {
+          "speaker": "Alex",
+          "en": "Azure Storage is a core foundation for the internet, and the outage knocked down at least 12 connected services, including virtual machines, web applications, and databases.",
+          "ja": "Azure Storageはネットの基盤であり、この障害で仮想マシンやWebアプリ、データベースなど少なくとも12の連携サービスがダウンしました。",
+          "t": 51.43
+        },
+        {
+          "speaker": "Mika",
+          "en": "How bad was the real-world impact for businesses and regular travelers?",
+          "ja": "企業や一般の旅行者に対する実生活への影響はどの程度だったのでしょうか？",
+          "t": 62.38
+        },
+        {
+          "speaker": "Alex",
+          "en": "The disruption hit global aviation especially hard. In India, airline carrier IndiGo had to cancel over 230 flights.",
+          "ja": "航空業界への影響は特に深刻でした。インドの航空大手IndiGoでは230便以上が欠航を余儀なくされました。",
+          "t": 67.69
+        },
+        {
+          "speaker": "Alex",
+          "en": "Reuters reported that IndiGo also delayed roughly 870 flights on Monday because airport check-in and reservation platforms stopped working.",
+          "ja": "ロイター通信の報道によると、空港の搭乗手続きや予約システムが停止したため、IndiGoは月曜日に約870便を遅延させました。",
+          "t": 75.49
+        },
+        {
+          "speaker": "Mika",
+          "en": "Did hackers cause this massive disruption with a cyberattack?",
+          "ja": "ハッカーがサイバー攻撃を仕掛けてこの大規模障害を引き起こしたのですか？",
+          "t": 84.56
+        },
+        {
+          "speaker": "Alex",
+          "en": "No, Microsoft confirmed this was not a cyberattack. The breakdown started after an internal software update.",
+          "ja": "いいえ、Microsoftはサイバー攻撃ではないと確認しています。障害は社内のソフトウェア更新の後に発生しました。",
+          "t": 89.31
+        },
+        {
+          "speaker": "Alex",
+          "en": "A background program called the Host Agent suffered memory corruption and stopped working correctly after a configuration change.",
+          "ja": "設定変更の後、Host Agentと呼ばれるバックグラウンドプログラムでメモリ破損が発生し、正常に動作しなくなりました。",
+          "t": 96.67
+        },
+        {
+          "speaker": "Mika",
+          "en": "Were companies able to protect their data using backup systems?",
+          "ja": "企業はバックアップシステムを使ってデータを保護できたのでしょうか？",
+          "t": 105.19
+        },
+        {
+          "speaker": "Alex",
+          "en": "That was a major problem. Microsoft warned that paired backup regions also broke down at the same time, meaning emergency backups could cause data loss.",
+          "ja": "そこが大きな問題でした。Microsoftはペアになっているバックアップ地域も同時に停止したため、緊急切り替えを行うとデータ消失の危険があると警告しました。",
+          "t": 110.05
+        },
+        {
+          "speaker": "Alex",
+          "en": "Fortunately, Microsoft said customer data remained safe, and engineers restored roughly 80 percent of affected virtual machines by Sunday night.",
+          "ja": "幸いにもMicrosoftは顧客データは安全に保たれたとし、日曜夜までに影響を受けた仮想マシンの約80%が復旧しました。",
+          "t": 119.84
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, a software update caused Azure storage systems to fail worldwide, grounding passenger flights and freezing business apps.",
+          "ja": "要するに、ソフト更新が原因で世界中のAzureストレージがダウンし、旅客機の欠航や業務アプリの停止を引き起こしたのですね。",
+          "t": 129.19
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly, showing how vulnerable global infrastructure is when central cloud services go dark.",
+          "ja": "その通りです。基幹クラウドが停止した際に、社会インフラがいかに脆弱であるかを浮き彫りにしました。",
+          "t": 138.04
+        }
+      ],
+      "lang": "en",
+      "t": 36.89
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "日本語でおさらいします。Microsoftのクラウド基盤Azureで大規模な障害が発生し、世界最大58地域でストレージ機能が停止しました。インドの航空会社IndiGoで230便以上が欠航するなど業務影響が広がりましたが、原因はサイバー攻撃ではなく社内のソフト更新ミスでした。",
+          "en": "",
+          "lang": "ja",
+          "t": 144.56
+        }
+      ],
+      "t": 144.56
+    },
+    {
+      "kind": "story",
+      "heading_en": "China Lifts Sanctions on German Chip Supplier",
+      "heading_ja": "中国、ASMLの重要ドイツ系サプライヤーへの制裁を解除",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our second story takes us to the global semiconductor supply chain.",
+          "ja": "2つ目のニュースは世界の半導体サプライチェーンに関する動きです。",
+          "t": 166.85
+        },
+        {
+          "speaker": "Alex",
+          "en": "On Monday, China's Ministry of Commerce announced it lifted export restrictions on a specialized German manufacturing company.",
+          "ja": "月曜日、中国商務省はドイツの特殊製造企業に対する輸出規制を解除したと発表しました。",
+          "t": 172.1
+        },
+        {
+          "speaker": "Alex",
+          "en": "The company is Sindlhauser Materials GmbH, a small Bavarian business with only 12 workers.",
+          "ja": "その企業は、バイエルン州に拠点を置き従業員わずか12名の小規模企業、Sindlhauser Materials社です。",
+          "t": 180.72
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why does a tiny company with just 12 employees matter so much to global chipmaking?",
+          "ja": "なぜ従業員わずか12名の小さな会社が、世界の半導体製造にとってそれほど重要なのでしょうか？",
+          "t": 187.28
+        },
+        {
+          "speaker": "Alex",
+          "en": "Sindlhauser produces high-purity coatings and sputtering materials. These components are vital for ASML, the Dutch company that builds the world's most advanced lithography machines.",
+          "ja": "Sindlhauser社は高純度コーティング材やスパッタリング材料を製造しており、世界最先端の露光装置を製造するオランダのASMLにとって不可欠な部材です。",
+          "t": 193.44
+        },
+        {
+          "speaker": "Alex",
+          "en": "Without these lithography machines, chipmakers cannot print modern microchips for computers, smartphones, and artificial intelligence.",
+          "ja": "この露光装置がなければ、半導体メーカーはPCやスマホ、AI向けの最新チップを製造することができません。",
+          "t": 205.25
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why did China ban exports of critical materials to this German firm in the first place?",
+          "ja": "そもそもなぜ中国はこのドイツ企業への重要物資の輸出を禁止していたのですか？",
+          "t": 214.32
+        },
+        {
+          "speaker": "Alex",
+          "en": "Back in July 2026, Beijing placed Sindlhauser and 13 other European firms on an export control list after the European Union sanctioned Chinese companies.",
+          "ja": "2026年7月、欧州連合が中国企業に制裁を科したことを受け、中国政府は報復として同社を含む欧州14社を輸出規制リストに追加しました。",
+          "t": 220.71
+        },
+        {
+          "speaker": "Alex",
+          "en": "That ban cut off Sindlhauser from Chinese rare earth minerals, creating an immediate supply chain threat for ASML.",
+          "ja": "この輸出禁止により同社は中国産レアアースを調達できなくなり、ASMLの供給網に直接の脅威が生じていました。",
+          "t": 230.93
+        },
+        {
+          "speaker": "Mika",
+          "en": "What finally broke the diplomatic deadlock between Beijing and Berlin?",
+          "ja": "中国とドイツの間のこの外交的膠着状態は、何がきっかけで打開されたのでしょうか？",
+          "t": 238.86
+        },
+        {
+          "speaker": "Alex",
+          "en": "The breakthrough happened during a private meeting between Chinese President Xi Jinping and German Chancellor Friedrich Merz at the G20 summit in Miami.",
+          "ja": "マイアミのG20サミットで行われた中国の習近平国家主席とドイツのメルツ首相による首脳会談が打開の契機となりました。",
+          "t": 244.28
+        },
+        {
+          "speaker": "Alex",
+          "en": "Xi stated that China and Germany have great potential to cooperate as major manufacturing nations.",
+          "ja": "習主席は、主要な製造業大国として中国とドイツには協力の大きな可能性があると述べました。",
+          "t": 254.38
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, diplomatic talks between Germany and China removed export blocks, protecting vital equipment supplies for ASML and the global semiconductor market.",
+          "ja": "要するに、独中首脳の対話によって輸出制限が解除され、ASMLや世界半導体市場向け重要装置の供給が守られたのですね。",
+          "t": 261.4
+        },
+        {
+          "speaker": "Alex",
+          "en": "That is right, easing acute fears of a manufacturing bottleneck.",
+          "ja": "その通りで、製造ラインにおける深刻なボトルネックへの懸念が和らぎました。",
+          "t": 272.01
+        }
+      ],
+      "lang": "en",
+      "t": 166.85
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "中国商務省は、オランダのASMLに重要部材を納入するドイツ企業Sindlhauser社への輸出規制を解除しました。G20で行われた独中首脳会談を受けた措置で、最先端半導体製造装置の深刻な部材不足リスクがひとまず回避されたと見られています。",
+          "en": "",
+          "lang": "ja",
+          "t": 277.09
+        }
+      ],
+      "t": 277.09
+    },
+    {
+      "kind": "story",
+      "heading_en": "TSMC Wins 74% of the Global Foundry Market",
+      "heading_ja": "TSMC、世界の受託製造市場で74%のシェアを獲得",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Next, let us look at remarkable new business figures from Taiwan Semiconductor Manufacturing Co., better known as TSMC.",
+          "ja": "続いて、TSMCとして知られる台湾積体電路製造の目覚ましい最新業績を見ていきましょう。",
+          "t": 296.85
+        },
+        {
+          "speaker": "Alex",
+          "en": "In the third quarter of 2026, TSMC captured a record-breaking 74.0 percent of the global semiconductor foundry market.",
+          "ja": "2026年第3四半期、TSMCは世界の半導体受託製造（ファウンドリ）市場で過去最高の74.0%のシェアを獲得しました。",
+          "t": 305.06
+        },
+        {
+          "speaker": "Alex",
+          "en": "A foundry is a specialized chip factory that manufactures microchips designed by outside tech firms.",
+          "ja": "ファウンドリとは、外部のテック企業が設計したマイクロチップを専門に生産する受託工場のことを指します。",
+          "t": 313.22
+        },
+        {
+          "speaker": "Mika",
+          "en": "How much did TSMC grow, and what happened to its top competitors?",
+          "ja": "TSMCはどのくらい成長し、競合他社はどうなったのでしょうか？",
+          "t": 320.36
+        },
+        {
+          "speaker": "Alex",
+          "en": "TSMC expanded its market share by 1.5 percentage points in a single quarter, rising from 72.5 percent.",
+          "ja": "TSMCはわずか1四半期でシェアを72.5%から1.5ポイントも伸ばしました。",
+          "t": 325.49
+        },
+        {
+          "speaker": "Alex",
+          "en": "The company generated 46.70 billion dollars in quarterly revenue, an increase of 16.2 percent from the previous quarter.",
+          "ja": "四半期売上高は467億ドルに達し、前四半期比で16.2%の増加を記録しました。",
+          "t": 332.74
+        },
+        {
+          "speaker": "Alex",
+          "en": "Meanwhile, rivals lost ground. Samsung Electronics placed second with only 5.4 percent, while China's SMIC held third place with 5.1 percent.",
+          "ja": "一方で競合他社は後退しました。2位のSamsung Electronicsはわずか5.4%にとどまり、中国のSMICが5.1%で3位につけています。",
+          "t": 341.01
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why are global technology companies sending nearly all of their chip orders to TSMC?",
+          "ja": "なぜ世界のテック企業はほぼすべてのチップ製造発注をTSMCに集中させているのでしょうか？",
+          "t": 350.48
+        },
+        {
+          "speaker": "Alex",
+          "en": "The boom is driven by massive demand for artificial intelligence accelerators and high-end processors for new smartphones.",
+          "ja": "AI向けアクセラレータや最新スマートフォン向けの高性能プロセッサに対する爆発的な需要が後押ししています。",
+          "t": 356.7
+        },
+        {
+          "speaker": "Alex",
+          "en": "Industry research from TrendForce shows that total top-ten foundry revenue reached nearly 61 billion dollars, and TSMC drove 87 percent of that entire growth.",
+          "ja": "TrendForceの調査によると、大手ファウンドリ上位10社の売上総額は約610億ドルに達し、TSMCがその成長全体の87%を牽引しました。",
+          "t": 365.09
+        },
+        {
+          "speaker": "Mika",
+          "en": "Is any other chipmaker able to compete with TSMC at this advanced level?",
+          "ja": "この先端領域でTSMCと対抗できる半導体メーカーは他にあるのでしょうか？",
+          "t": 375.53
+        },
+        {
+          "speaker": "Alex",
+          "en": "Analysts say TSMC is currently the only top foundry gaining market share, making it the primary manufacturing bottleneck for the worldwide AI buildout.",
+          "ja": "アナリストによると、現在シェアを拡大している大手ファウンドリはTSMCだけであり、世界的なAI開発における最大の製造ボトルネックとなっています。",
+          "t": 381.07
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, TSMC collected nearly three-quarters of global foundry revenue as AI chip orders surged past its competitors.",
+          "ja": "要するに、AI向け半導体の注文が殺到する中、TSMCが競合を圧倒して世界受託製造売上の約4分の3を独占したのですね。",
+          "t": 391.11
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, cementing an unprecedented manufacturing lead.",
+          "ja": "はい、かつてない製造上の優位性を強固にしています。",
+          "t": 399.55
+        }
+      ],
+      "lang": "en",
+      "t": 296.85
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "TSMCの2026年第3四半期の半導体受託製造シェアが過去最高の74.0%に達しました。売上高は467億ドルに急増し、AIチップ需要を背景に業界の成長額の大半を独占しています。2位のSamsung Electronicsなどは大きく引き離されています。",
+          "en": "",
+          "lang": "ja",
+          "t": 404.34
+        }
+      ],
+      "t": 404.34
+    },
+    {
+      "kind": "story",
+      "heading_en": "Cisco Pulls OpenDNS from Belgium over Copyright Rulings",
+      "heading_ja": "Cisco、著作権判決を受けベルギーでOpenDNSの提供を終了",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now for our fourth tech story, which looks at internet routing rules and European legal battles.",
+          "ja": "4つ目のテックニュースは、ネットのルーティング規則と欧州での法廷闘争についてです。",
+          "t": 425.28
+        },
+        {
+          "speaker": "Alex",
+          "en": "American networking giant Cisco confirmed it will completely shut down its OpenDNS public resolution service in Belgium on December 17.",
+          "ja": "米ネットワーク機器大手Ciscoは、ベルギー国内での無料DNSサービスOpenDNSの提供を12月17日に完全に終了すると発表しました。",
+          "t": 432.22
+        },
+        {
+          "speaker": "Alex",
+          "en": "OpenDNS is a free service that translates web addresses into numerical IP addresses so computers can find websites.",
+          "ja": "OpenDNSは、コンピュータがWebサイトを見つけられるようにドメイン名を数字のIPアドレスに変換する無料サービスです。",
+          "t": 441.39
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is Cisco pulling this popular internet tool out of Belgium right now?",
+          "ja": "なぜCiscoは広く使われているこのネットツールを今ベルギーから撤退させるのでしょうか？",
+          "t": 449.42
+        },
+        {
+          "speaker": "Alex",
+          "en": "A Belgian court ordered public DNS services to block user access to specific websites that stream pirated sports matches.",
+          "ja": "ベルギーの裁判所が、海賊版スポーツ中継を配信している特定サイトへのユーザー接続を遮断するよう公開DNS事業者に命じたためです。",
+          "t": 455.04
+        },
+        {
+          "speaker": "Alex",
+          "en": "The court order was won by sports broadcaster DAZN and a Belgian rights group called The 12th Player.",
+          "ja": "この差し止め命令は、スポーツ配信のDAZNと現地の権利者団体「The 12th Player」が訴訟で勝ち取ったものです。",
+          "t": 463.41
+        },
+        {
+          "speaker": "Alex",
+          "en": "Cisco officially stated that because of this blocking order, OpenDNS will not be available to users in Belgium.",
+          "ja": "Ciscoは公式勧告で、この遮断命令に伴いベルギー国内のユーザーに対してOpenDNSを提供できなくなると明言しました。",
+          "t": 470.63
+        },
+        {
+          "speaker": "Mika",
+          "en": "Is Cisco challenging the court order, or just accepting the ruling?",
+          "ja": "Ciscoはこの命令に対して異議を申し立てているのですか、それとも判決を受け入れているのでしょうか？",
+          "t": 478.43
+        },
+        {
+          "speaker": "Alex",
+          "en": "Cisco confirmed it appealed the court decision, but it chose to suspend operations in Belgium while legal proceedings continue.",
+          "ja": "Ciscoは判決を不服として控訴したものの、係争が続く間はベルギーでのサービス提供を停止する道を選びました。",
+          "t": 483.71
+        },
+        {
+          "speaker": "Mika",
+          "en": "Have other major network infrastructure companies faced this same issue in Europe?",
+          "ja": "欧州では、他の主要インフラ企業も同じ問題に直面したことがあるのですか？",
+          "t": 492.42
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, network company Cloudflare previously withdrew its public DNS service from Belgium over similar copyright blocking mandates.",
+          "ja": "はい、ネットワーク大手のCloudflareも同様の著作権遮断命令を受けてベルギーからパブリックDNSを撤退させています。",
+          "t": 498.56
+        },
+        {
+          "speaker": "Alex",
+          "en": "Experts at ICANN, the global internet authority, warned that forcing DNS services to censor domains fractures internet routing and weakens system resilience.",
+          "ja": "インターネット管理団体ICANNの専門家は、DNSにドメイン検閲を強制するとルーティングが分断され、システム全体の堅牢性が弱まると警告しています。",
+          "t": 507.39
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Cisco will exit Belgium on December 17 rather than manage court-mandated web blocks for pirated sports broadcasts.",
+          "ja": "要するに、海賊版スポーツ配信を巡る裁判所命令の遮断措置を避けるため、Ciscoは12月17日にベルギーから撤退するわけですね。",
+          "t": 517.82
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly, showing how national copyright laws can disrupt global web infrastructure.",
+          "ja": "その通りで、各国の著作権法が世界的なWebインフラにいかに混乱をもたらすかを示しています。",
+          "t": 526.6
+        }
+      ],
+      "lang": "en",
+      "t": 425.28
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "Ciscoはベルギー国内でのOpenDNSの提供を12月17日に終了すると発表しました。海賊版スポーツ中継サイトの遮断を命じる裁判所の命令を受けた措置です。先行したCloudflareに続く撤退で、ネット基盤の分断への懸念が高まっています。",
+          "en": "",
+          "lang": "ja",
+          "t": 532.79
+        }
+      ],
+      "t": 532.79
+    },
+    {
+      "kind": "story",
+      "heading_en": "Meta Apps Face Widespread Disruption",
+      "heading_ja": "Metaのアプリ群で世界的な大規模障害が発生",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our fifth tech story focuses on a widespread outage across Meta Platforms that disrupted millions of social media users.",
+          "ja": "5つ目のテックニュースは、数百万のSNS利用者に影響を与えたMeta Platformsの世界的なシステム障害です。",
+          "t": 553.25
+        },
+        {
+          "speaker": "Alex",
+          "en": "Late Sunday night into Monday morning, users around the world reported severe connection failures across Instagram, Facebook, Threads, and WhatsApp.",
+          "ja": "日曜深夜から月曜朝にかけて、世界中のユーザーからInstagram、Facebook、Threads、WhatsAppでの接続不良が報告されました。",
+          "t": 561.14
+        },
+        {
+          "speaker": "Alex",
+          "en": "Outage tracker Downdetector recorded nearly 33,000 problem reports for Instagram alone within an hour before reports gradually declined.",
+          "ja": "障害監視サイトのDowndetectorでは、Instagramだけで1時間の間に約3万3000件の不具合が報告され、その後徐々に減少しました。",
+          "t": 570.56
+        },
+        {
+          "speaker": "Mika",
+          "en": "What specific features broke down for everyday smartphone users?",
+          "ja": "一般のスマートフォンユーザーにとって、具体的にどの機能が使えなくなったのでしょうか？",
+          "t": 579.32
+        },
+        {
+          "speaker": "Alex",
+          "en": "WhatsApp users could still send ordinary text messages, but they were unable to send photos, video clips, or digital stickers.",
+          "ja": "WhatsAppでは通常のテキスト送信は可能でしたが、写真や動画、スタンプの送受信が完全にできなくなりました。",
+          "t": 584.16
+        },
+        {
+          "speaker": "Alex",
+          "en": "On Instagram and Facebook, people were unable to publish new Reels, share posts, or refresh their feeds.",
+          "ja": "InstagramやFacebookでも、リール動画の投稿や新規投稿、フィードの更新ができない状態に陥りました。",
+          "t": 592.38
+        },
+        {
+          "speaker": "Mika",
+          "en": "Did this system breakdown cause problems for companies that use WhatsApp to reach customers?",
+          "ja": "顧客との連絡にWhatsAppを利用している企業にも問題は生じましたか？",
+          "t": 599.4
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, it caused real commercial damage. Meta's developer dashboard reported high disruptions on the WhatsApp Business Platform.",
+          "ja": "はい、実際のビジネス被害が出ました。Metaの開発者ダッシュボードは、WhatsApp Business基盤に深刻な障害が発生したと報告しました。",
+          "t": 605.77
+        },
+        {
+          "speaker": "Alex",
+          "en": "Businesses could not send marketing messages or use automated support chats during peak commercial hours.",
+          "ja": "アクセス集中時間帯に、企業によるマーケティング配信や自動サポートチャットが機能しませんでした。",
+          "t": 613.99
+        },
+        {
+          "speaker": "Mika",
+          "en": "Has Meta explained what technical error caused all of these apps to fail together?",
+          "ja": "これらすべてのアプリが同時にダウンした技術的な原因について、Metaから説明はありましたか？",
+          "t": 621.07
+        },
+        {
+          "speaker": "Alex",
+          "en": "Meta restored normal service for most users by Monday, but the company has not yet published an official technical explanation.",
+          "ja": "Metaは月曜までに大半のサービスを復旧させましたが、障害の根本的な技術的原因についての公式見解はまだ出していません。",
+          "t": 626.89
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Meta suffered an international outage that blocked media sharing, broke business messaging tools, and locked millions out of social apps.",
+          "ja": "要するに、Metaの世界的大規模障害により、画像や動画の送信が止まり、ビジネス機能が乱れ、数百万人がSNSを使えなくなったのですね。",
+          "t": 635.16
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, demonstrating our heavy dependence on a single tech giant for daily communications.",
+          "ja": "はい、日常のコミュニケーションが特定のテック大手にいかに過度に依存しているかを示しました。",
+          "t": 644.74
+        }
+      ],
+      "lang": "en",
+      "t": 553.25
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "MetaのInstagram、WhatsApp、Facebookで大規模なシステム障害が発生しました。写真や動画の送信、リール投稿ができなくなったほか、企業向けのWhatsAppチャット機能も停止し、世界中の個人やビジネス利用に大きな混乱が生じました。",
+          "en": "",
+          "lang": "ja",
+          "t": 650.89
+        }
+      ],
+      "t": 650.89
+    },
+    {
+      "kind": "health",
+      "heading_en": "Oracle Defends $17 Billion VA Health Software Hike",
+      "heading_ja": "Oracle、退役軍人省カルテ刷新の170億ドル追加費用を擁護",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now, our digital health story.",
+          "ja": "それでは、デジタルヘルスのニュースです。",
+          "t": 670.77
+        },
+        {
+          "speaker": "Alex",
+          "en": "Oracle Chairman Larry Ellison testified before the United States Congress to defend a massive hospital software budget increase.",
+          "ja": "Oracleのラリー・エリソン会長が米議会で証言し、病院向けソフトウェアの大規模な予算増額について擁護しました。",
+          "t": 673.76
+        },
+        {
+          "speaker": "Alex",
+          "en": "The Department of Veterans Affairs raised its electronic health record contract ceiling by 17 billion dollars.",
+          "ja": "米退役軍人省（VA）は、電子カルテ刷新事業の契約上限額を約170億ドル引き上げました。",
+          "t": 682.09
+        },
+        {
+          "speaker": "Alex",
+          "en": "This change pushes the total project cost toward 27 billion dollars, far above the original 10 billion dollar plan.",
+          "ja": "これにより総事業費は約270億ドルに達し、当初の100億ドル計画を大幅に超過しています。",
+          "t": 689.44
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why has this digital health deployment faced such huge cost increases?",
+          "ja": "なぜこの医療DX事業はこれほど莫大なコスト超過に陥っているのでしょうか？",
+          "t": 697.06
+        },
+        {
+          "speaker": "Alex",
+          "en": "The system was first bought from Cerner in 2018, before Oracle acquired Cerner for 28 billion dollars in 2022.",
+          "ja": "このシステムは2018年に旧Cerner社と契約されたもので、Oracleが2022年にCernerを280億ドルで買収しました。",
+          "t": 702.23
+        },
+        {
+          "speaker": "Alex",
+          "en": "After eight years, the software is live at only 19 of the 171 hospital medical centers in the network.",
+          "ja": "開始から8年経った今も、全171か所の医療拠点のうち稼働しているのはわずか19施設にとどまっています。",
+          "t": 709.58
+        },
+        {
+          "speaker": "Alex",
+          "en": "Ellison explained that Oracle paused the project for two full years to completely rebuild flawed core code.",
+          "ja": "エリソン氏は、欠陥のあった基盤コードを根本から作り直すため、事業を丸2年間一時停止したと説明しました。",
+          "t": 716.49
+        },
+        {
+          "speaker": "Mika",
+          "en": "What did lawmakers say about patient safety and the delayed rollout schedule?",
+          "ja": "患者の安全性や配備スケジュールの遅延について、議員らはどう指摘したのですか？",
+          "t": 723.67
+        },
+        {
+          "speaker": "Alex",
+          "en": "Lawmakers criticized system crashes and safety issues, demanding accountability for taxpayers and military veterans.",
+          "ja": "議員らは相次ぐシステム停止や安全上の懸念を強く批判し、退役軍人と納税者への説明責任を求めました。",
+          "t": 729.23
+        },
+        {
+          "speaker": "Alex",
+          "en": "Ellison insisted the core software is now fixed, promising 26 new hospital deployments throughout 2027.",
+          "ja": "エリソン氏はシステムの根本的欠陥は解消されたと主張し、2027年中に新たに26施設へ導入すると約束しました。",
+          "t": 736.9
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Oracle completely rebuilt the US veterans hospital record system, defending a 17 billion dollar price hike.",
+          "ja": "要するに、Oracleは米退役軍人病院のカルテシステムを抜本的に再構築し、170億ドルの予算増額を正当化したのですね。",
+          "t": 743.87
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, marking a critical test case for large-scale clinical software modernizations everywhere.",
+          "ja": "はい、世界中の大規模医療ソフト近代化における極めて重要な試金石となっています。",
+          "t": 751.81
+        }
+      ],
+      "lang": "en",
+      "t": 670.77
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "health",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "Oracleのラリー・エリソン会長が米議会で証言し、退役軍人省の電子カルテ近代化事業で契約上限が約170億ドル増額され、総額270億ドルに達したことを擁護しました。8年で19施設しか導入できておらず、巨額予算と患者の安全を巡り厳しい追及が続いています。",
+          "en": "",
+          "lang": "ja",
+          "t": 758.74
+        }
+      ],
+      "t": 758.74
+    },
+    {
+      "kind": "world",
+      "heading_en": "Bank of Japan Tankan Confidence Hits 33-Year High",
+      "heading_ja": "日銀短観、大企業製造業の景況感が33年ぶり高水準",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now, let us look at world business news, starting with Japan's economy.",
+          "ja": "ここからは、日本経済をはじめとする世界のビジネス動向を見ていきましょう。",
+          "t": 779.55
+        },
+        {
+          "speaker": "Alex",
+          "en": "On Monday, the Bank of Japan released its quarterly tankan survey, which measures business sentiment across roughly 10,000 companies.",
+          "ja": "月曜日、日本銀行は約1万社を対象に企業心理を調査した四半期短観を発表しました。",
+          "t": 785.02
+        },
+        {
+          "speaker": "Alex",
+          "en": "Confidence among large manufacturers rose to plus 27 in the fourth quarter, climbing from plus 24 in the previous report.",
+          "ja": "第4四半期の大企業・製造業の業況判断指数はプラス27となり、前回のプラス24から上昇しました。",
+          "t": 794.03
+        },
+        {
+          "speaker": "Alex",
+          "en": "This marks seven straight quarters of improvement, reaching the highest corporate optimism level recorded since 1991.",
+          "ja": "これで7四半期連続の改善となり、1991年以来、実に33年ぶりの高水準を記録しました。",
+          "t": 802.35
+        },
+        {
+          "speaker": "Mika",
+          "en": "How did service industries perform, and what does this mean for Japanese interest rates?",
+          "ja": "サービス産業の業況はどう推移し、日本の金利動向にはどのような影響を与えるのでしょうか？",
+          "t": 810.44
+        },
+        {
+          "speaker": "Alex",
+          "en": "Sentiment among large non-manufacturers also remained very strong, edging upward from plus 35 to plus 36.",
+          "ja": "大企業・非製造業の景況感も非常に堅調で、プラス35からプラス36へと小幅に改善しました。",
+          "t": 816.88
+        },
+        {
+          "speaker": "Alex",
+          "en": "Economists say these robust numbers provide strong macroeconomic evidence for the Bank of Japan as it considers raising interest rates further.",
+          "ja": "エコノミストらは、この堅調な数字が日銀の追加利上げ判断に向けた強力なマクロ的裏付けになると指摘しています。",
+          "t": 824.29
+        },
+        {
+          "speaker": "Mika",
+          "en": "Are Japanese companies worried about any economic risks in the coming months?",
+          "ja": "日本企業が今後数か月に関して警戒している経済リスクはあるのでしょうか？",
+          "t": 833.86
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, manufacturers expect confidence to slip to plus 23 because of high oil prices between 80 and 90 dollars per barrel.",
+          "ja": "はい、原油価格が1バレルあたり80〜90ドルと高止まりしていることから、製造業の先行き見通しはプラス23へ後退が予想されています。",
+          "t": 839.67
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Japanese business confidence reached a 33-year high, supporting central bank plans for interest rate normalization despite energy price risks.",
+          "ja": "要するに、エネルギー価格のリスクはあるものの、日本の景況感は33年ぶりの高水準となり、日銀の金利正常化路線を後押ししているのですね。",
+          "t": 847.94
+        },
+        {
+          "speaker": "Alex",
+          "en": "That is right, showing steady domestic economic momentum.",
+          "ja": "その通りで、底堅い国内景気の勢いを示しています。",
+          "t": 858.25
+        }
+      ],
+      "lang": "en",
+      "t": 779.55
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "日銀が発表した12月の短観で、大企業製造業の景況感を示す指数がプラス27となり、1991年以来33年ぶりの高水準を記録しました。非製造業も好調を維持しており、日銀による今後の追加利上げを後押しする材料になると注目されています。",
+          "en": "",
+          "lang": "ja",
+          "t": 862.93
+        }
+      ],
+      "t": 862.93
+    },
+    {
+      "kind": "world",
+      "heading_en": "Northwest China Earthquake Kills over 60 in Freezing Weather",
+      "heading_ja": "中国北西部でM5.8の地震、氷点下の中で60人以上死亡",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our second world story covers a deadly natural disaster in northwestern China.",
+          "ja": "2つ目の国際ニュースは、中国北西部で発生した痛ましい自然災害についてです。",
+          "t": 881.74
+        },
+        {
+          "speaker": "Alex",
+          "en": "At 5:13 a.m. local time on Monday, a magnitude 5.8 earthquake struck Huining County in Gansu province at a depth of 10 kilometers.",
+          "ja": "現地時間月曜午前5時13分、甘粛省会寧県の深さ10キロメートルを震源とするマグニチュード5.8の浅い地震が発生しました。",
+          "t": 887.61
+        },
+        {
+          "speaker": "Alex",
+          "en": "Chinese state media reported that the shallow earthquake killed at least 61 people and injured roughly 100 others across Gansu and neighboring Ningxia.",
+          "ja": "中国国営メディアは、この地震により甘粛省と隣接する寧夏回族自治区で少なくとも61名が死亡、約100名が負傷したと報じました。",
+          "t": 896.44
+        },
+        {
+          "speaker": "Mika",
+          "en": "What are conditions like for emergency teams searching through the rubble?",
+          "ja": "がれきの中で捜索を続ける救助隊の現場環境はどのような状況ですか？",
+          "t": 906.47
+        },
+        {
+          "speaker": "Alex",
+          "en": "Rescue teams are working in harsh winter weather, facing heavy snow and freezing temperatures of minus 3 degrees Celsius.",
+          "ja": "救助隊は大雪と氷点下3度の極寒という過酷な冬の気象条件の下で活動しています。",
+          "t": 912.11
+        },
+        {
+          "speaker": "Alex",
+          "en": "The tremor damaged more than 6,300 houses, leaving dozens of rural villagers trapped beneath collapsed buildings.",
+          "ja": "揺れにより6,300棟以上の家屋が損壊し、崩壊した建物の下に数十人の村人が取り残されました。",
+          "t": 920.43
+        },
+        {
+          "speaker": "Alex",
+          "en": "Over 920 rescue workers, 202 emergency vehicles, and 26 search dogs have been deployed to find survivors in the snow.",
+          "ja": "生存者を捜索するため、920人以上の救助隊員、202台の緊急車両、26頭の救助犬が雪の中に投入されています。",
+          "t": 928.3
+        },
+        {
+          "speaker": "Mika",
+          "en": "What emergency support is being provided to help survivors stay warm?",
+          "ja": "被災者が暖を取るためにどのような緊急支援が提供されているのですか？",
+          "t": 936.39
+        },
+        {
+          "speaker": "Alex",
+          "en": "From the G20 summit, President Xi Jinping ordered all-out rescue efforts to keep affected residents warm.",
+          "ja": "G20出席中の習近平国家主席は、被災者の防寒を徹底し全力で救助にあたるよう指示を出しました。",
+          "t": 941.75
+        },
+        {
+          "speaker": "Alex",
+          "en": "The central government released 140 million yuan, or about 21 million dollars, along with 14,000 relief items including tents, stoves, and warm coats.",
+          "ja": "中央政府は1億4000万人民元（約2100万ドル）を拠出し、テントやストーブ、防寒着など1万4000点の支援物資を送りました。",
+          "t": 949.15
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, a shallow earthquake killed over 60 people in northwest China as rescue teams battle snow and sub-zero cold.",
+          "ja": "要するに、中国北西部で浅い地震が発生し60人以上が犠牲となる中、救助隊が雪と氷点下の寒さに立ち向かって捜索を続けているのですね。",
+          "t": 959.13
+        },
+        {
+          "speaker": "Alex",
+          "en": "Our thoughts are with the affected communities during this difficult rescue.",
+          "ja": "困難な救助活動が続く中、被災地域の皆様に心よりお見舞い申し上げます。",
+          "t": 967.5
+        }
+      ],
+      "lang": "en",
+      "t": 881.74
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "中国北西部の甘粛省で現地14日早朝、マグニチュード5.8の浅い地震が発生し、少なくとも61名が死亡、約100名が負傷しました。6,300棟以上の家屋が被害を受ける中、氷点下の寒さと雪に阻まれながら懸命な救助活動が続けられています。",
+          "en": "",
+          "lang": "ja",
+          "t": 973.71
+        }
+      ],
+      "t": 973.71
+    },
+    {
+      "kind": "world",
+      "heading_en": "Tensions Flare at Trump-Hosted G20 Summit in Miami",
+      "heading_ja": "トランプ氏主催のマイアミG20サミット、各国の対立深まる",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our final world story takes us to Miami, Florida, where world leaders are gathering for the annual G20 summit.",
+          "ja": "最後の国際ニュースは、世界の首脳が集まるフロリダ州マイアミのG20首脳会議についてです。",
+          "t": 992.36
+        },
+        {
+          "speaker": "Alex",
+          "en": "United States President Donald Trump is hosting the two-day gathering at his Doral resort under an America First economic banner.",
+          "ja": "ドナルド・トランプ米大統領は、「アメリカ・ファースト」の経済方針を掲げ、自身のドラル・リゾートで2日間の会議を主催しています。",
+          "t": 999.86
+        },
+        {
+          "speaker": "Alex",
+          "en": "The Trump administration set an assertive tone ahead of the summit, publicly declaring that the era of globalism is officially over.",
+          "ja": "トランプ政権はサミットに先立ち、グローバリズムの時代は公式に終わったと公言し、強硬な姿勢を打ち出しました。",
+          "t": 1008.42
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why has this year's summit guest list created so much international controversy?",
+          "ja": "なぜ今年の首脳会議の招待リストがこれほど国際的な議論を呼んでいるのでしょうか？",
+          "t": 1017.15
+        },
+        {
+          "speaker": "Alex",
+          "en": "President Trump did not invite Ukrainian President Volodymyr Zelenskyy, stating that Ukraine is not a member of the G20.",
+          "ja": "トランプ大統領は、ウクライナはG20の加盟国ではないとして、ゼレンスキー大統領を招待しませんでした。",
+          "t": 1022.99
+        },
+        {
+          "speaker": "Alex",
+          "en": "Meanwhile, Russian President Vladimir Putin was invited and is expected to participate remotely by video, while Foreign Minister Sergey Lavrov attends in person.",
+          "ja": "その一方でロシアのプーチン大統領は招待され動画で遠隔参加する見通しとなっており、ラブロフ外相が対面で出席します。",
+          "t": 1031.05
+        },
+        {
+          "speaker": "Mika",
+          "en": "How do European leaders plan to handle President Putin's video appearance?",
+          "ja": "プーチン大統領のオンライン参加に対し、欧州首脳はどのように対応する方針ですか？",
+          "t": 1041.39
+        },
+        {
+          "speaker": "Alex",
+          "en": "British Prime Minister Andy Burnham announced he will not walk out, but will stay in the room to directly call out Russia's illegal invasion.",
+          "ja": "英国のアンディ・バーナム首相は途中退席せず、部屋に残ってロシアの不法侵入を面と向かって批判すると表明しました。",
+          "t": 1046.89
+        },
+        {
+          "speaker": "Alex",
+          "en": "Burnham said he will demand an immediate ceasefire in Ukraine and point out that Russia has suffered casualties in the hundreds of thousands.",
+          "ja": "バーナム首相は即時停戦を求め、ロシア軍が数十万人規模の犠牲者を出している現実を直接指摘すると述べています。",
+          "t": 1056.12
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, the Miami G20 summit opened with deep fractures over Ukraine, trade, and the declared end of global cooperation.",
+          "ja": "要するに、マイアミG20サミットはウクライナ情勢や貿易、そして国際協調の終焉宣言を巡って深い亀裂を抱えたまま開幕したのですね。",
+          "t": 1065.35
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, highlighting stark divisions among the world's most powerful economies.",
+          "ja": "はい、世界の主要経済大国の間に横たわる明確な分断を浮き彫りにしています。",
+          "t": 1073.74
+        }
+      ],
+      "lang": "en",
+      "t": 992.36
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "フロリダ州マイアミでG20首脳会議が開幕しました。ウクライナのゼレンスキー大統領が招かれない一方、英国のバーナム首相は、オンライン参加を予定するロシアのプーチン大統領に対し直接停戦を要求すると表明するなど、参加国間の対立が浮き彫りとなっています。",
+          "en": "",
+          "lang": "ja",
+          "t": 1079.35
+        }
+      ],
+      "t": 1079.35
+    },
+    {
+      "kind": "ceo_watch",
+      "heading_en": "CEO Watch: Qualcomm and Nvidia",
+      "heading_ja": "CEOウォッチ：QualcommとNvidia",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In CEO Watch, top chip leaders discussed hardware strategy.",
+          "ja": "CEOウォッチです。半導体トップがハードウェア戦略について発言しました。",
+          "t": 1099.2
+        },
+        {
+          "speaker": "Alex",
+          "en": "Qualcomm CEO Cristiano Amon said his company will avoid high-bandwidth memory for AI, stating: We cannot use HBM. It is not going to work.",
+          "ja": "Qualcommのクリスティアーノ・アモンCEOは、AI向け広帯域メモリの採用を見送るとし、「我々はHBMを使えない。うまくいかない」と述べました。",
+          "t": 1103.87
+        },
+        {
+          "speaker": "Alex",
+          "en": "Meanwhile, Nvidia CEO Jensen Huang announced Nvidia will lease AI chips to regional cloud providers instead of selling them directly.",
+          "ja": "一方、Nvidiaのジェンスン・フアンCEOは、先端AIチップを直接売却せず、地域クラウド事業者にリース提供すると発表しました。",
+          "t": 1112.93
+        },
+        {
+          "speaker": "Alex",
+          "en": "Huang said Nvidia will retain ownership of AI systems to prevent illegal chip smuggling into China.",
+          "ja": "フアン氏は、中国への不正な密輸を防ぐため「システム全体の所有権をNvidiaが保持する」と説明しています。",
+          "t": 1121.72
+        }
+      ],
+      "lang": "en",
+      "t": 1099.2
+    },
+    {
+      "kind": "phrase",
+      "heading_en": "Phrase of the Day: Call Out",
+      "heading_ja": "今日のフレーズ：Call out",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "en": "Today's Phrase of the Day is call out.",
+          "ja": "今日のPhrase of the Dayは「call out」です。",
+          "t": 1129.06
+        },
+        {
+          "speaker": "Mika",
+          "en": "In our world news, British Prime Minister Andy Burnham said he will stay in the room at the G20 to call out Vladimir Putin over the war in Ukraine.",
+          "ja": "国際ニュースの中で、英国のバーナム首相はG20で退席せず、ウクライナ戦争を巡りプーチン大統領を「call out」すると述べました。",
+          "t": 1132.26
+        },
+        {
+          "speaker": "Mika",
+          "en": "To call someone out means to publicly criticize them or directly challenge their bad behavior, mistakes, or unfair actions.",
+          "ja": "「call someone out」は、誰かを公然と批判したり、その不正や誤り、不当な行為に対して面と向かって異議を唱えたりすることを意味します。",
+          "t": 1141.0
+        },
+        {
+          "speaker": "Mika",
+          "en": "It is often used in business when people highlight safety problems or broken rules.",
+          "ja": "ビジネスの場でも、安全基準の違反やルールの不履行を指摘する場面でよく用いられます。",
+          "t": 1148.51
+        },
+        {
+          "speaker": "Mika",
+          "en": "Here is an everyday workplace example: The supervisor called out the safety mistake during the morning meeting.",
+          "ja": "職場の例文です。「The supervisor called out the safety mistake during the morning meeting.（上司は朝のミーティングで安全面のミスを指摘しました）」",
+          "t": 1154.0
+        },
+        {
+          "speaker": "Alex",
+          "en": "It takes courage to call someone out, but speaking up helps fix serious problems before they get worse.",
+          "ja": "正面から指摘するのは勇気が要りますが、声を上げることで問題が悪化する前に対処できますね。",
+          "t": 1160.91
+        }
+      ],
+      "lang": "en",
+      "t": 1129.06
+    },
+    {
+      "kind": "outro",
+      "heading_en": "Sign-off",
+      "heading_ja": "エンディング",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "That wraps up our global coverage for today.",
+          "ja": "本日のニュースをお届けしました。",
+          "t": 1167.41
+        },
+        {
+          "speaker": "Alex",
+          "en": "From massive cloud breakdowns and chip market monopolies to high-stakes diplomacy in Florida, modern technology and world politics remain closely connected.",
+          "ja": "大規模なクラウド障害や半導体市場の独占からフロリダでの緊迫した首脳外交に至るまで、先端技術と国際政治は密接に結びついています。",
+          "t": 1170.92
+        },
+        {
+          "speaker": "Alex",
+          "en": "Thank you very much for tuning in to Commute News.",
+          "ja": "Commute Newsをお聴きいただき、誠にありがとうございました。",
+          "t": 1180.11
+        },
+        {
+          "speaker": "Mika",
+          "en": "We hope you have a safe, productive, and wonderful week ahead.",
+          "ja": "安全で実り多い、素晴らしい一週間をお過ごしください。",
+          "t": 1183.92
+        },
+        {
+          "speaker": "Mika",
+          "en": "Be sure to join us again tomorrow morning for your essential daily news briefing.",
+          "ja": "ぜひ明日朝の通勤でも、日々の重要ニュース解説をお聴きください。",
+          "t": 1188.34
+        }
+      ],
+      "lang": "en",
+      "t": 1167.41
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "outro",
+      "heading_en": "Japanese",
+      "heading_ja": "日本語",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "以上、Commute Newsでした。今週も気をつけていってらっしゃい。",
+          "en": "",
+          "lang": "ja",
+          "t": 1193.72
+        }
+      ],
+      "t": 1193.72
+    }
+  ],
+  "stories": [
+    {
+      "title_en": "Microsoft Azure Storage Outage Disrupts Global Aviation and Apps",
+      "title_ja": "Microsoft Azure障害、航空各社や業務アプリに世界的影響",
+      "summary_ja": "Microsoft Azureのストレージ基盤で日曜夕方に広範な障害が発生し、最大58地域に影響が及びました。インドのIndiGo航空で230便以上が欠航するなど実世界に混乱が広がりましたが、攻撃ではなく社内ソフト更新が原因と判明しています。",
+      "why_ja": "基幹クラウドインフラの障害が航空や学校などの社会インフラを直撃するリスクを浮き彫りにし、複数地域バックアップの脆弱性を再認識させました。",
+      "section": "tech",
+      "topic_key": "microsoft-azure-storage-global-outage",
+      "companies": [
+        "Microsoft",
+        "IndiGo"
+      ],
+      "sources": [
+        {
+          "publisher": "The Register",
+          "title": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
+          "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
+        },
+        {
+          "publisher": "GeekWire",
+          "title": "Microsoft restores Azure storage after outage disrupts flights, school software and business apps",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZ3pBTjJ1djlablFVLWhaYWhvb2xMLXFNcEp3Q1ZBV1R1RWhsbUVTQWhiSUtzNHlMSFJQWEpXNkVDUTRNVFRZUDFQNDlBODNyZFh2ZlMxNGFjdWZPVEN4SUtsV1BGYU90cVU0bGRLZEw2SXR2ekZybzFjX3pGVlQ1QzZPcE5ZSmRfMGlXNE14UklHdGNreG9Ka2h4SDh0SVNjR2lETTB1Y1c2NmZNZC11Q1RPbGJaal9hZC03NzZ5Qzhfb0JBRFE?oc=5"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "India's IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5"
+        },
+        {
+          "publisher": "The Defiant",
+          "title": "Azure Storage Outage Persists as Microsoft Restores Servers",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUDNwMVhqMzVJTlNrMWwyMGxQbV9WakFLbVlMekkzcTQ3M0VqY2pwRmloQ0Y0VHBWbnAxZEt1LWtudS0tRkJfc1BWN20wdGt6YXcxcUhXVXJRZW5UYkFXbEFaNE1jdEJnWDZPTF9Sd0V2c2UwNXV4TFBmRjlkc0s3eDc0emxjWTROZDBwb3dEeFZjVGU5aWpIUEJmRDd6QjBFMDZ6OWNacl8?oc=5"
+        },
+        {
+          "publisher": "WSJ",
+          "title": "Microsoft Azure Outage Disrupts Cloud Storage, Prompts Flight Cancellations",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmtNd2ZLR0lIODNudnlabmZWSmo5akkxaklfa1pEbU9zaDd4TUhwUVRiN2lGZ0NMOGtrS1loeFB5b3c1azgyeE5HdW9iYXNVekU5TldPaGU3ZVRDQUVGMjgyZmczMTZkS0xaUU1fV1NmNHRFN0JQTDZqV3AyeWFfQnduaDJyNkZDM2VKV1NNa2V3b2xZejgyRThJU0s2aHBDNG05M2pVRlUzWGNO?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "China Lifts Export Ban on Key German ASML Supplier",
+      "title_ja": "中国、ASMLの重要サプライヤーであるドイツ企業の制裁解除",
+      "summary_ja": "中国商務省は、オランダASMLに高純度コーティング材を供給するドイツのSindlhauser Materials社に対する輸出規制を解除しました。マイアミG20での習近平国家主席とドイツのメルツ首相による会談が緊張緩和の契機となりました。",
+      "why_ja": "最先端露光装置のサプライチェーンに潜む重要部材の供給途絶リスクが和らぎ、欧中間の個別外交によるデエスカレーションの先例となりました。",
+      "section": "tech",
+      "topic_key": "china-lifts-asml-supplier-sanctions",
+      "companies": [
+        "ASML",
+        "Sindlhauser Materials"
+      ],
+      "sources": [
+        {
+          "publisher": "Chosunbiz",
+          "title": "China lifts export controls on ASML supplier after summit with Germany",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMXk1UlUtSDZBWXRyZ1d6ZTdHSWdhVEV2bDFfbURxZTdNNklfX0R3bTRiSnNxbUl6bmRfWjdjME14RHNlUU0yUXQzLVVvT25hZmMzaF9MckU2alVZTXlvVEs2VjZOZWZYcllhYTNmdEpfVGhydmtPaDhmZ2dHTmlXNWMxdjZvd09T0gGcAUFVX3lxTE50Zzd3WllDdmdPNXFjOUYzZGp1ZURCalRFY3lkUVNaV2tEcnl1QmF0WFZNU2E0dUlwOTBhUDFFMGxlb21vU05RTkpMSXhYampETktKb193S1VwMFNENTFxQTgxdXJDZ1M1UV9uTjNVVDBGRUQ2VkdfU2hTMlFERVV2RlFmOTAyejlYeVVKSTJ6RFdnZUVsSVQyVW1pTA?oc=5"
+        },
+        {
+          "publisher": "Bloomberg.com",
+          "title": "China Lifts Sanctions on German Company in ASML Supply Chain",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTEJSajZsWHFnLVUzc0N3UXVDS0VLajUxSWhFbVhHeGdac3h5QmhNV0JIa3FrNlc5eDMwazVyWXJEWFFyTndydG0zNU5FMnBRYlFITTQybHNKRk1xMWkxd2p2MjBoNFJSNW9qcmJuajZLLTVzYm1PRE9IbnFGUVBkZkRUU2d0SGZVb1laNFNsSmY5OWd4cUMxZUIwZEhscXlzdmVKYUVYNFRNTmF3MGNkU3E3Q2l4TG80bjNKUHNpcFpWd3dNU2c?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "TSMC Expands Global Foundry Share to 74% in Q3",
+      "title_ja": "TSMC、第3四半期の半導体受託製造シェア74%を記録",
+      "summary_ja": "TSMCの2026年第3四半期のファウンドリ市場シェアが74.0%に達し、過去最高を更新しました。四半期売上高は467億ドルに急伸し、AIプロセッサとスマートフォン向けチップの特需が成長を牽引しています。",
+      "why_ja": "競合するSamsung ElectronicsやSMICを大きく引き離して独占体制を固めており、世界の先端AIハードウェア供給がTSMC1社に依存する構造が強まっています。",
+      "section": "tech",
+      "topic_key": "tsmc-foundry-market-share-q3",
+      "companies": [
+        "TSMC",
+        "Samsung Electronics",
+        "SMIC"
+      ],
+      "sources": [
+        {
+          "publisher": "marketscreener.com",
+          "title": "TSMC Expands Global Foundry Market Share to 74% in Q3",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWG9BOTFfd0RTT2FRYjh1WE56NzdFTWdZc0JRUzY2MHRmeW5uYWg1WkNvaElJTnd4OEN5dDcxWGdhUkwwNHBpYzNjb2duZ0gyZ3c3SHlQY0JqblhxdzNsanQ5NGVOUDRpTHZIWkk4Rk56LUdjSUhkUllOaC1aV3ZKRjBLTFZ1Zzl4VTc2WlZWZDBkX0JKMEh2c3ViVVZCY0ZIQmVPTTJpWWw?oc=5"
+        },
+        {
+          "publisher": "Taipei Times",
+          "title": "TSMC market share rises to 74%",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43SFdpaDRwNTVDYWVFRUhKWm9WazZKYmRwUmZIbzN2dG52SXJzVUhOS3g4bDhEbnJCLVBHTEp0NGxuSHc1cFRFVVdFd2hDSDhWOUQ5UW9uV1FmeF95Q25HSktQMVp2emhrU0QyRDBNSUF0dXlORFE?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Cisco to Shut Down OpenDNS in Belgium on December 17",
+      "title_ja": "Cisco、著作権判決を受け12月17日にベルギーでOpenDNS撤退へ",
+      "summary_ja": "Ciscoは海賊版スポーツ配信の遮断を命じる現地裁判所の判決を受け、12月17日にベルギーでOpenDNSの提供を終了すると発表しました。同様の理由で撤退したCloudflareに続く動きです。",
+      "why_ja": "各国の著作権保護訴訟が無料公開DNSの運営継続を困難にしており、グローバルなインターネット名前解決の堅牢性低下が懸念されています。",
+      "section": "tech",
+      "topic_key": "cisco-opendns-belgium-shutdown",
+      "companies": [
+        "Cisco",
+        "Cloudflare",
+        "DAZN"
+      ],
+      "sources": [
+        {
+          "publisher": "The Register",
+          "title": "Cisco says Belgian copyright law is offside, will pull OpenDNS on Dec 17",
+          "url": "https://www.theregister.com/networks/2026/12/14/cisco-says-belgian-copyright-law-is-offside-will-pull-opendns-on-dec-17/5316299"
+        }
+      ]
+    },
+    {
+      "title_en": "Global Meta Outage Cripples WhatsApp, Instagram, and Facebook",
+      "title_ja": "Metaの大規模障害でWhatsAppやInstagramがダウン",
+      "summary_ja": "日曜深夜から月曜朝にかけ、MetaのInstagramやWhatsApp、Facebookで大規模な通信障害が発生しました。写真や動画の送受信、リール投稿ができなくなったほか、中小企業向けのWhatsAppビジネスAPIも停止しました。",
+      "why_ja": "世界中の個人間連絡や企業のマーケティング活動が特定のプラットフォームに過度に集中している脆弱性を浮き彫りにしました。",
+      "section": "tech",
+      "topic_key": "meta-platforms-global-outage",
+      "companies": [
+        "Meta Platforms"
+      ],
+      "sources": [
+        {
+          "publisher": "shattered.io",
+          "title": "Meta Outage Logs 32,900 Instagram Reports at 11:36 PM ET",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaU1lcGQ4ajRtbWNEdjBtc3F1eklqNHdoR0hEa0RfdU85eFhDRUJQSzBCRE5UMDZMMzdtU0h0cm1oMkQ5WGRxQi1uSXhvcHRQNzVJMTlSR0Z0d09MNFpkZWU5UUlWeDBNRFhBdHlVcVJHX2daWjk1eEtQNDRDeUJrcFdHQW5WUzEyR045b3dUQlFmN195OHdIb1A1WQ?oc=5"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Instagram, Whatsapp, other Meta products down for thousands of US users, Downdetector shows",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdVJmeHNVSlB6Y2U2U3M5eDFMOU9yS3pod0ZwVlVQLXNUNTJhODZNZERrQVExeXN3ZE5lUVJOZFdNc1dXUl9zVDRCNkNSb2hHbGFROUhSaHh1UFJacmhHVTM4SDJGTGVHSUdmeVQ2MmJIOFBQaG83MFl3MGJ1VHM0ckp0NTYyazlrTnFlcVBTTkVKMzJfM1hmNEh2NDhFa3diWWNlTjFOZVJMXzVEdWF6aWU4RERsU2gyNGcwaVI1UDY?oc=5"
+        },
+        {
+          "publisher": "CTech",
+          "title": "WhatsApp, Instagram and Facebook down: Meta-owned platforms suffer serious global disruption",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UcnVRWFBjZzZtOC1qcEVndzd1eGkwSG5jcXJjQXNhYmw0VE85Ul82MlQwdVdoWjFndThwV3JITG4xRHNLdTZud25jc0pBZGdaMW0tNVQwUVUyZ0dIRE1odDRFbTNxbGc?oc=5"
+        },
+        {
+          "publisher": "KTLA",
+          "title": "Facebook and Instagram down as Meta hit by outages",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYjhsdF80NG9UVnNTUHhnSTUxNnhnRThLZ2c0eTlDZklBTVZoT19DOUJWVnA5bXBYWlBxRVV1aUpuS3J3TkdiTTJRODNobmlNbnhwVG5UdGtXM1dQYWs3SGpJWmpnc2FqQV9TeFMwTlBFZWZZYTUtdFVGNzdnaTZtU3NqZGlwWlpzU1NtZnB30gGTAUFVX3lxTE53VjYwYmFFeGdPWlRhc1VITXZTMW5RWE4xWVZGTTZicjhZOWtWNUhrU0NmeVgyTUtORHIwQVc5RDl3MEtqLWRMWHYtcmo4Z3dJTGptREs2d3pfQ2txMzNDRWY0d0tNTFNmbll4c2NuNm5KaVFyZUxLV0JOMFRaWnA4bl80TUhZTnNFNEo4T24xZTFxWQ?oc=5"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Meta hit by apparent outage as users report issues accessing Facebook, Instagram, WhatsApp",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT0d4VlVQQ1puTGR1aDZTTVVuY0hERkxSYlpncnh6RGFvZEllbjNHOUNHdnd2VFJYSTRhUFhxLUFuYkZKMV8wc3RWWFFwdjdxbXdiMHpOa2F4Y2pIRzhkS2JMSFlrMzBHN1o1RFJQbUdacExvSGh6X3lWeUFoNXhJSEZSeHlEQ2o0LXp6NDFVcjk0SWtwMjVFMTk5WGJMbm1zaXB6RUhNbDcxUEg4U0liZ3JnaXdFUmJwYWpXd3Q5Wkk?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Oracle Defends $17 Billion VA Health Software Hike",
+      "title_ja": "Oracle、退役軍人省カルテ刷新の170億ドル追加費用を擁護",
+      "summary_ja": "Oracleのラリー・エリソン会長が米議会公聴会に出席し、米退役軍人省の電子カルテ刷新事業が約170億ドル増額され、総額270億ドルに達した背景を説明しました。2年間にわたる基盤コードの全面再構築が不可欠だったと主張しています。",
+      "why_ja": "世界最大規模の公共医療DX事業における度重なる納期遅延とコスト高騰、患者安全性の問題は、医療情報システムの標準化の難しさを示しています。",
+      "section": "health",
+      "topic_key": "oracle-va-ehr-contract-redesign",
+      "companies": [
+        "Oracle",
+        "Cerner"
+      ],
+      "sources": [
+        {
+          "publisher": "The Register",
+          "title": "Ellison blames hospital differences as lawmakers grill Oracle over $17B VA deal hike",
+          "url": "https://www.theregister.com/public-sector/2026/12/11/ellison-blames-hospital-differences-as-lawmakers-grill-oracle-over-17b-va-deal-hike/5316155"
+        },
+        {
+          "publisher": "Fierce Healthcare",
+          "title": "Larry Ellison says Oracle has fixed VA EHR's fundamental flaws, defends $17B contract increase",
+          "url": "https://www.fiercehealthcare.com/health-tech/larry-ellison-says-oracle-has-fixed-va-ehrs-fundamental-flaws-defends-17b-contract"
+        }
+      ]
+    },
+    {
+      "title_en": "BOJ Tankan Large Manufacturers Sentiment Surges to 33-Year High",
+      "title_ja": "日銀短観、大企業製造業DIが33年ぶり水準のプラス27に",
+      "summary_ja": "日銀が発表した12月の短観で、大企業・製造業の業況判断指数がプラス27に上昇し、1991年以来33年ぶりの高水準を記録しました。非製造業も好調を維持しています。",
+      "why_ja": "日本企業の収益性と投資意欲の底堅さを示しており、日銀による今後の追加利上げ検討に向けた強力なマクロ支援材料となります。",
+      "section": "world",
+      "topic_key": "boj-tankan-business-sentiment-record",
+      "companies": [
+        "Bank of Japan"
+      ],
+      "sources": [
+        {
+          "publisher": "The Japan Times",
+          "title": "Tankan shows business confidence at highest levels since 1991",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbWI4QjdidkJYTGZWNk5DZ1o1S2FoeWU3dnZZMXVTSndRWnhfQnhKRm5IMlU5ZVAyelIyTmdIMGMtelBpV0dJZkQ4MWxTRFcyeUE1Q2JQV2dGWDJoSVhXQVRkNjlBUXJvMC12N2xHdzNhdW1sRHVjRWd1MGh0c1JwYTBwNA?oc=5"
+        },
+        {
+          "publisher": "The Seattle Times",
+          "title": "Bank of Japan finds in ‘tankan’ report that businesses are optimistic about the economy",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYzltV2ozbm1VOTdMUWh3U1U3UFhoMGpPeWJhbXh0Uk1uUDVKZkdBNlVVZkw5NTA5UXd2TlNZdzM2TlVIN3dCV0YzSi1aOU81Wkg0WlN6VzdRUEpDcjlxN2ZSbmN1VHVJaGZLTzhpY2pTQ0FVYy1aNFp6Yk0wNmtfWDBLR3A2bm9EN1VIX1pfYkxBMG9XUzRSV0U1YW1QQk9GXzhBMTNlM2R4bFMwaG1fUF93Mjl2SGxHUG9USGg5ZDk0dw?oc=5"
+        },
+        {
+          "publisher": "Financial Times",
+          "title": "Japan Inc reports most bullish sentiment in three decades",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMEhENlZBYkpnZkQ1NTg5MFptN3daR0taVTBoRm5OM0hTenllc2gwMnhyWlFFM3U1ZHJUck1NSDAtS0ZtcEowRXFVMS1GVS1VTmJOOVNnUVNwWU05Qk54b0dieXBQQ1lTS3FGSjBBdXhxMXlJcUg0VmpvcGxFdUEyUU5HbU4?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Northwest China Earthquake Kills at Least 61 in Freezing Weather",
+      "title_ja": "中国甘粛省でM5.8の地震、氷点下で死者61名に",
+      "summary_ja": "中国北西部の甘粛省で14日早朝、マグニチュード5.8の地震が発生し、少なくとも61名が死亡、約100名が負傷しました。倒壊家屋は6,300棟以上に上ります。",
+      "why_ja": "氷点下3度の寒波と降雪が捜索活動を難航させており、過酷な冬期における被災者保護と緊急支援体制の課題を浮き彫りにしています。",
+      "section": "world",
+      "topic_key": "china-gansu-earthquake-casualties",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Death tolls rises after earthquake hits northwest China",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "China earthquake death toll rises to 61 as rescuers race to find survivors in sub-zero temperatures",
+          "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Earthquake in northwest China kills at least 39",
+          "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "title_en": "Diplomatic Divides Erupt at Trump-Hosted G20 Summit in Miami",
+      "title_ja": "トランプ氏主催のマイアミG20、各国の外交対立深まる",
+      "summary_ja": "フロリダ州マイアミでG20首脳会議が開幕しました。ウクライナのゼレンスキー大統領が招かれない中、英国のバーナム首相はオンライン参加するロシアのプーチン大統領に即時停戦を直接要求すると表明しました。",
+      "why_ja": "米国の「グローバリズム終焉」宣言と単独主義的な運営により、ウクライナ情勢や自由貿易を巡る主要国間の多国間協調体制の亀裂が鮮明になっています。",
+      "section": "world",
+      "topic_key": "g20-miami-summit-diplomacy",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "G20 Miami summit: Who’s attending, who’s not and what’s on the agenda?",
+          "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda?traffic_source=rss"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Burnham will call out Putin if he joins G20 via video",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20?",
+          "url": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20?traffic_source=rss"
+        },
+        {
+          "publisher": "NPR",
+          "title": "The era of globalism is over, says the Trump administration ahead of G20 summit",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Burnham hopes to confront Putin over Ukraine at G20 summit",
+          "url": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "outage",
+      "meaning_ja": "（電力や通信、システムなどの）機能停止、障害",
+      "note_ja": "ITのニュースで最も頻出する単語の1つです。blackout（停電）やdowntimeと同義で使われます。",
+      "example_en": "Was this outage caused by a cyberattack?"
+    },
+    {
+      "term": "foundry",
+      "meaning_ja": "半導体受託製造企業（工場）",
+      "note_ja": "自社でチップの設計を行わず、他社から依頼された半導体の製造のみを専門に行う企業を指します。",
+      "example_en": "A foundry is a specialized chip factory that manufactures microchips designed by outside tech firms."
+    },
+    {
+      "term": "monopoly",
+      "meaning_ja": "独占、専売",
+      "note_ja": "1社が市場の大半を占有している状態を表します。形容詞形はmonopolisticです。",
+      "example_en": "So, in short, TSMC is strengthening its monopoly as the world's primary builder of advanced AI chips."
+    },
+    {
+      "term": "bottleneck",
+      "meaning_ja": "隘路（あいろ）、ボトルネック、停滞原因",
+      "note_ja": "瓶の首のように細くなって全体の流れを滞らせる箇所のことで、サプライチェーンでよく使われます。",
+      "example_en": "That is right, easing acute fears of a manufacturing bottleneck."
+    },
+    {
+      "term": "resilience",
+      "meaning_ja": "回復力、強靭性、堅牢さ",
+      "note_ja": "システムやインフラが障害や攻撃を受けても機能し続ける能力、または素早く立ち直る力を指します。",
+      "example_en": "Experts at ICANN warned that forcing DNS services to censor domains fractures internet routing and weakens system resilience."
+    },
+    {
+      "term": "overhaul",
+      "meaning_ja": "徹底的な見直し、全面再構築、分解点検",
+      "note_ja": "欠陥のあるシステムや組織を根本から作り直す際に用いられる表現です。",
+      "example_en": "Ellison explained that Oracle paused the project for two full years to completely rebuild flawed core code."
+    },
+    {
+      "term": "sentiment",
+      "meaning_ja": "景況感、心理、マインド",
+      "note_ja": "経済ニュースでビジネスパーソンや消費者の自信・心理状態を表す際に多用されます。",
+      "example_en": "Yes, manufacturers expect confidence to slip to plus 23 because of high oil prices between 80 and 90 dollars per barrel."
+    },
+    {
+      "term": "allocate",
+      "meaning_ja": "（予算や物資を）配分する、拠出する",
+      "note_ja": "政府や企業が特定の目的のために資金を割り当てる際によく使われる動詞です。",
+      "example_en": "The central government released 140 million yuan, or about 21 million dollars, along with 14,000 relief items."
+    },
+    {
+      "term": "smuggling",
+      "meaning_ja": "密輸、不正持ち出し",
+      "note_ja": "法的な規制や制裁をかいくぐって品物を不正に持ち込む行為を指します。",
+      "example_en": "Huang said Nvidia will retain ownership of AI systems to prevent illegal chip smuggling into China."
+    },
+    {
+      "term": "call out",
+      "meaning_ja": "公然と批判する、不正を指摘する",
+      "note_ja": "相手の不正や問題行動に対して、面と向かって異議を唱える場面で使われる口語表現です。",
+      "example_en": "British Prime Minister Andy Burnham announced he will not walk out, but will stay in the room to directly call out Russia's illegal invasion."
+    }
+  ],
+  "phrase_of_the_day": {
+    "phrase": "call out",
+    "meaning_ja": "（不正やミスを）公然と批判する、面と向かって指摘する",
+    "example_en": "The supervisor called out the safety mistake during the morning meeting.",
+    "example_ja": "上司は朝のミーティングで安全面のミスを指摘しました。"
+  }
+}
