@@ -1,0 +1,1020 @@
+{
+  "date": "2026-12-15",
+  "published": "2026-12-15T21:34:44+09:00",
+  "title_en": "Nvidia Halts China Chips, New US Tech Limits, and Global Trade",
+  "title_ja": "Nvidiaが対中半導体出荷を停止、米国の新技術規制、米印通商合意",
+  "summary_ja": "Nvidiaが米国基準を満たす中国向けAI半導体の出荷を突如停止し、米商務省も次世代半導体の裏面電力供給技術に世界規模の輸出規制を発動しました。デジタルヘルス分野では米国の電子カルテを活用した新たなワクチン追跡体制をめぐる動向を解説します。国際ニュースでは米印の5000億ドル規模の通商合意やイスラエルの独立調査委員会設置を取り上げます。",
+  "duration": 1116.6,
+  "audio": {
+    "file": "2026-12-15.mp3",
+    "bytes": 8933758,
+    "release_tag": "ep-2026-12-15"
+  },
+  "word_count": 1983,
+  "ja_chars": 1402,
+  "hosts": [
+    "Alex",
+    "Mika"
+  ],
+  "models": {
+    "select": "gemini-3.8-flash",
+    "write": "gemini-3.8-flash",
+    "revise": "gemini-3.8-flash",
+    "tts": "gemini-3.8-flash-tts"
+  },
+  "segments": [
+    {
+      "kind": "intro",
+      "heading_en": "Welcome to Commute News",
+      "heading_ja": "オープニング",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Good morning, it is Tuesday, December 15. This is Commute News.",
+          "ja": "おはようございます。12月15日火曜日、Commute Newsです。",
+          "t": 0.0
+        },
+        {
+          "speaker": "Mika",
+          "en": "Good morning, Alex. What are our big stories today?",
+          "ja": "おはようございます、Alex。今日の主なニュースは何でしょうか？",
+          "t": 5.07
+        },
+        {
+          "speaker": "Alex",
+          "en": "In tech, Nvidia quietly paused shipments of compliant AI chips to China, while Washington issued new global limits on advanced chipmaking tools.",
+          "ja": "テック分野では、Nvidiaが米国の規制基準を満たしていた中国向けAI半導体の出荷を突如停止し、米政府は先端半導体製造ツールに新たな世界規模の規制を発令しました。",
+          "t": 9.45
+        },
+        {
+          "speaker": "Mika",
+          "en": "We also cover Apple shipping desktop computers from Texas, SK Hynix planning a facility in Japan, and Meta facing a massive fine in France.",
+          "ja": "さらにAppleのテキサスからのデスクトップ出荷、SK Hynixの日本工場計画、フランスでのMetaへの巨額制裁金も取り上げます。",
+          "t": 19.19
+        },
+        {
+          "speaker": "Alex",
+          "en": "In digital health, United States officials plan a new vaccine tracking system using medical records.",
+          "ja": "デジタルヘルスでは、米保健当局が電子カルテを活用した新たなワクチン追跡システムの構築を進めています。",
+          "t": 28.64
+        },
+        {
+          "speaker": "Mika",
+          "en": "And in world news, the United States and India reached an interim trade deal, alongside major legal shifts in Israel and Venezuela. Let us get started.",
+          "ja": "そして国際ニュースでは、米国とインドが暫定通商協定に合意したほか、イスラエルやベネズエラでの大きな司法・政治の動きをお伝えします。それでは始めましょう。",
+          "t": 35.84
+        }
+      ],
+      "lang": "en",
+      "t": 0.0
+    },
+    {
+      "kind": "story",
+      "heading_en": "Nvidia Halts Compliant AI Chip Shipments to China",
+      "heading_ja": "Nvidia、対中規制適合AIチップの出荷を突如停止",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our top tech story is about Nvidia. The company quietly halted shipments of several AI processors to China. According to Reuters, these chips include the L20, the RTX Pro 5000, and the RTX Pro 6000D.",
+          "ja": "トップニュースはNvidiaについてです。同社は中国向けの複数のAIプロセッサの出荷を突如停止しました。Reutersによりますと、対象にはL20、RTX Pro 5000、RTX Pro 6000Dが含まれます。",
+          "t": 45.98
+        },
+        {
+          "speaker": "Mika",
+          "en": "Were these chips already approved under United States export rules?",
+          "ja": "それらのチップは、米国の輸出規制ですでに許可されていたものでしたよね？",
+          "t": 58.89
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, they were designed specifically to meet United States export curbs. But deliveries stopped without any public announcement. Nvidia also canceled planned shipments of its new RTX Pro 5500 servers.",
+          "ja": "はい、米国の輸出規制を満たすように特別に設計されていました。しかし事前の公表なしに納品が停止されました。Nvidiaは新型のRTX Pro 5500サーバーの納入計画も中止しました。",
+          "t": 64.19
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why did they cancel those server shipments, and who is affected?",
+          "ja": "なぜそれらのサーバー出荷を中止したのですか？また誰に影響が及びますか？",
+          "t": 77.16
+        },
+        {
+          "speaker": "Alex",
+          "en": "Those servers combine 256 GPUs. Nvidia told customers that their combined computing power would exceed allowed limits. Major Chinese firms like ByteDance, Alibaba, and Tencent had ordered over 3 million cards. Together, those orders are worth at least 35 billion dollars.",
+          "ja": "それらのサーバーは256基のGPUを接続します。Nvidiaは総計算能力が米国の許可制限を超えると顧客に伝えました。ByteDance、Alibaba、Tencentといった中国の主要企業は300万個以上のカードを発注しており、その総額は少なくとも350億ドルに上ります。",
+          "t": 82.28
+        },
+        {
+          "speaker": "Mika",
+          "en": "That is a huge amount of business. Why is Nvidia taking these sudden steps now?",
+          "ja": "巨額の取引ですね。なぜNvidiaは今このような突然の措置を取っているのでしょうか？",
+          "t": 99.34
+        },
+        {
+          "speaker": "Alex",
+          "en": "Lawmakers in Washington are scrutinizing Nvidia over whether advanced hardware is being smuggled into China. In addition, Nvidia recently halted shipments to cloud partners in Southeast Asian countries like Singapore and Malaysia until they get United States export licenses.",
+          "ja": "米国の議員たちが、高性能ハードウェアが不正に中国へ密輸されていないかNvidiaへの監視を強めています。さらにNvidiaは最近、シンガポールやマレーシアなどの東南アジアのクラウド提携先に対しても、米国の輸出許可を取得するまで出荷を停止しました。",
+          "t": 105.33
+        },
+        {
+          "speaker": "Mika",
+          "en": "It remains unknown how long this delivery pause will last for Chinese buyers.",
+          "ja": "中国の顧客にとって、この納品停止がどのくらい続くのかは依然として分かっていませんね。",
+          "t": 122.62
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly. In short, Nvidia is sharply tightening sales to avoid violating stricter trade rules.",
+          "ja": "その通りです。要するに、Nvidiaはより厳格な貿易ルールへの抵触を避けるため、販売を大幅に引き締めています。",
+          "t": 128.5
+        }
+      ],
+      "lang": "en",
+      "t": 45.98
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "日本語でおさらいします。Nvidiaは米国の輸出規制に適合していたL20などのAI半導体出荷を突如停止し、RTX Pro 5500サーバーの計画も中止しました。対象顧客にはByteDanceやAlibabaなどが含まれ、受注規模は350億ドル以上に及びます。米議会による監視強化を受けた異例の供給引き締めです。",
+          "en": "",
+          "lang": "ja",
+          "t": 135.35
+        }
+      ],
+      "t": 135.35
+    },
+    {
+      "kind": "story",
+      "heading_en": "US Sets Global Curbs on Backside Power Chip Tools",
+      "heading_ja": "米商務省、次世代半導体の裏面電力供給技術に世界規模の輸出規制",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our second story covers an important trade rule. The United States Commerce Department announced new worldwide export controls on backside power delivery tools. Backside power delivery is an advanced method that places power wires on the back of transistors to make chips faster.",
+          "ja": "2つ目のニュースは重要な貿易ルールについてです。米商務省は裏面電力供給ツールに新たな世界規模の輸出規制を発動しました。裏面電力供給とは、トランジスタの裏側に配線を配置して半導体を高速化する先端技術です。",
+          "t": 161.36
+        },
+        {
+          "speaker": "Mika",
+          "en": "Does this new regulation only target companies in China?",
+          "ja": "この新たな規制は中国の企業だけを対象にしているのですか？",
+          "t": 179.67
+        },
+        {
+          "speaker": "Alex",
+          "en": "No, that is the most surprising detail. These export curbs apply globally to almost all nations outside the United States and a small list of close allies. The rules cover chip design software and manufacturing process recipes used for chips smaller than two nanometers.",
+          "ja": "いいえ、そこが最も驚くべき点です。この輸出規制は、米国と少数の同盟国を除く世界中のほぼすべての国に適用されます。対象は2ナノメートル未満の半導体に使われる設計ソフトウェアと製造プロセスレシピです。",
+          "t": 184.54
+        },
+        {
+          "speaker": "Mika",
+          "en": "How does this decision affect major semiconductor makers like Intel and TSMC?",
+          "ja": "この決定はIntelやTSMCなどの主要な半導体メーカーにどのような影響を与えますか？",
+          "t": 202.31
+        },
+        {
+          "speaker": "Alex",
+          "en": "American software providers like Synopsys and Cadence will need government export licenses to sell these design tools to places like Taiwan and Israel. Even Intel must seek official approval to send its own recipes to overseas factories. Furthermore, global customers building chips on TSMC's upcoming A16 process will face serious regulatory hurdles.",
+          "ja": "SynopsysやCadenceなどの米ソフトウェア企業は、台湾やイスラエルなどに設計ツールを販売する際に政府の輸出許可が必要になります。Intelでさえ海外工場へ自社レシピを送る際に公式の承認を求めなければなりません。さらにTSMCの次世代A16プロセスで半導体を製造する世界の顧客も深刻な規制の壁に直面します。",
+          "t": 208.45
+        },
+        {
+          "speaker": "Mika",
+          "en": "However, physical machinery like wafer bonding tools is not covered under this specific rule, right?",
+          "ja": "ですが、ウェハー接合ツールのような物理的な製造装置はこの特定の規制の対象外ですよね？",
+          "t": 231.09
+        },
+        {
+          "speaker": "Alex",
+          "en": "That is correct. Physical manufacturing tools are exempt, but software and recipes are tightly restricted. In short, Washington is placing global limits on the digital tools needed for next-generation chips.",
+          "ja": "その通りです。物理的な製造装置は除外されていますが、ソフトウェアとレシピは厳しく制限されます。要するに、米国政府は次世代半導体に必要なデジタルツールに世界的な制限を課しています。",
+          "t": 238.62
+        }
+      ],
+      "lang": "en",
+      "t": 161.36
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "米商務省は、2ナノメートル未満の次世代半導体製造に不可欠な「裏面電力供給」の設計ソフトや製造レシピに対し、世界規模の輸出規制を発動しました。台湾やイスラエルなど同盟指定外の地域が対象となり、TSMCの先端プロセス顧客やIntelの海外展開にも輸出許可が必要となるなど広範な影響が予想されます。",
+          "en": "",
+          "lang": "ja",
+          "t": 252.59
+        }
+      ],
+      "t": 252.59
+    },
+    {
+      "kind": "story",
+      "heading_en": "SK Hynix Plans Advanced Packaging Plant in Japan",
+      "heading_ja": "SK Hynix、日本に先端半導体パッケージング拠点を新設へ",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Next, South Korean memory chipmaker SK Hynix is preparing to build its first advanced semiconductor packaging facility in Japan. Reports from Nikkei and Reuters state that the total investment could reach several hundred billion yen, which equals billions of dollars.",
+          "ja": "続いて、韓国のメモリ半導体大手SK Hynixが日本に初となる先端半導体パッケージング工場の建設を計画しています。日経新聞やReutersによりますと、総投資額は数千億円、数十億ドル規模に達する可能性があります。",
+          "t": 277.83
+        },
+        {
+          "speaker": "Mika",
+          "en": "Where in Japan does SK Hynix plan to build this new site?",
+          "ja": "SK Hynixは日本のどこにこの新拠点を建設する計画ですか？",
+          "t": 295.41
+        },
+        {
+          "speaker": "Alex",
+          "en": "The company has narrowed down its preferred location to Miyagi Prefecture in northeastern Japan. In addition, SK Hynix is planning an advanced research and development center near Tokyo. The plant will package High Bandwidth Memory, or HBM, which is essential for training cutting-edge AI models.",
+          "ja": "同社は有力な候補地を東北地方の宮城県に絞り込んでいます。さらにSK Hynixは東京近郊に先端研究開発拠点も計画しています。工場では最先端AIモデルの学習に不可欠な広帯域メモリ、いわゆるHBMのパッケージングを行います。",
+          "t": 300.35
+        },
+        {
+          "speaker": "Mika",
+          "en": "Is the Japanese government expected to provide financial support for this project?",
+          "ja": "日本政府はこのプロジェクトに資金支援を行う見込みですか？",
+          "t": 319.68
+        },
+        {
+          "speaker": "Alex",
+          "en": "SK Hynix is actively asking Japanese authorities for substantial government subsidies. Specifically, they want financial incentives on par with the generous support Tokyo granted to TSMC for its factories in Kumamoto.",
+          "ja": "SK Hynixは日本当局に多額の政府補助金を積極的に要請しています。具体的には、日本政府が熊本のTSMC工場に供与した手厚い支援と同等水準の財政優遇措置を求めています。",
+          "t": 326.12
+        },
+        {
+          "speaker": "Mika",
+          "en": "What is the strategic benefit of building this factory in Japan?",
+          "ja": "日本にこの工場を建設する戦略的な利点は何ですか？",
+          "t": 340.7
+        },
+        {
+          "speaker": "Alex",
+          "en": "Being close to top Japanese semiconductor equipment makers and raw material suppliers strengthens SK Hynix's supply chain amid soaring global AI memory demand. Final subsidy agreements and construction dates are still being finalized. In short, SK Hynix is investing heavily in Japan to expand its vital AI memory footprint.",
+          "ja": "日本の優れた半導体装置メーカーや原材料サプライヤーの近くに拠点を置くことで、世界的なAIメモリ需要の急増の中でSK Hynixの供給網を強固にできます。最終的な補助金合意や着工時期はまだ調整中です。要するに、SK Hynixは不可欠なAIメモリの基盤を拡大するため日本に巨額投資を行っています。",
+          "t": 346.05
+        }
+      ],
+      "lang": "en",
+      "t": 277.83
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "韓国のSK Hynixが、宮城県に先端半導体パッケージング工場の建設を計画していることが分かりました。投資額は数千億円規模で、東京近郊への研究開発拠点新設も検討しています。同社はTSMCと同水準の補助金を日本政府に求めており、日本の優れた素材・装置メーカーとの連携によりAI用メモリ供給網を強化する狙いです。",
+          "en": "",
+          "lang": "ja",
+          "t": 367.52
+        }
+      ],
+      "t": 367.52
+    },
+    {
+      "kind": "story",
+      "heading_en": "French Watchdog Fines Meta €275 Million",
+      "heading_ja": "仏競争当局、オンライン広告での市場乱用でMetaに2億7500万ユーロの罰金",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Turning to Europe, France's competition watchdog penalized Meta 275 million euros, which is around 295 million dollars. The French competition authority ruled that Meta abused its dominant market position in the social media advertising sector.",
+          "ja": "ヨーロッパに目を向けますと、フランスの競争当局がMetaに2億7500万ユーロ、約2億9500万ドルの制裁金を科しました。仏競争当局は、Metaがソーシャルメディア広告分野での支配的地位を乱用したと裁定しました。",
+          "t": 394.74
+        },
+        {
+          "speaker": "Mika",
+          "en": "How large is Meta's presence in the French advertising market?",
+          "ja": "フランスの広告市場におけるMetaの存在感はどのくらい大きいのですか？",
+          "t": 411.35
+        },
+        {
+          "speaker": "Alex",
+          "en": "Meta controls approximately 60 percent of France's social media ad market, which was valued at 4.2 billion euros last year. The regulator found that Meta used discriminatory and non-transparent terms that harmed fair competition by limiting how third-party firms verify ad performance.",
+          "ja": "Metaはフランスのソーシャルメディア広告市場の約60パーセントを掌握しており、同市場は昨年42億ユーロと評価されました。規制当局は、Metaが差別的かつ不透明な規約を用い、第三者企業による広告効果測定を制限して公正な競争を阻害したと判断しました。",
+          "t": 416.72
+        },
+        {
+          "speaker": "Mika",
+          "en": "What sparked this government investigation into Meta's business practices?",
+          "ja": "Metaの商慣行に対するこの政府調査のきっかけは何だったのですか？",
+          "t": 435.86
+        },
+        {
+          "speaker": "Alex",
+          "en": "The antitrust case originated from a formal complaint filed by Adloox, an independent French ad-verification firm now known as P39 France. Adloox argued that Meta blocked outside companies from accessing vital measurement tools, making it nearly impossible for advertisers to verify ad results independently.",
+          "ja": "この独占禁止法訴訟は、現在はP39 Franceとして知られるフランスの独立系広告検証企業Adlooxによる正式な申し立てが発端でした。Adlooxは、Metaが外部企業による重要な測定ツールへのアクセスを遮断し、広告主が独自に広告結果を検証することをほぼ不可能にしていると主張しました。",
+          "t": 441.98
+        },
+        {
+          "speaker": "Mika",
+          "en": "Has Meta responded or announced plans to appeal the penalty?",
+          "ja": "Metaはこの制裁に対して回答を出したり、控訴する計画を発表したりしましたか？",
+          "t": 462.54
+        },
+        {
+          "speaker": "Alex",
+          "en": "Meta has not formally announced an appeal yet, but the company faces rising regulatory pressure across the European Union and the United Kingdom. In short, French authorities imposed a heavy fine on Meta to protect fair competition in digital advertising analytics.",
+          "ja": "Metaはまだ正式な控訴を発表していませんが、EUや英国全域で高まる規制圧力に直面しています。要するに、フランス当局はデジタル広告測定における公正な競争を守るため、Metaに重い罰金を科しました。",
+          "t": 467.79
+        }
+      ],
+      "lang": "en",
+      "t": 394.74
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "フランスの競争当局は、SNS広告市場での支配的地位を乱用したとして、Metaに2億7500万ユーロ（約2億9500万ドル）の制裁金を科しました。Metaは国内市場の約6割を握っており、効果測定ツールへのアクセス制限などで独立系業者を排除したと認定されました。欧州での巨大IT規制の厳しさが改めて示されています。",
+          "en": "",
+          "lang": "ja",
+          "t": 485.69
+        }
+      ],
+      "t": 485.69
+    },
+    {
+      "kind": "story",
+      "heading_en": "Apple Ships First US-Made Mac Minis From Houston",
+      "heading_ja": "Apple、ヒューストン工場から米国製Mac miniの出荷を開始",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our final tech story is from Apple. The company announced that it has begun shipping Mac mini desktop computers assembled at its Houston, Texas facility. Units will reach United States customers starting next week, marking a major milestone for domestic computer manufacturing.",
+          "ja": "テック分野の最後のニュースはAppleについてです。同社はテキサス州ヒューストンの施設で最終組み立てを行ったMac miniデスクトップコンピューターの出荷を開始したと発表しました。来週から米国内の顧客へ届く予定で、国内でのコンピューター製造における大きな節目となります。",
+          "t": 513.08
+        },
+        {
+          "speaker": "Mika",
+          "en": "What other hardware does Apple produce at that Houston manufacturing site?",
+          "ja": "Appleはヒューストンのその製造拠点で、他にどのようなハードウェアを生産しているのですか？",
+          "t": 531.73
+        },
+        {
+          "speaker": "Alex",
+          "en": "Apple began using the campus to assemble advanced AI servers for its own data centers. This new Mac mini production line officially doubles the operational footprint of the Houston site and will create thousands of local jobs. The computers feature Apple's latest M6 and M5 Pro chips.",
+          "ja": "Appleは自社のデータセンター向け先端AIサーバーの組み立て拠点としてこのキャンパスの利用を始めました。今回のMac mini生産ラインによりヒューストン拠点の稼働面積は公式に2倍となり、現地で数千人の雇用を生み出します。コンピューターにはAppleの最新チップM6およびM5 Proが搭載されています。",
+          "t": 537.84
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is this desktop computer seeing such high interest right now?",
+          "ja": "なぜこのデスクトップコンピューターは今それほど高い注目を集めているのですか？",
+          "t": 556.92
+        },
+        {
+          "speaker": "Alex",
+          "en": "Beyond everyday users, artificial intelligence research labs are buying Mac minis in large volumes for testing and agentic computing workloads. John Ternus, Apple's senior hardware executive, praised the Houston team for achieving this production milestone.",
+          "ja": "一般ユーザーにとどまらず、AI研究機関がテストやエージェント型コンピューティングの負荷処理のためにMac miniを大量購入しています。Appleのハードウェア担当上級幹部であるJohn Ternus氏は、この生産の節目を達成したヒューストンのチームを称賛しました。",
+          "t": 562.48
+        },
+        {
+          "speaker": "Mika",
+          "en": "How does this expansion fit into Apple's broader United States spending plans?",
+          "ja": "この拡張はAppleのより広範な米国内の支出計画とどのように合致しますか？",
+          "t": 579.89
+        },
+        {
+          "speaker": "Alex",
+          "en": "It is part of Apple's 600 billion dollar national commitment, which includes investing over 60 billion dollars across Texas between 2025 and 2028. In short, Apple is actively expanding American hardware manufacturing by shipping its first Texas-assembled Mac minis.",
+          "ja": "これはAppleによる6000億ドルの全米公約の一環であり、2025年から2028年の間にテキサス州全域に投じる600億ドル以上の投資を含んでいます。要するに、Appleはテキサスで組み立てられた初のMac miniを出荷することで、米国内のハードウェア製造を積極的に拡大しています。",
+          "t": 586.25
+        }
+      ],
+      "lang": "en",
+      "t": 513.08
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "Appleはテキサス州ヒューストンの工場で最終組み立てを行ったMac miniの出荷を開始しました。AIサーバーを製造していた同拠点の規模を倍増させた形です。これはAppleが掲げる6000億ドルの全米投資計画の一環であり、テキサス州には2028年までに600億ドル超を投資して国内生産体制を強化しています。",
+          "en": "",
+          "lang": "ja",
+          "t": 604.61
+        }
+      ],
+      "t": 604.61
+    },
+    {
+      "kind": "health",
+      "heading_en": "US Health Agency Plans Vaccine Tracking System",
+      "heading_ja": "米保健当局、電子カルテを活用した新ワクチン監視体制を計画",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now, let us turn to our digital health story. Officials at the United States Department of Health and Human Services are constructing a new national vaccine tracking and surveillance system. The health department is led by Secretary Robert F. Kennedy Jr.",
+          "ja": "さて、デジタルヘルスのニュースに移りましょう。米保健福祉省の当局者が、全国規模の新たなワクチン追跡・監視システムの構築を進めています。保健福祉省はRobert F. Kennedy Jr.長官が率いています。",
+          "t": 629.43
+        },
+        {
+          "speaker": "Mika",
+          "en": "What is the purpose of this proposed tracking system?",
+          "ja": "この提案されている追跡システムの目的は何ですか？",
+          "t": 645.14
+        },
+        {
+          "speaker": "Alex",
+          "en": "The goal is to collect vaccine safety data by extracting suspected adverse events directly from electronic health records. Currently, strict federal privacy statutes and established safety networks, like the Vaccine Safety Datalink, prevent outside individuals from accessing raw medical charts.",
+          "ja": "電子カルテから疑わしい有害事象を直接抽出することで、ワクチンの安全性データを収集することが目的です。現在、厳格な連邦プライバシー法令やワクチン安全データリンクなどの既存監視体制により、外部の人間が生のカルテにアクセスすることは制限されています。",
+          "t": 649.53
+        },
+        {
+          "speaker": "Mika",
+          "en": "Has Secretary Kennedy explained why he wants to change these data rules?",
+          "ja": "Kennedy長官はなぜこれらのデータ規則を変更したいのか説明していますか？",
+          "t": 667.55
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. Kennedy publicly complained that he cannot access current vaccine databases because existing privacy rules require researchers to pass through strict gatekeepers. To bypass these hurdles, federal health agencies are modifying clinical software standards so doctor notes and patient charts can be examined more directly.",
+          "ja": "はい。Kennedy氏は、現行のプライバシー規則によって研究者が厳格な門番を通らなければならず、現在のワクチンデータベースにアクセスできないと公に不満を表明しました。こうした障壁を回避するため、連邦保健機関は医師のメモや患者のカルテをより直接的に調べられるよう、臨床ソフトウェアの基準を変更しています。",
+          "t": 673.01
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why are medical and data privacy specialists worried about this project?",
+          "ja": "なぜ医療やデータプライバシーの専門家はこのプロジェクトを懸念しているのですか？",
+          "t": 692.66
+        },
+        {
+          "speaker": "Alex",
+          "en": "Experts raise two major concerns. First, they fear modifying these software standards could compromise sensitive patient confidentiality. Second, they worry that unvetted, anecdotal clinical notes might be used by selected researchers to promote unproven claims about vaccine risks. In short, the administration's plan to overhaul medical surveillance is generating intense privacy and scientific debate.",
+          "ja": "専門家は主に2つの懸念を提起しています。第1に、ソフトウェア基準の変更により機微な患者のプライバシーが損なわれる恐れです。第2に、検証されていない個人的な臨床メモが、選ばれた研究者によってワクチンのリスクに関する未証明の主張を広めるために使われる懸念です。要するに、医療監視を刷新する現政権の計画は、激しいプライバシーと科学的議論を引き起こしています。",
+          "t": 698.12
+        }
+      ],
+      "lang": "en",
+      "t": 629.43
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "health",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "米保健福祉省のRobert F. Kennedy Jr.長官は、電子カルテから有害事象を直接抽出する新たな全国ワクチン監視システムの導入を進めています。厳格なプライバシー法を回避する狙いがあると報じられており、患者の個人情報保護や、未検証データの恣意的な利用によるワクチン不信の拡大を懸念する声が高まっています。",
+          "en": "",
+          "lang": "ja",
+          "t": 722.28
+        }
+      ],
+      "t": 722.28
+    },
+    {
+      "kind": "world",
+      "heading_en": "US and India Reach Interim Trade Deal",
+      "heading_ja": "米国とインド、5000億ドルの暫定通商協定に合意",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Moving to world news, the United States and India have reached an interim trade agreement. The pact was announced on the sidelines of the G20 summit in Florida by Prime Minister Narendra Modi and Donald Trump.",
+          "ja": "国際ニュースに移ります。米国とインドが暫定的な通商協定に合意しました。この合意はフロリダでのG20サミットの傍らで、Narendra Modi首相とDonald Trump大統領によって発表されました。",
+          "t": 747.85
+        },
+        {
+          "speaker": "Mika",
+          "en": "What are the main terms agreed upon in this economic pact?",
+          "ja": "この経済協定で合意された主な条件は何ですか？",
+          "t": 761.57
+        },
+        {
+          "speaker": "Alex",
+          "en": "Under the framework, India plans to purchase 500 billion dollars worth of American products, such as energy, aircraft, and technology, over the next five years. In exchange, the United States agreed to cap tariffs on Indian exports at roughly 17 percent, avoiding an earlier threat of 25 percent duties.",
+          "ja": "枠組みに基づき、インドはエネルギー、航空機、技術製品など5000億ドル相当のアメリカ製品を今後5年間で購入する計画です。引き換えに米国は、以前警告していた25パーセントの関税を回避し、インドの輸出品に対する関税を約17パーセントに抑えることに同意しました。",
+          "t": 766.44
+        },
+        {
+          "speaker": "Mika",
+          "en": "Are any key goods protected under this interim deal?",
+          "ja": "この暫定合意の下で保護された主要な品目はありますか？",
+          "t": 785.68
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. Indian exports like smartphones and generic medicines will maintain zero-duty access to the United States. Meanwhile, Indian negotiators successfully kept domestic agriculture and dairy completely protected from foreign competition. In short, both nations avoided a costly tariff dispute through a major multi-billion dollar trade framework.",
+          "ja": "はい。スマートフォンやジェネリック医薬品などのインドの輸出品は、米国への無関税アクセスを維持します。一方で、インドの交渉担当者は国内の農業や乳製品を外国との競争から完全に保護することに成功しました。要するに、両国は数千億ドル規模の主要な貿易枠組みを通じて多大な損失をもたらす関税紛争を回避しました。",
+          "t": 790.19
+        }
+      ],
+      "lang": "en",
+      "t": 747.85
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "米国とインドは暫定通商協定に合意しました。インドは今後5年間で5000億ドル相当の米国製品を購入する方針を示し、米国側はインド産品への関税を最大17%前後に抑制、医薬品などは無関税を維持します。インドは懸念されていた農業や酪農部門の保護を確保しつつ、25%への関税引き上げを回避しました。",
+          "en": "",
+          "lang": "ja",
+          "t": 811.95
+        }
+      ],
+      "t": 811.95
+    },
+    {
+      "kind": "world",
+      "heading_en": "Israel Approves Independent Inquiry Into October 7",
+      "heading_ja": "イスラエル新政権、10月7日攻撃を巡る独立調査委員会を承認",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In world news from the Middle East, Israel's cabinet voted unanimously to establish an independent state commission of inquiry into the October 7, 2023 attacks. The decision was announced by Prime Minister Gadi Eisenkot.",
+          "ja": "中東の国際ニュースです。イスラエルの内閣は、2023年10月7日の攻撃に関する独立した国家調査委員会の設置を全会一致で可決しました。この決定はGadi Eisenkot首相によって発表されました。",
+          "t": 836.22
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why did it take three years to launch this official inquiry?",
+          "ja": "この公式調査の開始に3年もかかったのはなぜですか？",
+          "t": 850.58
+        },
+        {
+          "speaker": "Alex",
+          "en": "Former Prime Minister Benjamin Netanyahu fiercely resisted a state investigation, arguing it would be politicized by his rivals. Prime Minister Eisenkot made this independent probe a central promise, saying it is the best way to uncover the truth and prevent future disasters.",
+          "ja": "元首相のBenjamin Netanyahuが、政敵によって政治利用されると主張し、国家による調査に激しく抵抗していたためです。Eisenkot首相はこの独立調査を主要な公約に掲げ、真実を明らかにし将来の惨事を防ぐための最善の方法だと述べました。",
+          "t": 855.57
+        },
+        {
+          "speaker": "Mika",
+          "en": "What will the commission investigate, and who will lead it?",
+          "ja": "委員会は何を調査し、誰がそれを率いるのですか？",
+          "t": 873.22
+        },
+        {
+          "speaker": "Alex",
+          "en": "The five-member panel will be appointed by the Supreme Court Chief Justice. It possesses subpoena power to compel evidence regarding political and military decisions from 2014 through early 2026. This extensive timeline covers Netanyahu's premiership as well as Eisenkot's past military service. In short, Israel has authorized a comprehensive, independent inquiry into the nation's gravest security failure.",
+          "ja": "5人の委員からなる調査団は最高裁判所長官によって任命されます。2014年から2026年初頭までの政治および軍事の意思決定に関する証拠提出を強制する召喚権限を持ちます。この広範な期間はNetanyahuの首相在任期間だけでなく、Eisenkot自身の過去の軍務期間も網羅します。要するに、イスラエルは国家最悪の安全保障上の失敗に関する包括的で独立した調査を承認しました。",
+          "t": 878.15
+        }
+      ],
+      "lang": "en",
+      "t": 836.22
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "イスラエルのGadi Eisenkot新政権は、2023年10月7日の攻撃を検証する国家調査委員会の設置を承認しました。前首相Benjamin Netanyahuが長年拒絶してきた独立調査が実現することになります。最高裁判所主導で2014年以降の指導部の政策判断が検証され、1年以内に中間報告書が提出される予定です。",
+          "en": "",
+          "lang": "ja",
+          "t": 903.99
+        }
+      ],
+      "t": 903.99
+    },
+    {
+      "kind": "world",
+      "heading_en": "Venezuela Frees Over 1,000 Detained Protesters",
+      "heading_ja": "ベネズエラ、拘束された抗議者1000人超に恩赦を発動",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In Latin America, Venezuelan Interim President Delcy Rodriguez issued a mass presidential pardon covering more than 1,000 people detained over political protests. More than 300 of these individuals were held in state prisons, while hundreds more were under house arrest.",
+          "ja": "ラテンアメリカでは、ベネズエラのDelcy Rodriguez暫定大統領が、政治的抗議行動で拘束されていた1000人以上の人々を対象とする大規模な大統領恩赦を発令しました。このうち300人以上が刑務所に収容されており、さらに数百人が自宅軟禁下にありました。",
+          "t": 931.36
+        },
+        {
+          "speaker": "Mika",
+          "en": "Have detainees already been released following this announcement?",
+          "ja": "この発表を受けて、被拘禁者たちはすでに釈放されているのですか？",
+          "t": 949.24
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. Venezuelan human rights group Foro Penal confirmed that over 140 people were freed within hours of the decree. Among those released was Perkins Rocha, a prominent opposition lawyer who had spent over 500 days under house arrest.",
+          "ja": "はい。ベネズエラの人権団体Foro Penalは、恩赦令の発令から数時間以内に140人以上が釈放されたことを確認しました。釈放された中には、500日以上自宅軟禁されていた著名な野党系弁護士Perkins Rocha氏が含まれています。",
+          "t": 954.69
+        },
+        {
+          "speaker": "Mika",
+          "en": "How are Venezuelan citizens and foreign leaders reacting to the news?",
+          "ja": "ベネズエラ市民や海外の指導者たちはこのニュースにどう反応していますか？",
+          "t": 970.33
+        },
+        {
+          "speaker": "Alex",
+          "en": "Relatives welcomed the releases with emotional reunions, although monitors noted that the government has not yet published an official master list of pardoned names. United States Secretary of State Marco Rubio praised the clemency as a meaningful step toward peace and reconciliation before the holidays. In short, Venezuela's mass pardon marks a significant de-escalation of political detentions.",
+          "ja": "政府が恩赦対象者の公式名簿をまだ公表していないと監視員が指摘する一方、親族たちは感動的な再会とともに釈放を歓迎しました。米国のMarco Rubio国務長官は、ホリデーシーズンを前にした平和と和解に向けた有意義な一歩としてこの寛大な措置を称賛しました。要するに、ベネズエラの大規模恩赦は政治的拘束の大幅な緩和を示しています。",
+          "t": 976.02
+        }
+      ],
+      "lang": "en",
+      "t": 931.36
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "ベネズエラのDelcy Rodriguez暫定大統領は、政治的抗議で拘束されていた1000人以上に恩赦を出しました。収監中の300人余りや自宅軟禁対象者が含まれ、人権団体はすでに140人以上の釈放を確認しています。米国のMarco Rubio国務長官も平和への前進として歓迎の意を表明しました。",
+          "en": "",
+          "lang": "ja",
+          "t": 1001.66
+        }
+      ],
+      "t": 1001.66
+    },
+    {
+      "kind": "ceo_watch",
+      "heading_en": "CEO Watch: Dario Amodei and John Ternus",
+      "heading_ja": "CEO Watch：Amodei氏とTernus氏の発言",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In CEO Watch, Anthropic Chief Executive Dario Amodei spoke on CBS television. He stated that the risk of human extinction from artificial intelligence is much lower than 10 percent. However, he warned that advanced AI models remain highly unpredictable and urgently require stronger government regulation.",
+          "ja": "CEO Watchです。Anthropicの最高経営責任者Dario Amodei氏がCBSテレビで発言しました。同氏はAIによる人類滅亡のリスクは10パーセントより「はるかに低い」と述べました。しかし先端AIモデルは依然として極めて予測困難であり、より強力な政府の規制が緊急に必要だと警告しました。",
+          "t": 1027.23
+        },
+        {
+          "speaker": "Mika",
+          "en": "Meanwhile, Apple Chief Executive John Ternus outlined his core philosophy for artificial intelligence. He emphasized that delivering practical, useful products to consumers must always take priority over developing raw technology for its own sake.",
+          "ja": "一方、Appleの最高経営責任者John Ternus氏は人工知能に関する中核となる理念を明らかにしました。単なる技術そのものの開発よりも、消費者にとって実用的で役立つ製品を提供することが常に最優先されなければならないと強調しました。",
+          "t": 1047.23
+        }
+      ],
+      "lang": "en",
+      "t": 1027.23
+    },
+    {
+      "kind": "phrase",
+      "heading_en": "Phrase of the Day: On Par With",
+      "heading_ja": "今日のフレーズ：On Par With",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "en": "Now for our Phrase of the Day. Today's phrase is on par with. In our semiconductor packaging story, SK Hynix is seeking Japanese subsidies on par with TSMC.",
+          "ja": "ここからは「今日のフレーズ」です。今日の表現は「on par with」です。半導体パッケージングのニュースで、SK HynixはTSMCと「同等の水準の」日本の補助金を求めていました。",
+          "t": 1064.16
+        },
+        {
+          "speaker": "Alex",
+          "en": "That is right. The phrase on par with means equal to, or at the same standard and level as something else.",
+          "ja": "その通りです。on par withというフレーズは、他の何かと等しい、あるいは同じ基準や水準にあることを意味します。",
+          "t": 1073.73
+        },
+        {
+          "speaker": "Mika",
+          "en": "It is commonly used in business comparisons. For instance: Our quarterly sales are on par with our top competitor. Try using on par with this week.",
+          "ja": "ビジネスでの比較においてよく使われます。例えば、「我が社の四半期売上は主要な競合他社と同水準です。」今週ぜひon par withを使ってみてください。",
+          "t": 1080.66
+        }
+      ],
+      "lang": "en",
+      "t": 1064.16
+    },
+    {
+      "kind": "outro",
+      "heading_en": "Wrap-up and Sign-off",
+      "heading_ja": "エンディング",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "That brings us to the end of today's episode. Technology supply chains, semiconductor regulations, and international trade relationships are evolving rapidly around the world.",
+          "ja": "本日のエピソードは以上です。テクノロジーのサプライチェーン、半導体規制、そして国際的な通商関係は世界中で急速に変化しています。",
+          "t": 1089.75
+        },
+        {
+          "speaker": "Mika",
+          "en": "Thank you for listening to Commute News. Stay informed, take care on your travels, and have a wonderful day ahead.",
+          "ja": "Commute Newsをお聴きいただきありがとうございました。最新情報にアンテナを張り、道中お気をつけて、素晴らしい一日をお過ごしください。",
+          "t": 1100.33
+        },
+        {
+          "speaker": "Alex",
+          "en": "See you on tomorrow's commute.",
+          "ja": "また明日の通勤時間にお会いしましょう。",
+          "t": 1107.68
+        }
+      ],
+      "lang": "en",
+      "t": 1089.75
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "outro",
+      "heading_en": "Japanese",
+      "heading_ja": "日本語",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "以上、Commute Newsでした。気をつけていってらっしゃい。",
+          "en": "",
+          "lang": "ja",
+          "t": 1110.59
+        }
+      ],
+      "t": 1110.59
+    }
+  ],
+  "stories": [
+    {
+      "title_en": "Nvidia Halts Shipments of Compliant AI Chips to China",
+      "title_ja": "Nvidia、対中規制適合AIチップの出荷を突如停止",
+      "summary_ja": "Nvidiaは米国の輸出規制基準を満たしていたL20やRTX Pro 5000などのAI半導体の中国向け出荷を突如停止し、RTX Pro 5500サーバーの納入計画も中止しました。ByteDanceやAlibabaなどによる350億ドル規模の発注に影響が出る見込みです。米議会による対中迂回輸出への監視強化を受けた動きとみられます。",
+      "why_ja": "米中対立の中で適法モデルすら供給が途絶えるリスクが浮き彫りとなり、中国市場における半導体エコシステムおよび世界的な先端GPU供給計画に大きな不確実性を与えます。",
+      "section": "tech",
+      "topic_key": "nvidia-halts-compliant-china-chip-shipments",
+      "companies": [
+        "Nvidia",
+        "ByteDance",
+        "Alibaba",
+        "Tencent"
+      ],
+      "sources": [
+        {
+          "publisher": "Tom's Hardware",
+          "title": "Nvidia suspends China shipments of AI chips permitted under US export rules, cancels planned RTX Pro 5500 servers",
+          "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "US Imposes Global Export Curbs on Backside Power Delivery Chip Tools",
+      "title_ja": "米商務省、次世代半導体の裏面電力供給技術に世界規模の輸出規制",
+      "summary_ja": "米商務省産業安全保障局は、2ナノメートル未満の次世代半導体製造に不可欠な裏面電力供給（BSPDN）のEDAツールおよび製造レシピに対し、世界規模の輸出規制を発動しました。米国および指定同盟国以外への輸出には事前許可が必要となります。台湾やイスラエルの設計拠点やTSMCの次世代ノード顧客にも影響が及ぶ見通しです。",
+      "why_ja": "特定国だけでなく世界全体を対象とする異例の技術封じ込めであり、最先端ノードの開発を手がける日米欧台の半導体エコシステムの設計プロセスに広範な規制対応を迫ります。",
+      "section": "tech",
+      "topic_key": "us-export-curbs-backside-power-delivery-eda",
+      "companies": [
+        "Cadence",
+        "Synopsys",
+        "Intel",
+        "TSMC"
+      ],
+      "sources": [
+        {
+          "publisher": "Tom's Hardware",
+          "title": "U.S. imposes worldwide export curbs on backside power delivery EDA tools and process node recipes",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers"
+        }
+      ]
+    },
+    {
+      "title_en": "SK Hynix Plans Advanced Chip Packaging Facility in Japan",
+      "title_ja": "SK Hynix、日本に先端半導体パッケージング拠点を新設へ",
+      "summary_ja": "韓国のSK Hynixが宮城県に先端半導体パッケージング工場の建設を計画しており、投資額は数千億円規模に達する見込みです。東京近郊への研究開発拠点新設も進めており、日本政府に対してTSMC並みの補助金を要請しています。AI用広帯域メモリ（HBM）の生産能力を強化する狙いです。",
+      "why_ja": "日本の部材・半導体装置メーカーとの強固な連携を通じてサプライチェーンを強靭化する動きであり、日本の半導体復権政策にとっても大きな追い風となります。",
+      "section": "tech",
+      "topic_key": "sk-hynix-japan-chip-packaging-facility",
+      "companies": [
+        "SK Hynix",
+        "TSMC"
+      ],
+      "sources": [
+        {
+          "publisher": "KED Global",
+          "title": "SK Hynix seeks Japan subsidies on par with TSMC for chip packaging plant",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0UVgwdGF4RU9vUjNQMzl0ZkMtV01XM3lCWDI3WXVaRXFXOVRkdU5HSl9BZk9oOWR5X0ZaRm1RRnJSbzU2UHFKTzhGSG9wck9vajFMNjBfMlhyaXcyZEkySW14YmxHX2FmVmhoem41VGcxbW5zay1Z?oc=5"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "SK Hynix to build semiconductor facility in Japan, Nikkei reports",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM0JNaFdCaGxnMXRpbzBRbTd6Q1Fpc2ZXanNBNmZ2UTF0bTViYUllckRYWlpCSEZPSWx6WmxQaFRLNzE1NUpGVGwzbk55TER4dG0zdUloc2N6UzBNd2o2aG5fS2VLbVoyWFFfVURNY0NINFdKS3UyQnJPNHNlMUI3SFdzbGRvczlPWDBCZHdwRmVTQzBKTzBRS1RQdjMxeXptbUVEd1pramJKZHZ4SzFuc2tKbw?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "French Antitrust Watchdog Fines Meta €275 Million Over Ad Market Abuses",
+      "title_ja": "仏競争当局、オンライン広告での市場乱用でMetaに2億7500万ユーロの罰金",
+      "summary_ja": "フランスの競争当局は、ソーシャルメディア広告市場における支配的地位を乱用したとしてMetaに2億7500万ユーロの制裁金を科しました。Metaは市場の約6割を掌握しており、広告効果測定ツールの提供において独立系業者に不公正な条件を課していたと認定されました。",
+      "why_ja": "デジタルプラットフォーマーに対する欧州の独占禁止規制の継続的な厳格化を示しており、データ共有の透明性や広告主保護のルール形成に影響を与えます。",
+      "section": "tech",
+      "topic_key": "meta-france-antitrust-fine",
+      "companies": [
+        "Meta"
+      ],
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "title": "French competition watchdog fines Meta €275 million for abusing position in online ad market",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa1lHMGFHd0F2UlZJM25xaDFXcm5fVGZHMFc4ejM1dVFHTlFBS29hOG56bGhEVERGRlR1MnExV2htTUxMQWJWcmdDV0lIdE8ydmRKV29fSGRPSDRmdF9UaFJ0Y2VCdGd0VGFUaDROeWVDRVZmSklpUFJ5Y09acHNWUTBRM3BFcC1CWldHTmUzS25KUVc0dDd1VmdFa3VOLW5tUTdHdmUwUkM2SVJXWXhyd3BKaEhIYTBSekcwMkloYXNEakRWWkRZS0tB?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Apple Ships First US-Assembled Mac Mini Units From Houston",
+      "title_ja": "Apple、ヒューストン工場から米国製Mac miniの出荷を開始",
+      "summary_ja": "Appleはテキサス州ヒューストンの製造拠点で最終組み立てを行ったMac miniの出荷を開始したと発表しました。AIサーバーを製造していた施設の規模を倍増させたもので、米国内の顧客へ来週から順次納入されます。同社が掲げる6000億ドルの米国投資公約の一環です。",
+      "why_ja": "地政学リスクや関税を背景としたハイテクハードウェアの米国国内回帰（オンショアリング）の具体例であり、地域雇用と製造業サプライチェーンの再構築を象徴しています。",
+      "section": "tech",
+      "topic_key": "apple-houston-mac-mini-assembly",
+      "companies": [
+        "Apple"
+      ],
+      "sources": [
+        {
+          "publisher": "Apple Newsroom",
+          "title": "Apple begins Mac mini final assembly in Houston",
+          "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/"
+        },
+        {
+          "publisher": "CNBC",
+          "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVU1COHF2OEFwanV4ZzZMbnFnTnZzZEZWRVBreDJNWXozSzFWZzlnQTJjZTdYQ3NDQUZqa29WU25tZXJXSDh0WlNGZWZaMTdMeHk0ZHo1LXlqQlNMZHpiN19PMVRMMHViMDhfM0NwWlZRc2c0UjdnZUY3ZEhNRDRRN1BxbnMzeVdSc2gtckZqOS02OHZ0ZEJlMFhhUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "US Health Department Plans Vaccine Tracking System Amid Data Privacy Constraints",
+      "title_ja": "米保健当局、電子カルテを活用した新ワクチン監視体制を計画",
+      "summary_ja": "米保健福祉省は、電子カルテソフトウェアからワクチンの疑わしい有害事象データを自動抽出する新たな全国監視システムの構築を計画しています。現行の法制度が外部アクセスを制限していることを受けた動きですが、患者の機微な医療データの保護や検証不足データの政治利用を懸念する声が高まっています。",
+      "why_ja": "公衆衛生サーベイランスと個人のプライバシー保護のバランスという医療DXの根本課題に関わり、各国の電子カルテ連携政策にも重要な示唆を与えます。",
+      "section": "health",
+      "topic_key": "us-hhs-vaccine-monitoring-privacy",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "CNN",
+          "title": "Confounded by privacy protections, RFK Jr. is setting up new vaccine monitoring system",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQlpQN2xhck5uMjJHemp3RnhSYldUSC10RTlFRFZJMHhEaW5VQW8zMl9UQ0RWcW5pUUE1YXQ5Q2lReVFTYU9KcjJ6aGZWMVBwdHdRLU5LaXJneXlTSGZPbllCZEdJTGszZ1AyTnhXanE2M21mWVR0TmQ5SlRfalpyaENfWkh2dEhESmp6RTU3Ty0?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "US and India Reach Interim Trade Deal With $500 Billion Purchase Agreement",
+      "title_ja": "米国とインド、5000億ドルの暫定通商協定に合意",
+      "summary_ja": "米国とインドはフロリダでのG20首脳会談の場で暫定通商協定に合意しました。インドは今後5年間で米国の工業製品やエネルギーなど5000億ドル相当を購入する計画を示し、米国はインド製品への関税引き上げを17%程度に抑えるとともに、医薬品やスマホの無関税を維持します。",
+      "why_ja": "インド太平洋地域の重要パートナー間における関税衝突を回避し、サプライチェーンの安定と二国間経済連携を深化させる枠組みとなります。",
+      "section": "world",
+      "topic_key": "us-india-interim-trade-agreement",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "India to buy $500bn of US goods under trade deal: How did they get here?",
+          "url": "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "title_en": "Israel Approves Independent State Inquiry Into October 7 Attacks",
+      "title_ja": "イスラエル新政権、10月7日攻撃を巡る独立調査委員会を承認",
+      "summary_ja": "イスラエルのGadi Eisenkot新首相の内閣は、2023年10月7日のハマスによる攻撃をめぐる軍事・情報機関の失敗を検証する国家調査委員会の設置を全会一致で承認しました。前首相Netanyahuによる長年の反対を覆す決定であり、2014年以降の指導部の政策判断が詳細に調査されます。",
+      "why_ja": "治安・軍事政策における最高意思決定者の責任追及と再発防止を法的に義務付けるものであり、イスラエル国内の政治情勢と中東地域の将来に大きな影響を与えます。",
+      "section": "world",
+      "topic_key": "israel-eisenkot-coalition-netanyahu",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Israel’s new government approves inquiry into 7 October 2023 attacks",
+          "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks"
+        },
+        {
+          "publisher": "NPR",
+          "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
+        }
+      ]
+    },
+    {
+      "title_en": "Venezuela Issues Mass Pardon for More Than 1,000 Detained Protesters",
+      "title_ja": "ベネズエラ、拘束された抗議者1000人超に恩赦を発動",
+      "summary_ja": "ベネズエラのDelcy Rodriguez暫定大統領は、政治的抗議行動などで拘束されていた1000人以上の市民に対する大規模な恩赦令に署名しました。署名直後から140人以上の釈放が確認されており、米国政府も和平に向けた重要な前進として歓迎しています。",
+      "why_ja": "政情不安が続いていたベネズエラにおける対立緩和の兆候であり、国際社会からの承認や将来の民主的選挙に向けた足がかりとなるかが注目されます。",
+      "section": "world",
+      "topic_key": "venezuela-political-prisoners-pardon",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "BBC News",
+          "title": "Venezuela pardons more than 1,000 people detained over political protests",
+          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Venezuelan political prisoners freed after mass pardon",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/venezuelan-political-prisoners-freed-after-mass-pardon?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "halt",
+      "meaning_ja": "停止する、中断する",
+      "note_ja": "進行中の活動や供給を一時的または完全に止める際に広く使われる動詞です。",
+      "example_en": "The company quietly halted shipments of several AI processors to China."
+    },
+    {
+      "term": "scrutiny",
+      "meaning_ja": "厳密な調査、精査、監視",
+      "note_ja": "政府や規制当局、議会などによる厳しい点検や監視を指します。",
+      "example_en": "Lawmakers in Washington are scrutinizing Nvidia over whether advanced hardware is being smuggled into China."
+    },
+    {
+      "term": "curb",
+      "meaning_ja": "規制、抑制措置",
+      "note_ja": "貿易や経済活動を制限する公的な規則や歯止めを意味します。",
+      "example_en": "Yes, they were designed specifically to meet United States export curbs."
+    },
+    {
+      "term": "recipe",
+      "meaning_ja": "製造手順、製造レシピ",
+      "note_ja": "半導体製造において、材料の調合や工程の細かいパラメータ手順を指す業界用語です。",
+      "example_en": "Even Intel must seek official approval to send its own recipes to overseas factories."
+    },
+    {
+      "term": "hurdle",
+      "meaning_ja": "障害、障壁、ハードル",
+      "note_ja": "達成や進行の妨げとなる規制や課題を表す日常表現です。",
+      "example_en": "Global customers building chips on TSMC's upcoming A16 process will face serious regulatory hurdles."
+    },
+    {
+      "term": "on par with",
+      "meaning_ja": "〜と同等の、〜と同じ水準の",
+      "note_ja": "能力、価格、水準などが他と同レベルであることを表す必須フレーズです。",
+      "example_en": "Specifically, they want financial incentives on par with the generous support Tokyo granted to TSMC for its factories in Kumamoto."
+    },
+    {
+      "term": "subsidies",
+      "meaning_ja": "補助金、助成金",
+      "note_ja": "産業育成や工場誘致のために政府が支給する公的資金です。",
+      "example_en": "SK Hynix is actively asking Japanese authorities for substantial government subsidies."
+    },
+    {
+      "term": "watchdog",
+      "meaning_ja": "監視機関、規制当局",
+      "note_ja": "市場の不正や不正競争を見張る独立規制機関を指します。",
+      "example_en": "Turning to Europe, France's competition watchdog penalized Meta 275 million euros."
+    },
+    {
+      "term": "milestone",
+      "meaning_ja": "重要な節目、画期的な出来事",
+      "note_ja": "プロジェクトや歴史の中で重要な前進を示す段階を表します。",
+      "example_en": "Units will reach United States customers starting next week, marking a major milestone for domestic computer manufacturing."
+    },
+    {
+      "term": "adverse event",
+      "meaning_ja": "有害事象、副作用",
+      "note_ja": "医薬品やワクチンの投与後に発生する好ましくない医学的徴候を指す専門用語です。",
+      "example_en": "The goal is to collect vaccine safety data by extracting suspected adverse events directly from electronic health records."
+    },
+    {
+      "term": "interim",
+      "meaning_ja": "暫定的な、中間の",
+      "note_ja": "最終決定や本協定に至るまでの仮の段階を示す言葉です。",
+      "example_en": "Moving to world news, the United States and India have reached an interim trade agreement."
+    },
+    {
+      "term": "subpoena power",
+      "meaning_ja": "証人喚問権、証拠提出命令権",
+      "note_ja": "調査委員会や裁判所が証拠や証言の提出を強制できる法的権限です。",
+      "example_en": "It possesses subpoena power to compel evidence regarding political and military decisions from 2014 through early 2026."
+    }
+  ],
+  "phrase_of_the_day": {
+    "phrase": "on par with",
+    "meaning_ja": "〜と同等で、〜と同じ水準で",
+    "example_en": "Our quarterly sales are on par with our top competitor.",
+    "example_ja": "我が社の四半期売上は主要な競合他社と同水準です。"
+  }
+}
