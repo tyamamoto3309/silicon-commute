@@ -1,0 +1,1168 @@
+{
+  "date": "2026-12-17",
+  "published": "2026-12-17T07:59:47+09:00",
+  "title_en": "SpaceX Custom AI Silicon, Apple's Memory Deal, and Australia Supermarket Attacks",
+  "title_ja": "SpaceXの独自AI半導体開発、Appleの国内調達、豪州インフラサイバー攻撃",
+  "summary_ja": "SpaceXとBroadcomによる独自AI半導体開発や、AppleとMicronの85億ドル規模の米国内メモリー調達契約、Googleの10億ドルFTC和解など最新のテクノロジーニュースを詳しく解説します。デジタルヘルス分野では、米医師会による医療AIサンドボックス指針の策定と州パイロット事業を取り上げます。さらにシリアでの国連平和維持部隊への砲撃、国連事務総長選出の難航、オーストラリアでのインフラサイバー被害など重要な国際ニュースもお届けします。",
+  "duration": 1127.5,
+  "audio": {
+    "file": "2026-12-17.mp3",
+    "bytes": 9020521,
+    "release_tag": "ep-2026-12-17"
+  },
+  "word_count": 2033,
+  "ja_chars": 1307,
+  "hosts": [
+    "Alex",
+    "Mika"
+  ],
+  "models": {
+    "select": "gemini-3.8-flash",
+    "write": "gemini-3.8-flash",
+    "revise": "gemini-3.8-flash",
+    "tts": "gemini-3.8-flash-tts"
+  },
+  "segments": [
+    {
+      "kind": "intro",
+      "heading_en": "Morning Briefing",
+      "heading_ja": "今朝のヘッドライン",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Good morning. It is Thursday, December 17. Welcome to Commute News, where we cover the biggest technology and global developments shaping our world today.",
+          "ja": "おはようございます。12月17日木曜日、Commute Newsへようこそ。世界を形作る最新テクノロジーと国際情勢をお届けします。",
+          "t": 0.0
+        },
+        {
+          "speaker": "Mika",
+          "en": "Good morning, everyone. In tech, SpaceX is developing custom AI chips with Broadcom, and Apple signed an 8.5 billion dollar deal with Micron for American-made memory.",
+          "ja": "おはようございます。テック分野では、SpaceXがBroadcomと独自AIチップを開発し、AppleはMicronと85億ドル規模の米国製メモリー調達契約を結びました。",
+          "t": 10.34
+        },
+        {
+          "speaker": "Alex",
+          "en": "Meanwhile, Google settled with the FTC for one billion dollars, and four states are suing major AI companies over safety concerns.",
+          "ja": "一方、GoogleはFTCと10億ドルで和解し、米4州が安全性への懸念から大手AI企業各社を提訴しました。",
+          "t": 21.38
+        },
+        {
+          "speaker": "Mika",
+          "en": "In digital health, the American Medical Association issued rules for testing AI tools. And in world news, Australia's largest supermarkets are reeling from a massive cyberattack.",
+          "ja": "デジタルヘルスでは米医師会がAIツールの実証ルールを策定しました。そして国際ニュースでは、オーストラリア最大手のスーパーが大規模サイバー攻撃で混乱しています。",
+          "t": 30.34
+        },
+        {
+          "speaker": "Alex",
+          "en": "Let us dive straight into our top technology stories.",
+          "ja": "それでは、本日のトップテックニュースから詳しく見ていきましょう。",
+          "t": 42.07
+        }
+      ],
+      "lang": "en",
+      "t": 0.0
+    },
+    {
+      "kind": "story",
+      "heading_en": "SpaceX Partners With Broadcom on Custom AI Chips",
+      "heading_ja": "SpaceXとBroadcom、自社製AIチップを共同開発へ",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "SpaceX is working with semiconductor designer Broadcom to create its own custom artificial intelligence chips, according to reports from Reuters.",
+          "ja": "Reutersの報道によると、SpaceXは半導体設計大手Broadcomと提携し、独自のカスタムAIチップの開発を進めています。",
+          "t": 46.58
+        },
+        {
+          "speaker": "Mika",
+          "en": "Wait, Alex, why does a rocket and satellite company want to build its own AI silicon?",
+          "ja": "少し待ってください、Alex。ロケットや衛星を手がける企業が、なぜ独自のAI半導体を自作したいのでしょうか？",
+          "t": 56.4
+        },
+        {
+          "speaker": "Alex",
+          "en": "SpaceX operates thousands of Starlink internet satellites and manages complex rocket telemetry. All of those systems require massive computational power. Right now, almost the entire tech industry depends on Nvidia for cutting-edge AI processors. Those chips are extremely expensive and hard to buy in large volumes.",
+          "ja": "SpaceXは数千基のStarlink衛星を運用し、複雑なロケット遠隔測定データを処理しています。これらのシステムは膨大な計算能力を必要とします。現在、IT業界のほぼ全体が最先端AIプロセッサをNVIDIAに頼っていますが、それらは極めて高価で大量確保が困難です。",
+          "t": 62.76
+        },
+        {
+          "speaker": "Mika",
+          "en": "Will SpaceX manufacture these processors in Elon Musk's planned Texas factory?",
+          "ja": "SpaceXはこれらのプロセッサを、イーロン・マスク氏が計画しているテキサス工場で製造するのですか？",
+          "t": 82.47
+        },
+        {
+          "speaker": "Alex",
+          "en": "No. Sources confirm that SpaceX will outsource the actual fabrication to TSMC in Taiwan. The target production timeline could begin as early as mid-2028, though chip design finalization may stretch into 2029.",
+          "ja": "いいえ。関係筋によると、SpaceXは実際の製造を台湾のTSMCに委託する方針です。生産開始の目標時期は早ければ2028年半ばですが、チップ設計の最終確定は2029年にずれ込む可能性があります。",
+          "t": 88.42
+        },
+        {
+          "speaker": "Mika",
+          "en": "Has Broadcom helped other major technology companies design custom silicon like this before?",
+          "ja": "Broadcomはこれまでにも、他の大手テック企業のためにこのような特注半導体を設計した実績があるのですか？",
+          "t": 101.88
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. Broadcom is famous for helping Google design its custom TPU processors. Broadcom specializes in application-specific chips, known as ASICs. This partnership gives SpaceX a reliable alternative to Nvidia while keeping design control in-house.",
+          "ja": "はい。BroadcomはGoogleの特注プロセッサ「TPU」の共同設計で有名です。ASICと呼ばれる特定用途向けチップを専門としています。この提携により、SpaceXは設計の主導権を握りつつ、NVIDIAの有力な代替手段を確保できます。",
+          "t": 108.65
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, SpaceX is teaming up with Broadcom and TSMC to build custom AI processors and break free from Nvidia's high prices.",
+          "ja": "要するに、SpaceXはBroadcomやTSMCと組み、独自AIプロセッサを開発してNVIDIAの高額な半導体への依存から脱却しようとしているのですね。",
+          "t": 124.31
+        }
+      ],
+      "lang": "en",
+      "t": 46.58
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "日本語でおさらいします。SpaceXがBroadcomと共同で独自のAIプロセッサを開発していることが明らかになりました。製造は台湾TSMCに委託し、2028年半ばから2029年の量産を目指します。Starlink衛星やロケットの膨大なデータ処理を自前の半導体で支え、高価格で品薄なNVIDIA製チップへの依存を減らす狙いがあります。",
+          "en": "",
+          "lang": "ja",
+          "t": 133.21
+        }
+      ],
+      "t": 133.21
+    },
+    {
+      "kind": "story",
+      "heading_en": "Apple and Micron Sign Strategic $8.5 Billion Deal",
+      "heading_ja": "AppleとMicron、米国内製造メモリーで85億ドルの戦略契約",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Apple and Micron Technology have signed major strategic agreements worth approximately 8.5 billion dollars for American-made memory chips.",
+          "ja": "AppleとMicron Technologyは、米国製メモリーチップの調達に関して、総額約85億ドル規模の戦略的合意を発表しました。",
+          "t": 161.16
+        },
+        {
+          "speaker": "Mika",
+          "en": "8.5 billion dollars is a massive commitment. Where will Micron produce these memory chips?",
+          "ja": "85億ドルとは莫大な投資額ですね。Micronはこれらのメモリーチップをどこで製造するのですか？",
+          "t": 170.57
+        },
+        {
+          "speaker": "Alex",
+          "en": "They will be manufactured at Micron's Fab 6 facility in Manassas, Virginia. To fulfill this contract, Micron plans to invest over one billion dollars to expand production capacity there. That brings Micron's total Virginia investment past 3.5 billion dollars and supports over 3,100 manufacturing and local jobs.",
+          "ja": "バージニア州マナサスにあるMicronのFab 6工場で製造されます。この契約に応えるため、Micronは同工場に10億ドル超を追加投資して増産体制を整えます。これにより同州での累計投資額は35億ドルを超え、3100人以上の雇用を支えることになります。",
+          "t": 177.2
+        },
+        {
+          "speaker": "Mika",
+          "en": "What kind of memory chips are they, and how will Apple use them in its devices?",
+          "ja": "どのような種類のメモリーチップで、Appleはそれを自社端末でどう活用するのでしょうか？",
+          "t": 196.65
+        },
+        {
+          "speaker": "Alex",
+          "en": "The deal covers custom low-power DRAM known as LPDDR5X. Apple will integrate this memory directly into its upcoming in-house 5G cellular modems. Production is scheduled to begin in 2028 and continue beyond 2030.",
+          "ja": "対象はLPDDR5Xと呼ばれる特注の低消費電力DRAMです。Appleは2028年から自社開発の5Gセルラーモデムにこれを直接組み込み、2030年以降も調達を続ける計画です。",
+          "t": 202.65
+        },
+        {
+          "speaker": "Mika",
+          "en": "Is this memory chip considered the very latest semiconductor technology?",
+          "ja": "このメモリーチップは最先端の半導体技術で作られるのですか？",
+          "t": 216.27
+        },
+        {
+          "speaker": "Alex",
+          "en": "The chips will use Micron's 1-alpha manufacturing process. That process is a couple generations behind Micron's newest node, but it is proven, reliable, and advanced enough for cellular modems. Crucially, it marks the first time LPDDR5X will be manufactured domestically in the United States.",
+          "ja": "チップはMicronの1-alphaプロセスで製造されます。最先端より2世代前の技術ですが、実績があり安定しており、モデム用としては十分な性能を持ちます。重要なのは、LPDDR5Xが米国内で製造される初の事例になる点です。",
+          "t": 221.86
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Apple is spending 8.5 billion dollars to onshore modem memory production in Virginia under its 600 billion dollar American investment plan.",
+          "ja": "要するに、Appleは6000億ドルの国内投資計画に基づき、モデム用メモリーの米国内生産を確保するために85億ドルを投じるわけですね。",
+          "t": 240.16
+        }
+      ],
+      "lang": "en",
+      "t": 161.16
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "AppleとMicronが約85億ドルの長期供給契約を締結しました。バージニア州マナサス工場で生産される低消費電力メモリーLPDDR5Xを、Appleの自社製5Gモデムに2028年から採用します。米国内でのLPDDR5X製造は今回が初となり、Appleはサプライチェーンの国内回帰を大きく前進させました。",
+          "en": "",
+          "lang": "ja",
+          "t": 250.43
+        }
+      ],
+      "t": 250.43
+    },
+    {
+      "kind": "story",
+      "heading_en": "Google Agrees to $1 Billion FTC Settlement Over School AI",
+      "heading_ja": "Google、学校向けAI機能巡りFTCと10億ドルで和解",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Google has agreed to pay a record one billion dollar penalty to settle federal charges brought by the Federal Trade Commission.",
+          "ja": "Googleは、米連邦取引委員会（FTC）による提訴を受け、過去最高額となる10億ドルの制裁金を支払って和解することに合意しました。",
+          "t": 275.55
+        },
+        {
+          "speaker": "Mika",
+          "en": "What exactly did the FTC accuse Google of doing wrong in schools?",
+          "ja": "FTCはGoogleが学校現場で具体的にどのような不正を行ったと主張したのですか？",
+          "t": 284.32
+        },
+        {
+          "speaker": "Alex",
+          "en": "Regulators alleged that Google violated the Children's Online Privacy Protection Act, or COPPA. Google rolled out AI features, including its Gemini chatbot and AI Overviews, to student accounts under age 13 without obtaining verifiable parental consent.",
+          "ja": "規制当局は、Googleが児童オンラインプライバシー保護法（COPPA）に違反したと主張しました。Googleは保護者の事前同意を得ることなく、Geminiチャットボットや検索のAI OverviewsなどのAI機能を13歳未満の生徒アカウントに展開していました。",
+          "t": 289.52
+        },
+        {
+          "speaker": "Mika",
+          "en": "What changes must Google make to its education search products now?",
+          "ja": "今後、Googleは教育向け検索製品においてどのような変更を行わなければならないのですか？",
+          "t": 305.56
+        },
+        {
+          "speaker": "Alex",
+          "en": "Under the settlement, K-12 school administrators globally can choose a version of Search that completely disables AI Overviews, AI Mode, and Lens. Students will still have full access to standard tabs like Web, Images, Videos, News, and Books. Parents will get identical controls at home via Family Link.",
+          "ja": "和解案に基づき、世界中の初等中等学校の管理者は、AI OverviewsやAI Mode、Lensを完全に無効化した検索を選択できるようになります。生徒はウェブ、画像、動画、ニュース、書籍などの標準タブを引き続き利用でき、保護者もFamily Link経由で同様の設定が可能です。",
+          "t": 310.87
+        },
+        {
+          "speaker": "Mika",
+          "en": "Did Google not previously claim that AI could never be separated from Search?",
+          "ja": "Googleは以前、AIを検索から切り離すことはできないと主張していませんでしたか？",
+          "t": 329.85
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. Last month, Google warned that schools disabling AI features would lose access to Google Search entirely. That sparked fierce parent lawsuits and regulatory outrage, forcing Google to make a total policy reversal.",
+          "ja": "その通りです。先月Googleは、AI機能をオフにした学校は検索サービス全体が使えなくなると警告していました。これが保護者による集団訴訟や当局の反発を招き、方針の完全撤回に追い込まれました。",
+          "t": 335.74
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Google is paying one billion dollars and giving schools the freedom to opt out of AI-powered search results.",
+          "ja": "要するに、Googleは10億ドルの制裁金を支払い、学校がAI検索機能をオフにできる選択権を認めたのですね。",
+          "t": 349.76
+        }
+      ],
+      "lang": "en",
+      "t": 275.55
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "Googleは保護者の同意なく児童アカウントにGeminiなどのAI機能を導入したとして、米FTCに過去最高の10億ドルを支払うことで和解しました。学校や保護者がAI要約やAIモードを無効にし、従来の標準検索のみを選べる設定を世界的に提供します。AI強制導入への反発を受けた方針転換となります。",
+          "en": "",
+          "lang": "ja",
+          "t": 358.69
+        }
+      ],
+      "t": 358.69
+    },
+    {
+      "kind": "story",
+      "heading_en": "State Attorneys General Sue Frontier AI Labs",
+      "heading_ja": "米4州の司法長官、大手AI各社を過失と公害法で提訴",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "A bipartisan coalition of state attorneys general from New Mexico, Rhode Island, Kentucky, and New Hampshire has filed a federal lawsuit against leading artificial intelligence laboratories.",
+          "ja": "ニューメキシコ、ロードアイランド、ケンタッキー、ニューハンプシャーの米4州の超党派司法長官グループが、主要AI各社を相手取って連邦裁判所に訴訟を起こしました。",
+          "t": 384.62
+        },
+        {
+          "speaker": "Mika",
+          "en": "Which tech companies are named as defendants in this legal action?",
+          "ja": "この法的措置で被告として名指しされているのはどのテック企業ですか？",
+          "t": 397.83
+        },
+        {
+          "speaker": "Alex",
+          "en": "The lawsuit targets nine major firms, including OpenAI, Alphabet, Anthropic, Meta, and SpaceX, alongside Chinese AI labs such as Alibaba, DeepSeek, and Moonshot AI. The states are asking a federal judge for an injunction to halt the development and release of high-risk frontier AI until safety is independently verified.",
+          "ja": "対象はOpenAI、Alphabet、Anthropic、Meta、SpaceXに加え、Alibaba、DeepSeek、Moonshot AIなどの中国企業を含む計9社です。各州は安全性が第三者によって検証されるまで、高リスクな最先端AIの開発および公開を差し止める命令を連邦裁判所に求めています。",
+          "t": 403.43
+        },
+        {
+          "speaker": "Mika",
+          "en": "Congress has not passed a federal AI safety law, so what legal grounds are the states using?",
+          "ja": "連邦議会は包括的なAI安全法を成立させていませんが、州側はどのような法的根拠を用いているのですか？",
+          "t": 424.69
+        },
+        {
+          "speaker": "Alex",
+          "en": "They are relying on traditional common-law doctrines, including negligence, public nuisance, and abnormally dangerous activities. New Mexico Attorney General Raúl Torrez stated that courts do not wait for bridges to collapse or explosives to detonate before demanding safety, and frontier AI should be treated with the same common-sense restraint.",
+          "ja": "各州は過失責任、公害法、異常危険行為の法理といった伝統的なコモン・ロー（慣習法）に依拠しています。ニューメキシコ州のRaúl Torrez司法長官は、裁判所は橋の崩落や爆薬の爆発を待ってから安全を求めるわけではないとし、最先端AIにも同様の常識的規制を適用すべきだと述べました。",
+          "t": 431.88
+        },
+        {
+          "speaker": "Mika",
+          "en": "What specific safety failures do the attorneys general point to in their complaint?",
+          "ja": "司法長官らは訴状の中で、具体的にどのような安全管理の不備を指摘しているのですか？",
+          "t": 454.75
+        },
+        {
+          "speaker": "Alex",
+          "en": "They accuse tech companies of rushing testing and automating research without sufficient human oversight. The complaint highlights that Meta employed only five safety researchers and SpaceXAI had just two or three. The lawsuit asks courts to mandate that ten percent of computing power be dedicated strictly to safety evaluations.",
+          "ja": "企業側が安全テストを拙速に進め、十分な人間の監視なしにAI研究を自動化していると批判しています。訴状では、Metaの安全性担当者がわずか5名、SpaceXAIでは2〜3名に過ぎなかったと指摘されています。裁判所に対し、計算能力の10%を安全性評価に義務付けるよう求めています。",
+          "t": 461.39
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, four states are invoking historic nuisance and negligence laws to halt high-risk AI models until independent safety checks are complete.",
+          "ja": "要するに、米4州が歴史ある過失責任法や公害法を活用し、第三者による安全確認が済むまで高リスクAIの開発を止めようとしているのですね。",
+          "t": 483.2
+        }
+      ],
+      "lang": "en",
+      "t": 384.62
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "米4州の司法長官が、OpenAIやGoogle、Meta、DeepSeekなど国内外のAI企業9社を連邦地裁に提訴しました。議会の新法制定を待たず、既存の過失責任や公害法理、異常危険行為の概念を適用し、安全性が客観的に証明されるまで高リスクAIの開発・公開を停止するよう求めています。",
+          "en": "",
+          "lang": "ja",
+          "t": 493.96
+        }
+      ],
+      "t": 493.96
+    },
+    {
+      "kind": "story",
+      "heading_en": "Tesla Applies for Driverless Testing Permit in California",
+      "heading_ja": "Tesla、カリフォルニア州で無人自動運転の走行許可を申請",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Tesla has officially applied for a driverless testing permit in California, the state Department of Motor Vehicles confirmed on Wednesday.",
+          "ja": "カリフォルニア州車両管理局（DMV）は水曜日、Teslaが車内無人での自動運転走行試験許可を正式に申請したことを確認しました。",
+          "t": 519.51
+        },
+        {
+          "speaker": "Mika",
+          "en": "Does this permit mean Tesla can finally remove human safety monitors from its test cars?",
+          "ja": "この許可が下りれば、Teslaはテスト車両から安全監視員を完全に降ろすことができるのですか？",
+          "t": 528.82
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. Tesla currently holds a permit that requires a licensed human safety driver behind the wheel at all times. If approved, this driverless testing permit will allow Tesla vehicles to operate on California public roads with completely empty driver seats.",
+          "ja": "はい。Teslaが現在保有している許可では、運転席に免許を持つ安全運転手の同乗が常時義務付けられています。無人試験許可が認可されれば、運転席が完全に無人の状態で公道を走行できるようになります。",
+          "t": 535.28
+        },
+        {
+          "speaker": "Mika",
+          "en": "Can Tesla launch a commercial, paying robotaxi service once it receives this testing permit?",
+          "ja": "この試験許可を取得すれば、Teslaはすぐに有料のロボタクシー事業を開始できるのでしょうか？",
+          "t": 551.27
+        },
+        {
+          "speaker": "Alex",
+          "en": "No, not yet. California requires a lengthy multi-step regulatory process. First, Tesla needs this driverless testing permit. After proving safety, it must secure a commercial deployment permit from the DMV, and then obtain a separate ride-hailing permit from the California Public Utilities Commission.",
+          "ja": "いいえ、まだできません。カリフォルニア州には厳格な多段階の規制手続きがあります。まず今回の無人試験許可を取得し、安全性を証明した上でDMVから商業展開許可を取得し、さらに州公益事業委員会から配車運行許可を得る必要があります。",
+          "t": 557.95
+        },
+        {
+          "speaker": "Mika",
+          "en": "How many other autonomous vehicle companies already have permission to test without drivers in California?",
+          "ja": "カリフォルニア州ですでに無人試験許可を取得している自動運転企業はどのくらいあるのですか？",
+          "t": 576.63
+        },
+        {
+          "speaker": "Alex",
+          "en": "Only six companies currently hold California driverless testing permits, including Alphabet's Waymo, Zoox, and Nuro. Waymo already operates commercial driverless robotaxis in San Francisco and Los Angeles, while Tesla has only conducted testing with safety drivers so far.",
+          "ja": "現在カリフォルニア州で無人試験許可を持つのは、Alphabet傘下のWaymo、Zoox、Nuroなどわずか6社です。Waymoはすでにサンフランシスコやロサンゼルスで商業ロボタクシーを運行しており、Teslaはこれまで監視員同乗の試験にとどまっていました。",
+          "t": 584.11
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Tesla is taking the necessary regulatory steps in California to catch up with rivals like Waymo in commercial robotaxis.",
+          "ja": "要するに、Teslaは商業ロボタクシーで先行するWaymoなどのライバルに追いつくため、カリフォルニア州で必要な規制手続きを進めているわけですね。",
+          "t": 601.08
+        }
+      ],
+      "lang": "en",
+      "t": 519.51
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "Teslaがカリフォルニア州DMVに対し、安全監視員が同乗しない完全無人での自動運転テスト許可を申請しました。認可されれば車内無人での公道走行が可能になります。ただし有料の商業ロボタクシー運行にはさらに追加の事業許可が必要で、先行するWaymoなどを追う本格的な規制対応が始まります。",
+          "en": "",
+          "lang": "ja",
+          "t": 610.16
+        }
+      ],
+      "t": 610.16
+    },
+    {
+      "kind": "health",
+      "heading_en": "AMA Sets Rules for Healthcare AI Regulatory Sandboxes",
+      "heading_ja": "米医師会、医療AIサンドボックスの運用指針を策定",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now for our digital health segment. The American Medical Association, or AMA, has issued nationwide guidance outlining core standards for state healthcare AI regulatory sandboxes.",
+          "ja": "続いてデジタルヘルスのニュースです。米医師会（AMA）は、州レベルで導入される医療AI規制サンドボックスの基本基準を定めた全国指針を発表しました。",
+          "t": 633.49
+        },
+        {
+          "speaker": "Mika",
+          "en": "Alex, how do these healthcare AI regulatory sandboxes actually work in practice?",
+          "ja": "Alex、こうした医療AIの規制サンドボックスは、実際にはどのように機能しているのですか？",
+          "t": 645.14
+        },
+        {
+          "speaker": "Alex",
+          "en": "A regulatory sandbox provides a temporary, controlled environment where approved technology startups can test clinical AI tools on real patients under state oversight, without immediately facing every standard healthcare regulation.",
+          "ja": "規制サンドボックスとは、承認されたスタートアップが州の監視の下、すべての通常規制を即座に受けることなく、実際の患者を対象に臨床AIツールを試験できる一時的な実証特区です。",
+          "t": 651.14
+        },
+        {
+          "speaker": "Mika",
+          "en": "Which states are experimenting with this model right now?",
+          "ja": "現在、どの州がこのサンドボックスモデルを導入しているのですか？",
+          "t": 665.82
+        },
+        {
+          "speaker": "Alex",
+          "en": "Seven states have enacted sandbox laws, including Utah, Texas, and Arizona. In Utah, startup Doctronic just renewed its pilot agreement for another 12 months. Doctronic uses AI to automate prescription renewals for 191 chronic medications, treating conditions like hypertension, diabetes, and asthma.",
+          "ja": "ユタ、テキサス、アリゾナなど7つの州が関連法を制定しています。ユタ州ではスタートアップのDoctronicが実証協定を12カ月間延長しました。同社は高血圧や糖尿病、喘息など慢性疾患の191種類の薬剤を対象にAIによる処方箋更新を行っています。",
+          "t": 670.5
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is the American Medical Association stepping in with national guidance now?",
+          "ja": "なぜ米医師会は今このタイミングで全国的な指針を出したのでしょうか？",
+          "t": 689.07
+        },
+        {
+          "speaker": "Alex",
+          "en": "Doctors want to make sure patient safety is never sacrificed for tech innovation. Former AMA President Dr. Bobby Mukkamala stressed that sandboxes must never waive core clinical safety rules, nor should they shield tech companies from medical liability. Utah is responding by adding independent third-party physician evaluators to review Doctronic's data.",
+          "ja": "医師たちは技術革新のために患者の安全が犠牲にならないよう求めています。前AMA会長のボビー・ムッカマラ医師は、サンドボックスであっても臨床安全基準を免除したり、企業の医療過失責任を免責したりしてはならないと強調しました。ユタ州もこれを受け、独立した第三者の医師評価者を導入しています。",
+          "t": 695.01
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, doctors are demanding strict safety standards and legal liability so medical AI sandboxes produce credible clinical evidence.",
+          "ja": "要するに、医療界は医療AIサンドボックスが確かな臨床証拠を生み出せるよう、厳格な安全基準と法的責任の明確化を求めているのですね。",
+          "t": 716.71
+        }
+      ],
+      "lang": "en",
+      "t": 633.49
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "health",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "米医師会（AMA）は、7州で広がる医療AI規制サンドボックスに関する全国指針を発表しました。ユタ州でDoctronicによる慢性疾患処方箋のAI更新テストが延長される中、患者の安全基準の維持や過失責任の免責防止、独立した第三者評価の導入を強く促しています。",
+          "en": "",
+          "lang": "ja",
+          "t": 726.53
+        }
+      ],
+      "t": 726.53
+    },
+    {
+      "kind": "world",
+      "heading_en": "Israeli Artillery Strike Kills UN Peacekeepers in Syria",
+      "heading_ja": "イスラエル軍の砲撃でシリア駐留の国連平和維持要員4名が死亡",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Turning to international affairs. An Israeli artillery shell struck a United Nations peacekeeping facility in southern Syria on Wednesday, killing four peacekeepers from Nepal.",
+          "ja": "続いて国際ニュースです。水曜日、シリア南部でイスラエル軍の砲弾が国連平和維持部隊の施設に着弾し、ネパール人の平和維持要員4名が死亡しました。",
+          "t": 748.49
+        },
+        {
+          "speaker": "Mika",
+          "en": "Where did this deadly incident occur, and what was the Israeli military doing in that area?",
+          "ja": "この悲惨な事件はどこで発生し、イスラエル軍はその地域で何をしていたのですか？",
+          "t": 760.39
+        },
+        {
+          "speaker": "Alex",
+          "en": "The shell hit a post belonging to UNDOF, the UN observer force stationed in the Golan Heights buffer zone near Mount Hermon. The Israel Defense Forces said the strike was inadvertent. An artillery battery fired a shell during training exercises, but it deviated from its target and hit the UN post directly.",
+          "ja": "砲弾はヘルモン山近くのゴラン高原緩衝地帯に駐留する国連兵力引き離し監視部隊（UNDOF）の拠点を直撃しました。イスラエル国防軍は偶発的な誤射だったと説明しています。軍事演習中に発射された砲弾が目標を外れ、国連施設に着弾したとのことです。",
+          "t": 767.27
+        },
+        {
+          "speaker": "Mika",
+          "en": "How have the United Nations and Nepal responded to the fatal strike?",
+          "ja": "国連やネパール政府はこの致命的な砲撃にどう反応していますか？",
+          "t": 786.94
+        },
+        {
+          "speaker": "Alex",
+          "en": "Nepal's foreign ministry strongly condemned the attack as a heinous act and a grave violation of international law. UN Peacekeeping Chief Jean-Pierre Lacroix called it a deeply saddening day for peacekeepers. Newly sworn-in Israeli Prime Minister Gadi Eisenkot expressed deep regret and ordered an immediate military investigation.",
+          "ja": "ネパール外務省は凶悪な攻撃であり国際法の重大な違反だと強く非難しました。国連平和維持活動を率いるラクロワ事務次長は深い悲哀を表明しました。就任したばかりのイスラエルのアイゼンコット首相は深い遺憾の意を示し、即時調査を命じました。",
+          "t": 792.45
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, a stray Israeli artillery shell killed four UN peacekeepers in southern Syria, sparking fierce international condemnation.",
+          "ja": "要するに、イスラエル軍の外れた砲弾がシリア南部の国連平和維持要員4名を死亡させ、激しい国際的非難を呼んでいるのですね。",
+          "t": 813.54
+        }
+      ],
+      "lang": "en",
+      "t": 748.49
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "シリア南部のゴラン高原で、イスラエル軍の演習砲弾が国連兵力引き離し監視部隊（UNDOF）の施設に着弾し、ネパール人要員4名が死亡しました。イスラエル軍は誤射として調査を開始しましたが、ネパール政府や国連は強く抗議しており、新政権発足直後の軍事行動に批判が集まっています。",
+          "en": "",
+          "lang": "ja",
+          "t": 823.07
+        }
+      ],
+      "t": 823.07
+    },
+    {
+      "kind": "world",
+      "heading_en": "UN Deadlock Points to Interim Caretaker Leader",
+      "heading_ja": "国連安保理が次期事務総長選考で膠着、臨時職の任命が濃厚に",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "The United Nations Security Council remains completely deadlocked over choosing a successor to Secretary-General António Guterres before his term expires on December 31.",
+          "ja": "国連安全保障理事会は、12月31日に任期満了を迎えるアントニオ・グテーレス事務総長の後任選出を巡り、完全な膠着状態に陥っています。",
+          "t": 846.15
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why are the world's most powerful nations unable to agree on a new leader?",
+          "ja": "なぜ大国各社は新たなトップの選出で合意できないのですか？",
+          "t": 857.64
+        },
+        {
+          "speaker": "Alex",
+          "en": "In informal straw polls, none of the candidates could reach the required threshold of nine votes without a veto from permanent members. The United Kingdom blocked former UAE minister Lana Nusseibeh over allegations regarding Sudan's civil war, while the United States and Russia blocked Costa Rica's Rebeca Grynspan.",
+          "ja": "非公式の予備投票において、常任理事国の拒否権なしで必要となる9票の基準に達した候補者が一人もいないためです。英国はスーダン内戦を巡る疑惑を理由にUAEのヌセイベ元大臣を拒否し、米国とロシアはコスタリカのグリンスパン氏を阻止しました。",
+          "t": 863.51
+        },
+        {
+          "speaker": "Mika",
+          "en": "What will happen if the Security Council fails to choose a candidate before January first?",
+          "ja": "もし1月1日までに安保理が候補者を一本化できなかった場合、どうなるのですか？",
+          "t": 883.71
+        },
+        {
+          "speaker": "Alex",
+          "en": "The UN will almost certainly appoint an interim caretaker Secretary-General. This will mark only the second time in UN history that a temporary caretaker has been needed, following the 1961 plane crash that killed Dag Hammarskjöld. Guterres urged that any caretaker period be kept as brief as possible.",
+          "ja": "国連はほぼ確実に暫定的な臨時事務総長を任命することになります。臨時職の設置は、1961年にダグ・ハマーショルド事務総長が飛行機事故で急死して以来、国連史上わずか2度目となります。グテーレス氏は臨時期間を可能な限り短くするよう呼びかけています。",
+          "t": 890.52
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, big-power vetoes have paralyzed the Secretary-General selection, leaving the UN facing a historic leadership vacuum.",
+          "ja": "要するに、常任理事国の拒否権行使によって後任選考が麻痺し、国連は歴史的な指導力空白に直面しているわけですね。",
+          "t": 909.9
+        }
+      ],
+      "lang": "en",
+      "t": 846.15
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "年末に退任するグテーレス事務総長の後任を巡り、国連安保理の常任理事国が対立して選出が暗礁に乗り上げています。米英露などの拒否権行使により合意ができず、1961年のハマーショルド事故死以来となる暫定的な臨時事務総長の任命が濃厚となっています。",
+          "en": "",
+          "lang": "ja",
+          "t": 919.53
+        }
+      ],
+      "t": 919.53
+    },
+    {
+      "kind": "world",
+      "heading_en": "Massive Cyberattack Wave Strikes Australian Supermarkets",
+      "heading_ja": "豪州で大規模サイバー攻撃、大手スーパーの物流網が麻痺",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "A massive wave of cyberattacks has hit more than 30 Australian organizations and government departments, bringing serious disruption to retail giant Woolworths.",
+          "ja": "大規模なサイバー攻撃の波がオーストラリアの30以上の企業や政府機関を襲い、小売大手Woolworthsの業務に深刻な混乱をもたらしています。",
+          "t": 940.63
+        },
+        {
+          "speaker": "Mika",
+          "en": "How severely has this cyberattack affected grocery shopping for ordinary Australians?",
+          "ja": "このサイバー攻撃は、オーストラリアの一般市民の買い物にどれほど深刻な影響を与えていますか？",
+          "t": 951.81
+        },
+        {
+          "speaker": "Alex",
+          "en": "The impact has been severe. Woolworths announced that its online shopping services, websites, and apps will remain shut down until early 2027. The attack disrupted warehouse dispatch and refrigeration systems, leaving shelves stripped of meat, milk, and fresh produce in cities like Sydney and Melbourne.",
+          "ja": "影響は甚大です。Woolworthsはオンライン通販サイトやアプリを2027年初頭まで停止すると発表しました。攻撃により倉庫の出荷管理や冷蔵システムが障害を受け、シドニーやメルボルンなどの都市で精肉や牛乳、生鮮食品の棚が空になっています。",
+          "t": 958.46
+        },
+        {
+          "speaker": "Mika",
+          "en": "Is the Australian government advising citizens to stockpile food and essentials at home?",
+          "ja": "オーストラリア政府は市民に対し、家庭で食料や必需品を備蓄するよう勧めているのですか？",
+          "t": 978.35
+        },
+        {
+          "speaker": "Alex",
+          "en": "No. Australian Industry Minister Tim Ayres urged citizens to shop normally and treat store employees with kindness, rejecting UK-style stockpiling advice. Woolworths confirmed that lost sales already reached roughly 116 million US dollars in just five days.",
+          "ja": "いいえ。豪産業相のティム・エアーズ氏は市民に普段通りの買い物を呼びかけ、店員への配慮を求め、英国のような備蓄要請を否定しました。Woolworthsはわずか5日間で約1億1600万米ドルの売上損失が発生したと確認しています。",
+          "t": 985.18
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, criminal cyberattacks have crippled Australia's biggest grocery supply chain, shutting down online orders into next year.",
+          "ja": "要するに、犯罪的なサイバー攻撃によってオーストラリア最大の食品供給網が麻痺し、オンライン注文が来年まで停止する事態になっているのですね。",
+          "t": 1002.23
+        }
+      ],
+      "lang": "en",
+      "t": 940.63
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "オーストラリアで30以上の企業や公的機関を狙ったサイバー攻撃が相次ぎ、最大手スーパーWoolworthsのオンライン業務が2027年まで停止に追い込まれました。物流麻痺により大都市で生鮮食品の欠品が生じ、数日で1億1600万ドルの減収となるなど市民生活に大きな影を落としています。",
+          "en": "",
+          "lang": "ja",
+          "t": 1011.9
+        }
+      ],
+      "t": 1011.9
+    },
+    {
+      "kind": "ceo_watch",
+      "heading_en": "CEO Watch",
+      "heading_ja": "CEO動向",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In executive leadership today, Apple CEO John Ternus celebrated their new domestic semiconductor agreements, stating: \"Apple is committed to building an end-to-end silicon supply chain in America, as part of our 600 billion dollar U.S. commitment.\"",
+          "ja": "本日の経営者の発言です。AppleのCEOであるJohn Ternus氏は新たな国内半導体契約を称え、「Appleは6000億ドルの国内投資計画の一環として、米国内で完結する半導体サプライチェーンの構築に尽力します」と述べました。",
+          "t": 1036.26
+        },
+        {
+          "speaker": "Mika",
+          "en": "And Woolworths Group CEO Amanda Bardwell addressed the crippling cyberattack in Australia, explaining: \"Modern supermarkets rely on deeply interconnected systems, which means recovering from a criminal cyberattack requires care and takes time. Our online services will not be restored until the new year.\"",
+          "ja": "また、Woolworths GroupのCEOであるAmanda Bardwell氏は豪州のサイバー障害について「現代のスーパーは極めて密接に接続されたシステムに依存しており、犯罪的サイバー攻撃からの復旧には慎重さと時間が必要です。当社のオンラインサービスは新年まで再開できません」と説明しました。",
+          "t": 1052.76
+        }
+      ],
+      "lang": "en",
+      "t": 1036.26
+    },
+    {
+      "kind": "phrase",
+      "heading_en": "Phrase of the Day",
+      "heading_ja": "本日のキーフレーズ",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "en": "Today's phrase of the day is 'opt out'. To opt out means to choose not to participate in an activity, program, or service.",
+          "ja": "本日のキーフレーズは「opt out（オプトアウト）」です。ある活動やプログラム、サービスに参加しない、または利用停止を選択するという意味です。",
+          "t": 1073.16
+        },
+        {
+          "speaker": "Alex",
+          "en": "We saw this phrase in our tech coverage today when Google agreed to let schools opt out of AI Overviews in Search. Administrators can actively choose standard web search instead of mandatory artificial intelligence answers.",
+          "ja": "本日のテックニュースで、Googleが学校に対して検索のAI Overviewsのオプトアウト（利用停止）を認めた場面で登場しました。管理者は必須のAI回答の代わりに、従来のウェブ検索を明示的に選択できます。",
+          "t": 1081.27
+        },
+        {
+          "speaker": "Mika",
+          "en": "That is right. For example: \"Customers can opt out of promotional emails in their account settings.\"",
+          "ja": "その通りです。例えば、「利用者はアカウント設定から宣伝メールの配信を停止（オプトアウト）できます」というように使います。",
+          "t": 1094.96
+        }
+      ],
+      "lang": "en",
+      "t": 1073.16
+    },
+    {
+      "kind": "outro",
+      "heading_en": "Wrap Up",
+      "heading_ja": "エンディング",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "From custom chips and memory supply chains to global cyber resilience, modern technology and critical infrastructure remain deeply interconnected. That brings us to the end of today's commute report.",
+          "ja": "カスタム半導体やメモリー調達網から国際的なサイバー耐性まで、現代技術と重要インフラは深く結びついています。本日の通勤ニュースは以上となります。",
+          "t": 1101.86
+        },
+        {
+          "speaker": "Mika",
+          "en": "Thank you for listening to Commute News. Stay safe, stay informed, and have a wonderful day ahead.",
+          "ja": "Commute Newsをお聴きいただきありがとうございました。安全に気をつけて、充実した一日をお過ごしください。",
+          "t": 1114.22
+        }
+      ],
+      "lang": "en",
+      "t": 1101.86
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "outro",
+      "heading_en": "Japanese",
+      "heading_ja": "日本語",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "以上、Commute Newsでした。本日も元気にいってらっしゃい。",
+          "en": "",
+          "lang": "ja",
+          "t": 1121.0
+        }
+      ],
+      "t": 1121.0
+    }
+  ],
+  "stories": [
+    {
+      "title_en": "SpaceX Partners With Broadcom to Develop Custom In-House AI Processors",
+      "title_ja": "SpaceXとBroadcom、自社製AIチップを共同開発へ",
+      "summary_ja": "SpaceXが半導体大手Broadcomと組み、独自のカスタムAIプロセッサの開発を進めていることが明らかになりました。製造は台湾のTSMCが担い、2028年半ばから2029年の量産を目指しています。高価なNVIDIA製半導体への依存を低減し、衛星通信やロケット制御の自社計算基盤を強化する戦略です。",
+      "why_ja": "巨大テック企業による半導体内製化の加速は、NVIDIAの寡占市場に対する構造的な対抗策であり、日本の半導体素材・部材産業にも大きなサプライチェーン再編の影響を及ぼします。",
+      "section": "tech",
+      "topic_key": "spacex-broadcom-custom-ai-chips",
+      "companies": [
+        "SpaceX",
+        "Broadcom",
+        "Nvidia",
+        "TSMC"
+      ],
+      "sources": [
+        {
+          "publisher": "Barron's",
+          "title": "SpaceX Is Developing AI Chips With Broadcom, Report Says. The Risk for Nvidia.",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNVlvcUNoaTI4dU5hSVVQaG5YZTgzMm9Gd0RESW9fRGF4ZTVoY0FwNDlEbEhpMlFZSDVyQjhYRlNUdEhMa3BUTElLMkJtckI5WDM1M2JnZ1o2RHE2S0Q2R1g1VTdnNGp3b3B0NFhvMnNURGJkY1RqWDlrQ3BaZExUOHZPVTM?oc=5"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5"
+        },
+        {
+          "publisher": "The Information",
+          "title": "SpaceX is Working on an Nvidia Alternative with Broadcom",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVHZWWGw1Q2FXQ3hVUnd1QUw5OEF1ZjlZMFhMdFdBeGMyQnFaMlduVEpXY2pBR3A2NXdfSVpNS0cxa2tCeFNtS2ZJY1JNMnNTN2JNNGsxVGJBWUpOWU5Ud2ZjSE8xMVc0RlF0UXIxd1Brd3ZPazVKNS1mQkM3U29PeFRsY01iN0l0eTln?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Apple and Micron Sign Strategic $8.5 Billion Deal for US-Made Memory",
+      "title_ja": "AppleとMicron、米国内製造メモリーで85億ドルの戦略契約",
+      "summary_ja": "AppleとMicron Technologyは、バージニア州マナサス工場で生産されるLPDDR5Xメモリーの調達に関して約85億ドルの戦略的合意を発表しました。2028年からAppleの自社製5Gモデムに統合される予定です。Micronは同工場に10億ドル超を追加投資します。",
+      "why_ja": "先端メモリーの米国内オンショアリングを具体化する動きであり、地政学的リスクを避けて半導体製造を国内回帰させる米国の産業政策の進展を如実に示しています。",
+      "section": "tech",
+      "topic_key": "apple-micron-american-memory-deal",
+      "companies": [
+        "Apple",
+        "Micron Technology"
+      ],
+      "sources": [
+        {
+          "publisher": "Apple Newsroom",
+          "title": "Micron and Apple expand partnership with American-made memory",
+          "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+        },
+        {
+          "publisher": "Tom's Hardware",
+          "title": "Apple to procure American-made memory from Micron starting in 2028 and beyond 2030",
+          "url": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal"
+        },
+        {
+          "publisher": "Yahoo Finance",
+          "title": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUFpDZVJ1NkIzaEduR3lReUpxWndLZXQwNi01NWlGRHJSZkJZNHFaQlhUdFBwRUYtVlFNSm8zV3RRNktBSmFoLS0wR1lpRWpfU3JpOUl3MFVFTFlWSzZ6RlpwNy1pT3NOM3dxdXRCZ3pLdnFhNDFMbHotMHNYSTRSdXdmcS1HQlpkcm5vS1dvRHMyU1NrX043akdWdEdSeVhmb3FpMXJrZk5VRDFKS09laWpSNC1tVUdudU4wRVJYOXR0azlTMklBQXN2Tm9VU1puLUFqNDhWcjlFNHNfRmhZRkFn?oc=5"
+        },
+        {
+          "publisher": "Yahoo Finance",
+          "title": "3 reasons Apple's $8.5 billion Micron deal is great news for Apple stock",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb2E5UkhxTDRIOWVyemJmamh2cldyakRVZGpJOFBSSmVCdEJwR1RrNTd5SVExaENTc19velEzeVhXdklyc1ltUExlUnQtTWVDS0dyT2RmcDA4M1RNY3dyYS1BWlhvMHdER2RDdkgwcEtadUVVSGd2WEhmTWlXYTVvdks0TFZfemNmSlVXWUlYUU4tU0dNS2xvMG1NWFdsZDhXb3BpWWdyOXZ3Y0I2Y3BJX19yTEZ4SWxydVlyREd6WUo3SG9C?oc=5"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Micron, Apple expand partnership with $8.5 billion deal for US-made memory chips",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTE9MR1dLNUFDN2xOWlVQMTRMdld6a25TcTZjaDRldkhJWGxCaDBGcWpaeEloc0tsbnVURDA1VXVNVnhMb2xfQ3VLQVIzMmVQamxYbkttTk5yWmRRTk5KMjdHWXNvMVpSWTBtTnotOVF3UVR6elhnLUl6TmlOTmRON1FsaTlJSG9nQjk0SEExQmZrUEt2OWFlcjdncHh0dHdVdFpRblpyV2ZvaGVyZWl6TkJ0N3NWdw?oc=5"
+        },
+        {
+          "publisher": "CNBC",
+          "title": "Apple announces $8.5 billion deal with Micron for memory",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XbjFZUDFaMC10VUx1YjY2YkFCUnk5WTM4OU1SSktrMGZRSl9rWGdUWmFOdXU0bXdfRkFuRENsTm1sc3poTWdXMzl0VlFNMVZmVkx3SE92OE1VeHh6d0VuTkd1OTZBYzFMQjNyYlVB0gFzQVVfeXFMUGJQYWdSM3V2VzZDQXRDMlhkMUo4dWNJQ2FfTkpZMkwxMUlzZHgyTkpzRVB1eUZyTmU4VUlDai1zZGlTMDNsVjBpb1pjbXNmT1phYVR5RF9FQzhYX1pQNndGYmRVMHpOcElYWDFmOHNwN0xjZw?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Google Settles With FTC for $1 Billion, Allowing Schools to Opt Out of Search AI Overviews",
+      "title_ja": "Google、学校向けAI検索のオプトアウト容認と10億ドル和解で合意",
+      "summary_ja": "Googleは児童のプライバシー保護義務違反などを巡り、米連邦取引委員会（FTC）に10億ドルの制裁金を支払うことで和解しました。学校管理者や保護者に対し、AI OverviewsやGeminiなどのAI機能を無効化し、従来型検索のみを選択できる制御機能を世界的に提供します。",
+      "why_ja": "教育現場におけるAIの強制適用に対する規制の先例となり、日本の初等中等教育でのGIGAスクール構想や生成AI利用ガイドライン運用にも直接示唆を与えます。",
+      "section": "tech",
+      "topic_key": "google-ftc-schools-ai-search-settlement",
+      "companies": [
+        "Google"
+      ],
+      "sources": [
+        {
+          "publisher": "Google Blog",
+          "title": "Providing schools and parents controls for AI products",
+          "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/"
+        },
+        {
+          "publisher": "The Verge",
+          "title": "Google scraps plan to force schools to allow AI summaries to use search",
+          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+        },
+        {
+          "publisher": "Ars Technica",
+          "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+          "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5"
+        },
+        {
+          "publisher": "The New York Times",
+          "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1VqZWdhZ3h0NXJCUGlsa0tPRHYzZDZQZ3RVLWJjd216LW92dkctY1FrV1NaTTU0eWFuaDBiSWhtZ3dNdkhGZmFkQUJ4VlRFNmNkNi12dUR5ckNiUXZXSXhJVkZzdmR2M3pBd1Zlbk4wbmcwODJLdXl2bnZ4c3lZNw?oc=5"
+        },
+        {
+          "publisher": "NBC News",
+          "title": "Google to let schools turn off AI search results in $1B FTC settlement",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ21HRFRaOUFoT1ZmWU42MGRWT25kQkc4LXlQWlRiNDJGbzRBX1pLZktBWC1iWlphOHJTdkV5Z1d5X3dEN0o2REt4SmZ2Y3BMSUFBU0pJXzdMMUxyY25MS3hNWmFfdGJVRTRMRjA2by1zVkFGTDFLd2NHWXJVc2RldkRfcnZmNV94UGNOb0hfc2xTaEdiRzMzME1tWlBiVlJkUjVXWVplcFVZZGpzTklpbk55cWlNWnd1YmpnNQ?oc=5"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Google agrees to $1bn settlement over AI use in schools",
+          "url": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "title_en": "State Attorneys General Sue Major AI Labs Under Negligence and Public Nuisance Laws",
+      "title_ja": "米4州の司法長官、大手AI各社を過失および公害法理に基づき提訴",
+      "summary_ja": "ニューメキシコ州やロードアイランド州など4州の司法長官が、OpenAIやGoogle、Meta、DeepSeekなどを相手取り連邦地裁に提訴しました。連邦の新法を待たず、長年確立された過失責任や公害法、異常危険行為の法理を用いて、安全検証前の高リスクAI開発停止を求めています。",
+      "why_ja": "議会の立法停滞を回避して既存の法理でAI開発を拘束する新たな司法アプローチであり、今後のAIガバナンスと企業の安全投資義務化に大きな影響を与えます。",
+      "section": "tech",
+      "topic_key": "state-ags-frontier-ai-safety-lawsuit",
+      "companies": [
+        "OpenAI",
+        "Alphabet",
+        "Anthropic",
+        "Meta",
+        "SpaceX",
+        "DeepSeek"
+      ],
+      "sources": [
+        {
+          "publisher": "The Register",
+          "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "State AGs say they don’t need new laws to rein in frontier AI",
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "US states seek moratorium on AI development without safeguards",
+          "url": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss"
+        },
+        {
+          "publisher": "The Washington Post",
+          "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Tesla Applies for California Driverless Testing Permit to Advance Commercial Robotaxi Push",
+      "title_ja": "Tesla、カリフォルニア州で無人自動運転試験許可を申請",
+      "summary_ja": "Teslaはカリフォルニア州車両管理局（DMV）に対し、車内に安全運転手が乗らない完全無人での走行試験許可を申請しました。現在許可を持つWaymoなどに続く動きであり、将来的な有料商業ロボタクシーの運行許可取得に向けた必須の規制段階となります。",
+      "why_ja": "自律走行タクシーの最大市場であるカリフォルニアでの規制認可プロセスへ本格参入したことで、Waymo等の競合との商用化レースが一段と加速します。",
+      "section": "tech",
+      "topic_key": "tesla-california-robotaxi-permit-application",
+      "companies": [
+        "Tesla",
+        "Waymo"
+      ],
+      "sources": [
+        {
+          "publisher": "TechCrunch",
+          "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+          "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/"
+        }
+      ]
+    },
+    {
+      "title_en": "AMA Issues Core Guidance for Healthcare AI Regulatory Sandboxes as Doctronic Extends State Pilot",
+      "title_ja": "米医師会が医療AIサンドボックス指針を策定、Doctronicの州実証も延長",
+      "summary_ja": "米医師会（AMA）は、7つの州で導入が進む医療AI規制サンドボックスの設計・評価に関する6つの基本指針を発表しました。ユタ州で慢性疾患の処方箋更新を行うDoctronicの試験運用が1年延長される中、患者の安全基準の維持と過失責任の免責防止を訴えています。",
+      "why_ja": "地域医療や医師不足の解消に向けた自律型AIの臨床導入において、規制緩和と医療安全・医師責任の境界線をどう設計すべきかという自治体・厚生行政への重要課題を提示しています。",
+      "section": "health",
+      "topic_key": "ama-guidance-health-ai-sandboxes",
+      "companies": [
+        "Doctronic",
+        "Epic Systems"
+      ],
+      "sources": [
+        {
+          "publisher": "STAT News",
+          "title": "STAT+: How Epic is helping draft legislation in its home state to oversee health AI pilots",
+          "url": "https://www.statnews.com/2026/12/16/epic-systems-lobbying-wisconsin-health-ai-sandbox/?utm_campaign=rss"
+        },
+        {
+          "publisher": "Fierce Healthcare",
+          "title": "Doctronic renews Utah AI sandbox deal, eyes greater AI autonomy in 2027",
+          "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/doctronic-renews-utah-ai-sandbox-deal-eyes-greater-ai-autonomy-2027"
+        },
+        {
+          "publisher": "Fierce Healthcare",
+          "title": "AMA issues guidance on healthcare AI regulatory sandboxes, including 6 'core elements'",
+          "url": "https://www.fiercehealthcare.com/regulatory/ama-issues-guidance-healthcare-ai-regulatory-sandboxes-including-6-core-elements"
+        }
+      ]
+    },
+    {
+      "title_en": "Israeli Artillery Strike Kills Four UN Peacekeepers in Southern Syria",
+      "title_ja": "シリア南部でイスラエル軍の砲撃により国連平和維持要員4名が死亡",
+      "summary_ja": "シリア南部のゴラン高原ヘルモン山周辺で、イスラエル軍の砲弾が国連兵力引き離し監視部隊（UNDOF）の拠点を直撃し、ネパール人の要員4名が死亡しました。イスラエル軍は演習中の誤射として遺憾の意を示し調査を開始しましたが、ネパール政府は国際法違反として厳しく抗議しました。",
+      "why_ja": "アサド政権崩壊後のシリア情勢やイスラエルの緩衝地帯駐留を巡る摩擦が深刻化しており、国連安保理の治安維持活動の安全性に重大な懸念を投げかけています。",
+      "section": "world",
+      "topic_key": "israeli-strike-un-peacekeepers-syria",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "BBC News",
+          "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+          "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
+          "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "UN Chief Guterres mourns two peacekeepers killed by Israeli fire",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Updates: Israeli shelling of UN position in Syria kills four peacekeepers",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Israeli fire kills at least four UN peacekeepers in southern Syria",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMVNTeG0tTWV4WXQ0UWVucEZUakdMNEduUFNCMWNoeUFkb2w0cU9OTDFncjRObW02YTFjdUtWZXNteTgyLWVoSnhzU3YzdjhzVDczY0tLc3VaQlhVUjRNTFlGUlNhVVhZMndvOTNuSC1JMU5nWU5RLThNT25NUTZ3Y256R0NadG84aFdLVHZSM3VVSFVsWkVxYWl1X2RHWUhQd2xhbE1mTXpGSkozTnRuMdIBtgFBVV95cUxQa1lwaThlU0g1RGlGaXdseHN5RVRvUW5rZ0JwTThBa0V1UWVESEEzWlg2N19fZWJLZU0zOWFSLTZCZjlGeHhCSmp3R3hSNFl2MnhhcC1pb3ZZLWVlandScmt1RGN1SFBkOC1WWDlsWnVxNXloaUdnekxic2ZRYVBlb0x2MEVaNHU3U1kwTjlSMGhhV19fbkZzclFYWGhKSFhQS0szVDd6bFV1MXprVVlidUNQZEd3Zw?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "UN Deadlock Prompts Likely Appointment of Interim Caretaker Secretary-General",
+      "title_ja": "国連安保理の後任選出が難航、1961年以来の臨時事務総長任命へ",
+      "summary_ja": "12月末で退任するグテーレス事務総長の後任を巡る安保理投票で、常任理事国の拒否権行使姿勢により候補者全員が必要票に届かず選考が膠着しました。年内に決着しない場合、1961年のハマーショルド事故死以来となる暫定的な臨時事務総長が就任する公算が高まっています。",
+      "why_ja": "常任理事国間の地政学的対立による国連機能の麻痺を象徴しており、国際協調や紛争調停機能のさらなる低下が懸念されます。",
+      "section": "world",
+      "topic_key": "un-secretary-general-succession-deadlock",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "UN faces leadership vacuum as security council deadlock exposes divisions",
+          "url": "https://www.theguardian.com/world/2026/dec/16/prospect-of-leaderless-un-exposes-deep-divisions-and-protracted-procedures"
+        }
+      ]
+    },
+    {
+      "title_en": "Massive Wave of Cyberattacks Hits Australian Critical Infrastructure and Supermarkets",
+      "title_ja": "豪州で大規模サイバー攻撃、スーパー大手の物流停止と食品欠品が発生",
+      "summary_ja": "オーストラリアで30以上の企業や公的機関を対象とするサイバー攻撃が発生し、大手小売りWoolworthsはオンライン注文を2027年まで全面停止すると発表しました。物流網の機能不全により大都市圏で生鮮食品の欠品が起きており、わずか1週間で約1億1600万米ドルの減収が生じています。",
+      "why_ja": "小売・流通などの重要民間インフラに対するサイバー攻撃が国民生活に即座に物理的影響を与える現実を示し、国家的なサプライチェーン防衛体制の急務を物語っています。",
+      "section": "world",
+      "topic_key": "australia-infrastructure-cyberattack-wave",
+      "companies": [
+        "Woolworths"
+      ],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Australia cyber-attack live updates: Labor tells Australians to ‘shop normally’ and says it is not urging UK-style stockpile of food and esssentials",
+          "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’",
+          "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "‘Thrust into the dark ages’: the chaos behind the scenes at one Woolworths supermarket after double cyber-attack",
+          "url": "https://www.theguardian.com/business/2026/dec/16/thrust-into-the-dark-ages-the-chaos-behind-the-scenes-at-one-woolworths-supermarket-after-double-cyber-attack"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "custom",
+      "meaning_ja": "特注の、独自仕様の",
+      "note_ja": "汎用品に対して自社の特定用途のために特別設計された半導体などを指します。",
+      "example_en": "SpaceX is working with semiconductor designer Broadcom to create its own custom artificial intelligence chips."
+    },
+    {
+      "term": "telemetry",
+      "meaning_ja": "遠隔測定、テレメトリ",
+      "note_ja": "ロケットや人工衛星などの遠隔機器から速度や状態データを自動収集・送信する技術です。",
+      "example_en": "SpaceX operates thousands of Starlink internet satellites and manages complex rocket telemetry."
+    },
+    {
+      "term": "integrate",
+      "meaning_ja": "統合する、組み込む",
+      "note_ja": "複数の電子部品や機能をひとつのパッケージや製品に一体化させる際に使われます。",
+      "example_en": "Apple will integrate this memory directly into its upcoming in-house 5G cellular modems."
+    },
+    {
+      "term": "opt out",
+      "meaning_ja": "参加を取りやめる、利用停止・除外を選択する",
+      "note_ja": "自動的に適用される機能や条項から、自らの意思で離脱・無効化することです。",
+      "example_en": "Google is paying one billion dollars and giving schools the freedom to opt out of AI-powered search results."
+    },
+    {
+      "term": "verifiable",
+      "meaning_ja": "確認可能な、検証できる",
+      "note_ja": "客観的な証拠によって証明・確認が取れる状態を表します。",
+      "example_en": "Google rolled out AI features without obtaining verifiable parental consent."
+    },
+    {
+      "term": "halt",
+      "meaning_ja": "停止させる、中断させる",
+      "note_ja": "裁判所や規制機関が命令によって特定の行為を差し止める文脈で頻出します。",
+      "example_en": "The states are asking a federal judge for an injunction to halt the development of high-risk frontier AI."
+    },
+    {
+      "term": "negligence",
+      "meaning_ja": "過失、義務怠慢",
+      "note_ja": "法的に求められる注意義務を怠ったことによる民事上の責任を指します。",
+      "example_en": "They are relying on traditional common-law doctrines, including negligence and public nuisance."
+    },
+    {
+      "term": "public nuisance",
+      "meaning_ja": "公害、公衆に対する不法妨害",
+      "note_ja": "公衆全体の安全や健康、生活環境を脅かす行為に対するコモン・ロー上の概念です。",
+      "example_en": "They are relying on traditional common-law doctrines, including negligence, public nuisance, and abnormally dangerous activities."
+    },
+    {
+      "term": "regulatory sandbox",
+      "meaning_ja": "規制サンドボックス、実証特区",
+      "note_ja": "新技術の実証のため、一定の条件下で既存規制を一時的に緩和・猶予する枠組みです。",
+      "example_en": "The American Medical Association has issued nationwide guidance outlining core standards for state healthcare AI regulatory sandboxes."
+    },
+    {
+      "term": "inadvertent",
+      "meaning_ja": "意図しない、過失による",
+      "note_ja": "軍事作戦や事故などで故意ではなく過失や誤認によるものだったと説明する際に用いられます。",
+      "example_en": "The Israel Defense Forces said the strike was inadvertent."
+    },
+    {
+      "term": "deadlocked",
+      "meaning_ja": "膠着状態の、行き詰まった",
+      "note_ja": "外交交渉や議決において双方が譲らず合意に達しない状態を表します。",
+      "example_en": "The United Nations Security Council remains completely deadlocked over choosing a successor to Secretary-General António Guterres."
+    },
+    {
+      "term": "caretaker",
+      "meaning_ja": "暫定の、暫定管理者",
+      "note_ja": "後任者が正式に決定するまでの間、一時的に管理職務を遂行する人物や内閣を指します。",
+      "example_en": "The UN will almost certainly appoint an interim caretaker Secretary-General."
+    }
+  ],
+  "phrase_of_the_day": {
+    "phrase": "opt out",
+    "meaning_ja": "（参加や利用を）自らの意思でやめる、脱退する、適用除外を選択する",
+    "example_en": "Customers can opt out of promotional emails in their account settings.",
+    "example_ja": "利用者はアカウント設定から宣伝メールの配信を停止（オプトアウト）できます。"
+  }
+}
