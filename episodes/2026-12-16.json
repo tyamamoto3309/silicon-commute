@@ -1,0 +1,1430 @@
+{
+  "date": "2026-12-16",
+  "published": "2026-12-16T16:40:19+09:00",
+  "title_en": "TSMC Picks Texas, Galleri Cancer Test Approved, and Global Swaps",
+  "title_ja": "TSMCのテキサス新拠点、がん早期発見血液検査の米承認、大規模捕虜交換",
+  "summary_ja": "TSMCがテキサス州に226億ドルの新半導体工場を建設することを決め、AmazonはAI向け光通信チップで巨額契約を結びました。米FDAは複数のがんをスクリーニングする画期的な血液検査を初承認し、医療政策上の議論を呼んでいます。世界情勢ではロシアとウクライナが過去最大規模の捕虜交換を開始し、欧州は独自有人宇宙飛行計画への投資を決めました。",
+  "duration": 1256.5,
+  "audio": {
+    "file": "2026-12-16.mp3",
+    "bytes": 10052848,
+    "release_tag": "ep-2026-12-16"
+  },
+  "word_count": 2175,
+  "ja_chars": 1518,
+  "hosts": [
+    "Alex",
+    "Mika"
+  ],
+  "models": {
+    "select": "gemini-3.8-flash",
+    "write": "gemini-3.8-flash",
+    "revise": "gemini-3.8-flash",
+    "tts": "gemini-3.8-flash-tts"
+  },
+  "segments": [
+    {
+      "kind": "intro",
+      "heading_en": "Welcome to Commute News",
+      "heading_ja": "オープニング",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Good morning, it is Wednesday, December 16. This is Commute News.",
+          "ja": "おはようございます。12月16日水曜日、Commute Newsです。",
+          "t": 0.0
+        },
+        {
+          "speaker": "Alex",
+          "en": "We bring you the latest business and technology stories in clear English.",
+          "ja": "最新のビジネスとテクノロジーのニュースをわかりやすい英語でお届けします。",
+          "t": 5.24
+        },
+        {
+          "speaker": "Mika",
+          "en": "Good morning, Alex. Here are our top three stories for today.",
+          "ja": "おはようございます、Alex。今日のトップ3ニュースです。",
+          "t": 10.94
+        },
+        {
+          "speaker": "Mika",
+          "en": "First, TSMC will build a massive 22.6 billion dollar campus in Texas.",
+          "ja": "第1に、TSMCがテキサス州に226億ドル規模の巨大拠点を建設します。",
+          "t": 15.95
+        },
+        {
+          "speaker": "Mika",
+          "en": "Next, in digital health, US regulators approved a new cancer blood test.",
+          "ja": "次にデジタルヘルスでは、米規制当局が新しいがん血液検査を承認しました。",
+          "t": 21.42
+        },
+        {
+          "speaker": "Mika",
+          "en": "Finally, Russia and Ukraine started their largest prisoner exchange of the war.",
+          "ja": "最後に国際情勢として、ロシアとウクライナが戦争開始以来最大規模の捕虜交換を始めました。",
+          "t": 27.06
+        },
+        {
+          "speaker": "Alex",
+          "en": "Let us get right into the tech news.",
+          "ja": "それでは早速テックニュースに入りましょう。",
+          "t": 33.12
+        }
+      ],
+      "lang": "en",
+      "t": 0.0
+    },
+    {
+      "kind": "story",
+      "heading_en": "TSMC Selects Texas for 22.6 Billion Dollar Chip Campus",
+      "heading_ja": "TSMC、テキサス州に226億ドルの半導体キャンパス建設へ",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Taiwan Semiconductor Manufacturing Company, or TSMC, has selected Brazos County, Texas, for a brand-new semiconductor campus.",
+          "ja": "台湾積体電路製造（TSMC）は、新しい半導体生産拠点の建設地として米テキサス州ブラゾス郡を選定しました。",
+          "t": 36.67
+        },
+        {
+          "speaker": "Alex",
+          "en": "The massive manufacturing project will represent an investment of 22.6 billion dollars.",
+          "ja": "この大規模な製造プロジェクトは総額226億ドルの投資規模となります。",
+          "t": 45.4
+        },
+        {
+          "speaker": "Alex",
+          "en": "Texas Governor Greg Abbott announced the historic deal on Tuesday.",
+          "ja": "テキサス州のGreg Abbott知事が火曜日にこの歴史的な合意を発表しました。",
+          "t": 51.91
+        },
+        {
+          "speaker": "Alex",
+          "en": "In its first phase, the facility is projected to create 2,099 high-tech jobs.",
+          "ja": "第1段階において、この施設は2,099人のハイテク雇用を創出する見込みです。",
+          "t": 57.21
+        },
+        {
+          "speaker": "Mika",
+          "en": "Is the state of Texas providing financial incentives to support this chip factory?",
+          "ja": "テキサス州はこの半導体工場を支援するために財政的な補助金を提供しているのですか？",
+          "t": 63.15
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, Texas is offering over 261 million dollars in state grants, including 230 million dollars from the Texas Semiconductor Innovation Fund.",
+          "ja": "はい、テキサス州は半導体イノベーション基金からの2億3,000万ドルを含め、2億6,100万ドル以上の州助成金を提供します。",
+          "t": 69.37
+        },
+        {
+          "speaker": "Alex",
+          "en": "Local county commissioners have also approved negotiations for additional local economic agreements.",
+          "ja": "地元の郡政委員会も追加の地域経済合意に向けた交渉の実施を承認しました。",
+          "t": 78.98
+        },
+        {
+          "speaker": "Alex",
+          "en": "TSMC already has large semiconductor fabrication plants under construction in Arizona.",
+          "ja": "TSMCはすでにアリゾナ州でも大規模な半導体製造工場を建設中です。",
+          "t": 86.25
+        },
+        {
+          "speaker": "Alex",
+          "en": "This new Texas site broadens TSMC's manufacturing footprint across the United States.",
+          "ja": "このテキサスの新拠点は、米国内におけるTSMCの製造拠点の基盤を一段と拡大します。",
+          "t": 92.71
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why did TSMC select Brazos County instead of other locations?",
+          "ja": "TSMCは他の地域ではなく、なぜブラゾス郡を選んだのでしょうか？",
+          "t": 99.11
+        },
+        {
+          "speaker": "Alex",
+          "en": "Brazos County is home to Texas A&M University, offering a direct pipeline of talented engineering graduates and research partnerships.",
+          "ja": "ブラゾス郡にはテキサスA&M大学があり、優秀なエンジニア卒業生の人材供給や共同研究の連携が見込めるためです。",
+          "t": 104.12
+        },
+        {
+          "speaker": "Alex",
+          "en": "TSMC Chairman and CEO C.C. Wei said the company is committed to expanding in Texas responsibly and sustainably for generations to come.",
+          "ja": "TSMCのC.C. Wei会長兼CEOは、将来の世代に向けて責任を持って持続的にテキサスで事業を拡大していくと表明しました。",
+          "t": 113.37
+        },
+        {
+          "speaker": "Alex",
+          "en": "Governor Abbott noted that the Made in Texas brand continues to attract top global technology leaders.",
+          "ja": "Abbott知事は、「メイド・イン・テキサス」ブランドが世界のトップテクノロジー企業を引きつけ続けていると強調しました。",
+          "t": 122.68
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, TSMC is investing 22.6 billion dollars in Texas to diversify advanced chip manufacturing in America.",
+          "ja": "要するに、TSMCは米国における先端半導体製造を分散・強化するためにテキサスに226億ドルを投じるのですね。",
+          "t": 130.08
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly. It strengthens domestic semiconductor production while expanding TSMC's global footprint.",
+          "ja": "その通りです。TSMCの国際的な事業基盤を広げると同時に、米国内での半導体生産を強固なものにします。",
+          "t": 138.17
+        }
+      ],
+      "lang": "en",
+      "t": 36.67
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "日本語でおさらいします。世界最大の半導体受託製造企業TSMCが、米テキサス州ブラゾス郡に226億ドル（約3兆4,000億円）規模の新工場の建設を決定しました。州政府は2億6,100万ドル規模の補助金を提供し、約2,100人の雇用創出を見込みます。アリゾナ州に続く米国内での拠点拡大となり、先端半導体の供給網分散が一段と進みます。",
+          "en": "",
+          "lang": "ja",
+          "t": 145.32
+        }
+      ],
+      "t": 145.32
+    },
+    {
+      "kind": "story",
+      "heading_en": "AWS and STMicroelectronics Ink Multibillion-Dollar Deal",
+      "heading_ja": "AWSとSTマイクロエレクトロニクス、光通信チップで巨額契約",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Amazon Web Services, or AWS, has signed a multi-year, multibillion-dollar supply deal with European chipmaker STMicroelectronics.",
+          "ja": "Amazon・ウェブ・サービス（AWS）は、欧州の半導体大手STMicroelectronicsと複数年にわたる数十億ドル規模の供給契約を結びました。",
+          "t": 173.0
+        },
+        {
+          "speaker": "Alex",
+          "en": "STMicroelectronics will provide specialized continuous-wave lasers for artificial intelligence data centers.",
+          "ja": "ST社は人工知能データセンター向けに特殊な連続波レーザーを供給します。",
+          "t": 181.82
+        },
+        {
+          "speaker": "Alex",
+          "en": "These advanced lasers are manufactured using indium phosphide semiconductor materials.",
+          "ja": "これらの最先端レーザーはインジウムリン半導体材料を用いて製造されます。",
+          "t": 189.43
+        },
+        {
+          "speaker": "Mika",
+          "en": "What specific role do these laser chips play inside AI server clusters?",
+          "ja": "これらのレーザーチップはAIサーバー群の内部で具体的にどのような役割を果たすのですか？",
+          "t": 195.79
+        },
+        {
+          "speaker": "Alex",
+          "en": "Instead of traditional copper cables, they transmit enormous amounts of data using high-speed laser light pulses.",
+          "ja": "従来の銅線ケーブルの代わりに、超高速なレーザー光パルスを用いて膨大なデータを伝送します。",
+          "t": 201.29
+        },
+        {
+          "speaker": "Alex",
+          "en": "This optical technology eliminates networking bottlenecks when connecting thousands of AI processors together.",
+          "ja": "この光技術により、何千ものAIプロセッサ同士を接続する際の通信ネットワークのボトルネックを解消します。",
+          "t": 209.19
+        },
+        {
+          "speaker": "Alex",
+          "en": "To support this surging demand, ST is investing over 250 million dollars at its factory in Tours, France.",
+          "ja": "この急増する需要を支えるため、ST社はフランスのトゥール工場に2億5,000万ドル以上を投資しています。",
+          "t": 216.92
+        },
+        {
+          "speaker": "Mika",
+          "en": "Is Amazon also acquiring an equity stake in STMicroelectronics as part of this deal?",
+          "ja": "Amazonはこの合意の一環としてSTMicroelectronicsの株式も取得するのですか？",
+          "t": 224.36
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. ST issued warrants allowing AWS to purchase up to 13.6 million ordinary shares over seven years.",
+          "ja": "はい。ST社はAWSに対し、7年間で最大1,360万株の普通株式を購入できる新株予約権を発行しました。",
+          "t": 230.6
+        },
+        {
+          "speaker": "Alex",
+          "en": "That potential 1.5 percent stake is currently valued at approximately 555 million dollars.",
+          "ja": "その最大1.5％の株式は、現時点で約5億5,500万ドルの価値に相当します。",
+          "t": 237.82
+        },
+        {
+          "speaker": "Alex",
+          "en": "The warrants vest in stages as AWS reaches specific laser purchase milestones under the agreement.",
+          "ja": "この権利は、契約に基づきAWSが特定のレーザー購入目標を達成するにつれて段階的に付与されます。",
+          "t": 244.4
+        },
+        {
+          "speaker": "Alex",
+          "en": "ST executive Remi El-Ouazzane said the partnership validates their proven manufacturing scale for next-generation AI infrastructure.",
+          "ja": "ST幹部のRemi El-Ouazzane氏は、この提携が次世代AIインフラに向けた同社の確かな量産能力を証明するものだと語りました。",
+          "t": 251.45
+        },
+        {
+          "speaker": "Alex",
+          "en": "The agreement expands upon an earlier supply framework established between the two companies in February.",
+          "ja": "今回の合意は、両社が2月に締結した初期の供給枠組みをさらに拡大したものです。",
+          "t": 260.44
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, AWS secured vital optical laser chips to boost data transfer speeds across its AI infrastructure.",
+          "ja": "要するに、AWSは自社AIインフラのデータ転送速度を高めるために、不可欠な光レーザーチップを確保したのですね。",
+          "t": 267.88
+        },
+        {
+          "speaker": "Alex",
+          "en": "Precisely. As AI clusters expand, laser photonics is replacing copper as a critical hardware technology.",
+          "ja": "まさにその通りです。AIクラスターが拡大するにつれ、光通信技術は銅線に代わる重要なハードウェア技術になりつつあります。",
+          "t": 275.67
+        }
+      ],
+      "lang": "en",
+      "t": 173.0
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "AWSが欧州半導体大手STMicroelectronicsと数十億ドル規模の長期供給契約を締結しました。データセンター内のAIサーバー間を銅線ではなく光パルスで超高速接続するレーザー部品を調達します。AWSには最大5億5,500万ドル相当の株式購入権が付与され、AIインフラのボトルネック解消に向けたハードウェア確保の動きが強まっています。",
+          "en": "",
+          "lang": "ja",
+          "t": 283.05
+        }
+      ],
+      "t": 283.05
+    },
+    {
+      "kind": "story",
+      "heading_en": "European Union Approves Tesla Assisted-Driving Software",
+      "heading_ja": "EU、Tesla運転支援ソフトを域内全27カ国で承認",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "All 27 European Union member states have voted to approve Tesla's advanced driver-assistance software.",
+          "ja": "欧州連合（EU）加盟全27カ国は、Teslaの高度運転支援ソフトウェアの承認を可決しました。",
+          "t": 310.77
+        },
+        {
+          "speaker": "Alex",
+          "en": "The decision follows extensive technical consultations led by Dutch vehicle safety authority RDW and German transport officials.",
+          "ja": "この決定は、オランダの車両安全当局RDWおよびドイツ運輸省主導による広範な技術協議を経て下されました。",
+          "t": 318.04
+        },
+        {
+          "speaker": "Alex",
+          "en": "The software is scheduled to roll out to European customers in late January 2027 once the European Commission completes formal publication.",
+          "ja": "欧州委員会が正式な承認文書を公表したのち、このソフトウェアは2027年1月下旬から欧州の顧客へ展開される予定です。",
+          "t": 326.8
+        },
+        {
+          "speaker": "Alex",
+          "en": "European drivers are expected to pay a subscription fee of around 99 euros per month.",
+          "ja": "欧州のドライバーは月額およそ99ユーロのサブスクリプション料金を支払う見込みです。",
+          "t": 336.19
+        },
+        {
+          "speaker": "Mika",
+          "en": "Did Tesla have to modify its self-driving system to meet strict European vehicle regulations?",
+          "ja": "Teslaは厳格な欧州の車両基準を満たすために自動運転システムを変更する必要があったのですか？",
+          "t": 342.49
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, Tesla made several important safety adjustments to secure regulatory approval.",
+          "ja": "はい、Teslaは規制当局の承認を得るためにいくつかの重要な安全上の調整を行いました。",
+          "t": 349.25
+        },
+        {
+          "speaker": "Alex",
+          "en": "It changed the product name from Full Self-Driving to Tesla Assisted Driving across Europe.",
+          "ja": "欧州全体において、製品名を「フルセルフドライビング」から「Tesla・アシステッド・ドライビング（運転支援）」へと変更しました。",
+          "t": 355.43
+        },
+        {
+          "speaker": "Alex",
+          "en": "German authorities had warned that using the word self-driving was misleading because the car cannot drive entirely on its own.",
+          "ja": "ドイツ当局は、車両が完全自律走行できるわけではないため「自動運転」という言葉の使用は誤解を招くと警告していました。",
+          "t": 362.07
+        },
+        {
+          "speaker": "Alex",
+          "en": "Tesla also added stricter interior driver monitoring cameras and capped speed limits.",
+          "ja": "Teslaはまた、車内のドライバー監視カメラの基準を厳格化し、速度上限も設定しました。",
+          "t": 370.78
+        },
+        {
+          "speaker": "Mika",
+          "en": "What driving tasks can this assisted-driving software actually perform on European roads?",
+          "ja": "この運転支援ソフトウェアは、欧州の道路で具体的にどのような運転操作を行えるのですか？",
+          "t": 377.08
+        },
+        {
+          "speaker": "Alex",
+          "en": "It can manage steering, braking, and lane changes on surface streets and highways, and navigate in and out of parking spots.",
+          "ja": "一般道や高速道路での操舵、ブレーキ、車線変更を制御できるほか、駐車スペースへの出入りも行えます。",
+          "t": 383.6
+        },
+        {
+          "speaker": "Alex",
+          "en": "However, it remains a Level 2 driver-assist system, meaning drivers must remain alert with their eyes on the road at all times.",
+          "ja": "ただし、これはあくまでレベル2の運転支援システムであり、運転者は常に道路に目を向け注意を払っていなければなりません。",
+          "t": 392.14
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Tesla gained regulatory approval across Europe by rebranding its driving system as assisted driving.",
+          "ja": "要するに、Teslaは運転システムを運転支援と位置づけ直すことで、欧州全域での規制承認を勝ち取ったのですね。",
+          "t": 400.84
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly. Unlocking the 27 EU nations opens up a major new recurring subscription revenue stream for Tesla.",
+          "ja": "その通りです。EU27カ国への参入解禁は、Teslaにとって定期購読による巨大な新たな収益源を開拓することを意味します。",
+          "t": 408.8
+        }
+      ],
+      "lang": "en",
+      "t": 310.77
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "EU加盟全27カ国がTeslaの高度運転支援システムの域内承認を可決しました。名称を従来の「FSD」から「Tesla Assisted Driving（運転支援）」へと変更し、ドライバー監視や速度制限を強化する妥協案で合意しました。2027年1月下旬から月額99ユーロで展開される予定で、完全自動運転ではなく運転者の監視が必要なレベル2システムにとどまります。",
+          "en": "",
+          "lang": "ja",
+          "t": 416.75
+        }
+      ],
+      "t": 416.75
+    },
+    {
+      "kind": "story",
+      "heading_en": "UK Regulator Orders Meta to Reinstate Competitor AI on WhatsApp",
+      "heading_ja": "英規制当局、WhatsApp上での競合AI排除停止をMetaに命令",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "The United Kingdom's Competition and Markets Authority, or CMA, has issued an emergency interim order against Meta.",
+          "ja": "英国の競争・市場庁（CMA）は、Meta社に対する緊急の暫定執行命令を出しました。",
+          "t": 445.23
+        },
+        {
+          "speaker": "Alex",
+          "en": "The British regulator ordered Meta to restore platform access for third-party artificial intelligence assistants on WhatsApp.",
+          "ja": "英国の規制当局は、WhatsApp上におけるサードパーティ製AIアシスタントのプラットフォーム接続を復旧するよう命じました。",
+          "t": 453.04
+        },
+        {
+          "speaker": "Alex",
+          "en": "Meta had updated its WhatsApp Business terms to ban outside companies from operating general-purpose AI chatbots.",
+          "ja": "MetaはWhatsApp Businessの利用規約を改定し、外部企業が汎用AIチャットボットを運営することを禁止していました。",
+          "t": 461.4
+        },
+        {
+          "speaker": "Alex",
+          "en": "That rule abruptly blocked startups like personal assistant service Instinct, whose founder Noah Shinn advised users to switch to alternative apps.",
+          "ja": "その規約によってInstinctなどのスタートアップが突如遮断され、創業者のNoah Shinn氏は代替アプリへの移行をユーザーに促していました。",
+          "t": 469.09
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why did the UK competition watchdog step in so forcefully against Meta?",
+          "ja": "なぜ英国の競争監視当局はMetaに対してこれほど強力に介入したのでしょうか？",
+          "t": 478.68
+        },
+        {
+          "speaker": "Alex",
+          "en": "CMA chief executive Sarah Cardell warned that Meta might be restricting consumer choice at a critical moment for agentic AI.",
+          "ja": "CMAのSarah Cardell最高経営責任者は、エージェントAIの重要な黎明期においてMetaが消費者の選択肢を狭めている可能性があると警告しました。",
+          "t": 484.03
+        },
+        {
+          "speaker": "Alex",
+          "en": "Meta recently introduced its own AI assistant, called Muse, directly inside WhatsApp.",
+          "ja": "Metaは最近、自社のAIアシスタント「Muse」をWhatsApp内に直接導入したばかりです。",
+          "t": 492.33
+        },
+        {
+          "speaker": "Alex",
+          "en": "Regulators worry Meta is using its powerful messaging platform to shut out competing chatbots and favor its own product.",
+          "ja": "規制当局は、Metaが強力なメッセージング基盤を利用して競合チャットボットを締め出し、自社製品を優遇しているのではないかと懸念しています。",
+          "t": 498.47
+        },
+        {
+          "speaker": "Mika",
+          "en": "How did Meta respond to the British antitrust order?",
+          "ja": "Metaは英国の独占禁止命令に対してどのように反論したのですか？",
+          "t": 506.55
+        },
+        {
+          "speaker": "Alex",
+          "en": "Meta called the intervention unjustified, arguing that users can easily download chatbot apps from external app stores.",
+          "ja": "Metaは、ユーザーは外部のアプリストアからチャットボットを簡単にダウンロードできると述べ、当局の介入は不当だと主張しました。",
+          "t": 510.84
+        },
+        {
+          "speaker": "Alex",
+          "en": "Meta also argued that high-volume automated chatbots place an excessive technical burden on its messaging servers.",
+          "ja": "またMetaは、大量の自動チャットボット通信がメッセージングサーバーに過度な技術的負担を強いているとも主張しました。",
+          "t": 518.87
+        },
+        {
+          "speaker": "Alex",
+          "en": "Under the order, Meta has five working days to restore access or face fines up to five percent of global turnover.",
+          "ja": "命令に基づき、Metaは5営業日以内にアクセスを回復しなければならず、従わない場合は世界年間売上高の最大5％の罰金が科されます。",
+          "t": 526.62
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, British officials are preventing Meta from turning WhatsApp into a closed platform for its own AI.",
+          "ja": "要するに、英国当局はMetaがWhatsAppを自社AIだけの閉鎖的なプラットフォームにすることを防ごうとしているのですね。",
+          "t": 534.36
+        },
+        {
+          "speaker": "Alex",
+          "en": "Precisely. It establishes an important antitrust boundary against tech gatekeepers locking out independent AI innovators.",
+          "ja": "まさにその通りです。テック大手のゲートキーパーが独立したAI開発企業を締め出すことに対し、独占禁止法上の重要な歯止めを打ち立てました。",
+          "t": 542.0
+        }
+      ],
+      "lang": "en",
+      "t": 445.23
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "イギリスの競争・市場庁（CMA）は、Metaに対しWhatsApp上で競合他社のAIアシスタントの排除を停止し、接続を再開するよう命じました。Metaは自社AI「Muse」を投入する一方で、Instinctなどの外部サービスを規約改定で締め出していました。当局は市場の寡占を防ぐため迅速な暫定措置をとり、従わなければ世界売上の最大5%の罰金が科されます。",
+          "en": "",
+          "lang": "ja",
+          "t": 550.14
+        }
+      ],
+      "t": 550.14
+    },
+    {
+      "kind": "story",
+      "heading_en": "Apple Halts Apple Watch AI Audio Summaries After Privacy Outcry",
+      "heading_ja": "アップル、盗聴懸念受けApple WatchのAI会話要約機能を延期",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Apple has halted the public rollout of two conversational artificial intelligence features originally planned for the Apple Watch.",
+          "ja": "Appleは、Apple Watch向けに提供を予定していた2つの対話型AI機能の一般公開を一時停止しました。",
+          "t": 578.62
+        },
+        {
+          "speaker": "Alex",
+          "en": "The features, named Siri Recap and Live Rewind, were removed from the public release of watchOS 27.3.",
+          "ja": "「Siri Recap」および「Live Rewind」と名付けられたこれらの機能は、最新のwatchOS 27.3の一般公開版から除外されました。",
+          "t": 586.96
+        },
+        {
+          "speaker": "Alex",
+          "en": "They were designed for the latest Apple Watch Series 12 and Ultra 4 devices.",
+          "ja": "これらは最新のApple Watch Series 12およびUltra 4端末向けに設計されていたものです。",
+          "t": 593.74
+        },
+        {
+          "speaker": "Mika",
+          "en": "What did these two new audio recording features actually do on the watch?",
+          "ja": "これらの2つの新しい音声記録機能は、時計上で実際にどのような動作をしていたのですか？",
+          "t": 599.17
+        },
+        {
+          "speaker": "Alex",
+          "en": "Siri Recap continuously used the watch microphone to generate automated summaries of conversations heard throughout the wearer's day.",
+          "ja": "Siri Recapは時計のマイクを常時使い、着用者が1日を通じて耳にした会話の自動要約を生成していました。",
+          "t": 604.45
+        },
+        {
+          "speaker": "Alex",
+          "en": "Live Rewind allowed users to double-press the Digital Crown to instantly transcribe the preceding 15 seconds of spoken audio.",
+          "ja": "Live Rewindは、デジタルクラウンを2度押しすることで、直前15秒間の会話音声を即座に書き起こせる機能でした。",
+          "t": 612.95
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why did these convenient listening tools trigger such a severe privacy outcry?",
+          "ja": "これらの便利な音声聞き取りツールが、なぜこれほど厳しいプライバシー批判を招いたのですか？",
+          "t": 621.02
+        },
+        {
+          "speaker": "Alex",
+          "en": "An investigative report showed the devices routinely recorded and summarized nearby third parties without their knowledge or consent.",
+          "ja": "調査報道により、周囲にいる第三者の会話を相手の認知や同意なしに日常的に録音・要約していたことが判明したためです。",
+          "t": 626.56
+        },
+        {
+          "speaker": "Alex",
+          "en": "In many jurisdictions, recording private conversations without the consent of all parties violates wiretapping laws.",
+          "ja": "多くの司法管轄区において、当事者全員の同意なく私的な会話を録音することは盗聴取締法に違反します。",
+          "t": 635.06
+        },
+        {
+          "speaker": "Alex",
+          "en": "The New Hampshire Department of Justice even launched an official inquiry into whether the ambient recording features breached state eavesdropping statutes.",
+          "ja": "ニューハンプシャー州司法省は、この常時集音機能が州の盗聴法に抵触していないか正式な調査を開始しました。",
+          "t": 642.65
+        },
+        {
+          "speaker": "Alex",
+          "en": "Apple confirmed it delayed the public release to refine the software and address user privacy concerns, though both features remain in beta.",
+          "ja": "Appleは、ソフトウェアを改良しプライバシーの懸念に対応するため一般公開を延期したと認めましたが、両機能はベータ版にとどめられています。",
+          "t": 652.39
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Apple paused watch listening features because recording private conversations created serious legal risks.",
+          "ja": "要するに、私的な会話の録音が重大な法的リスクを引き起こしたため、Appleは時計の集音機能を一時停止したのですね。",
+          "t": 661.27
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly. Ambient AI hardware must respect legal wiretapping boundaries before entering everyday social settings.",
+          "ja": "その通りです。常時集音するAI機器が日常の社会空間に入り込むには、盗聴に関する法律上の境界線を遵守しなければなりません。",
+          "t": 669.07
+        }
+      ],
+      "lang": "en",
+      "t": 578.62
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "AppleはApple Watch向けの新AI機能「Siri Recap」と「Live Rewind」の一般公開を延期しました。周囲の会話を常時マイクで拾って自動要約する仕組みですが、本人の同意なく他人の会話を記録することが盗聴にあたるのではないかと強い批判を浴びました。米ニューハンプシャー州などで法的な調査が始まり、プライバシー保護の再設計を迫られています。",
+          "en": "",
+          "lang": "ja",
+          "t": 676.44
+        }
+      ],
+      "t": 676.44
+    },
+    {
+      "kind": "health",
+      "heading_en": "FDA Approves Grail's Galleri Blood Test for Cancer Screening",
+      "heading_ja": "米FDA、Grailの多重がん早期発見血液検査「Galleri」を初承認",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Turning to digital health, the US Food and Drug Administration has granted broad approval to Grail's Galleri blood test.",
+          "ja": "デジタルヘルスに目を向けると、米食品医薬品局（FDA）はGrail社の血液検査「Galleri」に広範な承認を与えました。",
+          "t": 704.08
+        },
+        {
+          "speaker": "Alex",
+          "en": "This marks the first time federal regulators have approved a multi-cancer early detection test for prescription use.",
+          "ja": "連邦規制当局が処方用の多重がん早期発見検査を承認したのはこれが初めてのことです。",
+          "t": 711.88
+        },
+        {
+          "speaker": "Alex",
+          "en": "The test is cleared for adults aged 50 and older who are not currently suspected of having cancer.",
+          "ja": "この検査は、現時点でがんの疑いがない50歳以上の成人を対象として認可されました。",
+          "t": 719.47
+        },
+        {
+          "speaker": "Mika",
+          "en": "How is a single blood draw able to detect so many different types of cancer?",
+          "ja": "1回の採血だけで、どうしてそれほど多種多様ながんを発見することができるのですか？",
+          "t": 726.09
+        },
+        {
+          "speaker": "Alex",
+          "en": "The test analyzes cell-free DNA fragments that tumor cells shed directly into the patient's bloodstream.",
+          "ja": "腫瘍細胞が患者の血流中に直接放出する遊離DNA断片を検査によって分析します。",
+          "t": 731.52
+        },
+        {
+          "speaker": "Alex",
+          "en": "Using next-generation genetic sequencing, it scans for unique chemical methylation tags shared across dozens of cancer types.",
+          "ja": "次世代ゲノムシーケンスを用い、数十種類のがんに共通する特有のメチル化化学タグを検出します。",
+          "t": 738.46
+        },
+        {
+          "speaker": "Alex",
+          "en": "Grail says the test can detect signals across roughly 100 cancer types and predict the tissue origin with 94 percent accuracy.",
+          "ja": "Grail社によれば、この検査は約100種類のがんの兆候を検知し、94％の精度で発生部位の組織を予測できます。",
+          "t": 746.54
+        },
+        {
+          "speaker": "Alex",
+          "en": "Following approval, Grail announced it would lower the commercial price from 950 dollars to 800 dollars.",
+          "ja": "承認を受け、Grail社は販売価格を950ドルから800ドルへと引き下げると発表しました。",
+          "t": 754.66
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why are several oncologists and public health specialists still skeptical about the test?",
+          "ja": "なぜ一部の腫瘍学者や公衆衛生の専門家はこの検査に対して依然として慎重なのでしょうか？",
+          "t": 761.6
+        },
+        {
+          "speaker": "Alex",
+          "en": "Major clinical trials showed mixed results, missing a primary goal of reducing late-stage cancer diagnoses.",
+          "ja": "主要な臨床試験の結果が一様ではなく、末期がんの診断数を減らすという主要目標を達成できなかったためです。",
+          "t": 767.74
+        },
+        {
+          "speaker": "Alex",
+          "en": "Experts warn of dangerous false negatives that give false reassurance, and false positives that trigger costly, stressful medical scans.",
+          "ja": "誤った安心感を与える偽陰性の危険性や、高額で心身の負担となる精密検査を招く偽陽性のリスクを専門家は警告しています。",
+          "t": 774.84
+        },
+        {
+          "speaker": "Alex",
+          "en": "Dr. Michelle Tarver of the FDA emphasized that patients receiving negative results must still undergo routine cancer screenings.",
+          "ja": "FDAのMichelle Tarver医師は、陰性結果が出た患者であっても定期的ながん検診を受け続けなければならないと強調しました。",
+          "t": 783.5
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, while the Galleri test is a breakthrough tool, doctor supervision remains essential.",
+          "ja": "要するに、Galleri検査は画期的な診断ツールである一方、医師による指導管理が引き続き不可欠なのですね。",
+          "t": 791.73
+        },
+        {
+          "speaker": "Alex",
+          "en": "Correct. A positive blood test is not an official diagnosis, so established screenings like mammograms remain critical.",
+          "ja": "その通りです。血液検査の陽性は確定診断ではないため、マンモグラフィーなどの確立された検診が極めて重要であり続けます。",
+          "t": 798.35
+        }
+      ],
+      "lang": "en",
+      "t": 704.08
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "health",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "米FDAは、Grail社が開発した多重がん早期発見血液検査「Galleri」を初めて正式承認しました。血液中の微小なDNA断片から数十種類のがんのシグナルを検知する技術で、費用は800ドルです。一方で、初期がんの見落としや偽陽性による過剰診療のリスクも指摘されており、既存の定期検診と併用することが強く推奨されています。",
+          "en": "",
+          "lang": "ja",
+          "t": 806.55
+        }
+      ],
+      "t": 806.55
+    },
+    {
+      "kind": "world",
+      "heading_en": "Russia and Ukraine Carry Out Largest Prisoner Exchange",
+      "heading_ja": "ロシアとウクライナ、過去最大規模の捕虜交換を開始",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Turning to world news, Russia and Ukraine carried out their largest prisoner-of-war exchange of the conflict on Tuesday.",
+          "ja": "世界情勢に目を向けると、ロシアとウクライナは火曜日、今回の軍事衝突で最大規模となる捕虜交換を実施しました。",
+          "t": 833.04
+        },
+        {
+          "speaker": "Alex",
+          "en": "Five hundred captured soldiers from each side, totaling 1,000 troops, crossed the border in Belarus near the city of Gomel.",
+          "ja": "双方から500人ずつ、計1,000人の捕虜兵士がベラルーシのホメリ近郊の国境を越えて引き渡されました。",
+          "t": 841.45
+        },
+        {
+          "speaker": "Alex",
+          "en": "Officials confirmed this is the initial phase of a broader swap expected to return over 3,000 prisoners in coming days.",
+          "ja": "当局は、これが今後数日間で3,000人以上の捕虜が送還される見込みの包括的交換の第一段階であると確認しました。",
+          "t": 850.03
+        },
+        {
+          "speaker": "Mika",
+          "en": "How did the two warring nations manage to negotiate such a large diplomatic exchange?",
+          "ja": "交戦中の両国はどのようにしてこのような大規模な外交的交換を取りまとめたのですか？",
+          "t": 858.38
+        },
+        {
+          "speaker": "Alex",
+          "en": "The humanitarian deal was brokered during trilateral talks in Abu Dhabi with mediation from the United States and the United Arab Emirates.",
+          "ja": "この人道合意は、米国とアラブ首長国連邦の仲介により、アブダビで行われた3者協議の中で成立しました。",
+          "t": 864.76
+        },
+        {
+          "speaker": "Alex",
+          "en": "US President Donald Trump confirmed the swap following a direct phone call with Russian President Vladimir Putin, which also addressed temporary holiday truces.",
+          "ja": "米国のドナルド・トランプ大統領は、年末年始の一時停戦についても話し合われたロシアのプーチン大統領との直接電話協議を経て、この交換を確認しました。",
+          "t": 874.26
+        },
+        {
+          "speaker": "Alex",
+          "en": "Ukrainian President Volodymyr Zelenskyy noted that severely wounded troops and soldiers held since 2022 were among those welcomed home into the snow.",
+          "ja": "ウクライナのゼレンスキー大統領は、重傷を負った兵士や2022年から拘束されていた捕虜が雪の降る母国へ迎えられたと述べました。",
+          "t": 884.99
+        },
+        {
+          "speaker": "Mika",
+          "en": "Does this historic prisoner swap signal an immediate path toward peace?",
+          "ja": "この歴史的な捕虜交換は、和平に向けた直接の道筋を示しているのでしょうか？",
+          "t": 895.08
+        },
+        {
+          "speaker": "Alex",
+          "en": "Sadly, no. Even as prisoners were freed, a Russian missile attack struck Kyiv, killing at least seven people and causing severe power cuts.",
+          "ja": "残念ながらそうではありません。捕虜が解放されたまさにその時も、ロシアのミサイル攻撃がキーウを着弾させ、少なくとも7人が死亡し深刻な停電が発生しました。",
+          "t": 900.64
+        }
+      ],
+      "lang": "en",
+      "t": 833.04
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "ロシアとウクライナが、約5年に及ぶ戦闘で最大規模となる捕虜交換を開始しました。ベラルーシ国境で双方が500人ずつを解放し、今後数日で合計3,000人超が対象となる見通しです。米国とUAEの仲介による合意ですが、キーウへの空爆は続いており、全面的な停戦に向けた道筋は依然として不透明です。",
+          "en": "",
+          "lang": "ja",
+          "t": 910.15
+        }
+      ],
+      "t": 910.15
+    },
+    {
+      "kind": "world",
+      "heading_en": "Europe Approves Initial Funding for Independent Astronaut Flights",
+      "heading_ja": "欧州、独自の有人宇宙飛行計画へ初期資金2億6000万ユーロを承認",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "European space ministers have approved initial seed funding to develop Europe's first independent human spaceflight capability.",
+          "ja": "欧州の宇宙担当大臣たちは、欧州初となる独自の有人宇宙飛行能力を開発するための初期シード資金を承認しました。",
+          "t": 933.98
+        },
+        {
+          "speaker": "Alex",
+          "en": "Meeting in Rome, ministers representing 23 member states of the European Space Agency voted unanimously to allocate 260 million euros.",
+          "ja": "ローマに集まった欧州宇宙機関（ESA）加盟23カ国の代表閣僚は、2億6,000万ユーロの拠出を満場一致で可決しました。",
+          "t": 942.79
+        },
+        {
+          "speaker": "Alex",
+          "en": "This initial funding kicks off a decade-long exploration initiative estimated to cost approximately 10 billion euros overall.",
+          "ja": "この初期資金により、全体で約100億ユーロを要すると見込まれる10年間の宇宙探査構想が始動します。",
+          "t": 952.01
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is Europe moving urgently to establish autonomous crew transportation now?",
+          "ja": "なぜ欧州は今、自前の有人宇宙輸送手段の確立を急いでいるのでしょうか？",
+          "t": 960.71
+        },
+        {
+          "speaker": "Alex",
+          "en": "Europe currently relies entirely on NASA and Elon Musk's SpaceX to transport European astronauts into orbit.",
+          "ja": "現在、欧州は自国の宇宙飛行士を軌道へ輸送する手段をNASAやイーロン・マスク率いるSpaceXに全面的に依存しています。",
+          "t": 966.68
+        },
+        {
+          "speaker": "Alex",
+          "en": "ESA Director General Josef Aschbacher warned that relying solely on US spacecraft risks Europe losing industrial capability and strategic influence.",
+          "ja": "ESAのJosef Aschbacher長官は、米国製宇宙船への全面依存は欧州の産業力や戦略的影響力を喪失させる恐れがあると警告しました。",
+          "t": 974.39
+        },
+        {
+          "speaker": "Alex",
+          "en": "With the International Space Station retiring by 2030, Europe plans to develop its own crew vehicle launched on the Ariane 6 rocket.",
+          "ja": "国際宇宙ステーション（ISS）が2030年に退役を迎える中、欧州はアリアン6ロケットで打ち上げる独自の有人宇宙船を開発する計画です。",
+          "t": 984.42
+        },
+        {
+          "speaker": "Mika",
+          "en": "When will European governments decide on the full multi-billion-euro budget?",
+          "ja": "欧州各国政府は、数十億ユーロ規模の完全な予算についていつ最終決定を下すのですか？",
+          "t": 993.52
+        },
+        {
+          "speaker": "Alex",
+          "en": "Ministers will review detailed engineering blueprints and vote on the full 10 billion euro budget at a ministerial summit in two years.",
+          "ja": "閣僚たちは詳細な技術設計図を精査した上で、2年後の閣僚級首脳会議で総額100億ユーロの正式予算案を採決します。",
+          "t": 999.38
+        },
+        {
+          "speaker": "Alex",
+          "en": "Dr. Aschbacher stressed that every year Europe delays, the capability gap widens and catching up becomes far more expensive.",
+          "ja": "Aschbacher長官は、対応が1年遅れるごとに技術の格差が広がり、後からのキャッチアップがはるかに高くつくと訴えました。",
+          "t": 1008.65
+        }
+      ],
+      "lang": "en",
+      "t": 933.98
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "欧州宇宙機関（ESA）の閣僚会議は、独自の有人宇宙飛行能力を構築するための初期予算2億6,000万ユーロ（約420億円）を承認しました。総額100億ユーロ規模の10年計画の第一歩となります。これまで米NASAやSpaceXに依存してきた宇宙輸送を自立させ、将来の月探査や宇宙ステーション計画での発言権を高める狙いです。",
+          "en": "",
+          "lang": "ja",
+          "t": 1017.74
+        }
+      ],
+      "t": 1017.74
+    },
+    {
+      "kind": "world",
+      "heading_en": "New Zealand Advises Citizens to Stockpile Cash and Food for Cyberattacks",
+      "heading_ja": "NZ政府、大規模サイバー攻撃に備え現金や食料の備蓄を国民に勧告",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In New Zealand, the government has issued a first-ever civil emergency advisory urging citizens to stockpile supplies for severe cyberattacks.",
+          "ja": "ニュージーランド政府は、深刻なサイバー攻撃に備えて物資を備蓄するよう国民に求める初の民間非常事態勧告を出しました。",
+          "t": 1044.02
+        },
+        {
+          "speaker": "Alex",
+          "en": "The National Emergency Management Agency recommended households keep three days of food, water, toilet paper, and physical cash at home.",
+          "ja": "国家危機管理局は、3日分の食料、飲料水、トイレットペーパー、そして現金を各家庭で手元に保管するよう推奨しました。",
+          "t": 1053.68
+        },
+        {
+          "speaker": "Alex",
+          "en": "The Reserve Bank of New Zealand also advised the public to open an emergency backup account with a second bank.",
+          "ja": "ニュージーランド準備銀行（中央銀行）も、別の銀行に非常用の予備口座を開設するよう市民に呼びかけました。",
+          "t": 1062.99
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is a civil defense agency treating cyberattacks like earthquakes and natural hazards?",
+          "ja": "なぜ民間防災機関が、サイバー攻撃を地震や自然災害と同等に扱っているのですか？",
+          "t": 1070.86
+        },
+        {
+          "speaker": "Alex",
+          "en": "New Zealand has experienced a sharp surge in cyber incidents targeting supermarkets, hardware chains, media outlets, and public services.",
+          "ja": "ニュージーランドではスーパー、金物チェーン、報道機関、公共サービスを標的としたサイバー攻撃が急増しているためです。",
+          "t": 1077.45
+        },
+        {
+          "speaker": "Alex",
+          "en": "A recent cyber incident knocked the online shopping portal of Woolworths supermarkets offline, showing how digital disruptions threaten food access.",
+          "ja": "最近のサイバーインシデントでは大手スーパーWoolworthsのネット通販が停止し、デジタル障害が食料調達を脅かす現実が浮き彫りになりました。",
+          "t": 1086.82
+        },
+        {
+          "speaker": "Alex",
+          "en": "Officials warned households to keep power banks charged, store battery-operated radios, and write down emergency phone numbers on physical paper.",
+          "ja": "当局は各家庭に対し、モバイルバッテリーの充電、電池式ラジオの保管、緊急連絡先の紙への書き留めを呼びかけました。",
+          "t": 1096.83
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, physical cash and offline supplies are now officially recognized as cyber disaster survival tools.",
+          "ja": "つまり、紙の現金やオフラインの物資が、サイバー災害を生き抜く公的な備蓄品として認められたのですね。",
+          "t": 1106.67
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly. Civil protection officials want families prepared if coordinated digital attacks knock retail point-of-sale systems and bank networks completely offline.",
+          "ja": "その通りです。連動したデジタル攻撃によって店舗のPOSレジや銀行網が完全に停止した場合に備え、当局は家族での準備を求めています。",
+          "t": 1114.01
+        }
+      ],
+      "lang": "en",
+      "t": 1044.02
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "ニュージーランド政府は、大規模なサイバー攻撃による混乱に備え、3日分の食料や水、紙の現金を手元に備蓄するよう国民に呼びかけました。スーパーや決済網を狙ったサイバー攻撃が相次ぐ中、防災当局が自然災害と同様にサイバー脅威への備えを求めた初の事例です。中央銀行も複数銀行での予備口座開設を推奨しています。",
+          "en": "",
+          "lang": "ja",
+          "t": 1124.83
+        }
+      ],
+      "t": 1124.83
+    },
+    {
+      "kind": "ceo_watch",
+      "heading_en": "CEO Watch: Vanta and Nvidia",
+      "heading_ja": "CEOウォッチ：VantaとNvidia",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now for CEO Watch, tracking major leadership decisions across the technology industry.",
+          "ja": "続いてCEOウォッチ、テクノロジー業界の主要なリーダーシップの動きです。",
+          "t": 1149.55
+        },
+        {
+          "speaker": "Alex",
+          "en": "First, automated security compliance startup Vanta announced it is laying off 16 percent of its workforce.",
+          "ja": "まず、セキュリティ監査自動化のスタートアップ企業Vantaが人員の16％を削減すると発表しました。",
+          "t": 1155.97
+        },
+        {
+          "speaker": "Alex",
+          "en": "CEO Christina Cacioppo explained that the company grew sluggish as it doubled headcount without generating the expected revenue growth.",
+          "ja": "Christina Cacioppo最高経営責任者は、人員を倍増させたものの期待された増収が得られず、組織の動きが鈍重になってしまったと説明しました。",
+          "t": 1163.55
+        },
+        {
+          "speaker": "Mika",
+          "en": "In executive news at Nvidia, Reuters reported that Chief Executive Jensen Huang acknowledged personal relationships with foreigners, according to sources familiar with the matter.",
+          "ja": "Nvidiaの経営陣の動向として、ロイター通信は関係者の話として、Jensen Huang最高経営責任者が外国人との私的な交際関係を認めたと報じました。",
+          "t": 1172.8
+        },
+        {
+          "speaker": "Alex",
+          "en": "We will watch how both leadership announcements impact corporate strategy and market confidence.",
+          "ja": "これらのトップ人事や経営判断が、今後の企業戦略や市場の信頼にどう影響するか注視していきます。",
+          "t": 1184.6
+        }
+      ],
+      "lang": "en",
+      "t": 1149.55
+    },
+    {
+      "kind": "phrase",
+      "heading_en": "Phrase of the Day: Keep an Eye On",
+      "heading_ja": "今日のフレーズ：lock out",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "en": "Today's phrase of the day is lock out.",
+          "ja": "今日のフレーズは「lock out」です。",
+          "t": 1192.05
+        },
+        {
+          "speaker": "Mika",
+          "en": "In our WhatsApp story, British competition regulators stepped in because they feared Meta would lock out competing AI assistants.",
+          "ja": "WhatsAppのニュースで、英国の競争監視当局はMetaが競合AIアシスタントを締め出す（lock out）のではないかと危惧して介入しました。",
+          "t": 1195.02
+        },
+        {
+          "speaker": "Alex",
+          "en": "To lock out someone means to prevent a person, competitor, or service from entering a market, system, or facility.",
+          "ja": "「lock out」は、特定の人や競合相手、サービスが市場、システム、あるいは施設に入るのを物理的または制度的に阻む、締め出すという意味です。",
+          "t": 1202.29
+        },
+        {
+          "speaker": "Alex",
+          "en": "In business, dominant tech platforms sometimes use restrictive rules to lock out smaller startups from reaching customers.",
+          "ja": "ビジネスにおいては、支配的なテック基盤が制限的な規約を設けて中小スタートアップが顧客へ到達するのを締め出すことがあります。",
+          "t": 1208.86
+        },
+        {
+          "speaker": "Mika",
+          "en": "For example, you can say, strict new platform policies could lock out innovative software developers from the app ecosystem.",
+          "ja": "例えば、「厳格な新しいプラットフォーム方針は、革新的なソフトウェア開発者をアプリ生態系から締め出す可能性がある」のように使えます。",
+          "t": 1215.79
+        },
+        {
+          "speaker": "Alex",
+          "en": "Remembering lock out helps you describe antitrust barriers in the digital economy.",
+          "ja": "「lock out」を覚えておくと、デジタル経済における独占禁止や市場障壁の議論を表現する際にとても役立ちます。",
+          "t": 1222.83
+        }
+      ],
+      "lang": "en",
+      "t": 1192.05
+    },
+    {
+      "kind": "outro",
+      "heading_en": "Sign-off",
+      "heading_ja": "エンディング",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "From multibillion-dollar chip factories and optical networking breakthroughs to space sovereignty and civil defense, technology continues to reshape global policy.",
+          "ja": "数十億ドル規模の半導体工場や光通信の技術革新から、宇宙主権や市民防衛に至るまで、テクノロジーは世界の政策を絶えず再編しています。",
+          "t": 1227.88
+        },
+        {
+          "speaker": "Alex",
+          "en": "Stay informed and join us each morning for clear, concise analysis of the world's most important business stories.",
+          "ja": "世界で最も重要なビジネスニュースをわかりやすくお届けしますので、ぜひ毎朝お聴きください。",
+          "t": 1236.75
+        },
+        {
+          "speaker": "Alex",
+          "en": "Thank you for listening to Commute News.",
+          "ja": "Commute Newsをお聴きいただきありがとうございました。",
+          "t": 1243.32
+        },
+        {
+          "speaker": "Mika",
+          "en": "Have a wonderful day ahead, and we will see you on tomorrow's commute!",
+          "ja": "素晴らしい一日をお過ごしください。それではまた明日の通勤でお会いしましょう！",
+          "t": 1246.38
+        }
+      ],
+      "lang": "en",
+      "t": 1227.88
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "outro",
+      "heading_en": "Japanese",
+      "heading_ja": "日本語",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "以上、Commute Newsでした。通勤やお仕事、いってらっしゃい！",
+          "en": "",
+          "lang": "ja",
+          "t": 1250.87
+        }
+      ],
+      "t": 1250.87
+    }
+  ],
+  "stories": [
+    {
+      "title_en": "TSMC Selects Brazos County, Texas for New $22.6 Billion Semiconductor Campus",
+      "title_ja": "TSMC、テキサス州ブラゾス郡に226億ドルの新半導体製造キャンパス建設を決定",
+      "summary_ja": "台湾のTSMCが米テキサス州ブラゾス郡に226億ドルを投じる新半導体工場の建設を決定しました。第1期で2,099人の雇用を創出し、州政府から2億6,100万ドル規模の補助金が支給されます。テキサスA&M大学との技術・人材連携も視野に入れています。",
+      "why_ja": "アリゾナに続く米国拠点の新設により、先端半導体の米国内製造比率が高まり、サプライチェーンの地政学的リスク分散が進みます。",
+      "section": "tech",
+      "topic_key": "tsmc-brazos-texas-chip-campus",
+      "companies": [
+        "TSMC"
+      ],
+      "sources": [
+        {
+          "publisher": "Electronics Weekly",
+          "title": "TSMC chooses Brazos, Texas for $22.6bn fab-site",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yOGVVZnAtOXp4LU40UGJGVjhHTWF5bmxOenFIRThrYU9IRjNQem9nOW5RcFV3Z0RTMHNPZVc1LUVac29FS0F5a3VPQXZRbnFFR3NRc0xn?oc=5"
+        },
+        {
+          "publisher": "kcentv.com",
+          "title": "Gov. Abbott says TSMC has selected Brazos County for new campus, announces grant money",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSm01SFpjbkc5UUhuS29nNG9kb0NvMHJCUS1zNEkwV2pIQ1BNWklSTmlyNVRjQjNoa1lRZm0xMHhzbk9PcGw0RHFnS3dCNVRxaDlrUlh0NnZERW41UDFUV1FaSXVnMnVJc0dfR3BXOG5BWEx1bV9mTmZNc2l2UzNUWWdET1BualE4cm1rOC1PLTQ5WDV2aGJOdkV0c3ZERTNPRERyNWEtb1VkV2dZank5aldvSmtXUjY4NjVIc1FRTQ?oc=5"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWhDQ0lzWEVKbF9GejJNQ1hCVEFzRk5HbWp5cDByVzFac3p4ejExWGdzSmJvbXdyVS1idnlnM2g5ODE2bWR2b2NoMzFQelBWV2huNGpMTDV5QXJ3UEl1M1Z1VjhUczd2ODZIeVI3WGdnWi1SeTByVFdhYTVoaXkzQ01vb2ZqbWp6ZUVBNHdqS3FIYVJGSTMxaUJzU09ta2lDdkpKbEt2SlRNd2lpNmx3X0RuNA?oc=5"
+        },
+        {
+          "publisher": "Bloomberg",
+          "title": "TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0s4dVh1VXlpbXFKc0ljMmd3aDZXemVYOUFodHVLaVdDVVl3VmVoY21pQ1IzdnFTOTRHN29WbnFwekFia3JaZjd2ZXlac0Mzdk9LMmNnV3lHcWhGLTMyalJJNThCY1dRZlgtNTB3T0tBbWNaN0l1eWg4Zk5sMmE0anYyc3pMdzZWaG56LUxOYVBWYnphMGxIeWx4OUEzdU5NMjBLTEJfQmtKTVNKVlE?oc=5"
+        },
+        {
+          "publisher": "The Business Journals",
+          "title": "Texas lands $22.6B plant from world's largest chipmaker as state offers more incentives",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPay1pMzNsR2tIRFJsblhPa1BUckJQVGVuMDZuNDBEbVM1Ym96WEx1UEJRVFdYQmh2UkpXYUc5MDlOWjRfWUYwMHUtd2ZZbU52bERHV01tRFZqdEstb3FSZWQyWUZ4dVlpZ0YyenJxb1FadEktakszUTBKZm5IQUxPbzRCVko0SEtiLTVzdW0yOW1MeWMtc1lyNVY2Z1RxZDQ?oc=5"
+        },
+        {
+          "publisher": "KBTX News 3",
+          "title": "Gov. Abbott announces TSMC has selected Brazos County; commissioners approve agreement to negotiate",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTkY1U0FJTFk4SHgyV29pUzVyRDNWMHdNaFlxZXlVRTVtRmxfV0FwUmprSHlzRjR6Q29QSnNPUEZHUTI1enAwRUQwQ3A3bHZMbHVmNWJtTWlJTThGQnFWVFQ2MkhsaXJKcmp0V1A0UlZzN1dDZF82RmJMek9nVldPQ1dBcFpsQm5SU29DQkFmRXhOZDJhc3lQV3pXNmZWNGZ2dnBibXM4YTFROXRGNVJzcEJZNDc1RlRFelV5bVVNVmwyd2V1VlHSAdoBQVVfeXFMUFEwZGJHdGpGX2hLWjdtbGZEVVJOOWUwbEo0dmJxN2c2aF9HcE5oVUd3TE1VbEJZSUxhNGZieElLdGJsVUNDSnYzb0Z3QUZXMUlrOWZhZ0ItM0w3VmtrcWxvbklrUFRvdmdMNzFjVHV0RnhGMzBqOXQ3dDY4REQySE1MeGU3LTRwdTNwc1VEOWhudW5Pand6YWFLV3JTR2M4cDVPMzBMS1IwaUJ3XzdpNFhiVE9aZG9TenVvSzNHaVNhVF9RRW84NnVNRzdnZllSc05FTGZLRFhSTHc?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "AWS and STMicroelectronics Ink Multibillion-Dollar Deal for Data-Center Optical Chips",
+      "title_ja": "AWSとSTマイクロエレクトロニクス、データセンター向け光通信チップで数十億ドル規模の契約締結",
+      "summary_ja": "米AWSと欧州のSTMicroelectronicsは、AIデータセンター向けインジウムリン光レーザーチップの長期供給契約を締結しました。従来の銅線配線を光通信に置き換えてサーバー間の通信速度を大幅に向上させます。AWSにはST社株式の取得権利も付与されます。",
+      "why_ja": "生成AIモデルの巨大化に伴う通信帯域のボトルネックを解消するため、クラウド大手による光通信ハードウェア囲い込みが激化しています。",
+      "section": "tech",
+      "topic_key": "aws-stmicroelectronics-ai-laser-chips-deal",
+      "companies": [
+        "Amazon",
+        "STMicroelectronics"
+      ],
+      "sources": [
+        {
+          "publisher": "WSJ",
+          "title": "AWS, STMicroelectronics Expand Multibillion-Dollar Supply Deal for AI Data Centers",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT3MwN0lRRVN4SUY4ak8talk3SjBxUjR1T0RMVWZuZnlLTWw5NzhPSmItQUxkWDA1MVJrdGdzeF80RUlqeDNDVENGSXV3bGZoY1BXQWNBS19lQ3haZ1NpaTR1bnA2MklfYzBQVTAwYkg3cWFyREVweG1hRXJIYThfR2J1V01RZVNOa054Q2kwdkZzRnhGZGFPTjBSekNLdW1ySkY5eU1JSVNaRF9fUXNjR0VLc2lBdw?oc=5"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbnBBWFd6c2dERmY3cXoyM3JiTFgxV3RSaVdoUTVnemd3Y21xM0R3YmN0S2ZMSm1Sb3pIa2JLN3FGWTh3ME1ENFFyZE5WZWhMd29EQm5vbnJ2VEFuUWY1WEExTkpoa2dIZDFMci1oaTllS3VoRDA2STFXMjNoV2hhdTdHYUtsLTh6UHNWV1FkbHVUcGh6X09fTENpUllsYjBVci1Od1NwZ3BLam53SDlaMlJzdy1KYVMySXhMaVpXdERTNlBHQll3eWlWV2lGX1RVSkRSWFhVMA?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "European Union Grants Full Regulatory Approval for Tesla Assisted-Driving Software",
+      "title_ja": "欧州連合、Teslaの運転支援ソフトウェアを全27カ国で正式承認",
+      "summary_ja": "EU加盟全27カ国は、Teslaの高度運転支援ソフトウェアの域内展開を承認しました。名称を従来の「FSD」から「Tesla Assisted Driving」に変更し、制限速度設定や車内ドライバー監視を強化した上で合意に達しました。2027年1月下旬から月額99ユーロで提供予定です。",
+      "why_ja": "世界で最も厳しい欧州市場で承認されたことで、Teslaの定額制ソフトウェア収入拡大に弾みがつき、各国の自動運転規制議論にも影響を与えます。",
+      "section": "tech",
+      "topic_key": "tesla-eu-assisted-driving-approval",
+      "companies": [
+        "Tesla"
+      ],
+      "sources": [
+        {
+          "publisher": "TechCrunch",
+          "title": "Tesla gets green light to sell its assisted-driving software across the EU",
+          "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"
+        }
+      ]
+    },
+    {
+      "title_en": "UK Antitrust Regulator Orders Meta to Reinstate Competitor AI Agents on WhatsApp",
+      "title_ja": "英独禁当局、MetaにWhatsApp上での競合AI排除の停止と復帰を命令",
+      "summary_ja": "英国の競争・市場庁（CMA）は、Metaに対しWhatsAppの規約改定で締め出したInstinctなどのサードパーティ製AIアシスタントの接続を再開するよう命じました。自社AIツール「Muse」を優遇し競争を排除している懸念があり、5営業日以内の是正が求められます。",
+      "why_ja": "巨大IT企業が支配的なメッセージ基盤を利用して自社AIを優遇し競合を排除する「囲い込み」を阻止する、規制上の重要な先例となります。",
+      "section": "tech",
+      "topic_key": "meta-whatsapp-ai-agents-ban",
+      "companies": [
+        "Meta"
+      ],
+      "sources": [
+        {
+          "publisher": "The Register",
+          "title": "Brit competition cops order Meta to let rival AI agents back into WhatsApp",
+          "url": "https://www.theregister.com/applications/2026/12/15/brit-competition-cops-order-meta-to-let-rival-ai-agents-back-into-whatsapp/5316672"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+        }
+      ]
+    },
+    {
+      "title_en": "Apple Halts Apple Watch AI Audio Summaries After Outcry Over Eavesdropping and Consent",
+      "title_ja": "アップル、盗聴と同意を巡る批判を受けApple WatchのAI会話要約機能を一時停止",
+      "summary_ja": "Appleは、Apple Watchで周囲の会話を常時録音して自動要約する「Siri Recap」および直前15秒を書き起こす「Live Rewind」の一般提供を見送りました。第三者の会話を無断で記録するプライバシー侵害や州盗聴法違反の懸念が高まったためです。",
+      "why_ja": "スマートウォッチなど常時身につけるAI端末が現実空間の音声を記録・処理する際の、法的・倫理的な限界とプライバシー保護の難しさを示しています。",
+      "section": "tech",
+      "topic_key": "apple-watch-ai-recap-privacy-pause",
+      "companies": [
+        "Apple"
+      ],
+      "sources": [
+        {
+          "publisher": "The Register",
+          "title": "Apple delays Watch features that overheard more than wearers bargained for",
+          "url": "https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Apple halts release of controversial watch features allowing users to record AI summaries of nearby conversations",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWi15NnF4XzlPSWxldjlqdkZ6T0w1YlBrM1cwYjZwUFVFR1RkeS15VEctdGs3MnFtclVxUkRYejBUR09BbmtPMnpxRE05RTEzRUxSMTc4bXJKNk1RRjRWdXBMVXZ1U2lTSE1Td25VUUdnaEw3Vnp5U3lIUHdDY0MwYVVWcTV5VW92RlgtVElUWUtKQnlZa0tUUjNCQzlRMFJCQ2c4aTV2a2trYlFMOFVOaWVFVVJjNFFDVkVHV2ZldjV0XzUwb1BlemJCdndmSUpa?oc=5"
+        },
+        {
+          "publisher": "Northeastern Global News",
+          "title": "Experts question legality of Apple feature that recaps conversations",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNOWdwZzBsREhUUzBrODVwZG9uOU5ibHdhTFdQTEZydWRmbDdmQXNkTFRtMzRrN1UzWjNLVlBfMFdhbTI3WWNaZFpRYU5TSmtTRXB2SURacHJUbDFzV3FSRnQ5Y3J6c3dNTFZvaHN4akcxNDJnMHJ2VlJn?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "FDA Approves Grail's Galleri Blood Test as First Broad Multi-Cancer Screening Tool",
+      "title_ja": "米FDA、Grailの多重がん早期発見血液検査「Galleri」を初承認",
+      "summary_ja": "米食品医薬品局（FDA）は、50歳以上の成人を対象としたバイオ企業Grailの多重がん早期発見血液検査「Galleri」を初承認しました。血液中のDNAメチル化パターンから数十種のがんシグナルを検知します。臨床試験での初期がん検知精度や偽陽性のリスクについては議論が続いています。",
+      "why_ja": "液体生検によるがんスクリーニングが保険適用の対象へと進む一方、過剰診断や医療費増大を懸念する公衆衛生政策上の議論が本格化します。",
+      "section": "health",
+      "topic_key": "fda-approval-grail-galleri-cancer-blood-test",
+      "companies": [
+        "Grail"
+      ],
+      "sources": [
+        {
+          "publisher": "Ars Technica",
+          "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+          "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/"
+        },
+        {
+          "publisher": "STAT News",
+          "title": "STAT+: FDA grants broad approval to Grail’s cancer detection blood test",
+          "url": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title_en": "Russia and Ukraine Carry Out Largest Prisoner Exchange of the Conflict Involving 1,000 Troops",
+      "title_ja": "ロシアとウクライナ、開戦以来最大規模となる各500人・計1000人の捕虜交換を実施",
+      "summary_ja": "ロシアとウクライナは、ベラルーシ国境でそれぞれ500人ずつの戦争捕虜を交換しました。米国とUAEが仲介した交渉によるもので、全体では3,000人以上が解放される予定です。長引く戦争における数少ない外交的合意の成果となりました。",
+      "why_ja": "人道的な進展と一時的停戦の模索が見られるものの、首都キーウ等への攻撃は続いており、恒久的な和平への課題は山積しています。",
+      "section": "world",
+      "topic_key": "russia-ukraine-pow-exchange-largest",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "NPR",
+          "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+          "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title_en": "European Space Ministers Approve Initial Funding for €10 Billion Independent Human Spaceflight Initiative",
+      "title_ja": "欧州宇宙相会議、100億ユーロ規模の独自有人宇宙飛行計画へ初期予算を承認",
+      "summary_ja": "欧州宇宙機関（ESA）加盟国の閣僚は、欧州独自の有人宇宙飛行能力開発に向け、2億6,000万ユーロの初期予算を承認しました。総額100億ユーロをかける10年計画の第一段階で、NASAやSpaceXへの打ち上げ依存を脱却することを目指します。",
+      "why_ja": "地政学的な自立と宇宙安全保障の観点から、欧州が民間・他国依存を脱して自前の宇宙輸送手段を確立しようとする大きな転換点です。",
+      "section": "world",
+      "topic_key": "europe-independent-human-spaceflight-program",
+      "companies": [
+        "SpaceX"
+      ],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Europe takes €260m step towards becoming independent space power",
+          "url": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+          "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title_en": "New Zealand Issues Unprecedented Civil Advisory to Stockpile Food and Cash for Cyber Disruption",
+      "title_ja": "NZ政府、大規模サイバー障害に備え食料や現金の備蓄を国民に異例の勧告",
+      "summary_ja": "ニュージーランドの防災当局および中央銀行は、深刻なサイバー攻撃に備えて3日分の食料や水、現金を自宅に備蓄し、予備の銀行口座を開設するよう呼びかけました。小売りや決済インフラを狙った攻撃が急増していることを受けた異例の対応です。",
+      "why_ja": "キャッシュレス社会が進展する先進国において、サイバー攻撃が社会インフラを麻痺させる重大な災害要因として認識され始めています。",
+      "section": "world",
+      "topic_key": "new-zealand-cyberattack-stockpile-advisory",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+          "url": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "campus",
+      "meaning_ja": "（企業や大学の）大規模敷地、事業所拠点",
+      "note_ja": "大学だけでなく、広大な敷地を持つ半導体工場やハイテク企業の拠点群にもよく使われます。",
+      "example_en": "Taiwan Semiconductor Manufacturing Company, or TSMC, has selected Brazos County, Texas, for a brand-new semiconductor campus."
+    },
+    {
+      "term": "footprint",
+      "meaning_ja": "拠点基盤、事業展開の規模や足跡",
+      "note_ja": "物理的な床面積だけでなく、特定の国や市場における「存在感・事業拠点」の意味でビジネス英語で頻出します。",
+      "example_en": "This new Texas site broadens TSMC's manufacturing footprint across the United States."
+    },
+    {
+      "term": "bottleneck",
+      "meaning_ja": "障害、処理の遅延や行き詰まりの原因",
+      "note_ja": "瓶の首のように細くなって全体の流れを滞らせる要素を指します。",
+      "example_en": "This optical technology eliminates networking bottlenecks when connecting thousands of AI processors together."
+    },
+    {
+      "term": "warrant",
+      "meaning_ja": "新株予約権、株式購入権",
+      "note_ja": "一定期間内に決まった価格で会社の株式を購入できる権利のことです。",
+      "example_en": "ST issued warrants allowing AWS to purchase up to 13.6 million ordinary shares over seven years."
+    },
+    {
+      "term": "driver-assistance",
+      "meaning_ja": "運転支援",
+      "note_ja": "完全自動運転ではなく、ブレーキや操舵を部分的に助けるシステムを指します。",
+      "example_en": "All 27 European Union member states have voted to approve Tesla's advanced driver-assistance software."
+    },
+    {
+      "term": "misleading",
+      "meaning_ja": "誤解を招く、紛らわしい",
+      "note_ja": "広告や製品名などが消費者に誤った印象を与える状況でよく使われる単語です。",
+      "example_en": "German authorities had warned that using the word self-driving was misleading because the car cannot drive entirely on its own."
+    },
+    {
+      "term": "lock out",
+      "meaning_ja": "締め出す、参入を阻む",
+      "note_ja": "ドアを閉ざして入れなくすることから、市場やサービスから競合を排除する意味で使われます。",
+      "example_en": "Regulators worry Meta is using its powerful messaging platform to shut out competing chatbots and favor its own product."
+    },
+    {
+      "term": "eavesdropping",
+      "meaning_ja": "盗聴、聞き耳を立てること",
+      "note_ja": "本人の承諾なしに会話をこっそり聴取・録音する行為を指す法律・日常用語です。",
+      "example_en": "The New Hampshire Department of Justice launched an official inquiry into whether the ambient recording features breached state eavesdropping statutes."
+    },
+    {
+      "term": "clinical trial",
+      "meaning_ja": "臨床試験、治験",
+      "note_ja": "新しい医薬品や医療検査手法の安全性・有効性を人で確かめる試験のことです。",
+      "example_en": "Major clinical trials showed mixed results, missing a primary goal of reducing late-stage cancer diagnoses."
+    },
+    {
+      "term": "prisoner-of-war",
+      "meaning_ja": "戦争捕虜（POW）",
+      "note_ja": "武力紛争において敵国に拘束された兵士を指す国際公法上の公式用語です。",
+      "example_en": "Russia and Ukraine carried out their largest prisoner-of-war exchange of the conflict on Tuesday."
+    },
+    {
+      "term": "autonomy",
+      "meaning_ja": "自立性、自律性、自治権",
+      "note_ja": "他国や他社に依存せず、自分たちの判断と技術で行動できる状態を表します。",
+      "example_en": "European space ministers voted to develop plans for autonomous crew transportation into space."
+    },
+    {
+      "term": "stockpile",
+      "meaning_ja": "備蓄する、（非常用の）備蓄品",
+      "note_ja": "災害や危機に備えて物資や食料、燃料などを一定量蓄えておくことを意味します。",
+      "example_en": "The government has issued a first-ever civil emergency advisory urging citizens to stockpile supplies for severe cyberattacks."
+    }
+  ],
+  "phrase_of_the_day": {
+    "phrase": "lock out",
+    "meaning_ja": "（競争相手や特定の人を）締め出す、排除する",
+    "example_en": "Strict new platform policies could lock out innovative software developers from the app ecosystem.",
+    "example_ja": "厳格な新しいプラットフォーム方針は、革新的なソフトウェア開発者をアプリ生態系から締め出す可能性がある。"
+  }
+}
