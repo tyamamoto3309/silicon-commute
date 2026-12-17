@@ -1,0 +1,1250 @@
+{
+  "date": "2026-12-18",
+  "published": "2026-12-18T05:28:50+09:00",
+  "title_en": "EU Fines TikTok 2 Billion Dollars as Samsung Expands Texas Fabs",
+  "title_ja": "EUがTikTokに巨額制裁金、SamsungはTesla向けなどテキサス投資拡大",
+  "summary_ja": "EUはTikTokの中毒的設計に19億ユーロ超の記録的制裁金を科し、米商務省はAI半導体の遠隔停止機能を提案しました。米医療IT大手Epicは患者データの不正売買を巡る訴訟で新事実を公表し、世界ではフィリピン副大統領の弾劾有罪やEU・インドの歴史的FTA締結が起きています。",
+  "duration": 1167.7,
+  "audio": {
+    "file": "2026-12-18.mp3",
+    "bytes": 9342524,
+    "release_tag": "ep-2026-12-18"
+  },
+  "word_count": 2225,
+  "ja_chars": 1417,
+  "hosts": [
+    "Alex",
+    "Mika"
+  ],
+  "models": {
+    "select": "gemini-3.8-flash",
+    "write": "gemini-3.8-flash",
+    "revise": "gemini-3.8-flash",
+    "tts": "gemini-3.8-flash-tts"
+  },
+  "segments": [
+    {
+      "kind": "intro",
+      "heading_en": "Friday Morning News Briefing",
+      "heading_ja": "金曜朝のニュースブリーフィング",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Good morning, it is Friday, December 18. This is Commute News, bringing you the latest technology, health, and global business headlines for your morning commute.",
+          "ja": "おはようございます。12月18日金曜日、Commute Newsです。今朝の通勤時間に、テクノロジー、ヘルスケア、国際ビジネスの最新ニュースをお届けします。",
+          "t": 0.0
+        },
+        {
+          "speaker": "Mika",
+          "en": "Good morning, Alex. Today, European regulators fine TikTok two billion dollars over addictive design features that harm teenagers.",
+          "ja": "アレックス、おはようございます。本日は、欧州当局が十代の若者を害する中毒性のある設計を巡り、TikTokに20億ドルの制裁金を科した話題です。",
+          "t": 9.65
+        },
+        {
+          "speaker": "Alex",
+          "en": "In digital health, a major lawsuit reveals how data brokers secretly took and sold three hundred thousand patient medical records.",
+          "ja": "デジタルヘルス分野では、データ仲介業者が30万件もの患者診療記録を不正に取得して転売していた実態が大手訴訟で暴露されました。",
+          "t": 17.66
+        },
+        {
+          "speaker": "Mika",
+          "en": "And in world news, Philippine senators convict Vice President Sara Duterte and ban her from public office, while the European Union signs a historic trade deal with India.",
+          "ja": "そして世界ニュースでは、フィリピン上院がサラ・ドゥテルテ副大統領に有罪判決を下して公職追放とし、欧州連合はインドと歴史的な自由貿易協定に調印しました。",
+          "t": 25.66
+        },
+        {
+          "speaker": "Alex",
+          "en": "Let us start our briefing with our top technology stories.",
+          "ja": "それでは、注目のテクノロジーニュースから始めましょう。",
+          "t": 35.78
+        }
+      ],
+      "lang": "en",
+      "t": 0.0
+    },
+    {
+      "kind": "story",
+      "heading_en": "EU Hits TikTok with Record Fine Over Addictive Design",
+      "heading_ja": "EU、中毒的なアプリ設計でTikTokに過去最大の制裁金",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "The European Commission has hit TikTok with a record fine of 1.91 billion euros, or roughly two billion dollars. This is the largest financial penalty ever issued under the Digital Services Act.",
+          "ja": "欧州委員会はTikTokに対し、デジタルサービス法の下で過去最大となる19億1,000万ユーロ（約20億ドル）の制裁金を科しました。",
+          "t": 40.06
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why did European regulators decide to punish TikTok with such a massive fine?",
+          "ja": "なぜ欧州の規制当局はTikTokに対してこれほど巨額の制裁金を科す決定をしたのですか？",
+          "t": 51.37
+        },
+        {
+          "speaker": "Alex",
+          "en": "Officials say TikTok uses addictive design features like infinite scrolling and autoplay videos. Executive Vice President Henna Virkkunen said the app operates like a slot machine that minors can enter anytime, day or night.",
+          "ja": "当局は、TikTokが無限スクロールや自動再生といった中毒的な設計を採用していると指摘しています。ビルックネン執行副委員長は、未成年者が昼夜を問わずアクセスできるスロットマシンのように機能していると述べました。",
+          "t": 56.64
+        },
+        {
+          "speaker": "Mika",
+          "en": "What specific numbers did the investigation discover about teenage habits on the app?",
+          "ja": "調査では若年層のアプリ利用実態について具体的にどのような数字が明らかになったのですか？",
+          "t": 69.49
+        },
+        {
+          "speaker": "Alex",
+          "en": "Regulators cited data showing European users can easily watch over 500 short clips daily. In fact, fifteen percent of minors spend more than four hours each day on the app, leading to poor sleep, loneliness, and anxiety.",
+          "ja": "欧州の利用者が1日に500本以上の動画を容易に視聴できるデータが示されました。実際、未成年者の15パーセントが毎日4時間以上を費やしており、睡眠不足や孤独感、不安感につながっています。",
+          "t": 75.17
+        },
+        {
+          "speaker": "Mika",
+          "en": "What concrete changes must TikTok make now to fix this problem?",
+          "ja": "この問題を是正するために、TikTokは具体的にどのような変更を行わなければならないのですか？",
+          "t": 87.82
+        },
+        {
+          "speaker": "Alex",
+          "en": "TikTok must disable infinite scroll, introduce effective screen-time breaks, and stop minors from browsing late at night. The company has until May 2027 to submit a detailed compliance plan.",
+          "ja": "TikTokは無限スクロールの無効化、実効性のある利用時間休憩の導入、未成年者による深夜の閲覧停止を行わなければなりません。同社には詳細な改善計画を提出する期限として2027年5月末までが与えられています。",
+          "t": 92.37
+        },
+        {
+          "speaker": "Mika",
+          "en": "How is TikTok responding to these strict European demands?",
+          "ja": "TikTokはこれらの厳しい欧州の要求に対してどのように反応していますか？",
+          "t": 103.47
+        },
+        {
+          "speaker": "Alex",
+          "en": "TikTok strongly disagrees and plans to appeal in court. The company claims the decision was political and says it previously introduced tools like screen-time limits to protect younger users.",
+          "ja": "TikTokは強く反発し、裁判所に提訴する意向です。この決定は政治的なものだと主張し、若年層を保護するために利用時間制限などの機能を以前から導入してきたと反論しています。",
+          "t": 107.75
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Europe is using its toughest digital law to stop social media apps from exploiting adolescent psychology for profit.",
+          "ja": "要するに、欧州は十代の心理につけ込んで利益を上げるSNSアプリの手法を阻止するため、最も厳格なデジタル法を適用したのですね。",
+          "t": 118.9
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly. Regulators want safety built directly into the core user interface.",
+          "ja": "その通りです。規制当局はユーザーインターフェースの根幹に安全設計を直接組み込むことを求めています。",
+          "t": 126.91
+        }
+      ],
+      "lang": "en",
+      "t": 40.06
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "日本語でおさらいします。欧州委員会はTikTokに対し、無限スクロールなど中毒性を高める設計が若者の心身を損ねているとして、デジタルサービス法下で過去最大となる19億1,000万ユーロ（約20億ドル）の制裁金を科しました。夜間利用制限などの設計変更を命じられたTikTokは不服として提訴する方針ですが、IT各社への規制強化の流れは決定定的です。",
+          "en": "",
+          "lang": "ja",
+          "t": 132.57
+        }
+      ],
+      "t": 132.57
+    },
+    {
+      "kind": "story",
+      "heading_en": "US Proposes Remote Shutoff For Smuggled AI Chips",
+      "heading_ja": "米商務長官、密輸AI半導体の遠隔停止機能を提案",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "United States Commerce Secretary Howard Lutnick testified before the Senate Banking Committee on Thursday. He proposed an aggressive new rule to stop export-restricted artificial intelligence chips from reaching China.",
+          "ja": "ハワード・ラトニック米商務長官は木曜日、上院銀行委員会で証言しました。長官は輸出規制対象のAI半導体が中国に流出するのを防ぐため、踏み込んだ新ルールを提案しました。",
+          "t": 159.93
+        },
+        {
+          "speaker": "Mika",
+          "en": "What kind of new mechanism is Secretary Lutnick planning to mandate?",
+          "ja": "ラトニック長官はどのような新たな仕組みの義務化を計画しているのですか？",
+          "t": 173.45
+        },
+        {
+          "speaker": "Alex",
+          "en": "He wants chip makers like Nvidia, AMD, and Intel to embed location tracking directly into their device software. If an advanced graphics chip is carried across the border into China, the software will remotely brick and disable it.",
+          "ja": "長官はNVIDIAやAMD、Intelなどの半導体メーカーに対し、ソフトウェア内に位置追跡機能を組み込むよう求めています。先端GPUが中国領内に持ち込まれた場合、ソフトウェアが遠隔で機器を文鎮化して機能停止させます。",
+          "t": 178.62
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is the Commerce Department pushing this automated software kill-switch right now?",
+          "ja": "なぜ商務省は今、このような自動化されたソフトウェアのキルスイッチを推進しているのですか？",
+          "t": 192.85
+        },
+        {
+          "speaker": "Alex",
+          "en": "Lutnick testified that chip smuggling is actively happening through third-party intermediaries, while his department has limited resources to police overseas buyers. He expects to publish this remote-shutoff rule within the next month.",
+          "ja": "ラトニック長官は第三者の仲介業者を通じた半導体の密輸が現在も発生しており、海外の購入者を監視する商務省のリソースには限界があると証言しました。来月中にもこの遠隔遮断ルールを公表する予定です。",
+          "t": 198.97
+        },
+        {
+          "speaker": "Mika",
+          "en": "How did United States senators react during this contentious hearing?",
+          "ja": "この緊迫した公聴会で米上院議員たちはどのように反応したのですか？",
+          "t": 213.43
+        },
+        {
+          "speaker": "Alex",
+          "en": "Lawmakers pressed Lutnick on why restricted chips reached Chinese firms through companies like Singapore-based Megaspeed. Both Republican and Democratic senators warned Nvidia board members that they will face legal subpoenas if they do not testify publicly in January.",
+          "ja": "議員らはシンガポールのMegaspeedなどを通じて規制対象チップが中国企業に渡った経緯について長官を追及しました。また超党派の上院議員が、1月に公聴会で証言しなければ召喚状を出すとNVIDIAの取締役らに警告しました。",
+          "t": 218.66
+        },
+        {
+          "speaker": "Mika",
+          "en": "Can companies easily prevent false alarms if chips get mistakenly shut down?",
+          "ja": "もし半導体が誤って停止してしまった場合、誤作動を簡単に防ぐことはできるのでしょうか？",
+          "t": 235.01
+        },
+        {
+          "speaker": "Alex",
+          "en": "That is a major concern. These AI processors cost tens of thousands of dollars, so an accidental shutdown would be extremely expensive for legitimate international customers.",
+          "ja": "そこが大きな懸念点です。これらのAIプロセッサは1基数万ドルもするため、誤作動による停止が起きれば正当な海外顧客にとって莫大な損害となります。",
+          "t": 240.62
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Washington wants automated digital kill-switches inside chip software to enforce trade curbs without relying solely on border agents.",
+          "ja": "要するに、米政府は税関職員だけに頼るのではなく、半導体ソフトウェア内の自動キルスイッチによって貿易制限を強制しようとしているのですね。",
+          "t": 251.69
+        },
+        {
+          "speaker": "Alex",
+          "en": "That is correct. They want the chips themselves to police their own locations.",
+          "ja": "その通りです。半導体自身に自らの位置を監視させようとしています。",
+          "t": 261.25
+        }
+      ],
+      "lang": "en",
+      "t": 159.93
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "ラトニック米商務長官は上院公聴会で、輸出規制対象のAI半導体に位置追跡ソフトウェアを義務付け、中国へ密輸された場合は遠隔で文鎮化（停止）させる新規則を来月導入すると表明しました。一方、上院議員らは中国への半導体流出を巡り、NVIDIAの取締役らに対して公聴会への出席を強く要求しています。",
+          "en": "",
+          "lang": "ja",
+          "t": 266.98
+        }
+      ],
+      "t": 266.98
+    },
+    {
+      "kind": "story",
+      "heading_en": "Samsung Expands Texas Chip Investment to 133 Billion Dollars",
+      "heading_ja": "Samsung、テキサス半導体投資を1330億ドルへ大幅拡大",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Samsung Electronics announced a massive expansion of its semiconductor manufacturing investment in Texas. The South Korean tech giant plans to spend up to 133 billion dollars, adding ninety-six billion dollars to its existing commitment.",
+          "ja": "Samsung Electronicsは、テキサス州における半導体製造投資の大幅な拡大を発表しました。韓国のハイテク大手である同社は最大1,330億ドルを投じる計画で、既存の計画に960億ドルを上乗せします。",
+          "t": 290.44
+        },
+        {
+          "speaker": "Mika",
+          "en": "That is an enormous amount of capital. How will that money be spent across Texas?",
+          "ja": "莫大な投資額ですね。その資金はテキサス州内でどのように使われるのですか？",
+          "t": 304.16
+        },
+        {
+          "speaker": "Alex",
+          "en": "Samsung is building three additional fabrication plants at its Taylor campus, bringing the total number of fabs there to five. About seventy-five billion dollars will fund these three new plants, while twenty-one billion will upgrade older facilities in Austin.",
+          "ja": "Samsungはテイラー拠点に3棟の工場を増設し、現地の工場を計5棟体制にします。約750億ドルがこの新設3工場に充てられ、210億ドルはオースティンの既存施設の改修に充てられます。",
+          "t": 309.71
+        },
+        {
+          "speaker": "Mika",
+          "en": "What specific types of semiconductor components will these new Texas factories build?",
+          "ja": "これらのテキサスの新工場では、具体的にどのような種類の半導体部品が製造されるのですか？",
+          "t": 324.69
+        },
+        {
+          "speaker": "Alex",
+          "en": "The Taylor facilities will manufacture sub-two-nanometer logic chips, advanced packaging, and high-bandwidth memory base dies. These base dies connect high-speed memory stacks directly to AI processors, which is vital for next-generation computing.",
+          "ja": "テイラーの施設では、2ナノメートル未満の最先端ロジック半導体、先端パッケージング、そして高帯域メモリ（HBM）のベースダイを製造します。このベースダイは高速メモリとAIプロセッサを直結するもので、次世代の演算処理に不可欠です。",
+          "t": 330.45
+        },
+        {
+          "speaker": "Mika",
+          "en": "When will these factories open, and who are the primary American buyers?",
+          "ja": "これらの工場はいつ稼働し、主な米国の顧客は誰になるのでしょうか？",
+          "t": 344.74
+        },
+        {
+          "speaker": "Alex",
+          "en": "Taylor's first fab is operational and plans two-nanometer production by 2027, though start dates for the three new factories are not yet scheduled. Tesla is Samsung's primary confirmed customer with a 16.5 billion dollar contract running through 2033.",
+          "ja": "テイラーの第1工場はすでに稼働しており2027年までに2ナノ量産を目指していますが、新設3工場の着工・稼働日は未定です。公表されている主要顧客はTeslaで、2033年までの165億ドル規模の契約を結んでいます。",
+          "t": 349.82
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Samsung is creating an all-in-one American manufacturing hub to rival TSMC in advanced artificial intelligence hardware.",
+          "ja": "要するに、Samsungは最先端のAIハードウェア分野でTSMCに対抗するため、米国内にワンストップの製造拠点を築こうとしているのですね。",
+          "t": 364.27
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly. Having logic, memory, and packaging together on one site gives customers a complete domestic supply chain.",
+          "ja": "その通りです。ロジック、メモリ、パッケージングを同一拠点に集約することで、顧客に完全な米国内サプライチェーンを提供できます。",
+          "t": 372.6
+        }
+      ],
+      "lang": "en",
+      "t": 290.44
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "Samsung Electronicsは米テキサス州テイラーでの半導体投資を最大1,330億ドル（約20兆円規模）へと大幅に拡大し、工場を3棟追加して計5棟体制にすると発表しました。2ナノ以下の最先端ロジックやHBM基板の現地製造を急ぎ、最大顧客であるTeslaへの供給やTSMCへの対抗を強力に進める狙いです。",
+          "en": "",
+          "lang": "ja",
+          "t": 379.93
+        }
+      ],
+      "t": 379.93
+    },
+    {
+      "kind": "story",
+      "heading_en": "Power Grid Operator Warns AI Datacenters Threaten Blackouts",
+      "heading_ja": "米最大送電網、AIデータセンター急増で停電リスクを警告",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "PJM Interconnection, the largest electrical grid operator in the United States, issued a stark warning this week. Surging electricity demand from artificial intelligence data centers could trigger rolling blackouts during peak summer heat waves by 2027.",
+          "ja": "全米最大の送電網運営会社であるPJMは今週、厳しい警告を発しました。AIデータセンターによる電力需要の急増が、早ければ2027年夏の猛暑期に計画停電（輪番停電）を引き起こす恐れがあります。",
+          "t": 403.29
+        },
+        {
+          "speaker": "Mika",
+          "en": "Which areas face the greatest risk of power shortages from these server facilities?",
+          "ja": "これらのサーバー施設によって電力不足の危機に最も直面しているのはどの地域ですか？",
+          "t": 417.85
+        },
+        {
+          "speaker": "Alex",
+          "en": "The primary danger zone centers on the Washington, D.C. metropolitan area, including Northern Virginia and Maryland. Northern Virginia hosts the largest concentration of cloud data centers in the world, consuming vast amounts of electrical capacity.",
+          "ja": "最も危険な地域は、バージニア州北部やメリーランド州を含む首都ワシントンDC周辺です。バージニア州北部は世界最大のクラウドデータセンター集積地であり、膨大な電力を消費しています。",
+          "t": 423.51
+        },
+        {
+          "speaker": "Mika",
+          "en": "What emergency steps is PJM asking regulators to approve to prevent residential blackouts?",
+          "ja": "一般家庭の停電を防ぐため、PJMは規制当局にどのような緊急措置の承認を求めているのですか？",
+          "t": 437.85
+        },
+        {
+          "speaker": "Alex",
+          "en": "PJM wants formal authority to cut power to data centers first, rather than disconnecting homes. The operator can also invoke emergency rules to force server facilities to switch over to on-site diesel backup generators when the regional grid is stressed.",
+          "ja": "PJMは家庭への送電を止める前に、まずデータセンターへの電力供給を制限できる公式な権限を求めています。また地域の送電網が逼迫した際、サーバー施設に自前のディーゼル非常用発電機への切り替えを命じる緊急権限も視野に入れています。",
+          "t": 443.88
+        },
+        {
+          "speaker": "Mika",
+          "en": "Will ordinary households end up paying higher utility bills to support this tech expansion?",
+          "ja": "このテクノロジーの拡張を支えるために、一般家庭の電気料金まで値上がりすることになるのでしょうか？",
+          "t": 458.48
+        },
+        {
+          "speaker": "Alex",
+          "en": "Consumer advocates warn that upgrading transmission lines and building new power generation could add five to ten billion dollars to consumer electric bills across the mid-Atlantic region.",
+          "ja": "消費者保護団体は、送電線の増強や新規発電所の建設によって、中部大西洋岸地域の消費者向け電気料金が50億ドルから100億ドル跳ね上がる恐れがあると警告しています。",
+          "t": 464.56
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, the rapid expansion of artificial intelligence data centers is pushing existing power grids to their absolute physical limits.",
+          "ja": "要するに、AIデータセンターの急拡大が、既存の電力送電網を物理的な限界点まで追い詰めているわけですね。",
+          "t": 475.71
+        },
+        {
+          "speaker": "Alex",
+          "en": "That is right, Mika. Electricity supply has become one of the hardest practical bottlenecks facing the entire tech sector.",
+          "ja": "その通りです、ミカ。電力供給はハイテク業界全体が直面する最も深刻で現実的なボトルネックになっています。",
+          "t": 484.35
+        }
+      ],
+      "lang": "en",
+      "t": 403.29
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "全米最大の送電網運営企業PJMは、AIデータセンターの急増により、2027年夏にも首都ワシントン周辺で計画停電が発生する恐れがあると警告しました。PJMは一般家庭の停電を防ぐため、非常時にはデータセンターの受電を優先的に制限し、自前の非常用発電機への切り替えを命じる権限の整備を急いでいます。",
+          "en": "",
+          "lang": "ja",
+          "t": 492.5
+        }
+      ],
+      "t": 492.5
+    },
+    {
+      "kind": "story",
+      "heading_en": "Mistral Releases Open AI Models to Rival China",
+      "heading_ja": "仏ミストラル、中国勢に対抗するOpenAIモデルを発表",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "French artificial intelligence startup Mistral has released two brand new open-weight models named Mistral Flash 5 and Mistral Nano. Mistral built both models from scratch in close partnership with Nvidia.",
+          "ja": "フランスのAIスタートアップMistralは、「Mistral Flash 5」と「Mistral Nano」という2つの最新オープンウェイトモデルをリリースしました。両モデルはNVIDIAと緊密に連携し、ゼロから事前学習されました。",
+          "t": 517.87
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is this product release so significant for European tech sovereignty?",
+          "ja": "欧州の技術的自立にとって、なぜ今回のリリースがそれほど重要なのですか？",
+          "t": 531.79
+        },
+        {
+          "speaker": "Alex",
+          "en": "Chinese AI laboratories currently control over eighty percent of global open-weight model usage. Mistral specifically designed these new systems to challenge top Chinese models from DeepSeek and Moonshot on raw performance, speed, and efficiency.",
+          "ja": "現在、世界におけるオープンウェイトモデル利用の80パーセント以上を中国勢が占めています。Mistralは、性能、速度、効率性の面でDeepSeekやMoonshotといった中国のトップモデルに対抗するためにこれらを特別に設計しました。",
+          "t": 537.72
+        },
+        {
+          "speaker": "Mika",
+          "en": "How do these new models perform compared to their international competitors?",
+          "ja": "国際的な競合他社と比較して、これらの新モデルはどのような性能を発揮しているのですか？",
+          "t": 554.12
+        },
+        {
+          "speaker": "Alex",
+          "en": "Mistral says Flash 5 is on par with DeepSeek's latest V4.1 Flash model while being significantly smaller than Moonshot's flagship. Meanwhile, Mistral Nano is compact enough to run on a single Nvidia H100 graphics processor.",
+          "ja": "Mistralによれば、Flash 5はMoonshotの旗艦モデルより大幅に小型でありながらDeepSeekの最新モデル「V4.1 Flash」と同等の性能を持ちます。一方、Mistral Nanoは1基のNVIDIA H100 GPU上で動作するほどコンパクトです。",
+          "t": 560.24
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why do enterprise customers prefer using open-weight models over closed cloud systems?",
+          "ja": "企業顧客がクローズドなクラウドシステムよりもオープンウェイトモデルの利用を好むのはなぜですか？",
+          "t": 575.25
+        },
+        {
+          "speaker": "Alex",
+          "en": "Open-weight architectures allow European businesses to run artificial intelligence on their own private servers. Mistral emphasizes that customer data stays local, and the models are trained and tested in Europe to refuse malicious instructions.",
+          "ja": "オープンウェイト構造により、欧州企業は自前のプライベートサーバー上でAIを稼働させることができます。顧客データが外部に出ず、欧州内で学習・検証されているため悪意ある指示を拒否できる点をMistralは強調しています。",
+          "t": 581.96
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Mistral is giving companies high-speed, private artificial intelligence tools to challenge China's dominance in open-source AI.",
+          "ja": "要するに、Mistralは中国によるオープンソースAIの支配に対抗するため、高速で安全な自社運用型AIツールを企業に提供しているのですね。",
+          "t": 598.31
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly. They are proving that European labs can deliver frontier performance with smaller, much more efficient model architectures.",
+          "ja": "その通りです。欧州の開発企業が、より小型で効率的なアーキテクチャによって最先端の性能を提供できることを証明しています。",
+          "t": 608.35
+        }
+      ],
+      "lang": "en",
+      "t": 517.87
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "フランスのAI開発企業Mistralは、最新のオープンウェイトモデル「Flash 5」と「Nano」を公開しました。現在世界シェアの大半を握る中国DeepSeekなどの競合モデルに匹敵する性能を、より小型で低コストな設計で実現しています。欧州企業が機密データを自社サーバー内で安全に運用できる選択肢を提供します。",
+          "en": "",
+          "lang": "ja",
+          "t": 617.85
+        }
+      ],
+      "t": 617.85
+    },
+    {
+      "kind": "health",
+      "heading_en": "Epic Lawsuit Exposes Illegal Medical Record Sales",
+      "heading_ja": "米医療IT大手Epicの訴訟、患者データの不正売買を告発",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In our digital health story, electronic health record giant Epic Systems and several hospital partners filed an expanded federal lawsuit in California. The case exposes widespread fraudulent extraction of sensitive patient data.",
+          "ja": "デジタルヘルスのニュースです。電子カルテ最大手のEpic Systemsと複数の病院グループは、カリフォルニア州の連邦地裁に修正訴状を提出しました。機密性の高い患者データが不正に抜き取られていた大規模な実態を告発しています。",
+          "t": 645.31
+        },
+        {
+          "speaker": "Mika",
+          "en": "How were these outside companies able to take patient medical charts without permission?",
+          "ja": "外部の企業はどのようにして無許可で患者のカルテを入手できたのですか？",
+          "t": 658.37
+        },
+        {
+          "speaker": "Alex",
+          "en": "The defendants exploited national health information exchange networks known as Carequality and TEFCA. These federal sharing systems handle over one billion record transfers every month so doctors can quickly treat traveling or emergency patients.",
+          "ja": "被告企業はCarequalityやTEFCAと呼ばれる全米規模の医療情報交換ネットワークを悪用しました。これらは医師が遠隔地や救急の患者を迅速に治療できるよう、毎月10億件以上のカルテ照会を処理する公的な共有システムです。",
+          "t": 664.21
+        },
+        {
+          "speaker": "Mika",
+          "en": "What did the rogue brokers do instead of providing genuine clinical care?",
+          "ja": "悪質な仲介業者は、本来の医療行為を提供する代わりに何を行っていたのですか？",
+          "t": 678.25
+        },
+        {
+          "speaker": "Alex",
+          "en": "Epic alleges that data brokers posed as legitimate medical clinics to bypass privacy rules under healthcare treatment exemptions. In reality, they took more than 300,000 patient files and sold them directly to mass-injury law firms.",
+          "ja": "データ仲介業者は正当な診療所を装い、医療治療の例外規定を隠れ蓑にしてプライバシー保護規則をすり抜けていました。実際には30万件以上の患者カルテを取得し、集団訴訟を手掛ける法律事務所に直接売却していました。",
+          "t": 683.31
+        },
+        {
+          "speaker": "Mika",
+          "en": "Was this medical data resale business financially lucrative for these broker firms?",
+          "ja": "この医療データの転売ビジネスは、仲介業者にとって金銭的に大きな利益になっていたのですか？",
+          "t": 696.58
+        },
+        {
+          "speaker": "Alex",
+          "en": "Very lucrative. Court filings show one intermediary collected three hundred thousand dollars per month from a legal claims company. When access was suspended, the operators created new shell companies like a Hydra to re-enter the network.",
+          "ja": "莫大な利益を上げていました。裁判資料によれば、ある仲介業者は訴訟支援会社から月額30万ドルを受け取っていました。アクセスが遮断されると、ヒドラのように次々とペーパーカンパニーを新設してネットワークへ再侵入していました。",
+          "t": 702.15
+        },
+        {
+          "speaker": "Mika",
+          "en": "What happened to Health Gorilla, the health network intermediary originally named in the suit?",
+          "ja": "当初の訴訟で名指しされていたネットワーク仲介企業Health Gorillaはどうなったのですか？",
+          "t": 715.73
+        },
+        {
+          "speaker": "Alex",
+          "en": "Health Gorilla was dismissed from the case after agreeing to enforce strict vetting rules that block suspicious commercial accounts.",
+          "ja": "Health Gorillaは、不審な商業アカウントを排除する厳格な審査ルールの導入に同意したことで、訴訟から除外（棄却）されました。",
+          "t": 721.87
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, brokers turned national healthcare sharing pipes into private data-harvesting schemes for commercial profit.",
+          "ja": "要するに、全米の医療連携のデータ網が悪徳業者によって営利目的の個人情報収集ルートへと変貌させられていたのですね。",
+          "t": 729.98
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. It highlights urgent security loopholes in the digital networks connecting American hospitals.",
+          "ja": "はい。米国の病院をつなぐデジタルネットワークに潜む、緊急に対処すべきセキュリティ上の抜け穴を浮き彫りにしています。",
+          "t": 737.57
+        }
+      ],
+      "lang": "en",
+      "t": 645.31
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "health",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "電子カルテ最大手のEpicなどは、全米医療情報ネットワークを通じて30万件以上の患者カルテが不正取得され、集団訴訟を手掛ける法律関連企業に転売されていたとして訴状を修正しました。治療目的を偽ってデータが商業利用されていた実態が判明し、デジタル医療連携における管理体制と法規制の甘さが大きな問題となっています。",
+          "en": "",
+          "lang": "ja",
+          "t": 743.97
+        }
+      ],
+      "t": 743.97
+    },
+    {
+      "kind": "world",
+      "heading_en": "Philippine Senate Convicts Vice President Sara Duterte",
+      "heading_ja": "フィリピン上院、サラ・ドゥテルテ副大統領に弾劾有罪判決",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In world news, the Philippine Senate, sitting as an impeachment court, convicted Vice President Sara Duterte on Thursday following a dramatic twenty-three-week trial.",
+          "ja": "世界ニュースです。フィリピン上院の弾劾裁判所は木曜日、23週間に及ぶ激しい審理の末、サラ・ドゥテルテ副大統領に有罪判決を下しました。",
+          "t": 766.73
+        },
+        {
+          "speaker": "Mika",
+          "en": "What was the final senate vote, and what penalty did lawmakers decide to impose?",
+          "ja": "最終的な上院での採決結果と、議員たちが下した処分はどのようなものでしたか？",
+          "t": 776.59
+        },
+        {
+          "speaker": "Alex",
+          "en": "Fifteen of the twenty senators present voted guilty, surpassing the required two-thirds threshold. The court ordered her immediate removal from office and permanently barred her from holding any public office.",
+          "ja": "出席した上院議員20名のうち15名が有罪に投票し、必要な3分の2以上の基準を上回りました。裁判所はドゥテルテ氏の副大統領職からの即時罷免と、永久の公職追放を言い渡しました。",
+          "t": 782.01
+        },
+        {
+          "speaker": "Mika",
+          "en": "What specific corruption charges did prosecutors prove against the vice president?",
+          "ja": "検察側は副大統領のどのような具体的な不正行為を証明したのですか？",
+          "t": 794.09
+        },
+        {
+          "speaker": "Alex",
+          "en": "Prosecutors showed that Duterte accumulated over 817 million pesos, or nearly thirteen million dollars, in unexplained wealth that she failed to report on annual financial disclosure forms.",
+          "ja": "検察側は、ドゥテルテ氏が年次資産申告書に記載しなかった不正蓄財が8億1,700万ペソ（約1,300万ドル）に上ることを立証しました。",
+          "t": 799.61
+        },
+        {
+          "speaker": "Mika",
+          "en": "How will this historic ruling impact the upcoming 2028 presidential election?",
+          "ja": "この歴史的な判決は、近づく2028年の大統領選挙にどのような影響を与えますか？",
+          "t": 810.66
+        },
+        {
+          "speaker": "Alex",
+          "en": "The verdict completely eliminates Duterte's campaign for 2028, where she was the leading frontrunner to succeed President Ferdinand Marcos Jr.",
+          "ja": "この有罪判決により、マルコス大統領の後継として最有力候補と目されていたドゥテルテ氏の2028年大統領選出馬への道は完全に断たれました。",
+          "t": 815.93
+        },
+        {
+          "speaker": "Mika",
+          "en": "How is Manila reacting to this unprecedented ouster of a sitting vice president?",
+          "ja": "現職副大統領の前代未聞の罷免に対し、首都マニラはどのように反応していますか？",
+          "t": 824.55
+        },
+        {
+          "speaker": "Alex",
+          "en": "Duterte's lawyer urged the public to stay calm and respect legal institutions, while authorities deployed thousands of riot police across the capital.",
+          "ja": "ドゥテルテ氏の弁護士は国民に冷静さを保ち法秩序を尊重するよう呼びかけましたが、当局は首都全域に数千人規模の機動隊を配備しました。",
+          "t": 829.97
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, an impeachment conviction has abruptly dismantled the political future of the Philippines' most powerful political family.",
+          "ja": "要するに、弾劾有罪判決によって、フィリピン最強の政治一族の将来が一瞬にして崩れ去ったわけですね。",
+          "t": 839.01
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, opening an entirely new chapter in Philippine national politics.",
+          "ja": "はい、フィリピンの国政はまったく新しい局面に突入しました。",
+          "t": 847.32
+        }
+      ],
+      "lang": "en",
+      "t": 766.73
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "フィリピン上院の弾劾裁判所は、サラ・ドゥテルテ副大統領に対し8億ペソ以上の不正蓄財があったとして有罪判決を下し、即時罷免と永久の公職追放を決定しました。これにより2028年大統領選の最有力候補だった同氏の出馬は不可能となり、マルコス大統領派との権力闘争が決着する一方、国内の政治的緊張が高まっています。",
+          "en": "",
+          "lang": "ja",
+          "t": 852.62
+        }
+      ],
+      "t": 852.62
+    },
+    {
+      "kind": "world",
+      "heading_en": "EU and India Sign Landmark Free Trade Pact",
+      "heading_ja": "EUとインド、歴史的な自由貿易協定に調印",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "The European Union and India have officially signed a historic free trade agreement in Brussels, successfully concluding negotiations that spanned nearly two decades.",
+          "ja": "欧州連合とインドはブリュッセルで、20年近くに及んだ交渉を結実させ、歴史的な自由貿易協定に正式調印しました。",
+          "t": 876.88
+        },
+        {
+          "speaker": "Mika",
+          "en": "How large is this new trade pact, and what does it cover?",
+          "ja": "この新しい貿易協定はどれほどの規模で、どのような内容をカバーしているのですか？",
+          "t": 887.59
+        },
+        {
+          "speaker": "Alex",
+          "en": "European Commission President Ursula von der Leyen called it the mother of all deals. The agreement unites nearly two billion citizens, representing a quarter of global economic output and one third of world trade.",
+          "ja": "欧州委員会のフォンデアライエン委員長はこれを「すべての取引の母」と呼びました。協定は約20億人の市民を結びつけ、世界経済の4分の1、世界貿易の3分の1を占める規模となります。",
+          "t": 892.18
+        },
+        {
+          "speaker": "Mika",
+          "en": "Which specific industries on both sides will benefit most from lower tariffs?",
+          "ja": "関税の引き下げによって、双方のどの産業が最も恩恵を受けるのでしょうか？",
+          "t": 905.58
+        },
+        {
+          "speaker": "Alex",
+          "en": "The treaty eliminates or slashes duties on ninety-nine percent of Indian shipments to Europe, including textiles and pharmaceuticals. In return, India will lower tariffs on European machinery, wine, and imported automobiles.",
+          "ja": "この条約により、インドから欧州への輸出品の99パーセントで関税が撤廃または大幅削減され、繊維や医薬品が恩恵を受けます。見返りとしてインドは欧州の機械、ワイン、輸入自動車の関税を引き下げます。",
+          "t": 911.3
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why did both sides push so hard to finalize this agreement right now?",
+          "ja": "なぜ双方は今、この協定の妥結をこれほど強く推進したのですか？",
+          "t": 925.26
+        },
+        {
+          "speaker": "Alex",
+          "en": "European and Indian leaders wanted to build stable supply chain bridges amid rising trade tensions, expanding United States tariffs, and heavy dependence on Chinese manufacturing.",
+          "ja": "欧州とインドの指導者たちは、高まる貿易摩擦、米国の関税拡大、そして中国製造業への過度の依存に対抗するため、強固なサプライチェーンの架け橋を築くことを望んだのです。",
+          "t": 930.53
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Europe and India are forging a massive economic alliance to insulate their economies from global protectionism.",
+          "ja": "要するに、欧州とインドは世界的な保護主義から自国経済を守るため、巨大な経済同盟を構築しているのですね。",
+          "t": 941.97
+        },
+        {
+          "speaker": "Alex",
+          "en": "That is right. Both partners expect the deal to take effect by mid-2027.",
+          "ja": "その通りです。双方はこの協定が2027年半ばまでに発効すると見込んでいます。",
+          "t": 950.38
+        }
+      ],
+      "lang": "en",
+      "t": 876.88
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "EUとインドは約20年越しの交渉を経て、歴史的な自由貿易協定に署名しました。世界人口の約20億人、世界貿易の3分の1を占める巨大経済圏が誕生します。EU側の自動車や精密機械、インド側の繊維製品などの関税が大幅に撤廃され、米国の関税リスクや中国依存を避けるサプライチェーン再編の足がかりとなります。",
+          "en": "",
+          "lang": "ja",
+          "t": 955.82
+        }
+      ],
+      "t": 955.82
+    },
+    {
+      "kind": "world",
+      "heading_en": "Iran Attacks Eight Oil Tankers in Persian Gulf",
+      "heading_ja": "イラン、ペルシャ湾で石油タンカー8隻を一斉攻撃",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Iran has launched strikes against at least eight commercial oil tankers across the Persian Gulf within a twenty-four-hour window, marking a sharp military escalation.",
+          "ja": "イランは24時間以内にペルシャ湾全域で少なくとも8隻の民間石油タンカーを攻撃し、急激な軍事的エスカレーションを見せました。",
+          "t": 979.62
+        },
+        {
+          "speaker": "Mika",
+          "en": "Where did these maritime attacks occur, and what types of vessels were targeted?",
+          "ja": "これらの海上攻撃はどこで発生し、どのような船舶が標的となったのですか？",
+          "t": 990.33
+        },
+        {
+          "speaker": "Alex",
+          "en": "Six of the eight struck vessels were carrying crude oil. Explosions hit tankers near Iraq's Basra port, off the coast of the United Arab Emirates, and in the Strait of Hormuz.",
+          "ja": "被弾した8隻の船のうち6隻は原油を積載していました。爆発はイラクのバスラ港沖、UAE沖、そしてホルムズ海峡でタンカーを直撃しました。",
+          "t": 996.22
+        },
+        {
+          "speaker": "Mika",
+          "en": "What reason did Iranian authorities give for launching this wave of attacks?",
+          "ja": "イラン当局はこの一連の攻撃を実行した理由として何を主張しているのですか？",
+          "t": 1007.43
+        },
+        {
+          "speaker": "Alex",
+          "en": "Iran's military stated it has begun a new phase of maritime control in the Strait of Hormuz to counter the ongoing United States naval blockade on Iranian oil shipments.",
+          "ja": "イラン軍は、イラン産原油の輸送に対する米国の海上封鎖に対抗するため、ホルムズ海峡における海上管理の新たな段階を開始したと発表しました。",
+          "t": 1013.09
+        },
+        {
+          "speaker": "Mika",
+          "en": "How did global energy markets react to this dangerous disruption in shipping lanes?",
+          "ja": "航路に対するこの危険な攻撃に対し、世界のエネルギー市場はどう反応しましたか？",
+          "t": 1023.97
+        },
+        {
+          "speaker": "Alex",
+          "en": "Crude oil prices jumped more than three percent immediately, with international benchmark Brent crude rising near eighty-nine dollars per barrel over fears of broader regional supply disruptions.",
+          "ja": "地域全体の供給網混乱への懸念から原油価格は即座に3パーセント以上急騰し、国際指標であるブレント原油は1バレルあたり89ドル近くまで上昇しました。",
+          "t": 1030.03
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, commercial shipping through the vital Strait of Hormuz faces its most dangerous threat in months as regional hostilities intensify.",
+          "ja": "要するに、地域の対立が激化する中、極めて重要なホルムズ海峡の商業航行はここ数ヶ月で最も危険な脅威に直面しているのですね。",
+          "t": 1042.36
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, and import-dependent economies across Asia are watching maritime security very closely.",
+          "ja": "はい、原油輸入に頼るアジア諸国は、この海上安全保障の行方を極めて注視しています。",
+          "t": 1051.89
+        }
+      ],
+      "lang": "en",
+      "t": 979.62
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "イランがペルシャ湾やホルムズ海峡などで、24時間の間に民間石油タンカー少なくとも8隻をドローンやミサイルで攻撃しました。米国の経済封鎖に対抗して海上交通の支配を強化する構えで、原油先物価格は約3パーセント上昇しました。中東産原油に大きく依存する日本などアジア各国のエネルギー調達に懸念が広がっています。",
+          "en": "",
+          "lang": "ja",
+          "t": 1058.9
+        }
+      ],
+      "t": 1058.9
+    },
+    {
+      "kind": "ceo_watch",
+      "heading_en": "Tech Leaders Speak on Delivery, Consoles, and Chip Switches",
+      "heading_ja": "注目CEO発言：Amazon物流、次世代ゲーム機、通信半導体",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Amazon chief executive Andy Jassy warned that Amazon will likely move delivery operations out of New York City if a proposed local labor bill passes.",
+          "ja": "Amazonのアンディ・ジャシーCEOは、審議中の地方労働法案が成立した場合、ニューヨーク市から配送拠点を撤退させる可能性が高いと警告しました。",
+          "t": 1083.21
+        },
+        {
+          "speaker": "Mika",
+          "en": "In gaming, Sony leadership indicated that a PlayStation 6 console release in 2027 is looking unlikely, saying they do not need to rush the transition.",
+          "ja": "ゲーム分野では、Sony経営陣が世代交代を急ぐ必要はないとして、2027年の「PlayStation 6」発売の可能性は低いとの見方を示しました。",
+          "t": 1092.99
+        },
+        {
+          "speaker": "Alex",
+          "en": "And Broadcom chief executive Hock Tan told investors that their next network switch chip will likely scale even faster for massive AI clusters.",
+          "ja": "またBroadcomのホック・タンCEOは、同社の次世代ネットワークスイッチ半導体は大規模AIクラスタ向けにさらに急速な普及が見込めると語りました。",
+          "t": 1102.82
+        }
+      ],
+      "lang": "en",
+      "t": 1083.21
+    },
+    {
+      "kind": "phrase",
+      "heading_en": "Phrase of the Day: On Par With",
+      "heading_ja": "きょうの重要フレーズ：on par with（〜と同等で）",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "en": "Today's phrase of the day is on par with. In our AI story, Mistral stated that its new Flash 5 model is on par with rival Chinese frontier systems.",
+          "ja": "今日のフレーズは「on par with」です。AIのニュースで、Mistralは新モデルFlash 5が中国のライバル先端システムと「同等である（on par with）」と述べました。",
+          "t": 1112.26
+        },
+        {
+          "speaker": "Alex",
+          "en": "On par with means equal in quality, performance, or standing to something else. For instance, you could say: The battery performance of this new laptop is on par with the leading brand.",
+          "ja": "「on par with」は他と品質、性能、地位などが同等・同水準であることを意味します。例えば「この新型ノートPCのバッテリー性能は、業界トップのブランドと同等です」のように使えます。",
+          "t": 1121.93
+        },
+        {
+          "speaker": "Mika",
+          "en": "It is a great phrase to use in business and tech evaluations whenever you compare competing products.",
+          "ja": "競合製品を比較する際、ビジネスや技術の評価で非常に役立つ表現ですね。",
+          "t": 1133.73
+        }
+      ],
+      "lang": "en",
+      "t": 1112.26
+    },
+    {
+      "kind": "outro",
+      "heading_en": "Weekend Sign-Off",
+      "heading_ja": "週末のサインオフ",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "That wraps up our briefing for this Friday. Global tech regulations, corporate lawsuits, and geopolitical shifts continue to move at a rapid pace. Have a wonderful and relaxing weekend.",
+          "ja": "今週金曜日のブリーフィングは以上です。世界的なIT規制や企業の法的紛争、地政学の変動が目まぐるしく進んでいます。どうぞリラックスした素晴らしい週末をお過ごしください。",
+          "t": 1140.81
+        },
+        {
+          "speaker": "Mika",
+          "en": "Thank you for listening to Commute News. Stay safe, rest well, and join us again on Monday morning for your commute.",
+          "ja": "Commute Newsをお聴きいただきありがとうございました。安全に暖かくしてゆっくり休み、月曜朝の通勤でまたお会いしましょう。",
+          "t": 1152.61
+        }
+      ],
+      "lang": "en",
+      "t": 1140.81
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "outro",
+      "heading_en": "Japanese",
+      "heading_ja": "日本語",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "以上、Commute Newsでした。暖かくして良い週末をお過ごしください。",
+          "en": "",
+          "lang": "ja",
+          "t": 1160.53
+        }
+      ],
+      "t": 1160.53
+    }
+  ],
+  "stories": [
+    {
+      "title_en": "EU Slaps TikTok With Record €1.91B Fine Over Addictive Algorithm Design",
+      "title_ja": "EU、中毒的なアルゴリズム設計を巡りTikTokに過去最大19.1億ユーロの制裁金",
+      "summary_ja": "欧州委員会はTikTokに対し、無限スクロールや自動再生などの設計が若年層の中毒的利用や健康被害を招いているとして、デジタルサービス法下で最大となる19.1億ユーロ（約20億ドル）の罰金を科しました。夜間利用の制限や実効性のある休憩機能の導入を命じられたTikTokは、政治的判断だとして上訴する意向です。",
+      "why_ja": "プラットフォームのエンゲージメント最大化アルゴリズムそのものに対する初の大型法的規制であり、SNS全体のUI・アルゴリズム設計や各国の青少年保護政策に根本的な見直しを迫る前例となります。",
+      "section": "tech",
+      "topic_key": "eu-tiktok-dsa-fine-addictive-design",
+      "companies": [
+        "TikTok",
+        "ByteDance"
+      ],
+      "sources": [
+        {
+          "publisher": "Ars Technica",
+          "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+          "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
+          "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "EU fines TikTok $2 billion over ‘harmful impact’ on users",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYmRYb3hHVUpKNDRzczI4di1uZ2JxNHdSTldpc0l3QUFmMmVHb2lZYndxcFJ6VktDNUZ5dzhPdkh3N1VoNVplajdMS2g3R0FZNHFpSElRSlNVMTdzcUZWVVRzZC12VkpGOEtWRGhtTGdKRmZtZWlDU1JhZXF2WkdQSm9UQnRWa05sM3oyVEZoNnB2UHYwR0piQm5nekR4NU92X1RoRnR4d1dEeVlfTmVFYndwZk9vZ2s?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Commerce Secretary Lutnick Proposes Remote Bricking for Smuggled Chips",
+      "title_ja": "米商務長官、密輸AI半導体の遠隔機能停止ルールを提案",
+      "summary_ja": "ラトニック米商務長官は上院公聴会で、輸出規制対象のAI半導体が中国領内に持ち込まれた場合、ソフトウェアを通じて遠隔で機能停止（文鎮化）させる仕組みを半導体各社に義務付ける新ルールを公表しました。上院議員は中国への半導体流出を巡りNVIDIA取締役陣に公聴会証言を求め、拒否なら召喚状を発付すると迫っています。",
+      "why_ja": "半導体輸出管理を税関での物理的取り締まりからチップ内の自律的キルスイッチによるソフトウェア強制へと進化させる試みであり、グローバルサプライチェーンと米ハイテク企業の法務リスクを劇的に引き上げます。",
+      "section": "tech",
+      "topic_key": "us-china-chip-smuggling-lutnick-hearing",
+      "companies": [
+        "Nvidia",
+        "Megaspeed",
+        "Intel",
+        "AMD"
+      ],
+      "sources": [
+        {
+          "publisher": "TechCrunch",
+          "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
+        },
+        {
+          "publisher": "AP News",
+          "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "EXCLUSIVE: US Senate panel threatens to compel Nvidia board to testify on China chip exports",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdzdJaUdCUWV3VDJLTjQ3NVFTZGh6MGd0S2gwX2F6ejlDbUk3RzB0bS1fQ0NsNzhLT3RyTlREeG1qZ0Z4WktIc25lcFNqemh0SU0yWUpIWXF3RG5nYW50aGVWdHZ4ZFpxS3F1TWtfUkJ6V25wb0lYVEhWWHdJMlRQbXdDWHRQdzI2Zk1kOEpBZWFXVkNsRC1kNzFYTkNIWG95UEV4SDBVMEt4YUNJUll6LWdkX0s?oc=5"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title_en": "Samsung Expands Texas Investment to $133 Billion With Five Advanced Fabs",
+      "title_ja": "Samsung、米テキサス半導体投資を1330億ドルに増額し5工場体制へ",
+      "summary_ja": "Samsung Electronicsは米テキサス州テイラーでの半導体投資を最大1,330億ドルに増額し、新たに3棟の工場を追加して計5棟体制に拡大すると発表しました。テイラー拠点では2ナノ以下の最先端ロジックやHBM基板の生産、先端パッケージングを一貫して行い、Teslaなど米国の大手AI顧客の獲得を急ぎます。",
+      "why_ja": "先端半導体受託生産で圧倒的シェアを誇るTSMCに対抗し、ロジックとHBMメモリの統合製造を米国本土で提供することで、米国のAIサプライチェーン再編を加速させる狙いがあります。",
+      "section": "tech",
+      "topic_key": "samsung-taylor-texas-fab-expansion",
+      "companies": [
+        "Samsung",
+        "TSMC",
+        "Tesla",
+        "Nvidia"
+      ],
+      "sources": [
+        {
+          "publisher": "Tom's Hardware",
+          "title": "Samsung expands Taylor, Texas site to five fabs in up to $133 billion plan",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/samsung-expands-taylor-texas-site-to-five-fabs-in-up-to-usd133-billion-plan-adds-2nm-and-below-logic-hbm-base-dies-and-packaging-support"
+        },
+        {
+          "publisher": "TradingView",
+          "title": "ASML Stocks Rise 4.61% as TSMC and Samsung Unveil New Texas Fabs",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbzBKcjFRbzcxcUhTeEw4Y05kYzBNNXhxcUx0TEZydWpGUDlKUC1CbGRoTUk1Rnp5N2F4NXBuMVE4RjZfQ2xnRjNmQXVtS3JwejZfbXhNeWZHbngzckxReWx1c3JIajdac3lZNURGQUNhMGQ2WTg1ZHdyR2xNaWNrUERuS0RQYkIxUGs4Qm91Z1UtejBxZEhMczNsYkVHSjktaGhVbmV4ZG4tT0hIZVhmWUVwY0hVWG1Ha1NsQjk2TEM?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Major US Grid Operator PJM Warns AI Demand Could Cause 2027 Blackouts",
+      "title_ja": "米最大送電網PJM、AIデータセンター需要による2027年停電を警告",
+      "summary_ja": "全米最大の送電網を運営するPJMは、首都圏やバージニア州に集中するAIデータセンターの電力需要急増により、早ければ2027年夏に輪番停電のリスクがあると警告しました。PJMは一般家庭の停電を回避するため、非常時にデータセンターへの送電制限や自家発電機稼働を強制できる権限を規制当局に要請しています。",
+      "why_ja": "AI普及に伴うインフラの物理的限界が電力網という最重要ボトルネックに達したことを示しており、自治体のデータセンター誘致政策や電力料金体系に重大な影響を与えます。",
+      "section": "tech",
+      "topic_key": "pjm-datacenter-power-grid-blackout-warning",
+      "companies": [
+        "PJM Interconnection",
+        "Dominion Energy"
+      ],
+      "sources": [
+        {
+          "publisher": "The Register",
+          "title": "US power grid operator warns of rolling blackouts next summer due to datacenter electricity demand",
+          "url": "https://www.theregister.com/on-prem/2026/12/17/us-power-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-datacenter-electricity-demand/5317437"
+        }
+      ]
+    },
+    {
+      "title_en": "Mistral Releases Two Open Frontier AI Models to Counter Chinese Dominance",
+      "title_ja": "仏ミストラル、中国勢の台頭に対抗する新OpenAIモデルを発表",
+      "summary_ja": "仏スタートアップMistralは、最新のオープンウェイトモデル「Flash 5」と「Nano」を発表しました。Flash 5は中国DeepSeekの最新モデルに匹敵する性能を持ち、NanoはNVIDIAのH100チップ1枚で稼働できる高効率性を実現しており、企業が自社環境内で安全に運用できる選択肢を提供します。",
+      "why_ja": "世界のOpenAI利用で8割以上のシェアを握る中国勢に対し、欧州発の高性能・高効率モデルで対抗することで、企業のデータ主権と欧米AIエコシステムの自立を維持する重要な一手となります。",
+      "section": "tech",
+      "topic_key": "mistral-open-weight-frontier-models",
+      "companies": [
+        "Mistral",
+        "Nvidia",
+        "DeepSeek"
+      ],
+      "sources": [
+        {
+          "publisher": "TechCrunch",
+          "title": "Mistral takes aim at China’s open AI dominance with two new models",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+        }
+      ]
+    },
+    {
+      "title_en": "Epic Lawsuit Uncovers Systematic Patient Data Extraction From Health Networks",
+      "title_ja": "米Epicの訴訟、医療データ連携網からの大規模カルテ不正流出を告発",
+      "summary_ja": "電子カルテ最大手Epicと医療機関数社は、全国的な医療情報連携網CarequalityやTEFCAを悪用して30万件超の患者カルテが不正取得・転売されていたとして、連邦地裁に修正訴状を提出しました。業者は診療目的と偽って記録を引き出し、集団訴訟を手掛ける法律関連企業に月額数十万ドルで販売していました。",
+      "why_ja": "医療連携推進のために作られた全国共通データ共有フレームワークの統制・審査の抜け穴が露呈した形であり、今後の医療情報連携の法規制やセキュリティ基準の強化に直結します。",
+      "section": "health",
+      "topic_key": "health-data-interoperability-patient-privacy-lawsuit",
+      "companies": [
+        "Epic Systems",
+        "Health Gorilla"
+      ],
+      "sources": [
+        {
+          "publisher": "Fierce Healthcare",
+          "title": "Epic, health systems disclose new details in patient data lawsuit as Health Gorilla exits the case",
+          "url": "https://www.fiercehealthcare.com/health-tech/epic-health-systems-disclose-new-details-patient-data-lawsuit-health-gorilla-dismissed"
+        }
+      ]
+    },
+    {
+      "title_en": "Philippine Senate Convicts Vice President Sara Duterte, Expelling Her From Politics",
+      "title_ja": "比上院、サラ・ドゥテルテ副大統領に弾劾有罪判決で公職追放",
+      "summary_ja": "フィリピン上院の弾劾裁判所は、サラ・ドゥテルテ副大統領に対し8億ペソ超の不正蓄財があったとして15対4で有罪判決を下し、副大統領職からの解任と永久の公職追放を言い渡しました。2028年大統領選の最有力候補だったドゥテルテ氏の失脚により、マルコス大統領派との政争は新たな局面に入りました。",
+      "why_ja": "東南アジアにおける米国の最重要同盟国の政治体制を根底から揺るがす出来事であり、親中派とされるドゥテルテ家と親米的なマルコス政権の対立、そして地域安全保障バランスに大きな影響を及ぼします。",
+      "section": "world",
+      "topic_key": "philippines-sara-duterte-impeachment-conviction",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+          "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "NPR",
+          "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
+        },
+        {
+          "publisher": "The Washington Post",
+          "title": "Sara Duterte convicted in Philippines impeachment trial, will be removed from office",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcE95djRXQ1h0RWJoaHB3MjFFbDVnM3Rzb0YxWjNkVDZHMXJ2RmszTWV2WTktVEt3VmJSQW1kOU5obzRyZkN2akJDVkc4U2hLUkdDMDNwSGN4UWZvVWlDVWRvRDAwR1h5S1VVclBVRzlNS0lyWVFsQTNLRW52OUZ6b1BDd1BVR3JTYXlfSXJrZWxhSHFIZzZXZm5FSGxYYTV2MVlB?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "European Union and India Sign Landmark Free Trade Pact",
+      "title_ja": "EUとインド、20年越しの包括的自由貿易協定を締結",
+      "summary_ja": "欧州連合とインドはブリュッセルで、世界人口の4分の1と世界貿易の3分の1をカバーする画期的な自由貿易協定に調印しました。EUからインドへの輸出品の96%以上の関税が引き下げられ、欧州の自動車や精密機器、インドの繊維やITなどの相互市場アクセスが劇的に拡大します。",
+      "why_ja": "米国の関税引き上げや中国主導のサプライチェーンへの対抗策として、ユーラシア全域を結ぶ巨大経済同盟が成立し、グローバル通商秩序の多極化を決定づける動きとなります。",
+      "section": "world",
+      "topic_key": "eu-india-free-trade-agreement",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "BBC News",
+          "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title_en": "Iran Strikes Eight Commercial Oil Tankers in Persian Gulf Escalation",
+      "title_ja": "イラン、ペルシャ湾でタンカー8隻を同時攻撃し緊張激化",
+      "summary_ja": "イラン軍は24時間以内にペルシャ湾やホルムズ海峡周辺で民間石油タンカー少なくとも8隻をドローンやミサイルで攻撃しました。米国の海上封鎖に対抗した新たな航路管理フェーズと位置付けており、原油先物価格は約3%急反発しました。",
+      "why_ja": "世界屈指のチョークポイントであるホルムズ海峡の商業航行が直接脅かされており、中東産原油に極めて高く依存する日本などアジア経済のエネルギー安全保障に直結する深刻なリスクです。",
+      "section": "world",
+      "topic_key": "iran-gulf-tanker-strikes-escalation",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Iran attacks most tankers in single day since start of war",
+          "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss"
+        },
+        {
+          "publisher": "The Times of Israel",
+          "title": "Iran reportedly hits at least 8 oil tankers across Mideast within 24 hours",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdWtPdVdEdDMwRG1aZTY5VThTMUEtNGlpb1VwODJDTnFxc2RhVHZDd0hJNV90SlBFcU9qb0ZlaEpyYmNHRWRsX2ZkTUV3WjhIUnFkVDV1MXl5Y1I3UmduNHh0WG9Ld2JEZGVYSU02X2VVcWI1YklJNWRTUDVDSmlXR25Jc25NcHdJS180ZGdCel9KSk9xWGZFZVUwMk5oNjZnWjBHSlVGOGnSAa4BQVVfeXFMTk5kV3VwYzJwQVBIZDB0b1J6TWliNC1ZM2NLTi1ZNC12c1UtV1V6T0tCTHcxMC1QTHlZRW5kU2FvT3F5dnhKR2tyTjR4ZzdKekRBSFF3VXlmOXhyYTBpY2pKNHRRaVdDSkwwa0djLXpGaHo0Y0hyNFFMdEx4WFliY0o3aTdLbXJsblE5UTN0V0hxd0ZBOGEtLXdWM1lOXzFlTzRjRjBHOENpcXdWN2tR?oc=5"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "infinite scroll",
+      "meaning_ja": "無限スクロール（画面を下へめくると自動で次々とコンテンツが読み込まれる機能）",
+      "note_ja": "SNSの中毒性を高める主要要因として規制の対象になっています。",
+      "example_en": "Regulators say TikTok uses addictive features like infinite scrolling and autoplay videos."
+    },
+    {
+      "term": "brick",
+      "meaning_ja": "（機器を）文鎮化する、使えなくする",
+      "note_ja": "ソフトウェアの更新失敗や遠隔遮断によりハードウェアがただの文鎮（brick）のようになる状態を指す動詞です。",
+      "example_en": "If restricted chips enter China, the software will remotely brick and disable them."
+    },
+    {
+      "term": "kill-switch",
+      "meaning_ja": "緊急停止機能、キルスイッチ",
+      "note_ja": "システムや機器を遠隔操作または即座に強制シャットダウンさせる非常用機能を指します。",
+      "example_en": "Lutnick said this kill-switch rule will appear within the next month because chip smuggling continues through third parties like Megaspeed."
+    },
+    {
+      "term": "base die",
+      "meaning_ja": "ベースダイ（積層メモリの最下層に配置され、GPU等と高速通信するロジック基板）",
+      "note_ja": "半導体用語。dieはチップのシリコン片を指し、HBMなどの高帯域メモリで不可欠な部品です。",
+      "example_en": "The Taylor site will produce chips under two nanometers and high bandwidth memory base dies."
+    },
+    {
+      "term": "rolling blackout",
+      "meaning_ja": "計画停電、輪番停電",
+      "note_ja": "電力不足時に送電網全体の崩壊を防ぐため、地域ごとに順番に送電を停止する措置です。",
+      "example_en": "PJM warned that rolling blackouts could hit the Washington, D.C. area during hot summer heat waves starting as early as 2027."
+    },
+    {
+      "term": "bottleneck",
+      "meaning_ja": "ボトルネック、制約要因、障壁",
+      "note_ja": "全体の流れや成長を制限してしまう最も狭い部分・ボトルネックのことです。",
+      "example_en": "Yes, power availability is quickly becoming the ultimate bottleneck for AI growth."
+    },
+    {
+      "term": "open-weight",
+      "meaning_ja": "オープンウェイト（モデルの重みパラメータが一般に公開されている形式）",
+      "note_ja": "利用者が自社のローカル環境や自前サーバーにダウンロードして動かせるAIモデルを指します。",
+      "example_en": "French artificial intelligence company Mistral has released two brand new open-weight AI models."
+    },
+    {
+      "term": "interoperability",
+      "meaning_ja": "相互運用性（異なるシステム間でデータを円滑に交換・共有できる性質）",
+      "note_ja": "電子カルテやヘルスケアITにおいて、病院間での患者情報共有を指す頻出単語です。",
+      "example_en": "Now, our digital health story covers national interoperability frameworks."
+    },
+    {
+      "term": "data broker",
+      "meaning_ja": "データ仲介業者、データブローカー",
+      "note_ja": "個人情報や医療データなどを集めて企業や法律事務所などに再販するビジネス組織です。",
+      "example_en": "Epic says several data broker companies improperly took and monetized over 300,000 patient medical records from national healthcare sharing networks."
+    },
+    {
+      "term": "subpoena",
+      "meaning_ja": "召喚状（法的に証言や証拠提出を強制する命令書）",
+      "note_ja": "法廷や米議会が証人を強制喚問する際に用いられる法的用語です。",
+      "example_en": "They warned Nvidia board members that they will face legal subpoenas if they refuse to testify publicly next month."
+    },
+    {
+      "term": "disclose",
+      "meaning_ja": "開示する、公表する",
+      "note_ja": "秘密にされていた情報や詳細を公式に明らかにする行為を表します。",
+      "example_en": "Epic disclosed how private medical records were taken from public networks."
+    },
+    {
+      "term": "on par with",
+      "meaning_ja": "〜と同等で、〜と互角で",
+      "note_ja": "品質、水準、性能などが他者や競合と同レベルであることを表す実用表現です。",
+      "example_en": "Mistral said its new Flash 5 model is on par with Chinese frontier models."
+    }
+  ],
+  "phrase_of_the_day": {
+    "phrase": "on par with",
+    "meaning_ja": "〜と同等で、〜と互角で（性能・品質などが同じ水準にあること）",
+    "example_en": "The performance of the new processor is on par with the market leader.",
+    "example_ja": "その新型プロセッサの性能は、市場トップの競合製品と同等です。"
+  }
+}
