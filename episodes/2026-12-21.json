@@ -1,0 +1,1151 @@
+{
+  "date": "2026-12-21",
+  "published": "2026-12-21T04:56:03+09:00",
+  "title_en": "US Curbs Japanese AI Firms as South Korea Limits Telehealth",
+  "title_ja": "米が日系AI企業3社を規制対象に・韓国でオンライン診療が本格制度化",
+  "summary_ja": "米国がAI半導体の不正転売対策を強化し、NVIDIA支援の日系企業3社を輸出規制リストに追加しました。医療分野では韓国がオンライン診療を正式に制度化し、初診の処方日数を最大7日に制限する厳格なルールを導入しました。国際情勢ではトランプ大統領が韓国への駐留米軍撤退を示唆し、同盟関係に緊張が走っています。",
+  "duration": 968.3,
+  "audio": {
+    "file": "2026-12-21.mp3",
+    "bytes": 7747584,
+    "release_tag": "ep-2026-12-21"
+  },
+  "word_count": 1850,
+  "ja_chars": 1118,
+  "hosts": [
+    "Alex",
+    "Mika"
+  ],
+  "models": {
+    "select": "gemini-3.8-flash",
+    "write": "gemini-3.8-flash",
+    "revise": "gemini-3.8-flash",
+    "tts": "gemini-3.8-flash-tts"
+  },
+  "segments": [
+    {
+      "kind": "intro",
+      "heading_en": "Monday Morning Headlines",
+      "heading_ja": "月曜日の主なニュース",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Good morning, it is Monday, December 21. This is Commute News. Welcome to our first show of the week.",
+          "ja": "おはようございます。12月21日月曜日、Commute Newsです。今週最初の放送へようこそ。",
+          "t": 0.0
+        },
+        {
+          "speaker": "Mika",
+          "en": "Good morning, Alex. Let us preview three big headlines for our listeners on their commute.",
+          "ja": "おはようございます、Alex。通勤中のリスナーの皆様に向けて、主要な3つのヘッドラインをご紹介します。",
+          "t": 6.55
+        },
+        {
+          "speaker": "Mika",
+          "en": "First, in tech, the United States tightened chip controls and added three Japanese artificial intelligence firms to its trade blacklist.",
+          "ja": "まずテックでは、米国が半導体規制を強化し、日本のAI企業3社を貿易制裁リストに追加しました。",
+          "t": 12.53
+        },
+        {
+          "speaker": "Mika",
+          "en": "In digital health, South Korea officially starts a permanent nationwide telehealth system with strict limits on initial visits.",
+          "ja": "デジタルヘルスでは、韓国が初診に厳格な制限を設けた恒久的な全国オンライン診療制度を正式に開始します。",
+          "t": 20.9
+        },
+        {
+          "speaker": "Mika",
+          "en": "And in world news, President Donald Trump threatened to pull American troops out of South Korea over trade.",
+          "ja": "そして国際ニュースでは、ドナルド・トランプ大統領が貿易赤字を理由に韓国からの米軍撤退を示唆しました。",
+          "t": 28.8
+        },
+        {
+          "speaker": "Alex",
+          "en": "Let us begin with our top tech story.",
+          "ja": "それでは最初のテックニュースから見ていきましょう。",
+          "t": 35.67
+        }
+      ],
+      "lang": "en",
+      "t": 0.0
+    },
+    {
+      "kind": "story",
+      "heading_en": "US Blacklists Three Japanese AI Firms Over Chip Controls",
+      "heading_ja": "米、半導体規制違反の疑いでNVIDIA出資の日系3社を制裁指定",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "The United States Senate passed new legislation to tighten artificial intelligence chip export controls. At the same time, the United States Commerce Department added three Japanese firms to its Entity List.",
+          "ja": "米上院はAI半導体の輸出規制を強化する法案を可決しました。同時に米商務省は、日本の3社を取引制限のエンティティ・リストに追加しました。",
+          "t": 38.89
+        },
+        {
+          "speaker": "Mika",
+          "en": "Which Japanese companies are on this new blacklist?",
+          "ja": "どの日本企業がこの新しいブラックリストに入ったのですか？",
+          "t": 50.95
+        },
+        {
+          "speaker": "Alex",
+          "en": "The three Tokyo-based companies are Ubitus, Visual Technology, and NHP Solution. Ubitus received an investment from Nvidia in 2024. It also received a grant from the Japanese government to build a data center in Maizuru, Kyoto Prefecture.",
+          "ja": "東京に拠点を置くUbitus、Visual Technology、NHP Solutionの3社です。Ubitusは2024年にNVIDIAから出資を受け、京都府舞鶴市でデータセンターを建設するため日本政府から補助金も受給していました。",
+          "t": 54.91
+        },
+        {
+          "speaker": "Mika",
+          "en": "What do Visual Technology and NHP Solution actually build?",
+          "ja": "Visual TechnologyとNHP Solutionは実際に何を構築している会社なのですか？",
+          "t": 68.58
+        },
+        {
+          "speaker": "Alex",
+          "en": "Both companies manufacture AI servers and high-performance computing hardware. American officials say these firms were involved in diverting controlled technology, specifically Nvidia B300 processors.",
+          "ja": "両社はAIサーバーや高性能計算ハードウェアを製造しています。米当局は、これらの企業がNVIDIAのB300プロセッサをはじめとする規制対象技術の迂回に関与したと指摘しています。",
+          "t": 72.9
+        },
+        {
+          "speaker": "Mika",
+          "en": "How large was the smuggling scheme discovered by investigators?",
+          "ja": "捜査当局が発見した密輸計画はどれほどの規模だったのですか？",
+          "t": 84.59
+        },
+        {
+          "speaker": "Alex",
+          "en": "Taiwanese prosecutors revealed that sixty-four Nvidia servers were meant to pass through Japan on their way into China. Customs officials stopped fifty-six servers because of paperwork issues, but eight servers slipped through.",
+          "ja": "台湾の検察当局は、64台のNVIDIAサーバーが日本を経由して中国へ運ばれる計画だったことを明らかにしました。書類の不備により税関で56台が差し押さえられましたが、8台はすり抜けてしまいました。",
+          "t": 89.17
+        },
+        {
+          "speaker": "Alex",
+          "en": "The new Senate bill mandates strict location verification on advanced semiconductors to ensure they do not end up in rival hands.",
+          "ja": "新たな上院法案は、先端半導体がライバル国の手に渡らないよう、チップの厳密な位置確認を義務付けています。",
+          "t": 102.27
+        },
+        {
+          "speaker": "Mika",
+          "en": "This demonstrates that even companies in allied countries are facing aggressive surveillance from Washington.",
+          "ja": "同盟国の企業であっても、米国政府による積極的な監視に直面していることが浮き彫りになりましたね。",
+          "t": 110.28
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, Washington is cracking down on diversion hubs in Japan to keep cutting-edge AI hardware out of China.",
+          "ja": "要するに、米国政府は最先端のAIハードウェアが中国に渡るのを防ぐため、日本国内の迂回拠点を厳しく取り締まっているのです。",
+          "t": 117.25
+        }
+      ],
+      "lang": "en",
+      "t": 38.89
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "日本語でおさらいします。米商務省はAI半導体の不正転売に関与したとして、NVIDIAが出資するUbitusなど日系AI企業3社を輸出規制リストに追加しました。米上院も先端半導体の位置追跡などを義務付ける規制強化法案を可決しており、同盟国である日本も厳しい監視対象となっています。",
+          "en": "",
+          "lang": "ja",
+          "t": 124.53
+        }
+      ],
+      "t": 124.53
+    },
+    {
+      "kind": "story",
+      "heading_en": "Satya Nadella Warns AI Cyberattacks Threaten Global Economy",
+      "heading_ja": "MicrosoftのナデラCEO、AIサイバー攻撃の世界的脅威を警告",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Microsoft Chief Executive Officer Satya Nadella published an essay warning about artificial intelligence cyberattacks. He warned that offensive AI attacks could impose a permanent tax on the global economy.",
+          "ja": "Microsoftのサティア・ナデラCEOは、AIによるサイバー攻撃について警告する論考を公開しました。彼は攻撃的なAIが世界経済に恒久的な税金のような負担になり得ると警告しました。",
+          "t": 145.79
+        },
+        {
+          "speaker": "Mika",
+          "en": "What did he mean by a permanent tax on our economy?",
+          "ja": "経済への恒久的な税金とはどういう意味ですか？",
+          "t": 158.12
+        },
+        {
+          "speaker": "Alex",
+          "en": "He explained that carrying out attacks has become dangerously easy and cheap. Today, anyone can send a simple prompt to an AI agent and launch persistent attacks that once required the resources of a nation-state.",
+          "ja": "攻撃を実行することが極めて容易かつ安価になってしまったと彼は説明しました。今日では誰もがAIエージェントに簡単な指示を送るだけで、かつて国家規模の資源が必要だった持続的攻撃を開始できてしまいます。",
+          "t": 162.17
+        },
+        {
+          "speaker": "Mika",
+          "en": "How is this dynamic changing the day-to-day work of cyber defenders?",
+          "ja": "この力学はサイバー防衛側の日常業務をどのように変えているのですか？",
+          "t": 174.87
+        },
+        {
+          "speaker": "Alex",
+          "en": "Because automated AI tools discover security flaws instantly, response times have collapsed. Companies used to have a one-week testing window to patch software, but now they must respond in minutes.",
+          "ja": "自動化されたAIツールが一瞬でセキュリティ上の欠陥を発見するため、対応時間は崩壊しました。従来はソフトウェアの修正に1週間の検証期間がありましたが、今では数分で対応しなければなりません。",
+          "t": 179.83
+        },
+        {
+          "speaker": "Alex",
+          "en": "Nadella openly acknowledged criticism from Wall Street leaders who feel tech companies sell defense for problems they helped create.",
+          "ja": "ナデラ氏は、テック企業自らが引き起こした問題に対して防衛策を売りつけていると感じるウォール街の首脳陣からの批判を率直に認めました。",
+          "t": 191.73
+        },
+        {
+          "speaker": "Alex",
+          "en": "To balance the playing field, he urged top research labs to prioritize cyber defense and provide low-cost access to advanced defensive AI models.",
+          "ja": "格差を埋めるため、彼は最先端の研究機関に対し、サイバー防衛を優先し、高度な防衛用AIモデルへの低コストなアクセスを提供するよう求めました。",
+          "t": 200.11
+        },
+        {
+          "speaker": "Mika",
+          "en": "Without cheaper defensive tools, companies everywhere will see their operating margins eaten away by security bills.",
+          "ja": "より安価な防衛ツールがなければ、あらゆる企業がセキュリティ対策費によって営業利益を侵食されてしまいますね。",
+          "t": 209.18
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, Microsoft wants cheaper defensive AI to prevent automated hacking from draining the global economy.",
+          "ja": "要するに、Microsoftは自動化されたハッキングが世界経済を疲弊させるのを防ぐため、より安価な防衛用AIの普及を求めているのです。",
+          "t": 216.7
+        }
+      ],
+      "lang": "en",
+      "t": 145.79
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "MicrosoftのSatya Nadella CEOは、AIによるサイバー攻撃の自動化が企業の防衛コストを急増させ、世界経済への恒久的な重荷になると警告しました。攻撃の自動化に対抗するため、AI開発企業に対して防御側へ低価格でAIシステムを提供するよう呼びかけています。",
+          "en": "",
+          "lang": "ja",
+          "t": 224.07
+        }
+      ],
+      "t": 224.07
+    },
+    {
+      "kind": "story",
+      "heading_en": "OpenAI Claims Solution to Famous Millennium Math Problem",
+      "heading_ja": "OpenAI、数学の未解決「ミレニアム懸賞問題」を解明したと主張",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "OpenAI says it has solved one of the most famous open challenges in modern mathematics. The company published an eight-hundred-and-ninety-six-page manuscript claiming to prove the rank conjecture of the Birch and Swinnerton-Dyer conjecture.",
+          "ja": "OpenAIは現代数学において最も有名な未解決問題の1つを解決したと発表しました。同社はバーチ・スウィンナートン＝ダイアー予想の階数予想を証明したと主張する896ページの論文を発表しました。",
+          "t": 244.99
+        },
+        {
+          "speaker": "Mika",
+          "en": "Is this connected to the famous million-dollar Millennium Prize problems?",
+          "ja": "これは有名な100万ドルのミレニアム懸賞問題と関係があるのですか？",
+          "t": 259.13
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, exactly. The Clay Mathematics Institute established seven Millennium Prize problems in the year 2000, offering a one-million-dollar reward for each solution. This specific conjecture has puzzled researchers for roughly sixty years.",
+          "ja": "その通りです。クレイ数学研究所は2000年に各100万ドルの賞金を懸けた7つのミレニアム懸賞問題を制定しました。この特定の予想は約60年間研究者を悩ませてきました。",
+          "t": 264.36
+        },
+        {
+          "speaker": "Mika",
+          "en": "How did OpenAI verify such a massive mathematical document?",
+          "ja": "OpenAIはどのようにしてこれほど膨大な数学文書を検証したのですか？",
+          "t": 278.29
+        },
+        {
+          "speaker": "Alex",
+          "en": "OpenAI paired its internal frontier model with a computational proof written in the Lean programming language. This software checks every step of logical deduction without relying on human review.",
+          "ja": "OpenAIは社内の最先端モデルと、Leanプログラミング言語で記述された計算機証明を組み合わせました。このソフトウェアは人間の査読に依存することなく、論理的推論の全段階を検証します。",
+          "t": 282.77
+        },
+        {
+          "speaker": "Alex",
+          "en": "However, the Clay Institute requires a proposed solution to be published in a peer-reviewed journal and survive two full years of global community scrutiny before awarding the prize.",
+          "ja": "しかしクレイ研究所の規定では、賞が授与される前に、提案された解法が査読付き学術誌に掲載され、世界中の数学界による丸2年間の精査に耐えることが求められます。",
+          "t": 294.56
+        },
+        {
+          "speaker": "Mika",
+          "en": "It also remains unclear whether AI-generated proofs are even eligible for the prize under rules written in a pre-AI era.",
+          "ja": "また、AI以前の時代に作られた規則のもとで、AIが生成した証明が賞の対象になるかどうかも依然として不透明ですね。",
+          "t": 305.61
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, OpenAI claims a historic mathematical breakthrough, but human mathematicians will spend years reviewing the proof.",
+          "ja": "要するに、OpenAIは歴史的な数学的快挙を主張していますが、人間の数学者たちがその証明を検証するには数年かかる見通しです。",
+          "t": 313.35
+        }
+      ],
+      "lang": "en",
+      "t": 244.99
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "OpenAIは約60年間未解決だった数学の難問「バーチ・スウィンナートン＝ダイアー予想」を解明したと発表し、約900ページの論文を公開しました。100万ドルの賞金が出るミレニアム懸賞問題ですが、公式認定には数学界による2年間の検証が必要です。",
+          "en": "",
+          "lang": "ja",
+          "t": 321.96
+        }
+      ],
+      "t": 321.96
+    },
+    {
+      "kind": "story",
+      "heading_en": "Meta Links Muse AI Chats to Facebook and Instagram Ads",
+      "heading_ja": "Meta、AIアシスタント「Muse」の会話データを広告配信に活用へ",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Meta announced a new feature called Interests that connects conversations from its Muse AI personal assistant into its core advertising infrastructure. This will shape targeted advertising across Facebook and Instagram.",
+          "ja": "Metaは、自社のパーソナルAIアシスタントMuseでの会話内容を基幹広告インフラに接続するInterestsという新機能を発表しました。これによりFacebookやInstagramでのターゲティング広告が作られます。",
+          "t": 340.74
+        },
+        {
+          "speaker": "Mika",
+          "en": "Does Meta plan to hand over complete personal chat transcripts to outside advertisers?",
+          "ja": "Metaは外部の広告主に対して個人のチャットログ全文を渡すつもりなのですか？",
+          "t": 353.77
+        },
+        {
+          "speaker": "Alex",
+          "en": "No, Meta says it will not share full conversation logs. Instead, the AI system extracts structured summaries of shopping tastes, product inquiries, and user preferences.",
+          "ja": "いいえ、Metaは会話ログ全文を共有することはないと説明しています。その代わりに、AIシステムが買い物の好みや製品に関する質問、ユーザーの嗜好の構造化された要約を抽出します。",
+          "t": 359.69
+        },
+        {
+          "speaker": "Mika",
+          "en": "When will this system go live, and can users choose to avoid it?",
+          "ja": "このシステムはいつ開始され、ユーザーは回避することを選べるのですか？",
+          "t": 370.05
+        },
+        {
+          "speaker": "Alex",
+          "en": "The Interests feature is enabled by default for new accounts, while existing users must opt in. Meta promised that no conversational data will be used to deliver targeted ads until March 31, 2027.",
+          "ja": "Interests機能は新規アカウントでは初期設定で有効化され、既存ユーザーはオプトイン方式となります。Metaは2027年3月31日までは対話データをターゲティング広告の配信に使用しないと約束しました。",
+          "t": 374.81
+        },
+        {
+          "speaker": "Alex",
+          "en": "Meta also confirmed it will not place sponsored advertisements directly inside the Muse conversational window itself.",
+          "ja": "さらにMetaは、Museのチャット画面内に直接スポンサー広告を表示することはないとも明言しました。",
+          "t": 386.61
+        },
+        {
+          "speaker": "Mika",
+          "en": "Even so, privacy advocates warn that turning intimate, daily conversations into commercial ad signals crosses a very delicate ethical line.",
+          "ja": "そうだとしても、親密な日常会話を商業的な広告シグナルに変えることは極めて繊細な倫理的一線を越えているとプライバシー擁護派は警告していますね。",
+          "t": 394.19
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, Meta is expanding its digital ad business by monetizing the shopping interests uncovered during personal AI chats.",
+          "ja": "要するに、Metaは個人のAIチャットで明らかになった購買意欲を収益化することで、デジタル広告ビジネスを拡大しようとしているのです。",
+          "t": 402.95
+        }
+      ],
+      "lang": "en",
+      "t": 340.74
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "Metaは独自AIアシスタント「Muse」での会話の要約データを、FacebookやInstagramの広告配信に活用すると発表しました。プライバシー保護への懸念が高まる中、実際の広告利用は2027年3月末以降に開始される予定です。",
+          "en": "",
+          "lang": "ja",
+          "t": 411.11
+        }
+      ],
+      "t": 411.11
+    },
+    {
+      "kind": "story",
+      "heading_en": "Novel Turntag Malware Infiltrates American Water Systems",
+      "heading_ja": "米国の水道施設を標的とした新型マルウェア「Turntag」を発見",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Cybersecurity researchers discovered a dangerous piece of industrial malware called Turntag. It is only the tenth known operational malware family designed specifically to attack industrial control systems.",
+          "ja": "サイバーセキュリティの研究者たちが、Turntagと呼ばれる危険な産業マルウェアを発見しました。産業制御システムを直接攻撃するために作られたマルウェアファミリーとしては歴史上わずか10例目です。",
+          "t": 429.17
+        },
+        {
+          "speaker": "Mika",
+          "en": "What municipal infrastructure was hit by this malware campaign?",
+          "ja": "このマルウェア攻撃によってどのような自治体のインフラが被害を受けたのですか？",
+          "t": 441.51
+        },
+        {
+          "speaker": "Alex",
+          "en": "The threat group targeted drinking water utilities across twelve American states. They compromised roughly two thousand Rockwell Automation controllers, causing operational lockouts and forcing water managers to issue boil-water advisories to local communities.",
+          "ja": "脅威グループは全米12州の飲用水道施設を標的にしました。Rockwell Automation社製のコントローラー約2000台が侵入を受け、運用の締め出しが発生し、水道管理者が地域住民に飲用水煮沸勧告を出す事態となりました。",
+          "t": 446.21
+        },
+        {
+          "speaker": "Mika",
+          "en": "Did the hackers need stolen administrative passwords to break into the plants?",
+          "ja": "ハッカーたちは施設に侵入するために盗まれた管理者パスワードを必要としたのですか？",
+          "t": 461.48
+        },
+        {
+          "speaker": "Alex",
+          "en": "No, they gained access simply by connecting to open, unprotected internet ports without zero-day exploits. In a second wave, they modified tag values on over three hundred devices.",
+          "ja": "いいえ、ゼロデイ脆弱性を突くこともなく、単にインターネット上に開放された保護されていないポートに接続することでアクセス権を獲得しました。第2波の攻撃では、300台以上の機器でタグ値を不正に書き換えました。",
+          "t": 466.98
+        },
+        {
+          "speaker": "Alex",
+          "en": "Investigators also uncovered evidence that the attackers used large language models to write the specialized scripts used to manipulate the controllers.",
+          "ja": "捜査員はまた、攻撃者がコントローラーを遠隔操作するための特殊なスクリプトを書く際に大規模言語モデルを利用した証拠も発見しました。",
+          "t": 477.92
+        },
+        {
+          "speaker": "Mika",
+          "en": "That proves that generative AI is lowering technical barriers for cyber criminals targeting vital physical utilities.",
+          "ja": "生成AIが重要インフラ施設を狙うサイバー犯罪者の技術的参入障壁を下げている何よりの証拠ですね。",
+          "t": 487.37
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, a novel industrial cyber weapon used AI assistance to disrupt municipal drinking water networks across the United States.",
+          "ja": "要するに、新型の産業サイバー兵器がAIの支援を受けて全米各地の自治体水道網を混乱させたのです。",
+          "t": 494.96
+        }
+      ],
+      "lang": "en",
+      "t": 429.17
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "米国の12州で水道施設を狙った新型マルウェア「Turntag」が確認されました。約2000台の産業用機器が不正操作を受け、一部自治体で住民への飲用水煮沸勧告が出されるなど、AIが悪用された重要インフラ攻撃の脅威が現実化しています。",
+          "en": "",
+          "lang": "ja",
+          "t": 503.95
+        }
+      ],
+      "t": 503.95
+    },
+    {
+      "kind": "health",
+      "heading_en": "South Korea Formally Enacts Nationwide Telemedicine Rules",
+      "heading_ja": "韓国、初診制限を盛り込んだオンライン診療を全国で本格制度化",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "South Korea officially enacted permanent nationwide telemedicine rules starting December 24. This marks the formal end of temporary pilot programs that have been operating since the pandemic in 2020.",
+          "ja": "韓国は12月24日から恒久的な全国オンライン診療制度を正式に開始します。これにより2020年のパンデミック以降運用されてきた暫定的な試行運用が正式に終了します。",
+          "t": 522.85
+        },
+        {
+          "speaker": "Mika",
+          "en": "How will the government regulate initial appointments for new virtual patients?",
+          "ja": "政府は新たなオンライン患者の初診診療をどのように規制するのですか？",
+          "t": 535.46
+        },
+        {
+          "speaker": "Alex",
+          "en": "The Ministry of Health created very strict regional and prescription boundaries. If a patient has not visited a clinic in person within six months, their initial virtual visit must be with a local clinic in their home city or province.",
+          "ja": "保健福祉部は非常に厳格な地域制限と処方上限を設けました。過去6カ月間に対面受診歴がない場合、初回のオンライン診療は患者が居住する市や道にある地域のクリニックに限定されます。",
+          "t": 541.32
+        },
+        {
+          "speaker": "Mika",
+          "en": "Are there also caps on the amount of medicine doctors can prescribe?",
+          "ja": "医師が処方できる薬の量にも上限が設定されているのですか？",
+          "t": 555.96
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. First-visit prescription lengths were slashed from the previous ninety-day cap down to just seven days. There is a limited thirty-day exception only when doctors review past medical records and confirm continuing treatment.",
+          "ja": "はい。初診時の処方日数は、従来の最大90日からわずか7日間に大幅削減されました。医師が過去の診療記録を確認して継続治療が必要と判断した場合に限り、例外として年1回30日分の処方が認められます。",
+          "t": 561.2
+        },
+        {
+          "speaker": "Alex",
+          "en": "Local medical groups strongly favor these safeguards to protect neighborhood family doctors, but digital health app makers argue the short prescription window creates inconvenient hurdles for patients.",
+          "ja": "地域の医師会は街のかかりつけ医を守るためこれらの保護措置を強く支持していますが、デジタルヘルス事業者は処方期間の短縮が患者にとって不便な障壁になると主張しています。",
+          "t": 575.45
+        },
+        {
+          "speaker": "Mika",
+          "en": "This regulatory approach serves as an essential case study for policymakers balancing digital convenience with medical safety across East Asia.",
+          "ja": "この規制方針は、東アジア全域でデジタルの利便性と医療の安全性の両立を目指す政策担当者にとって重要な先行事例になりますね。",
+          "t": 588.18
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, South Korea is launching nationwide telemedicine while imposing tight geographic and prescription limits on first-time visits.",
+          "ja": "要するに、韓国は初診に対して厳しい地域制限と処方制限を設けつつ、全国的なオンライン診療を本格始動させるのです。",
+          "t": 597.64
+        }
+      ],
+      "lang": "en",
+      "t": 522.85
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "health",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "韓国政府は12月24日からオンライン診療を正式に制度化します。近隣の医院を守り安全性を確保するため、初診は患者と同じ地域内のクリニックに限定され、処方日数も従来の最大90日から7日間に大幅制限されることになりました。",
+          "en": "",
+          "lang": "ja",
+          "t": 606.94
+        }
+      ],
+      "t": 606.94
+    },
+    {
+      "kind": "world",
+      "heading_en": "Trump Threatens South Korea Troop Pullout Over Trade",
+      "heading_ja": "トランプ米大統領、防衛費と貿易赤字を巡り在韓米軍撤退を示唆",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now, a look at world news beyond technology. United States President Donald Trump met South Korean President Lee Jae-myung at his Mar-a-Lago estate in Florida. During their talks, Trump threatened to withdraw American troops from South Korea.",
+          "ja": "ここからは、テック以外の世界のニュースです。ドナルド・トランプ米大統領はフロリダ州の私邸マール・ア・ラーゴで韓国の李在明大統領と会談しました。その会談の中で、トランプ氏は韓国からの米軍撤退を示唆しました。",
+          "t": 624.77
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is President Trump tying military presence directly to international trade?",
+          "ja": "トランプ大統領はなぜ軍の駐留と国際貿易を直接結びつけているのですか？",
+          "t": 639.81
+        },
+        {
+          "speaker": "Alex",
+          "en": "Trump pointed to a goods trade deficit exceeding eighty billion dollars, arguing that the United States cannot provide free military protection to countries running massive surpluses with Washington.",
+          "ja": "トランプ氏は800億ドルを超える対韓物品貿易赤字を指摘し、米国がワシントンに対して巨額の黒字を出している国に無料の軍事的保護を提供することはできないと主張しました。",
+          "t": 645.66
+        },
+        {
+          "speaker": "Mika",
+          "en": "How did the South Korean government respond to these demands?",
+          "ja": "韓国政府はこうした要求にどう答えたのですか？",
+          "t": 658.28
+        },
+        {
+          "speaker": "Alex",
+          "en": "South Korea explained that the trade gap grew because American technology firms purchased billions of dollars in AI memory chips. President Lee emphasized that Seoul pays about 1.1 billion dollars annually for troop hosting and plans to raise national defense spending to 3.5 percent of gross domestic product.",
+          "ja": "韓国側は、米国のテック企業が数十億ドル規模のAIメモリー半導体を購入したことで貿易不均衡が拡大したと説明しました。李大統領は、韓国が米軍駐留経費として年間約11億ドルを負担しており、国防費を対GDP比3.5％に引き上げる計画であると強調しました。",
+          "t": 663.12
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, Trump is using troop withdrawal threats to pressure South Korea into renegotiating its trade balance and defense contributions.",
+          "ja": "要するに、トランプ氏は米軍撤退の脅しを交渉カードとして使い、韓国に貿易収支の見直しと防衛負担の増額を迫っているのです。",
+          "t": 681.99
+        }
+      ],
+      "lang": "en",
+      "t": 624.77
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "トランプ米大統領は韓国の李在明大統領に対し、800億ドルを超える対韓貿易赤字を解消し防衛費負担を増やさなければ、約2万8000人規模の在韓米軍を撤退させると警告しました。AI半導体需要による貿易不均衡が安全保障の火種となっています。",
+          "en": "",
+          "lang": "ja",
+          "t": 691.79
+        }
+      ],
+      "t": 691.79
+    },
+    {
+      "kind": "world",
+      "heading_en": "Ukraine Halts Crimean Rail Bridge as Drone Hits NATO Waters",
+      "heading_ja": "ウクライナがクリミア大橋を攻撃、黒海NATO水域でも商船被弾",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Ukrainian military forces conducted a multi-stage strike against the Kerch Bridge connecting Russia to occupied Crimea. Over twenty direct missile and drone hits damaged the bridge arch and support pillars, completely halting rail traffic across the crossing.",
+          "ja": "ウクライナ軍はロシアと占領下のクリミア半島を結ぶケルチ海峡大橋に対して多段階の攻撃を実施しました。20発以上のミサイルとドローンの直撃により橋のアーチと支柱が損傷を受け、橋を渡る鉄道運行が完全に停止しました。",
+          "t": 710.49
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why does Ukraine focus so much firepower on this railway bridge?",
+          "ja": "ウクライナはなぜこの鉄道橋にこれほど火力を集中させているのですか？",
+          "t": 726.2
+        },
+        {
+          "speaker": "Alex",
+          "en": "The railway is Russia's essential logistics corridor for transporting troops, ammunition, and fuel to southern Ukraine. Halting rail transit severely degrades Russian military supply lines in the occupied peninsula.",
+          "ja": "この鉄道はウクライナ南部へ兵員や弾薬、燃料を運ぶロシアにとって不可欠な兵站回廊だからです。鉄道輸送を止めることで、占領下にある半島でのロシア軍の補給線が深刻に損なわれます。",
+          "t": 731.12
+        },
+        {
+          "speaker": "Mika",
+          "en": "What happened near NATO territory during these attacks?",
+          "ja": "これらの攻撃の最中、NATO領海の近くでは何が起きたのですか？",
+          "t": 744.4
+        },
+        {
+          "speaker": "Alex",
+          "en": "Romania announced that Russian drone strikes damaged three commercial cargo ships near the Sulina Canal off its Black Sea coast. Romanian F-16 fighters intercepted an incoming drone after it entered national airspace.",
+          "ja": "ルーマニア政府は、黒海沿岸のスリナ運河付近でロシア軍のドローン攻撃により3隻の民間貨物船が被弾したと発表しました。ルーマニア空軍のF-16戦闘機が領空内に侵入したドローンを撃墜しました。",
+          "t": 748.82
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, Ukraine paralyzed a key Russian military transport link while maritime drone strikes pushed dangerous tensions into NATO waters.",
+          "ja": "要するに、ウクライナがロシアの重要軍事輸送路を麻痺させる一方で、洋上でのドローン攻撃がNATO海域に危険な緊張をもたらしているのです。",
+          "t": 762.2
+        }
+      ],
+      "lang": "en",
+      "t": 710.49
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "ウクライナ軍はクリミア大橋の鉄道部分を集中的に攻撃し、ロシア軍の重要補給路である鉄道輸送を完全に停止させました。一方、ルーマニア沖の黒海ではロシア軍ドローンが民間貨物船3隻を攻撃し、NATO周辺海域での緊張が急速に高まっています。",
+          "en": "",
+          "lang": "ja",
+          "t": 771.44
+        }
+      ],
+      "t": 771.44
+    },
+    {
+      "kind": "world",
+      "heading_en": "Over 150,000 Hezbollah Protesters Rally in Central Beirut",
+      "heading_ja": "ベイルートでヒズボラ支持者15万人超の抗議デモ、政府と対立激化",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "More than one hundred and fifty thousand Hezbollah supporters staged a massive anti-government demonstration in downtown Beirut. Crowds surrounded the Grand Serail government palace and blocked major expressways leading to the international airport.",
+          "ja": "15万人を超えるヒズボラの支持者がベイルート中心部で大規模な反政府デモを実施しました。群衆は政府宮殿を取り囲み、国際空港に通じる主要高速道路を封鎖しました。",
+          "t": 790.0
+        },
+        {
+          "speaker": "Mika",
+          "en": "What triggered this explosive standoff between the militia and the state?",
+          "ja": "民兵組織と国家によるこの爆発的なにらみ合いのきっかけは何だったのですか？",
+          "t": 805.15
+        },
+        {
+          "speaker": "Alex",
+          "en": "The crisis erupted after Lebanese security services intercepted half a ton of Hezbollah explosives. The government referred the case to the Judicial Council, Lebanon's top national security court, while demanding that Hezbollah surrender its weapons under state authority.",
+          "ja": "治安当局がヒズボラの爆発物500キロを押収したことで危機が勃発しました。政府はこの事件を国家安全保障を扱う最高裁判所に送致し、国家の統制下で武器を引き渡すようヒズボラに要求しました。",
+          "t": 810.57
+        },
+        {
+          "speaker": "Mika",
+          "en": "How did Hezbollah leadership respond to the disarmament demands?",
+          "ja": "ヒズボラ指導部はその武装解除の要求にどのように応じたのですか？",
+          "t": 827.0
+        },
+        {
+          "speaker": "Alex",
+          "en": "Leader Naim Qassem rejected the government's authority and declared that there are no limits to their public mobilisation. Gunfire broke out near the rally route, leaving one person dead and several others injured.",
+          "ja": "指導者のナイム・カセム氏は政府の権限を否定し、民衆の総動員に限界はないと宣言しました。集会の行進ルート周辺で発砲が起き、1人が死亡、数人が負傷しました。",
+          "t": 831.92
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, Hezbollah and the Lebanese government are locked in their most dangerous internal political conflict in nearly twenty years.",
+          "ja": "要するに、ヒズボラとレバノン政府は約20年ぶりの最も危険な国内政治的対立に突入しているのです。",
+          "t": 845.14
+        }
+      ],
+      "lang": "en",
+      "t": 790.0
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "レバノンの首都ベイルートでヒズボラ支持者15万人以上が政府への大規模な抗議デモを行いました。治安当局による爆発物押収と民兵組織の武装解除要求に反発したもので、発砲により死者が出るなど国内の緊張が過去20年で最悪の水準に達しています。",
+          "en": "",
+          "lang": "ja",
+          "t": 854.6
+        }
+      ],
+      "t": 854.6
+    },
+    {
+      "kind": "ceo_watch",
+      "heading_en": "CEO Watch: Nadella on Defending Against AI Attacks",
+      "heading_ja": "CEOウォッチ：AI攻撃の脅威に警鐘を鳴らすナデラ氏",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In our CEO Watch segment, Microsoft leader Satya Nadella sounded the alarm on the soaring cost of protecting companies from automated AI cyber threats.",
+          "ja": "CEOウォッチのコーナーです。Microsoftのサティア・ナデラCEOは、自動化されたAIサイバー脅威から企業を守るためのコスト高騰に警鐘を鳴らしました。",
+          "t": 873.16
+        },
+        {
+          "speaker": "Alex",
+          "en": "Nadella asked whether the tech industry is breaking more things than it builds as powerful generative models lower the barriers for malicious hackers.",
+          "ja": "強力な生成モデルが悪意あるハッカーの参入障壁を下げる中、テック業界は創造する以上に多くのものを破壊しているのではないかとナデラ氏は問いかけました。",
+          "t": 882.82
+        },
+        {
+          "speaker": "Alex",
+          "en": "He urged frontier AI laboratories to make defensive technologies open, cooperative, and affordable, so automated cyber attacks do not impose a permanent tax on enterprise balance sheets.",
+          "ja": "彼は最先端AI研究所に対し、自動化されたサイバー攻撃が企業のバランスシートに恒久的な重税を課すことのないよう、防衛技術をオープンかつ協調的で手頃なものにするよう促しました。",
+          "t": 892.43
+        }
+      ],
+      "lang": "en",
+      "t": 873.16
+    },
+    {
+      "kind": "phrase",
+      "heading_en": "Phrase of the Day: Impose a Tax On",
+      "heading_ja": "今日のフレーズ：impose a tax on",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "en": "Today's phrase of the day is impose a tax on. Satya Nadella warned that automated artificial intelligence attacks risk imposing a permanent tax on the global economy.",
+          "ja": "今日のフレーズ・オブ・ザ・デイは impose a tax on（〜に重い負担を課す）です。サティア・ナデラ氏は、自動化されたAI攻撃が世界経済に恒久的な税金のような重荷を課しかねないと警告しました。",
+          "t": 904.01
+        },
+        {
+          "speaker": "Mika",
+          "en": "In business discussions, this phrase rarely refers to actual government taxes. Instead, it describes an inescapable ongoing expense or severe operational burden that drains company earnings.",
+          "ja": "ビジネスの場において、この表現が政府の実際の税金を指すことは稀です。むしろ、企業の収益を削り取る不可避の継続的支出や、重い業務上の負担を指して用いられます。",
+          "t": 914.49
+        },
+        {
+          "speaker": "Mika",
+          "en": "For example, you could say: Rising fuel expenses impose a heavy tax on global freight shipping fleets.",
+          "ja": "例えば、「燃料価格の高騰は、世界の貨物輸送船団に重い負担を強いている」というように使います。",
+          "t": 926.29
+        }
+      ],
+      "lang": "en",
+      "t": 904.01
+    },
+    {
+      "kind": "outro",
+      "heading_en": "Monday Wrap-up and Sign-off",
+      "heading_ja": "月曜日のまとめと終わりのご挨拶",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "That wraps up our top stories for Monday. Today's key takeaway is that artificial intelligence advances are directly influencing international trade regulations, municipal utility defenses, and regional healthcare policies.",
+          "ja": "月曜日のトップニュースをお届けしました。本日の重要ポイントは、AIの進歩が国際貿易規制、自治体のインフラ防衛、そして地域の医療政策に直接影響を与えているということです。",
+          "t": 933.26
+        },
+        {
+          "speaker": "Mika",
+          "en": "Thank you for listening to Commute News during your morning commute. Stay safe, stay informed, and enjoy the start of your work week.",
+          "ja": "朝の通勤時間にCommute Newsをお聴きいただきありがとうございました。安全に気をつけて最新情報を押さえ、良い一週間のスタートをお過ごしください。",
+          "t": 946.87
+        },
+        {
+          "speaker": "Alex",
+          "en": "We will see you tomorrow morning for your Tuesday commute. Have a wonderful day ahead.",
+          "ja": "明日の火曜日の通勤時間にお会いしましょう。今日も素晴らしい一日をお過ごしください。",
+          "t": 955.54
+        }
+      ],
+      "lang": "en",
+      "t": 933.26
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "outro",
+      "heading_en": "Japanese",
+      "heading_ja": "日本語",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "以上、Commute Newsでした。今週も気をつけていってらっしゃい。",
+          "en": "",
+          "lang": "ja",
+          "t": 961.63
+        }
+      ],
+      "t": 961.63
+    }
+  ],
+  "stories": [
+    {
+      "title_en": "Senate Clears Tougher AI Chip Controls as US Blacklists Three Nvidia-Backed Japanese Firms",
+      "title_ja": "米上院が半導体規制法案を可決、米商務省はNVIDIA支援の日系3社を制裁指定",
+      "summary_ja": "米上院はAI半導体の輸出管理を強化する法案を全会一致で可決し、商務省は先端半導体の不正転売に関与したとして日系企業3社をエンティティ・リストに追加しました。対象となったUbitusなどは日本国内でのデータセンター計画を進めていましたが、先端チップ調達が困難になります。同盟国を経由した中国への半導体迂回ルートに対する米国の厳しい姿勢が浮き彫りとなりました。",
+      "why_ja": "同盟国である日本のAI・半導体インフラ関連企業であっても米国の厳格な安全保障規制の直接的な標的となる実態が示され、国内企業の調達・コンプライアンス管理に深刻な影響を与えます。",
+      "section": "tech",
+      "topic_key": "us-china-chip-smuggling-lutnick-hearing",
+      "companies": [
+        "Nvidia",
+        "Ubitus",
+        "Visual Technology",
+        "NHP Solution"
+      ],
+      "sources": [
+        {
+          "publisher": "Tom's Hardware",
+          "title": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List",
+          "url": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling"
+        },
+        {
+          "publisher": "CNBC",
+          "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5"
+        },
+        {
+          "publisher": "Politico",
+          "title": "Senate passes chip curbs targeting Nvidia at 11th hour",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM0JwRFlHekFiV1ZBVjMxbnlrV1FhbmFhenN1YUN4LTFBTl8xSVk2ekRWVm9ZOVVid2tFdWFBSnVEOGhJNmVBS05YT2pPalVnSzlkeU1iMVNtanJfdnk3MnNsYjVwY1VTQThXN3NsYlA4b0R1dVdVZkR6MzZ0NDBjUmFOUmk0c1NLQ2pUVnc5VDFxaHhiVklGZDBtUHVZeGQzeGl0Zk05Zw?oc=5"
+        },
+        {
+          "publisher": "TradingView",
+          "title": "Senate passes tougher AI chip export controls, raising risks for Nvidia",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQd1M2WXVLdjFVV0NwYW12dk1qcTRYaG9uOGEwcjFsN2x3RDJPM1l6RFNaV2E4eUVUek9TWVd0OWxYWW9yMDhQbG5QYi1DTUNSckNpQmtRRkpUU0lSSUpaMnRyVFRqRFQxUi1PTE53ZmJ1bmZpVHE5Yzc1YkpibTQyM3FBREk1VlZJSUgzd2t5S2w0V190d3VPN3Q3dllWUC15RHZEZTRuRC04SzhoWm5PZWxEbkVvWEVvQVVfaEtyYjBlMDBGSE5MYWhFLS1TZw?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Microsoft CEO Satya Nadella Warns AI Cyberattacks Risk Permanent Tax on Global Economy",
+      "title_ja": "MicrosoftのナデラCEO、AIサイバー攻撃が世界経済の「恒久的負担」になると警告",
+      "summary_ja": "Microsoftのサティア・ナデラCEOは論考を公開し、AI技術の進展によってサイバー攻撃側の敷居が大幅に下がり、防衛側の負担が急増していると指摘しました。脆弱性の修正サイクルが数分単位に短縮される中、防衛費の増大が世界経済に恒久的な税金のような重荷を課していると警告しました。ナデラ氏は最先端AI開発企業に対し、防御システムへの安価なアクセスを優先提供するよう提案しています。",
+      "why_ja": "攻撃と防御の非対称性が企業の利益率を構造的に圧迫するリスクを指摘しており、生成AI時代のサイバーセキュリティ投資と官民連携の方向性に大きな警鐘を鳴らしています。",
+      "section": "tech",
+      "topic_key": "microsoft-nadella-ai-cybersecurity-defense",
+      "companies": [
+        "Microsoft"
+      ],
+      "sources": [
+        {
+          "publisher": "Bloomberg",
+          "title": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcnFpeWVMVUxSTU04Y2pDbmRJOHFlX3NSRWNINlB5aVZQUTAyUUVYR0lVWWkxU0ViRE81cmthRGVIYmp2N0JESmVMaTlmVDFtVi1TVjYzZkNfc25BbXJrTVdKbklBbnl0d3I1MHp2RDREMDRhemRmNzdrS3dQMzdZN0VteUZWYzBmbGtMVVZOVXFGZTV4eks2R3JzZEhaQXd5OGxld1cyTnpUM3diNHFjOEhB?oc=5"
+        },
+        {
+          "publisher": "Business Insider",
+          "title": "Satya Nadella has an idea for lowering the cost of fighting AI cyberattacks",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa0p2XzJQM1J3bzgwUjhkYlh2WVZFWm9PSDZHbl9XWkZBMlNDaWxWR3NYOGxkNTZPTEVMSGhPZlE2OVQ4MXNKVFJyel9XQk5TT0duQmttM3FiOG1senRlNy1MdW8yQmtXS3pibVJpSUJVVlpQbWVGeURBbGo2TFdmQ1B6ZWNib01Pa3I2ekFkb2VXa2ZMb1VlMFpWVVBCWTR1d000akpOTjk?oc=5"
+        },
+        {
+          "publisher": "Seeking Alpha",
+          "title": "Microsoft’s Nadella warns AI cyberattacks threaten to impose ‘permanent tax’ on global economy",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNUxOaGtNRVVkdTExajBBajJldUlKUkl0S1Q1ckZxTlpHU0FsUG1MeENRNGV0QXFPZnBsck5zYW1xdWR4ck96bm9YTGdjd0FST2dJN2JQSzI3ZTY3SjktbUJqckJQRDZhek9Kb0hvbUgwUEYwaS1oS1VLR1VfUGs0WTAwVjEwV2l6ZU4zMzJmQXVJckFDZUdRZUJlU2Q1cEJhejFRSzVkal9ndkpjMDlGWk5zY0JxdERFV0UzbGkwMmVWR1JnMHZlakd3?oc=5"
+        },
+        {
+          "publisher": "The Decoder",
+          "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNmtKSXo0TW4wbFd4WTUtb01nbHJISzJkM3lfRl9kM3h6M09Ma0hsN19EM1VzWEtwY29nbmFPLVJQbzBmNlpIQnpjNGFGQTRKcUhXYWdfdzZXcG1XdWh1eUVLVXFPZExNTWlVUTZuY0dVWmFDNjNlR3BpUWFWNDJyX0c0WDZwa2tzdkZuM1Y2X0tsZm1WYTBxT1d0R3BnSTdROGdUazNNb1Q2M2twYkIwMkJPUlp1aTRpeWt6Mg?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "OpenAI Claims Breakthrough Solution to Millennium Prize Problem in Mathematics",
+      "title_ja": "OpenAI、数学の未解決「ミレニアム懸賞問題」を解明したと主張",
+      "summary_ja": "OpenAIは数学界で約60年間未解決だったミレニアム懸賞問題の1つ「バーチ・スウィンナートン＝ダイアー予想」の主要部分を解明したと主張し、約900ページの論文と検証コードを公開しました。検証言語Leanを用いて論理的厳密性を担保したとしていますが、公式な賞金獲得には数学界による2年間の査読が必要です。AIが本格的な科学的発見と厳密な数学的推論を行える段階に入ったことを示唆しています。",
+      "why_ja": "AIが自然言語生成だけでなく高度で厳密な科学的推論と証明を自律的に達成できることを証明し、基礎科学研究の進め方を根底から変革する可能性を提示しています。",
+      "section": "tech",
+      "topic_key": "openai-millennium-prize-math-breakthrough",
+      "companies": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "sources": [
+        {
+          "publisher": "The Verge",
+          "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+        }
+      ]
+    },
+    {
+      "title_en": "Meta Incorporates Muse AI Conversations Into Cross-Platform Ad Targeting Infrastructure",
+      "title_ja": "Meta、AIアシスタント「Muse」の会話データを広告配信インフラに統合",
+      "summary_ja": "Metaは自社のパーソナルAIアシスタント「Muse」での対話から関心事を抽出し、FacebookやInstagramの広告ターゲティングに利用する新機能を発表しました。チャット全文ではなく買い物などの構造化された要約データを用い、実際の広告活用は2027年3月末から開始される予定です。ユーザーとの親密な対話データを収益化する動きに対し、プライバシー擁護派からは強い反発が上がっています。",
+      "why_ja": "日常に深く入り込むパーソナルAIの対話ログが巨大プラットフォームの広告ビジネスに組み込まれる前例となり、プライバシー規制やデータ主権の議論を加速させます。",
+      "section": "tech",
+      "topic_key": "meta-muse-ai-conversational-ad-targeting",
+      "companies": [
+        "Meta"
+      ],
+      "sources": [
+        {
+          "publisher": "Meta Newsroom",
+          "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+          "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/"
+        },
+        {
+          "publisher": "AppleInsider",
+          "title": "Muse will harvest your interests to fuel Meta's ad machine",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTjhIN0JsZ1NuOHNxWmxmVVNjVTRaOW45M29hQ0ZhS3gxRXIwWm42RWUta0pPZjZId2hfMDZwTnRUZVZTS0J6T0FUV05nZVlQMEtUUmJxMHVlNmk3eVdKQlYydjN1RlJfRkJzUjEtWHBBempPSWpaT0dndGRlNnZDLTNocUtuWnkybEo3UVU0bVdpRk5vZjR5azdRakN2Q1ItX1E?oc=5"
+        },
+        {
+          "publisher": "The Decoder",
+          "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYVVBQU9kQ3o3bEJqOUpwUnZLZmZaZXY3cWxtSlpCZFo2LWp1UEUwUlZVa2kyZU1LYkNEdHpTbmpQNkE2RUpWeGJqTjJ6am1HUXUxMFF4ZUljblM5V1FBS0xkY0JyYzRfN0RJQmtkeDdnNk10dzFqRGdvVklUbVBVN3ltZnFuZ3kxMVJqZnJmc21VTUVGT3Uwd3haSTgtTWpq?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Novel Turntag ICS Malware Detected in Infiltration of US Water Systems",
+      "title_ja": "米国の水道インフラを標的とした新型産業マルウェア「Turntag」を確認",
+      "summary_ja": "全米12州の水道施設でRockwell Automation社製コントローラー約2000台が新型マルウェア「Turntag」の攻撃を受けました。産業制御システムを直接狙うマルウェアとしては歴史上10例目であり、一部の自治体では住民に飲料水の煮沸勧告が出される事態となりました。攻撃グループが制御スクリプトの作成に大規模言語モデルを悪用した形跡も確認されています。",
+      "why_ja": "AIを活用することで重要社会インフラを標的としたサイバー攻撃の参入障壁が劇的に低下している実態を示しており、自治体や公益事業体の制御網防御が急務となっています。",
+      "section": "tech",
+      "topic_key": "turntag-ics-malware-water-infrastructure-attacks",
+      "companies": [
+        "Rockwell Automation"
+      ],
+      "sources": [
+        {
+          "publisher": "The Register",
+          "title": "Never-before-seen cyberweapon used in US water system attacks",
+          "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848"
+        }
+      ]
+    },
+    {
+      "title_en": "South Korea Formally Enacts Nationwide Telemedicine With Stringent Initial-Visit Caps",
+      "title_ja": "韓国、初診の厳格な上限を設けて全国オンライン診療を本格法制化",
+      "summary_ja": "韓国政府は2020年から試行されていたオンライン診療を12月24日より恒久的に制度化すると発表しました。地域のかかりつけ医を守るため、初診は患者と同一地域内のクリニックに限定され、処方日数も従来の最大90日から7日分へと厳格に制限されます。デジタル診療の利便性と地域医療基盤の維持を両立させる試みとして注目されています。",
+      "why_ja": "遠隔医療の利便性と地域医療機関の保護・過剰処方防止という政策的トレードオフに対する具体的な規制モデルであり、日本のオンライン診療制度設計にも強い示唆を与えます。",
+      "section": "health",
+      "topic_key": "south-korea-telemedicine-national-rollout",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "조선일보",
+          "title": "Telemedicine Officially Implemented From 24th, Initial Visits Limited to 7-Day Prescriptions",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWVVMc2ZxdFFzQW1QaXhvZUZlWDdqcFRQUTRBdkdNT0ZMbGdxSmdlU0VfUTFsTmlwVUFoQW1McnpQQ3Rkai11WFF1OTEyS3pYWmRkYTZDSkdvRGQzZGtpQzNGQnJMeXpkTlh2NGxZV2NEX3N6aGZtQTlkVHFyWG5ZSkxic0hwc1F0?oc=5"
+        },
+        {
+          "publisher": "SBS 뉴스",
+          "title": "Strict First Visits, Convenient Follow-ups: Telehealth Officially Implemented",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1MktOcENhZDNvd1ZzWXd3OGZwQUw0YUo5QkNoMDRtY3UxdjkycmQtVkJMdGRCVlhfbGxSczlZTzJncXhneE9UWlUzUER6MS1oRjhQc01xclRXanl5QXE3Wkw1MEdvd9IBZkFVX3lxTFA1MktOcENhZDNvd1ZzWXd3OGZwQUw0YUo5QkNoMDRtY3UxdjkycmQtVkJMdGRCVlhfbGxSczlZTzJncXhneE9UWlUzUER6MS1oRjhQc01xclRXanl5QXE3Wkw1MEdvdw?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Trump Threatens South Korea Troop Pullout Over Trade Deficits and Defense Burden Sharing",
+      "title_ja": "トランプ米大統領、貿易赤字と防衛負担を理由に在韓米軍の撤退を警告",
+      "summary_ja": "トランプ米大統領は韓国の李在明大統領との会談で、800億ドル超に達する対韓貿易赤字を問題視し、是正されなければ在韓米軍を撤退させると警告しました。韓国側はAI半導体の対米輸出急増が赤字拡大の要因であると説明しつつ、国防費を対GDP比3.5％へ引き上げる方針を伝えました。米軍のプレゼンス見直し論は北東アジアの安全保障秩序を大きく揺るがしています。",
+      "why_ja": "在韓米軍の駐留見直しは朝鮮半島のみならず日本の安全保障環境や日米防衛協力体制の前提を直接揺るがす重大な地政学的リスクとなります。",
+      "section": "world",
+      "topic_key": "us-south-korea-troop-withdrawal-threat-trade",
+      "companies": [
+        "Samsung Electronics",
+        "SK Hynix"
+      ],
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+          "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+          "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+        }
+      ]
+    },
+    {
+      "title_en": "Ukraine Strikes Kerch Bridge Again as Romania Alleges Russian Attacks on NATO-Waters Shipping",
+      "title_ja": "ウクライナがクリミア大橋を再攻撃、ルーマニア沖NATO水域で民間船が被弾",
+      "summary_ja": "ウクライナ軍はロシアとクリミアを結ぶケルチ海峡大橋の鉄道部分を集中的に攻撃し、半島への鉄道連絡を完全に遮断しました。一方、黒海ではルーマニア領海近傍で民間貨物船3隻がロシア軍ドローンの攻撃を受け、ルーマニア空軍が戦闘機を発進させる事態となりました。紛争の軍事作戦がNATO加盟国の近隣水域にまで波及し、偶発的衝突の危険が高まっています。",
+      "why_ja": "ロシア軍の補給線遮断による戦況の変化と同時に、NATO周辺海域での民間船舶への攻撃激化により欧州全体を巻き込むエスカレーションリスクが懸念されます。",
+      "section": "world",
+      "topic_key": "black-sea-cargo-attacks-kerch-bridge-escalation",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "BBC News",
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+          "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "The Moscow Times",
+          "title": "New Ukrainian Strikes Halt Transport Across Crimean Bridge, Kyiv Says",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQU50N0swRmd4T0VtNDhhQ1JmdDBMTmkya2xxUjVmM1dyX1lFZGNJWWlTa0hqaWEwS1R5MFdjeEg5RThickNaYXAyeWVuSTR5Qm9nTWg3TVNMd0hQcFBRX0ZybTdjUU1mYVZBTm1SUzhCVHdiZ2hVb1Z4aldTbHZCQVR2ZzJKdEpxeE4xOUlkZjE0VG02SjNZdURRQ01EUG03U3pxdm5YRjYtLXhJaUJYOWRlU0xBZ01Fa0E?oc=5"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1otVVZfaHV2cVpHdjNlRm1OVHh4TGZMd1VPNDFBMDhVV2NsOEp6cUlsQTBTSGtOeUdCV1Q3MUk3eDdFaG1UQnF3NEM4X0M5S09HY1RYdlZWeWtianpJUkp1WHZOR1YxT1VlZUQ5ZW1BUHRLZ21lYzI5VUhSaGlGX1NKaXdKemxfd3UzWVl1Y0x2U0ZPUmtYR3JCbkc4STROOFJZdndic0oxQ25vX0RSNXpOZmw5emNFTkpjVVNfSlcyTDFZdVRiLUVNR2hGVGhQUGhMSV9CTQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Over 150,000 Hezbollah Protesters Rally in Beirut Amid Escalating Government Standoff",
+      "title_ja": "ベイルートでヒズボラ支持者15万人超の大規模デモ、政府との対立が激化",
+      "summary_ja": "レバノンの首都ベイルートで15万人以上のヒズボラ支持者が政府本部を取り囲む大規模な抗議活動を展開しました。政府が押収したヒズボラの爆発物を最高裁判所に送致し武装解除を迫ったことに対する反発で、デモ周辺では発砲により死者も発生しました。レバノン国家とヒズボラの対立は約20年間で最も深刻な局面を迎えています。",
+      "why_ja": "中東地域での戦闘終結に向けた停戦プロセスの中、レバノン国内の統治崩壊と武装組織の再蜂起は中東全体の安定を再び脅かす火種となります。",
+      "section": "world",
+      "topic_key": "lebanon-hezbollah-mass-protests-confrontation",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+          "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "NPR",
+          "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+          "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
+        },
+        {
+          "publisher": "The Washington Post",
+          "title": "Hezbollah supporters hold mass protest in Beirut",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMWZqX3QyMTlQT19NWnVaVl9vMUpQNF9jVlZLNnA0Tkw1NlNySnZxaHBmeWtnMy0tX2RlRWpWc2xZWkFnVC1XbXY1cWVUcy1GaEtiRHByTXNZaGhnbDl0TkJxazBUSWhOMTd1ajJqeVNBM3VLTkxwWWdMZVludDlvZF9BUGh2Z0J1Ty1BSzZwV2o5LTF4d25uMmRjeUhjN3pJaXFsdTUxU1RoS2c?oc=5"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "tighten controls",
+      "meaning_ja": "規制を強化する",
+      "note_ja": "輸出や治安、法規制などの監視を厳しくする際に頻出する標準的な表現です。",
+      "example_en": "The United States Senate passed new legislation to tighten artificial intelligence chip export controls."
+    },
+    {
+      "term": "divert",
+      "meaning_ja": "不正に流用する、迂回させる",
+      "note_ja": "正規の流通経路から別の不正な宛先へ物品や資金を転用することを指します。",
+      "example_en": "American officials say these companies were involved in diverting advanced chips like the Nvidia B300."
+    },
+    {
+      "term": "slip through",
+      "meaning_ja": "すり抜ける、監視を逃れる",
+      "note_ja": "税関や監視網などのセキュリティチェックを通過してしまうことを表します。",
+      "example_en": "Customs officials stopped fifty-six servers because of paperwork issues, but eight servers slipped through."
+    },
+    {
+      "term": "permanent tax",
+      "meaning_ja": "恒久的な負担、終わりのない重荷",
+      "note_ja": "比喩的に、継続的かつ不可逆的に発生する大きな出費や負担を意味します。",
+      "example_en": "He warned that offensive AI attacks could impose a permanent tax on the global economy."
+    },
+    {
+      "term": "scrutiny",
+      "meaning_ja": "綿密な調査、厳しい検証",
+      "note_ja": "当局による監査や、学術コミュニティによる詳細な検証を指すフォーマルな語です。",
+      "example_en": "The Clay Institute requires a proposed solution to survive two full years of global community scrutiny before awarding the prize."
+    },
+    {
+      "term": "by default",
+      "meaning_ja": "初期設定で、デフォルトで",
+      "note_ja": "ユーザーが自ら設定を変更しない限り、あらかじめ適用されている状態を表します。",
+      "example_en": "The Interests feature is enabled by default for new accounts, while existing users must opt in."
+    },
+    {
+      "term": "compromise",
+      "meaning_ja": "（セキュリティを）侵害する、不正侵入する",
+      "note_ja": "ITセキュリティにおいて、システムがハッカーに乗っ取られたり弱体化されたりすることを意味します。",
+      "example_en": "They compromised roughly two thousand Rockwell Automation controllers, causing operational lockouts."
+    },
+    {
+      "term": "enact",
+      "meaning_ja": "法制化する、制定する",
+      "note_ja": "政府や議会が法案を正式に可決・施行する際に用いられる公式な動詞です。",
+      "example_en": "South Korea officially enacted permanent nationwide telemedicine rules starting December 24."
+    },
+    {
+      "term": "initial visit",
+      "meaning_ja": "初診",
+      "note_ja": "医療分野で患者が初めて特定の病医院を受診することを指す基本用語です。",
+      "example_en": "Their initial virtual visit must be with a local clinic in their home city or province."
+    },
+    {
+      "term": "trade deficit",
+      "meaning_ja": "貿易赤字",
+      "note_ja": "輸入額が輸出額を上回っている経済状態を表す必須経済用語です。",
+      "example_en": "Trump pointed to a goods trade deficit exceeding eighty billion dollars with South Korea."
+    },
+    {
+      "term": "supply line",
+      "meaning_ja": "補給線、輸送ルート",
+      "note_ja": "軍事作戦において兵器や燃料、食料を前線に届けるための輸送連絡路を指します。",
+      "example_en": "Halting rail transit severely degrades Russian military supply lines in the occupied peninsula."
+    },
+    {
+      "term": "standoff",
+      "meaning_ja": "対立、にらみ合い",
+      "note_ja": "双方が譲らず緊張が続いている政治的・軍事的な膠着状態を意味します。",
+      "example_en": "What triggered this explosive standoff between the militia and the state?"
+    }
+  ],
+  "phrase_of_the_day": {
+    "phrase": "impose a tax on",
+    "meaning_ja": "〜に重い負担を課す、〜を圧迫する",
+    "example_en": "Rising fuel expenses impose a heavy tax on global freight shipping fleets.",
+    "example_ja": "燃料価格の高騰は、世界の貨物輸送船団に重い負担を強いています。"
+  }
+}
