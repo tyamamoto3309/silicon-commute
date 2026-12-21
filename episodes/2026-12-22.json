@@ -1,0 +1,1190 @@
+{
+  "date": "2026-12-22",
+  "published": "2026-12-22T07:56:26+09:00",
+  "title_en": "US AI Chip Controls and Kaiser Nurses AI Strike",
+  "title_ja": "米AI半導体規制法案の議会通過と米看護師によるAIストライキ",
+  "summary_ja": "米議会は中国への先端AI半導体の輸出を厳格に制限する包括法案を可決し、大統領の署名へ送付しました。カリフォルニア州では臨床AI導入に伴う法的責任の免除や安全基準を求めて2万5000人の看護師がストライキを決行しました。国際ニュースでは中国新疆ウイグル自治区でのMERS感染確認や、英欧によるEV関税の2年延期合意、セルビア爆発事故への国際捜査団派遣をお伝えします。",
+  "duration": 1100.2,
+  "audio": {
+    "file": "2026-12-22.mp3",
+    "bytes": 8802698,
+    "release_tag": "ep-2026-12-22"
+  },
+  "word_count": 2138,
+  "ja_chars": 1135,
+  "hosts": [
+    "Alex",
+    "Mika"
+  ],
+  "models": {
+    "select": "gemini-3.8-flash",
+    "write": "gemini-3.8-flash",
+    "revise": "gemini-3.8-flash",
+    "tts": "gemini-3.8-flash-tts"
+  },
+  "segments": [
+    {
+      "kind": "intro",
+      "heading_en": "Welcome to Commute News",
+      "heading_ja": "オープニング",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Good morning. It is Tuesday, December 22, and this is Commute News. I am Alex.",
+          "ja": "おはようございます。12月22日火曜日、Commute Newsです。Alexです。",
+          "t": 0.0
+        },
+        {
+          "speaker": "Mika",
+          "en": "Good morning, Alex. I am Mika. We bring you the most important stories for your morning trip.",
+          "ja": "おはようございます、Alex。Mikaです。通勤時間に役立つ最重要ニュースをお届けします。",
+          "t": 5.26
+        },
+        {
+          "speaker": "Mika",
+          "en": "In tech, the United States Congress has passed sweeping legislation to block advanced artificial intelligence chips from going to China.",
+          "ja": "テック分野では、米議会が中国への先端AI半導体の流出を阻止する包括的な法案を可決しました。",
+          "t": 11.29
+        },
+        {
+          "speaker": "Alex",
+          "en": "In health news, about 25,000 nurses in California are on a two-day strike over patient safety and workplace artificial intelligence.",
+          "ja": "ヘルスケアでは、カリフォルニア州の看護師約2万5000人が患者の安全と職場でのAI利用を巡り2日間のストライキに入りました。",
+          "t": 19.52
+        },
+        {
+          "speaker": "Mika",
+          "en": "And in world news, health authorities in China have confirmed their first cases of the MERS respiratory virus since 2015.",
+          "ja": "そして国際ニュースでは、中国の保健当局が2015年以来初となるMERSウイルスの感染を確認しました。",
+          "t": 27.55
+        },
+        {
+          "speaker": "Alex",
+          "en": "We also cover warrantless surveillance, enterprise storage chips, and European car tariffs. Let us jump right in.",
+          "ja": "令状不要の監視法や企業向けストレージ半導体、欧州の自動車関税も取り上げます。それでは早速始めましょう。",
+          "t": 35.01
+        }
+      ],
+      "lang": "en",
+      "t": 0.0
+    },
+    {
+      "kind": "story",
+      "heading_en": "US Congress Passes Sweeping AI Chip Controls",
+      "heading_ja": "米議会、対中AI半導体輸出管理法案を可決",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "The United States Congress has sent a massive chip export control package to President Donald Trump for his final signature.",
+          "ja": "米議会は、ドナルド・トランプ大統領の署名に向けて大規模な半導体輸出管理法案を送付しました。",
+          "t": 42.06
+        },
+        {
+          "speaker": "Alex",
+          "en": "The House of Representatives approved the legislation quickly on Monday, right after the Senate worked overnight to pass it.",
+          "ja": "上院が未明まで審議して可決した直後、月曜日には下院も速やかに法案を承認しました。",
+          "t": 49.67
+        },
+        {
+          "speaker": "Mika",
+          "en": "What specific restrictions does this new bill place on chipmakers?",
+          "ja": "この新法案は、半導体メーカーに具体的にどのような制限を課すのですか？",
+          "t": 57.29
+        },
+        {
+          "speaker": "Alex",
+          "en": "The package bundles five separate bills together into one powerful law. It establishes a strict 18-month ban on selling advanced AI chips to China and other countries of concern. That rule directly stops shipments of high-performance hardware like Nvidia's Blackwell processors.",
+          "ja": "この法案は5つの個別法案を1つの強力な法律に束ねたものです。中国やその他の懸念国への先端AI半導体の販売を18か月間厳格に禁止します。この規則により、NVIDIAのBlackwellプロセッサのような高性能ハードウェアの出荷が直接阻止されます。",
+          "t": 61.94
+        },
+        {
+          "speaker": "Alex",
+          "en": "In addition, it requires chipmakers to install physical or digital tracking tools on exported semiconductors. It also restricts foreign servicing of advanced chipmaking tools without explicit American permission, and it significantly increases penalties for smuggling.",
+          "ja": "さらに、輸出される半導体に物理的またはデジタルの追跡機能を組み込むことを義務付けています。また、明示的な米国の許可なしに先端半導体製造装置の海外保守を行うことを制限し、密輸に対する罰則を大幅に引き上げます。",
+          "t": 77.42
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why did lawmakers push so aggressively to pass these export controls right now?",
+          "ja": "なぜ議員たちは今、これほど強力に輸出管理の法制化を推し進めたのでしょうか？",
+          "t": 92.4
+        },
+        {
+          "speaker": "Alex",
+          "en": "Lawmakers from both parties grew deeply frustrated with the Commerce Department after reports showed diverted Nvidia chips were still reaching Chinese firms. Senator Elizabeth Warren stated that Congress has a duty to stop Big Tech billionaires from putting profits ahead of national security.",
+          "ja": "迂回ルートによってNVIDIAの半導体が中国企業に渡っているという報道を受け、超党派の議員たちが商務省の対応に強い不満を抱いたためです。エリザベス・ウォーレン上院議員は、巨大IT企業の利益を国家安全保障より優先させるのを防ぐ責任が議会にあると述べました。",
+          "t": 97.71
+        },
+        {
+          "speaker": "Alex",
+          "en": "China has sharply condemned the legislation and warned that it will retaliate if President Trump signs it into law.",
+          "ja": "中国側はこの法案を強く非難し、トランプ大統領が署名して成立させれば報復すると警告しています。",
+          "t": 113.96
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Congress is taking direct legal control over chip exports to stop American artificial intelligence technology from flowing to China.",
+          "ja": "つまり要するに、議会が法律によって半導体輸出の主導権を直接握り、米国のAI技術が中国へ流出するのを食い止めようとしているのですね。",
+          "t": 121.12
+        },
+        {
+          "speaker": "Alex",
+          "en": "That is exactly the goal of this historic bipartisan package.",
+          "ja": "まさにそれが、この歴史的な超党派包括法案の狙いです。",
+          "t": 129.86
+        }
+      ],
+      "lang": "en",
+      "t": 42.06
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "日本語でおさらいします。米議会は中国への先端AI半導体の輸出を18か月間禁止し、製品追跡機能の義務付けや製造装置の保守を制限する強力な法案を可決しました。密輸発覚を受けて議会主導で法制化した形ですが、中国側は成立時の報復を警告しています。",
+          "en": "",
+          "lang": "ja",
+          "t": 134.7
+        }
+      ],
+      "t": 134.7
+    },
+    {
+      "kind": "story",
+      "heading_en": "Amazon Partners With AI Agent Instinct",
+      "heading_ja": "Amazon、AIエージェント「Instinct」と提携",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Amazon has officially announced an authorized partnership with a consumer AI assistant named Instinct.",
+          "ja": "Amazonは「Instinct」と呼ばれる消費者向けAIアシスタントと正式に提携したことを発表しました。",
+          "t": 154.47
+        },
+        {
+          "speaker": "Alex",
+          "en": "Instinct is a San Francisco startup app that operates through iMessage and text messaging. The bot can now search Amazon's massive catalog of hundreds of millions of products to offer shopping advice.",
+          "ja": "Instinctはサンフランシスコの新興企業によるアプリで、iMessageやSMSを通じて動作します。このボットがAmazonの何億点もの商品カタログを検索し、買い物の助言を提供できるようになりました。",
+          "t": 161.72
+        },
+        {
+          "speaker": "Mika",
+          "en": "Can users complete their purchases directly within their chat with Instinct?",
+          "ja": "利用者はInstinctとのチャット内で直接買い物を完了できるのですか？",
+          "t": 174.56
+        },
+        {
+          "speaker": "Alex",
+          "en": "No, they cannot buy products directly inside the chatbot. When a user chooses an item, Instinct sends them a link to Amazon. The final purchase must be completed through Alexa for Shopping on Amazon's own website or mobile app.",
+          "ja": "いいえ、チャットボット内で直接購入することはできません。利用者が商品を選ぶと、InstinctはAmazonへのリンクを送信します。最終的な購入は、Amazon自身のウェブサイトやアプリ上のAlexa for Shoppingを通じて完了する必要があります。",
+          "t": 180.32
+        },
+        {
+          "speaker": "Alex",
+          "en": "Users do not need to link their personal Amazon accounts to get product ideas. However, Amazon told reporters that paid advertisements from its marketplace sellers will also appear inside Instinct's search responses.",
+          "ja": "商品提案を受けるために個人のAmazonアカウントを連携する必要はありません。しかし、Amazonはマーケットプレイス出品者による有料広告がInstinctの検索回答内にも表示されると説明しています。",
+          "t": 194.71
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is this limited agreement so important for Amazon's retail strategy?",
+          "ja": "この限定的な合意は、Amazonの小売戦略にとってなぜそれほど重要なのでしょうか？",
+          "t": 208.46
+        },
+        {
+          "speaker": "Alex",
+          "en": "It is Amazon's very first partnership with an outside conversational shopping agent. In September, Amazon blocked Meta's AI assistant, Muse, because Meta wanted a cut of retail transactions. By choosing Instinct, Amazon uses outside AI to find new shoppers while protecting its own checkout flow and advertising revenue.",
+          "ja": "外部の対話型ショッピングエージェントとの提携はAmazon初だからです。9月、Amazonは取引手数料を求めたMetaのAI「Muse」を遮断しました。Instinctを選ぶことで、自社の決済フローや広告収入を守りつつ、外部AIを新規顧客の誘導に活用しています。",
+          "t": 214.0
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Amazon is testing automated shopping assistants, but only while maintaining total control over payments and customer data.",
+          "ja": "つまり要するに、Amazonは自動ショッピングアシスタントをテストしつつも、決済や顧客データの主導権は完全に維持しているわけですね。",
+          "t": 233.69
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly, they are protecting their platform garden.",
+          "ja": "その通りです。自社のプラットフォームの囲い込みを守っているのです。",
+          "t": 242.88
+        }
+      ],
+      "lang": "en",
+      "t": 154.47
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "Amazonは新興AIエージェントのInstinctと提携し、チャット上での商品検索や推薦を認めました。ただし実際の決済は自社のAlexaへ誘導する仕組みです。Metaなどのライバルを排除しつつ、広告収入と決済の主導権を自社で握り続ける戦略です。",
+          "en": "",
+          "lang": "ja",
+          "t": 247.22
+        }
+      ],
+      "t": 247.22
+    },
+    {
+      "kind": "story",
+      "heading_en": "Kioxia to Buy Toshiba Philippine SSD Unit",
+      "heading_ja": "キオクシア、東芝のフィリピンSSD製造事業を買収へ",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Japanese semiconductor maker Kioxia has reached a definitive agreement to purchase an enterprise SSD assembly business from Toshiba.",
+          "ja": "日本の半導体大手キオクシアは、東芝からエンタープライズ向けSSDの組み立て事業を買収する正式契約を結びました。",
+          "t": 267.6
+        },
+        {
+          "speaker": "Alex",
+          "en": "Kioxia is buying the SSD manufacturing arm of Toshiba Information Equipment in the Philippines. The deal value is estimated at 30 billion yen, which is roughly 186 million dollars.",
+          "ja": "キオクシアは、フィリピンにある東芝インフォメーション・イクイップメントのSSD製造部門を買収します。買収額は約300億円、米ドルで約1億8600万ドルと推定されています。",
+          "t": 276.56
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is this specific manufacturing facility so important for Kioxia's business?",
+          "ja": "この特定の製造拠点は、なぜキオクシアの事業にとってそれほど重要なのでしょうか？",
+          "t": 288.26
+        },
+        {
+          "speaker": "Alex",
+          "en": "Solid-state drives, or SSDs, provide ultra-fast flash storage for computers and cloud servers. This Philippine factory already builds Kioxia's data center drives under contract. Kioxia wants direct ownership because enterprise and server storage accounted for almost two-thirds of its recent revenue.",
+          "ja": "SSD（ソリッドステートドライブ）は、PCやクラウドサーバーに超高速フラッシュストレージを提供します。このフィリピン工場は以前から受託契約で同社のデータセンター用ドライブを組み立てていました。サーバー向けストレージが同社の直近の売上高のほぼ3分の2を占めるため、自社で所有したいのです。",
+          "t": 294.2
+        },
+        {
+          "speaker": "Alex",
+          "en": "Kioxia suffered serious supply disruptions during past pandemic lockdowns at outsourced packaging sites. Owning the plant gives the company direct control over its hardware assembly.",
+          "ja": "キオクシアは過去のパンデミックによるロックダウン時、外部委託の後工程工場で深刻な供給停滞を経験しました。自社所有にすることで、ハードウェアの組み立てを直接管理できるようになります。",
+          "t": 312.75
+        },
+        {
+          "speaker": "Mika",
+          "en": "Will this acquisition bring down SSD prices for regular computer users?",
+          "ja": "この買収によって、一般PCユーザー向けのSSD価格は下がるのでしょうか？",
+          "t": 324.57
+        },
+        {
+          "speaker": "Alex",
+          "en": "No, it will not reduce retail PC drive prices. The deal only transfers assembly space for enterprise drives and does not produce extra flash silicon. Meanwhile, Toshiba will keep the hard disk business at the same location to double its production of high-capacity storage for AI data centers.",
+          "ja": "いいえ、市販のPC用ドライブの価格を下げるものではありません。この取引は企業向けドライブの組み立て拠点を移管するだけで、フラッシュ素材そのものを増産するわけではないからです。一方、東芝は同拠点のハードディスク事業を手元に残し、AIデータセンター向けの大容量ストレージの生産を倍増させる計画です。",
+          "t": 330.05
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Kioxia is taking control of its own supply chain to satisfy massive enterprise storage demand for AI workloads.",
+          "ja": "つまり要するに、キオクシアはAI負荷に伴う膨大な企業向けストレージ需要に応えるため、自社の供給網を自前化したわけですね。",
+          "t": 348.2
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, it protects their most profitable product lines.",
+          "ja": "ええ、同社で最も収益性の高い製品群を守ることになります。",
+          "t": 356.76
+        }
+      ],
+      "lang": "en",
+      "t": 267.6
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "キオクシアは東芝のフィリピン子会社から、サーバー用SSDの組み立て事業を約300億円で買収することで合意しました。AI普及に伴うデータセンター向け需要の拡大を受け、外部委託していた製造拠点を自社に取り込み、供給網の安定化を図ります。",
+          "en": "",
+          "lang": "ja",
+          "t": 361.66
+        }
+      ],
+      "t": 361.66
+    },
+    {
+      "kind": "story",
+      "heading_en": "Anthropic Limits AI Models From Self-Improvement",
+      "heading_ja": "Anthropic、AI研究利用を制限する新モデルを発表",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Artificial intelligence startup Anthropic released two powerful updated frontier models on Monday, named Claude Opus 5.6 and Claude Sonnet 5.6.",
+          "ja": "AI新興企業のAnthropicは月曜日、Claude Opus 5.6とClaude Sonnet 5.6と名付けられた2つの強力な最新先端モデルをリリースしました。",
+          "t": 380.02
+        },
+        {
+          "speaker": "Alex",
+          "en": "Both models show significant improvements in computer programming and business legal tasks. They also introduce a brand-new ability to build and export three-dimensional computer-aided design files.",
+          "ja": "両モデルともプログラミングや企業の法務タスクで大幅な性能向上を示しています。また、3次元CADファイルを生成して書き出す新機能も導入されました。",
+          "t": 389.14
+        },
+        {
+          "speaker": "Mika",
+          "en": "What is the big policy controversy surrounding this model release?",
+          "ja": "このモデル公開を巡って、何が大きなポリシー上の議論になっているのですか？",
+          "t": 401.24
+        },
+        {
+          "speaker": "Alex",
+          "en": "Anthropic placed strict new restrictions on how outside researchers can use Claude. The company is actively blocking its models from assisting with LLM pretraining, which is the foundational training stage used to create new models. It also bans research into advanced cryptography and bioweapons.",
+          "ja": "Anthropicは、外部の研究者がClaudeを利用する方法に厳格な新制限を課しました。新しい大規模言語モデルを作る基礎的な学習段階である「事前学習」へのモデルの協力を遮断しています。また、先端暗号研究や生物兵器開発への利用も禁止しています。",
+          "t": 406.18
+        },
+        {
+          "speaker": "Alex",
+          "en": "Anthropic co-founder Sam McCandlish said he wants to prevent an uncontrolled intelligence explosion where AI rapidly improves its own algorithmic power. However, outside developers are furious because Anthropic exempted its own internal researchers from these restrictions.",
+          "ja": "共同創業者のサム・マッキャンドリッシュ氏は、AIが自身のアルゴリズム能力を急速に向上させる制御不能な「知能爆発」を防ぎたいと述べました。しかし、Anthropicが自社の内部研究者にはこの制限を適用しないため、外部の開発者は猛反発しています。",
+          "t": 423.66
+        },
+        {
+          "speaker": "Mika",
+          "en": "How did developers and financial markets react to these rules?",
+          "ja": "開発者や金融市場はこの規制にどのように反応しましたか？",
+          "t": 439.83
+        },
+        {
+          "speaker": "Alex",
+          "en": "Engineers complained that helpful coding prompts are getting blocked by automated safety filters. On the stock market, Anthropic shares fell by up to 11 percent during their debut on the Nasdaq-100 index.",
+          "ja": "エンジニアからは、無害なプログラミング指示まで自動安全フィルターで弾かれているとの不満が出ています。株式市場では、ナスダック100指数への採用初日にAnthropicの株価が最大11％下落しました。",
+          "t": 444.56
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Anthropic is boosting model performance while trying to stop outsiders from using Claude to build smarter rival AI.",
+          "ja": "つまり要するに、Anthropicは性能を引き上げる一方で、外部がClaudeを使ってより賢い競合AIを作るのを阻止しようとしているわけですね。",
+          "t": 456.99
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, they are trying to balance frontier speed with strict safety limits.",
+          "ja": "ええ、最先端の開発スピードと厳格な安全基準のバランスを取ろうとしています。",
+          "t": 465.34
+        }
+      ],
+      "lang": "en",
+      "t": 380.02
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "Anthropicは最新AIモデルClaude 5.6シリーズを公開しました。3D設計など性能が向上した一方、AI自体の開発や事前学習への利用を制限する安全策を導入しました。制御不能なAIの自己進化を防ぐ狙いですが、外部への制限と自社免除を巡り議論が起きています。",
+          "en": "",
+          "lang": "ja",
+          "t": 470.66
+        }
+      ],
+      "t": 470.66
+    },
+    {
+      "kind": "story",
+      "heading_en": "US Congress Extends Warrantless Surveillance Program",
+      "heading_ja": "米議会、令状不要の通信監視権限「702条」を延長",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "The United States Congress has passed an overnight extension of Section 702, the controversial electronic spying authority.",
+          "ja": "米議会は、物議を醸している電子スパイ監視権限である「702条」の延長法案を未明に可決しました。",
+          "t": 491.37
+        },
+        {
+          "speaker": "Alex",
+          "en": "Section 702 is a core part of the Foreign Intelligence Surveillance Act, known as FISA. The Senate approved the bill in a 73-to-25 vote early Sunday morning.",
+          "ja": "702条は、FISAとして知られる外国情報監視法の中核となる規定です。上院は日曜日の早朝、73対25の採決で法案を承認しました。",
+          "t": 499.4
+        },
+        {
+          "speaker": "Mika",
+          "en": "What powers does Section 702 give to intelligence agencies?",
+          "ja": "702条は情報機関にどのような権限を与えるのですか？",
+          "t": 509.28
+        },
+        {
+          "speaker": "Alex",
+          "en": "It allows American security agencies like the FBI and NSA to intercept digital communications of foreign individuals located abroad without a warrant. However, those digital sweeps routinely collect personal phone calls, texts, and emails belonging to American citizens communicating with foreign targets.",
+          "ja": "FBIやNSAなどの米治安機関が、令状なしで海外にいる外国人の電子通信を傍受することを許可しています。しかし、その傍受の網には、外国人標的と連絡を取っている米国民自身の通話やテキスト、メールなども日常的に巻き込まれてしまいます。",
+          "t": 513.84
+        },
+        {
+          "speaker": "Alex",
+          "en": "Civil liberties advocates have pushed for years to require a search warrant before agencies can look through Americans' incidental records.",
+          "ja": "市民的自由の擁護派は、捜査機関が米国民の巻き添え記録を検索する前に裁判所の捜索令状を義務付けるよう長年求めてきました。",
+          "t": 531.75
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why did lawmakers agree to extend this spying power without adding privacy protections?",
+          "ja": "プライバシー保護策を追加することなく、なぜ議員たちはこの監視権限の延長に合意したのですか？",
+          "t": 540.65
+        },
+        {
+          "speaker": "Alex",
+          "en": "National security officials, including Director of National Intelligence Jay Clayton, warned that the program stops imminent foreign terror plots. Lawmakers reached a political compromise by extending the authority only until mid-June. That short timeline gives Congress six more months to debate warrant rules.",
+          "ja": "ジェイ・クレイトン国家情報長官をはじめとする安全保障当局者が、この制度が差し迫った海外のテロ計画を阻止していると警告したためです。議員たちは期限を6月中旬までにとどめることで政治的妥協に達しました。この短期延長により、令状規則を議論するための半年間の猶予ができました。",
+          "t": 546.73
+        },
+        {
+          "speaker": "Alex",
+          "en": "President Donald Trump is expected to sign the temporary reauthorization into law.",
+          "ja": "ドナルド・トランプ大統領はこの暫定再承認法案に署名する見通しです。",
+          "t": 564.97
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, warrantless foreign surveillance will continue for now, but lawmakers will face another major privacy battle next summer.",
+          "ja": "つまり要するに、令状なしの外国人通信監視はひとまず継続されますが、来年の夏にはプライバシーを巡る再度の激しい議論が待ち受けているわけですね。",
+          "t": 570.78
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, this fight will return in just six months.",
+          "ja": "ええ、この論争はわずか半年後に再燃することになります。",
+          "t": 579.46
+        }
+      ],
+      "lang": "en",
+      "t": 491.37
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "米議会は、海外の外国人を対象に令状なしで電子通信を傍受できる外国情報監視法702条を、2027年6月まで短期延長しました。テロ阻止に不可欠とされる一方、米国民の私的通信も巻き込まれるため、令状義務化を求めるプライバシー保護派との議論が続いています。",
+          "en": "",
+          "lang": "ja",
+          "t": 583.82
+        }
+      ],
+      "t": 583.82
+    },
+    {
+      "kind": "health",
+      "heading_en": "Kaiser Nurses Strike Over Clinical AI Rules",
+      "heading_ja": "米カイザーの看護師2万5000人がAI規制巡りストライキ",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now for our health technology story. About 25,000 registered nurses walked off the job on Monday in a major two-day strike against Kaiser Permanente.",
+          "ja": "それではヘルスケア・テックのニュースです。約2万5000人の登録看護師が月曜日、カイザー・パーマネンテに対する大規模な2日間のストライキに突入しました。",
+          "t": 604.62
+        },
+        {
+          "speaker": "Alex",
+          "en": "The walkout affects more than 22 hospitals and medical facilities across northern, central, and southern California. It is scheduled to conclude on Wednesday morning.",
+          "ja": "このストライキは、カリフォルニア州北部、中部、南部の22以上の病院や医療施設に影響を与えており、水曜日の朝に終了する予定です。",
+          "t": 614.68
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why are healthcare workers striking specifically over artificial intelligence?",
+          "ja": "なぜ医療従事者が特に人工知能を巡ってストライキを行っているのですか？",
+          "t": 625.72
+        },
+        {
+          "speaker": "Alex",
+          "en": "The California Nurses Association has been bargaining since July. They want clear contract clauses stating that nurses have full legal liability protection if an employer's AI algorithm harms a patient. They also want the explicit right to turn off clinical AI tools that they consider unsafe.",
+          "ja": "カリフォルニア看護師協会は7月から交渉を続けています。雇用側のAIアルゴリズムが患者に危害を与えた場合、看護師の法的責任を完全に免除する条項を契約に明記するよう求めています。また、安全でないと判断した臨床AIツールの使用を拒否する明確な権利も要求しています。",
+          "t": 631.68
+        },
+        {
+          "speaker": "Alex",
+          "en": "Union president Michelle Gutierrez Vo stated that Kaiser is spending hundreds of millions of dollars on untested AI systems instead of spending that money on nurse staffing to improve direct patient care.",
+          "ja": "組合代表のミシェル・グティエレス・ボー氏は、カイザーが直接的な患者ケアを向上させる看護師の配置増ではなく、未検証のAIシステムに何億ドルも費やしていると批判しました。",
+          "t": 650.06
+        },
+        {
+          "speaker": "Mika",
+          "en": "What is Kaiser Permanente saying about these union demands?",
+          "ja": "カイザー・パーマネンテ側はこの組合の要求に対して何と主張しているのですか？",
+          "t": 663.3
+        },
+        {
+          "speaker": "Alex",
+          "en": "Kaiser called the strike irresponsible during the busy winter respiratory illness season. Management insists that clinical judgment always belongs to the human nurse and cannot be replaced by machines. They also noted that early warning AI tools already save hundreds of patient lives each year.",
+          "ja": "カイザー側は、呼吸器疾患が増加する冬の繁忙期におけるストライキは無責任だと反論しました。経営陣は臨床判断は常に人間の看護師に属し機械に代替されることはないと強調し、早期警戒AIツールが毎年何百人もの命を救っていると指摘しています。",
+          "t": 668.16
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, nurses want legal shields and direct veto power before autonomous algorithms take a bigger role in patient care.",
+          "ja": "つまり要するに、自律アルゴリズムが患者ケアで大きな役割を果たす前に、看護師側は法的な保護と現場での拒否権を求めているわけですね。",
+          "t": 686.66
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, this contract dispute could set the standard for clinical technology nationwide.",
+          "ja": "ええ、この契約交渉は全国の臨床テクノロジー導入の基準を形作る可能性があります。",
+          "t": 695.39
+        }
+      ],
+      "lang": "en",
+      "t": 604.62
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "health",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "カリフォルニア州でカイザー・パーマネンテの看護師約2万5000人がストライキに入りました。AIの誤作動による医療過誤の法的責任からの保護や、安全でないAIの使用拒否権を求めています。医療現場でのAI活用を巡る労使の先駆的な対立として注目されています。",
+          "en": "",
+          "lang": "ja",
+          "t": 701.75
+        }
+      ],
+      "t": 701.75
+    },
+    {
+      "kind": "world",
+      "heading_en": "China Reports First MERS Cases Since 2015",
+      "heading_ja": "中国、2015年以来となるMERS感染と死者を発表",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Turning to international health news, China has confirmed three unusual cases of Middle East respiratory syndrome, known as MERS.",
+          "ja": "国際保健ニュースです。中国で中東呼吸器症候群（MERS）の異例な感染事例が3件確認されました。",
+          "t": 722.71
+        },
+        {
+          "speaker": "Alex",
+          "en": "The cases were identified in the northwestern city of Urumqi in the Xinjiang region. These are China's first confirmed MERS infections since 2015. One patient, a 79-year-old woman with underlying conditions, has died.",
+          "ja": "感染が確認されたのは新疆ウイグル自治区のウルムチ市です。中国国内でのMERS感染確認は2015年以来となります。基礎疾患のあった79歳の女性患者1名が死亡しました。",
+          "t": 731.61
+        },
+        {
+          "speaker": "Mika",
+          "en": "How did these individuals become infected with a Middle Eastern coronavirus?",
+          "ja": "これらの人々はどのようにして中東のコロナウイルスに感染したのでしょうか？",
+          "t": 745.6
+        },
+        {
+          "speaker": "Alex",
+          "en": "That is the critical question puzzling health researchers. The World Health Organization confirmed that none of the three patients traveled outside Urumqi, and none had contact with camels or camel products. Dromedary camels are the main animal host of MERS, but only two-humped Bactrian camels live in Urumqi.",
+          "ja": "それこそが保健研究者たちを悩ませている重大な疑問です。WHO（世界保健機関）は、3人ともウルムチ市外への渡航歴がなく、ラクダやその関連製品との接触もなかったことを確認しました。ヒトコブラクダが主な動物宿主ですが、ウルムチに生息するのはフタコブラクダです。",
+          "t": 751.44
+        },
+        {
+          "speaker": "Alex",
+          "en": "The three patients also had no contact with each other, though gene sequencing showed the virus was nearly identical to MERS strains found in camels in neighboring Kazakhstan.",
+          "ja": "3人の患者同士にも接触はありませんでしたが、遺伝子解析によると、隣国カザフスタンのラクダから検出されたMERS株とほぼ一致していました。",
+          "t": 770.81
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, global health monitors are investigating whether undetected animal spread or hidden human chains brought MERS back to China.",
+          "ja": "つまり要するに、未検出の動物感染や隠れたヒト同士の伝播によって中国でMERSが再発したのか、国際保健機関が調査しているわけですね。",
+          "t": 782.37
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, international epidemiologists are watching this cluster very closely.",
+          "ja": "ええ、国際的な疫学者たちがこの集団発生を極めて注意深く注視しています。",
+          "t": 791.8
+        }
+      ],
+      "lang": "en",
+      "t": 722.71
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "中国新疆ウイグル自治区のウルムチで、2015年以来となるMERS感染者3名が確認され、高齢女性1名が死亡しました。渡航歴やラクダとの接触、患者同士の接点がなく、隣国カザフスタンのラクダ由来ウイルスとの類似性などから感染経路の調査が進められています。",
+          "en": "",
+          "lang": "ja",
+          "t": 797.97
+        }
+      ],
+      "t": 797.97
+    },
+    {
+      "kind": "world",
+      "heading_en": "EU and UK Delay Electric Vehicle Tariffs",
+      "heading_ja": "英欧、EV関税の導入を2年間延期で合意",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "The European Union and the United Kingdom have officially agreed to delay mutual tariffs on electric vehicles for two full years.",
+          "ja": "欧州連合（EU）と英国は、電気自動車に対する相互関税の導入を丸2年間延期することで正式に合意しました。",
+          "t": 818.07
+        },
+        {
+          "speaker": "Alex",
+          "en": "Under post-Brexit trade agreements, a 10 percent tax on cross-Channel EV shipments was scheduled to take effect on January 1. Both governments agreed to push that deadline back to the end of 2028.",
+          "ja": "ブレグジット後の通商協定に基づき、英仏海峡を渡るEV出荷に対して1月1日から10％の関税が課される予定でした。両政府はその期限を2028年末まで延期することに合意しました。",
+          "t": 826.68
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why did both sides decide to postpone these car tariffs at the very last minute?",
+          "ja": "なぜ双方はこの土壇場になって自動車関税の延期を決めたのですか？",
+          "t": 839.03
+        },
+        {
+          "speaker": "Alex",
+          "en": "The trade rules require that 45 percent of an electric car's parts must come from the UK or EU to avoid tariffs. However, European battery manufacturing has developed far too slowly, leaving domestic carmakers heavily dependent on foreign battery cells.",
+          "ja": "関税を回避するには、EV部品の45％を英国内またはEU域内から調達する必要があります。しかし、欧州の電池生産の立ち上がりが大幅に遅れており、域内メーカーは依然として海外製バッテリーセルに頼らざるを得ない状況です。",
+          "t": 844.89
+        },
+        {
+          "speaker": "Alex",
+          "en": "Industry groups warned that the tax would cost British carmakers 1.8 billion euros and European automakers 3 billion euros. Meanwhile, Chinese automakers like BYD are rapidly cutting prices to gain market share across Europe.",
+          "ja": "業界団体は、この関税により英国メーカーに18億ユーロ、欧州メーカーに30億ユーロの打撃となると警告していました。その一方で、BYDなどの中国勢が欧州全域でシェアを握るために急速な値下げを行っています。",
+          "t": 860.43
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, the two-year delay protects European carmakers from huge tax penalties while they build local battery supply chains.",
+          "ja": "つまり要するに、2年間の延期によって、欧州の自動車メーカーは現地で電池供給網を構築する間、莫大な関税負担から守られたわけですね。",
+          "t": 874.39
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, it provides crucial relief against cheaper Chinese competition.",
+          "ja": "ええ、低価格な中国車との競争に対する極めて重要な救済措置となっています。",
+          "t": 883.06
+        }
+      ],
+      "lang": "en",
+      "t": 818.07
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "EUと英国は、ブレグジット協定で年明けから発動予定だった10％のEV相互関税を2年間延期し、2028年末まで凍結することで合意しました。電池の現地調達の遅れや、台頭する安価な中国製EVとの競争を考慮した自動車産業救済策です。",
+          "en": "",
+          "lang": "ja",
+          "t": 888.25
+        }
+      ],
+      "t": 888.25
+    },
+    {
+      "kind": "world",
+      "heading_en": "EU Sends Investigators to Serbian Plant Blast",
+      "heading_ja": "セルビアの火薬工場爆発にEU捜査チームが合流",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "A team of European legal investigators and prosecutors has deployed to Serbia to examine a catastrophic munitions factory explosion.",
+          "ja": "欧州の検察官や法医学捜査官のチームが、壊滅的な弾薬工場爆発を調べるためにセルビアへ派遣されました。",
+          "t": 906.54
+        },
+        {
+          "speaker": "Alex",
+          "en": "The disaster occurred on December 12 at a state-run explosives factory in Baric, southwest of Belgrade. The blast killed 16 people, injured over 1,700, and damaged thousands of nearby buildings.",
+          "ja": "この惨事は12月12日、ベオグラード南西のバリチにある国営火薬工場で発生しました。爆発により16人が死亡、1700人以上が負傷し、近隣の数千棟の建物が被害を受けました。",
+          "t": 915.32
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why are international European prosecutors getting involved in a Serbian domestic explosion?",
+          "ja": "なぜセルビア国内の爆発事故に欧州の国際検察チームが関与しているのですか？",
+          "t": 927.55
+        },
+        {
+          "speaker": "Alex",
+          "en": "Reports citing United States intelligence assessments indicate that Russia's military spy agency, the GRU, may have carried out the sabotage. The Serbian plant produced artillery explosives that European intermediaries were purchasing for Ukraine's military.",
+          "ja": "米情報機関の分析を引用した報道によると、ロシア軍の諜報機関GRUが妨害工作を実行した疑いがあるためです。このセルビアの工場は、欧州の仲介業者がウクライナ軍向けに調達していた砲弾用火薬を製造していました。",
+          "t": 934.09
+        },
+        {
+          "speaker": "Alex",
+          "en": "Moscow denied any role and called the allegations groundless. Now, specialized prosecutors from Eurojust are helping Serbian officials examine debris and drone flight data to compare them with suspected sabotage incidents across Europe.",
+          "ja": "ロシア政府は関与を否定し、疑惑は根拠のないものだと主張しています。現在、ユーロジャストの専門検察官たちがセルビア当局を支援し、欧州各地で疑われている妨害工作と比較するため現場の残骸やドローンの飛行データを分析しています。",
+          "t": 949.9
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, European investigators are helping determine whether this deadly factory blast was an industrial accident or a foreign wartime attack.",
+          "ja": "つまり要するに、この凄惨な工場爆発が産業事故だったのか、それとも外国による戦時破壊工作だったのかを欧州の捜査官が突き止めようとしているのですね。",
+          "t": 964.49
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, security officials across Europe are treating the investigation as a top priority.",
+          "ja": "ええ、欧州中の安全保障当局がこの調査を最優先事項として扱っています。",
+          "t": 974.15
+        }
+      ],
+      "lang": "en",
+      "t": 906.54
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "セルビアの火薬工場で16名が死亡した12月12日の爆発事故を巡り、EUの司法協力機関ユーロジャストの捜査団が現地に到着しました。同工場がウクライナ向けの火薬を製造していたことからロシア軍の関与が疑われており、国際的な現場検証が進められています。",
+          "en": "",
+          "lang": "ja",
+          "t": 980.86
+        }
+      ],
+      "t": 980.86
+    },
+    {
+      "kind": "ceo_watch",
+      "heading_en": "Tech Leaders on Accountability and China",
+      "heading_ja": "経営者の発言：引責と対中ビジネス",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In our CEO Watch segment, Nvidia chief executive Jensen Huang sent an emotional memo to all company employees, writing: 'I let you down due to my personal failings.'",
+          "ja": "CEOウォッチです。NVIDIAのジェンスン・フアンCEOは全社員に向けた心情あふれるメモの中で、「私個人の至らなさにより、皆さんを失望させてしまった」と記しました。",
+          "t": 1000.27
+        },
+        {
+          "speaker": "Mika",
+          "en": "Over at Microsoft, chief executive Satya Nadella published a direct essay criticizing frontier AI labs. He accused them of reckless practices that create massive cybersecurity vulnerabilities, and then profiting by selling the security fixes.",
+          "ja": "一方Microsoftでは、サティア・ナデラCEOが先端AI企業を批判するエッセイを公開しました。各社が無謀な開発でサイバーセキュリティの脆弱性を生み出しておきながら、その修正ツールを売って利益を得ていると非難しました。",
+          "t": 1010.67
+        },
+        {
+          "speaker": "Alex",
+          "en": "Finally, Micron Technology chief Sanjay Mehrotra addressed investors directly, confirming his company holds zero strategic agreements with Chinese firms and expects only single-digit revenue from China.",
+          "ja": "最後に、Micronのサンジェイ・メロートラCEOは投資家に対し、自社は中国企業といかなる戦略的提携も結んでおらず、対中売上比率も1桁台にとどまる見込みだと明言しました。",
+          "t": 1025.29
+        }
+      ],
+      "lang": "en",
+      "t": 1000.27
+    },
+    {
+      "kind": "phrase",
+      "heading_en": "Phrase of the Day: Breathing Space",
+      "heading_ja": "今日のフレーズ：息抜き・猶予期間",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "en": "Today's phrase of the day is breathing space.",
+          "ja": "今日のフレーズは「breathing space」です。",
+          "t": 1037.72
+        },
+        {
+          "speaker": "Mika",
+          "en": "In our trade story, British motor manufacturers said delaying the electric vehicle tariff gave carmakers welcome breathing space to prepare.",
+          "ja": "通商ニュースの中で、英国の自動車製造業界はEV関税の延期によって体制を整えるための歓迎すべき「breathing space」が得られたと述べていました。",
+          "t": 1041.56
+        },
+        {
+          "speaker": "Mika",
+          "en": "Breathing space means a temporary pause or a period of relief from intense pressure, giving you enough time to rest, reorganize, or solve difficult challenges before trouble returns.",
+          "ja": "「breathing space」とは、強いプレッシャーから一時的に解放される期間や猶予のことで、問題が再発する前に休息や再編、課題解決を行うための時間を指します。",
+          "t": 1050.59
+        },
+        {
+          "speaker": "Mika",
+          "en": "For example: The bank extended our loan deadline by two months, giving the engineering team essential breathing space to complete testing.",
+          "ja": "例えば「銀行が融資の期限を2か月延長してくれたおかげで、技術チームにはテストを完了するための不可欠な猶予期間ができた」のように使えます。",
+          "t": 1061.93
+        }
+      ],
+      "lang": "en",
+      "t": 1037.72
+    },
+    {
+      "kind": "outro",
+      "heading_en": "Closing Thoughts",
+      "heading_ja": "エンディング",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "From Capitol Hill chip controls to California hospital wards, the ground rules for artificial intelligence and global trade are shifting quickly.",
+          "ja": "米議会の半導体規制からカリフォルニアの病棟まで、人工知能と世界貿易の基本ルールが急速に塗り替えられています。",
+          "t": 1070.85
+        },
+        {
+          "speaker": "Mika",
+          "en": "Thank you for listening to Commute News. Stay informed, take care on your morning travels, and have a safe and wonderful day.",
+          "ja": "Commute Newsをお聴きいただきありがとうございました。朝の通勤・移動には十分お気をつけて、実りある一日をお過ごしください。",
+          "t": 1080.16
+        },
+        {
+          "speaker": "Alex",
+          "en": "We will be back with more global insights on tomorrow's commute.",
+          "ja": "明日の通勤時間にも、世界情勢の最新情報をお届けします。",
+          "t": 1088.38
+        }
+      ],
+      "lang": "en",
+      "t": 1070.85
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "outro",
+      "heading_en": "Japanese",
+      "heading_ja": "日本語",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "以上、Commute Newsをお届けしました。気をつけていってらっしゃい。",
+          "en": "",
+          "lang": "ja",
+          "t": 1093.25
+        }
+      ],
+      "t": 1093.25
+    }
+  ],
+  "stories": [
+    {
+      "title_en": "US Congress Sends Sweeping AI Chip Export Control Bill to President's Desk",
+      "title_ja": "米議会、対中AI半導体輸出管理を包括強化する法案を大統領へ送付",
+      "summary_ja": "米上院および下院は、中国への先端AI半導体輸出を18か月間禁止し、製品追跡機能の搭載や製造装置の保守を制限する包括的な輸出管理法案を可決しました。法案はドナルド・トランプ大統領の署名のためにホワイトハウスへ送付されました。中国側は成立すれば報復措置を行うと警告しています。",
+      "why_ja": "米政府の裁量に委ねられていた対中半導体規制が議会主導で法制化され、日本を含む同盟国の半導体製造装置メーカーの保守事業や供給網にも直接的な影響を及ぼす可能性があります。",
+      "section": "tech",
+      "topic_key": "us-china-chip-smuggling-lutnick-hearing",
+      "companies": [
+        "Nvidia",
+        "AMD"
+      ],
+      "sources": [
+        {
+          "publisher": "Tom's Hardware",
+          "title": "U.S. Senate passes overnight chip export control package targeting China",
+          "url": "https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "US Senate passes new chip export controls",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+        },
+        {
+          "publisher": "Moomoo",
+          "title": "U.S. House passes bill on semiconductor export controls",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeWpsektBNG1DNTRJS0R1djE3VGx1U25ndEwyeDFUaGtXME4yRW9TMF83Y2t4NUdjYngxa1BxR3VsSmlUNGJYTk9TeExPUGRCNXdBTHFWWG94WU9KdkNBbC1KVXlhdUpIZF9sSDlDWG9JUUtiMUVhYWVHLThUOE15bEtqeEdBWlp4bzZRM1pxQk4wNURwV2xzOTlBU0p1QQ?oc=5"
+        },
+        {
+          "publisher": "South China Morning Post",
+          "title": "US Congress sends Trump sweeping chip export control bill targeting China",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaVcxNjdfb0FpS2xWMUxucWlZaExYME10cmdHeWxuOU9iUmJCakI3ellwQkZxNWFDaTlYMzhXVDJ1alhyd0JXWFdYQW96MWEydE9QY2Y5Z2k0VlNieklnSXN3X1QwVUtRVXVVSzR6WF93ODZfT0FsZ0dpejZjcmcycDE2RjFoQVdNRDMwVmFDMHVyOFBXb2xCUmlGcVFXUlN0TkxWQ0laMkdZTUNnTEUydGQ5Qm1NR2Nvd01rSUtvXzF0eEpEemxCdkpGbF9ickNWVHBwQlZENzJSdzRPVE9JOdIB4AFBVV95cUxNbjQ1OEI5d3YtTHpXWTN3dG5GQkpvZEZPQ3hqMGRpRVJCY2FhSXBWWUlOaVQtdnk5TEtaYlh5SU03Z21ZTV9ZNmVBN1NrYzZCenplYzVnem01SFJiTF9hbFk4RkdvQ0FPNGFpazU2Nnh0REtaUzJfal9BRzV3VTdPT0thMURVZzJnU0ROUXBtM1FvVXBnTnJoaV8xbjROSUkwYkRZSDVfTjBHQ3huY0RYM2x0MFZFLWtfNUtoVGRSU0F3cHdwVTFqcFBaeXN5RTFxbVdRN1BYcTJDQ25fOWNsdQ?oc=5"
+        },
+        {
+          "publisher": "Tom's Hardware",
+          "title": "China warns of retaliation if Trump signs new export controls into law — legislation bundles an 18-month Blackwell-class ban, smuggling detection, and allied chipmaking fab tool restrictions",
+          "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNTE1tZUhhU2p0UVpYLTZGaGxYRV9XWFpCNk9TNlRLSEI5cTc4U2tsZU5hUFhNdERZZm9Cem1sV1NxcmtFU0prQ0hub2dHSWVfRFlRUzlHSUEzUm44U2h1ZTl4djNqTXNhcWdsWlBYcGNDYkNCa1VQRkpCYktUejg4RGduQ2ZadU1nTkt3eklFZE4xckNra1c5T1pHWXB0Sm00WTlPZFA2SnpIakFGZVdxR3hlQ3BiYU13U1F1Um02enN5TVMyWFFlWVRENEM5NkV3MGQxTkp3MXF3cVNKUDdtWDlPRk9MWGQySG5zWG1JRXNtdHdjRTFVbjNhc3o2d3lTUmIzOUJVc1FHaHRfcHZrWGIxem83RnNhODk2NkdiakZiNmNnbWZuOHJGVlJRX1RlblFsUzRQZlNDLVNVc3pqZW9heWpIbzFxT0ZYRm91QTNvcko2ZnFfXzdGWnNYUVVJZ3ZYRVNGSEEwQzhFTlE?oc=5"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss"
+        },
+        {
+          "publisher": "NBC News",
+          "title": "House passes AI chip export restrictions, sending bill to Trump’s desk",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaUdKSDZTZUhNdTBzblNSbkdlYkxySklnWDNGX1lqNldWUEFfNFZwcFczWFJONWF2dFNPQlVPem1HX0FBVWNiN3NIMmdfRkQ5eG9IU1kyTE5wRHcxQlAyNGl4b2s2WFlKNl9RWExseU5qUTRIcldYZTFTRDg4LVRaT2tFT1hhSlFCaWN4ZExjeXNHR0RZU3pfYVRsb3pyY19S?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Amazon Opens Platform to AI Agent Instinct While Keeping Rivals Locked Out",
+      "title_ja": "Amazon、新興AI「Instinct」と提携し競合排除と主導権維持を両立",
+      "summary_ja": "Amazonは米新興企業が開発したAIアシスタント「Instinct」と提携し、同社の商品検索や推薦機能の利用を認めました。ただし実際の購入決済は自社のAlexaを経由する仕組みとなっています。Metaなどの大手AIを遮断する一方で、提携先を厳選して自社の商流と広告モデルを死守しています。",
+      "why_ja": "自律型AIによるエージェント経済が台頭する中、プラットフォーム事業者が顧客接点と決済の囲い込みをどのように維持するかを示す先例となります。",
+      "section": "tech",
+      "topic_key": "amazon-instinct-ai-shopping-deal",
+      "companies": [
+        "Amazon",
+        "Meta"
+      ],
+      "sources": [
+        {
+          "publisher": "TechCrunch",
+          "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+        },
+        {
+          "publisher": "The Verge",
+          "title": "Instinct is the first AI agent given access to Amazon listings",
+          "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+        },
+        {
+          "publisher": "Fortune",
+          "title": "Amazon’s deal with AI agent Instinct is a power move against Meta’s Muse",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQUJwc0ppdEFvNS1lNzYtazVWTzdZNHhRakROTm16N0Fpb1IyWnB2ZVpqczZDbmxHbGZhS0pIUWJSLS1oay10NEtyS2M5elE0X1E4cGhKNXBEVjIwR3hjcTVRazV4OTVHZGJlVjVnZm4ybnowNHNjSUwzQU5LbktXaDFhNXpSWVMwYmtfVnFfTXJLU2NQblZjNUNyOXZWRG9PRWpOaQ?oc=5"
+        },
+        {
+          "publisher": "CNBC",
+          "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45a05qLWViQU5jLVNZbVJudlZ0VUlXWThrd0lYVjZrZzlSZHlYVzNZazRXazZNamhRR0pmNEtQWkV1dlpLeVJHX3NJLUJpa2F1SFpXMUlwZEJUR1p2RWdSSWNrMDRSazBDdEF3NTFn0gFzQVVfeXFMTWx2OGM5Nk8xSXZpaEJ5dlBmUDJXeFhDQkN0QTNvczNLd0U0REpHdDJEZnJ5MmJZVnJEZFRnR243WlRoY1BnOWlld1FxQ3JEWlg5RVo3dGdXbUZGYWxPUF9nNlRKS0dOUE1xSFNXYldpc0xUUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Kioxia to Acquire Toshiba’s Philippine Enterprise SSD Assembly Business for $186M+",
+      "title_ja": "キオクシア、東芝のフィリピンSSD後工程事業を約300億円で買収",
+      "summary_ja": "キオクシアは東芝のフィリピン製造子会社から、エンタープライズおよびデータセンター向けSSDの組み立て事業を推定300億円以上で買収することで合意しました。これまで受託製造されていた重要拠点を自社グループに取り込み、2027年11月の取引完了を目指します。",
+      "why_ja": "AI普及に伴うサーバー向け高速ストレージの需要急増に対応するため、後工程の製造リスクを排除してサプライチェーンの自社完結力を高める狙いがあります。",
+      "section": "tech",
+      "topic_key": "kioxia-toshiba-ssd-acquisition",
+      "companies": [
+        "Kioxia",
+        "Toshiba"
+      ],
+      "sources": [
+        {
+          "publisher": "Tom's Hardware",
+          "title": "Kioxia to buy Toshiba's Philippine enterprise SSD assembly business for an estimated $186 million+",
+          "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-to-buy-the-toshiba-business-that-assembles-its-data-center-ssds-as-ai-demand-grows-toshiba-keeps-hard-drives-and-aims-to-nearly-double-production-capacity"
+        },
+        {
+          "publisher": "Blocks & Files",
+          "title": "Kioxia's orbital SSD: Storage physician, cure thyself",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSTRUcUhmSTk3R0RrbGpnZDZlZmVodDg0Y0h6UjhwMGxwZFV6NnFWTFpfVm5pX2NvRElPOFIyU0d6U3BDSlhnaFZQMDJwRGlhUFYwRUdJOUllRFg3SGFiNnJfcXRaNDQ2SUEzbjVVMXhibWtYYmt1OVluanc2eUVXd3JJaTN0YVRILXpkTVRuMlhnR1FfZ1FrdkZLYUxPajRDa2Zma0hSSHJiZw?oc=5"
+        },
+        {
+          "publisher": "Eagle-Tribune",
+          "title": "Kioxia erhält Fördermittel im Rahmen des „Space Strategy Fund“-Programms und beginnt mit der Arbeit an der „Forschung und Entwicklung einer selbstheilenden SSD unter Nutzung thermischer Effekte zur Bewältigung von kosmischer Strahlung und...",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQQjB1M2ZzNWdfeU5pb29nVUxRcTlvX1hUV09wVG1BTzY4NzZoZ3VNUm51VTl2TUlqQXpzMnR5dUpZeVM5RGVpbDdrTXl4V3NuR1piUEVRSVBKWTcwaTNSSTdtdW1sWHpnZnFqa3ZoWXgzOFJ5aExtNFJSUmFiV0JOY1ljZHViaXlfUDFFVzJJVXBGY1hnVjV4d282cVJiYlo2MHdyUlhTX0YyeEEweE5WZ1AzbFhOUkZCS0YyTm51ZEE5M25QNkZLN18wQzdBNldudHFIQW44MHpvQWdPN3NhUk4tM2Y2LUg1YnZyaE9iM0pXbEFsSFdQSkI3anZ3QQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Anthropic Launches Claude Opus and Sonnet 5.6 With Bans on AI Research Use",
+      "title_ja": "AnthropicがClaude 5.6を発表、モデル改善への利用を禁じる制限も導入",
+      "summary_ja": "Anthropicは最新AIモデルClaude Opus 5.6およびSonnet 5.6をリリースし、3Dモデリングやコーディング性能を大幅に向上させました。同時に、自律的な能力向上を防ぐため、モデルの事前学習など先端AI研究への利用を禁止する新たな安全制限を導入しました。",
+      "why_ja": "AIの自己進化に対する安全対策として注目される一方、自社利用を例外扱いとしたことで外部開発者の囲い込みや競争阻害ではないかという議論を呼んでいます。",
+      "section": "tech",
+      "topic_key": "anthropic-claude-opus-sonnet-ai-research-ban",
+      "companies": [
+        "Anthropic",
+        "Unity Technologies",
+        "Amazon Web Services"
+      ],
+      "sources": [
+        {
+          "publisher": "TechCrunch",
+          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+        },
+        {
+          "publisher": "The Verge",
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+        },
+        {
+          "publisher": "Amazon Web Services",
+          "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc0MxNWUyR3BlNnFOQnJ5cVBRSy1PeHkteFhuNm1FZEFZMGZtcWhhRnVzN2R1QkZwZ21rLXhRUFF2V085SFExS1Q3TmVQWkdUcV9rT0ttTzYxb1RNM3hoak14eVkwcXhXTUg3UWUyS3lPc0NvV0diZ3MyZW5ISUhDd0hhVU9GQWxiNXhtUUJ0TzRYSGc5SmZ5UFp6ei1JWVRxX2lwSXl3?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "US Congress Passes Controversial Warrantless Surveillance Authority Section 702",
+      "title_ja": "米議会、令状なし通信傍受を認めるFISA702条を短期延長",
+      "summary_ja": "米議会は外国情報監視法（FISA）の「702条」を2027年6月中旬まで延長する法案を可決しました。海外の外国人を標的とした令状不要の電子監視を認める権限ですが、米国民の私的な通信内容が巻き添えで検索される問題について令状義務化などの改革は見送られました。",
+      "why_ja": "国家安全保障と個人のプライバシー保護の対立が続いており、国境を越えたデータ通信のプライバシー規制や国際的なデータ移転基準に影響を与えます。",
+      "section": "tech",
+      "topic_key": "fisa-section-702-reauthorization",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "The Verge",
+          "title": "Congress approves warrantless surveillance — but swears change is coming",
+          "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed"
+        }
+      ]
+    },
+    {
+      "title_en": "25,000 Kaiser Permanente Nurses Strike Over Clinical AI Liability and Data Privacy",
+      "title_ja": "米カイザーの看護師2万5000人が臨床AIの法的責任と安全基準を求めストライキ",
+      "summary_ja": "カリフォルニア州のカイザー・パーマネンテで、看護師約2万5000人が臨床AIの導入方針に抗議する2日間のストライキに入りました。組合側はAIの誤りに対する看護師の免責、危険なAIの使用拒否権、患者データの保護を要求しています。",
+      "why_ja": "医療機関におけるAI活用が進む中、アルゴリズムの医療過誤に対する法的責任の所在や現場職員の裁量権を巡る先駆的な労働争議として国内外の保健医療政策に大きな示唆を与えます。",
+      "section": "health",
+      "topic_key": "kaiser-permanente-nurses-strike-clinical-ai",
+      "companies": [
+        "Kaiser Permanente"
+      ],
+      "sources": [
+        {
+          "publisher": "Fierce Healthcare",
+          "title": "25,000-nurse Kaiser Permanente union launches 2-day strike over AI",
+          "url": "https://www.fiercehealthcare.com/providers/25000-nurse-kaiser-permanente-union-launches-2-day-strike-over-ai"
+        }
+      ]
+    },
+    {
+      "title_en": "China Confirms First MERS Cases Since 2015 With One Fatality in Xinjiang",
+      "title_ja": "中国・新疆で2015年以来のMERS感染を確認、1名死亡",
+      "summary_ja": "世界保健機関（WHO）は、中国新疆ウイグル自治区ウルムチ市で中東呼吸器症候群（MERS）の感染者3名が確認され、79歳の女性1名が死亡したと発表しました。患者らには中東渡航歴やラクダとの接触、相互の接点がなく、感染経路の究明が進められています。",
+      "why_ja": "高い致死率を持つコロナウイルスが中東以外で散発的に発生した事例であり、公衆衛生上の監視体制や国境を越えた感染症リスク管理の重要性が再認識されています。",
+      "section": "world",
+      "topic_key": "china-xinjiang-mers-outbreak",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "STAT News",
+          "title": "New cases of the coronavirus MERS confirmed in China, raising questions about spread",
+          "url": "https://www.statnews.com/2026/12/21/health-news-new-coronavirus-mers-cases-confirmed-in-china-raising-questions/?utm_campaign=rss"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "China confirms first Mers virus cases since 2015, including one death",
+          "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death"
+        }
+      ]
+    },
+    {
+      "title_en": "EU and UK Suspend Electric Vehicle Tariffs for Two Years to Counter Chinese Imports",
+      "title_ja": "英欧、EV関税の発動を2年間延期し域内サプライチェーン保護へ",
+      "summary_ja": "欧州連合と英国は、ブレグジット協定に基づき2027年1月から発動予定だった10％のEV相互関税を2028年末まで2年間延期することで合意しました。電池の現地調達基準を満たせない欧州メーカーの負担を軽減し、低価格な中国産EVに対抗する狙いがあります。",
+      "why_ja": "脱炭素化と通商摩擦が絡み合う中、地域的な電池サプライチェーン育成の難しさと、欧州自動車産業が直面する競争激化の実態を反映しています。",
+      "section": "world",
+      "topic_key": "eu-uk-ev-tariff-suspension",
+      "companies": [
+        "BYD",
+        "Volkswagen",
+        "Renault"
+      ],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
+          "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit"
+        }
+      ]
+    },
+    {
+      "title_en": "EU Investigators Deploy to Serbia Over Suspected Russian Sabotage at Munitions Plant",
+      "title_ja": "セルビアの火薬工場爆発にEU捜査官が派遣、ロシア軍の関与疑惑浮上",
+      "summary_ja": "セルビアの国営火薬工場で16名が死亡した12月12日の爆発事故に関し、EUの司法機関ユーロジャストの捜査チームが現地に到着しました。同工場がウクライナ向けの火薬を製造していたことから米情報機関がロシアの破壊工作を疑っており、国際共同調査が開始されました。",
+      "why_ja": "ウクライナ軍を支える欧州の防衛産業サプライチェーンに対するハイブリッド攻撃の懸念が高まっており、欧州の重要インフラ警備体制に直接関わる事案です。",
+      "section": "world",
+      "topic_key": "serbia-explosives-factory-blast-sabotage",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Russia accused of involvement in deadly Serbia factory blasts",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "European investigators to help Serbia establish cause of deadly explosion",
+          "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
+          "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "export control",
+      "meaning_ja": "輸出管理、輸出規制",
+      "note_ja": "安全保障や通商政策の観点から特定の物資や先端技術の国外輸出を法律で制限する制度。",
+      "example_en": "The United States Congress sent a major chip export control bill to President Donald Trump."
+    },
+    {
+      "term": "pretraining",
+      "meaning_ja": "事前学習",
+      "note_ja": "大規模言語モデルに膨大なデータを読み込ませて知識の基礎を学習させる最初の重要工程。",
+      "example_en": "Pretraining is the costly initial training stage of building a large language model."
+    },
+    {
+      "term": "search warrant",
+      "meaning_ja": "捜索令状",
+      "note_ja": "裁判所が捜査機関に対して家宅捜索や電子データの押収を法的に許可する令状文書。",
+      "example_en": "It allows American spy agencies to collect digital messages of foreign targets abroad without a search warrant."
+    },
+    {
+      "term": "liability",
+      "meaning_ja": "法的責任、賠償責任",
+      "note_ja": "過失や事故によって他者に損害を与えた際に法律上負うべき賠償や処罰の責任。",
+      "example_en": "The nurses union wants written contractual clauses regarding AI liability if algorithms harm patients."
+    },
+    {
+      "term": "opt out",
+      "meaning_ja": "オプトアウトする、参加や使用を辞退・拒否する",
+      "note_ja": "標準的に提供される仕組みや技術から、自らの意思で離脱・不使用を選択すること。",
+      "example_en": "Nurses are seeking the clear right to opt out of clinical AI tools when they believe care is unsafe."
+    },
+    {
+      "term": "under contract",
+      "meaning_ja": "契約を結んで、受託製造で",
+      "note_ja": "他社との正式な委託契約に基づいて製品の製造や業務処理を請け負う形態。",
+      "example_en": "This Philippine factory already builds Kioxia's server drives under contract."
+    },
+    {
+      "term": "breathing room",
+      "meaning_ja": "一息つく余地、猶予期間",
+      "note_ja": "切迫した状況の中で体勢を立て直したり準備を整えたりするための時間的余裕。",
+      "example_en": "Delaying the tariffs gives local industry critical breathing room to build regional battery factories."
+    },
+    {
+      "term": "sabotage",
+      "meaning_ja": "妨害工作、破壊活動",
+      "note_ja": "軍事・重要インフラ施設や生産設備などを意図的に攻撃・破壊して敵対勢力を麻痺させる行為。",
+      "example_en": "Investigators are comparing site debris with known Russian sabotage patterns across European defense installations."
+    },
+    {
+      "term": "forensic evidence",
+      "meaning_ja": "鑑識証拠、法科学的証拠",
+      "note_ja": "事件や事故の現場で科学的・客観的な手法によって収集・分析される物証。",
+      "example_en": "Eurojust prosecutors are now helping local authorities examine forensic evidence from the site."
+    },
+    {
+      "term": "retaliate",
+      "meaning_ja": "報復する、対抗措置をとる",
+      "note_ja": "相手から受けた経済制裁や攻撃に対して、同等以上の対抗手段を打ち返すこと。",
+      "example_en": "China has warned that it will retaliate if the president signs this bill into law."
+    }
+  ],
+  "phrase_of_the_day": {
+    "phrase": "breathing space",
+    "meaning_ja": "息継ぎができる猶予、体制を立て直すための一時的な時間",
+    "example_en": "The bank extended our loan deadline by two months, giving the engineering team essential breathing space to complete testing.",
+    "example_ja": "銀行が融資の期限を2か月延長してくれたおかげで、技術チームにはテストを完了するための不可欠な猶予期間ができました。"
+  }
+}
