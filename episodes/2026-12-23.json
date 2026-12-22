@@ -1,0 +1,1209 @@
+{
+  "date": "2026-12-23",
+  "published": "2026-12-23T06:23:32+09:00",
+  "title_en": "Nvidia Downgrade, Intel China Chip Deals, and Starship Recovery",
+  "title_ja": "NVIDIA格下げ、Intel対中AIチップ契約、Starship完全回収成功",
+  "summary_ja": "NVIDIAの信用格付け引き下げやIntelの対中半導体受注などテック業界に大きな動きがありました。デジタルヘルスでは電子カルテ大手Epicへの米規制当局による本格調査が開始されています。世界情勢ではイラクでの米軍無人機攻撃に伴う中東情勢緊迫化やウクライナによる国産弾道ミサイルの実戦投入を報じます。",
+  "duration": 1027.5,
+  "audio": {
+    "file": "2026-12-23.mp3",
+    "bytes": 8220722,
+    "release_tag": "ep-2026-12-23"
+  },
+  "word_count": 1939,
+  "ja_chars": 1424,
+  "hosts": [
+    "Alex",
+    "Mika"
+  ],
+  "models": {
+    "select": "gemini-3.8-flash",
+    "write": "gemini-3.8-flash",
+    "tts": "gemini-3.8-flash-tts"
+  },
+  "segments": [
+    {
+      "kind": "intro",
+      "heading_en": "Welcome to Commute News",
+      "heading_ja": "オープニング",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Good morning, it is Wednesday, December 23. This is Commute News. I am Alex in San Francisco.",
+          "ja": "おはようございます。12月23日水曜日、Commute Newsです。サンフランシスコのAlexです。",
+          "t": 0.0
+        },
+        {
+          "speaker": "Mika",
+          "en": "And I am Mika in Kyoto. Today, S and P downgrades Nvidia over leadership concerns and export rules.",
+          "ja": "京都のMikaです。本日は、S&Pが経営体制や輸出規制の懸念からNVIDIAを格下げしたニュースです。",
+          "t": 6.36
+        },
+        {
+          "speaker": "Alex",
+          "en": "In digital health, United States regulators open a major probe into health records giant Epic Systems.",
+          "ja": "デジタルヘルス分野では、米規制当局が電子カルテ大手Epic Systemsへの本格調査を開始しました。",
+          "t": 13.05
+        },
+        {
+          "speaker": "Mika",
+          "en": "And in world news, a deadly United States drone strike in Iraq leads to new regional missile strikes.",
+          "ja": "そして国際ニュースでは、イラクでの米無人機攻撃が新たなミサイル報復攻撃を招いています。",
+          "t": 19.9
+        },
+        {
+          "speaker": "Alex",
+          "en": "We have these stories and more to help you start your morning. Let us get right into the news.",
+          "ja": "今朝も通勤中に役立つニュースをお届けします。それでは最初の話題に入りましょう。",
+          "t": 26.69
+        }
+      ],
+      "lang": "en",
+      "t": 0.0
+    },
+    {
+      "kind": "story",
+      "heading_en": "S&P Downgrades Nvidia Over Governance Turmoil",
+      "heading_ja": "S&P、経営統治の懸念からNVIDIAを格下げ",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "We start with a major surprise in the chip industry. S and P Global Ratings cut Nvidia's credit rating by one notch, from double-A to double-A-minus.",
+          "ja": "半導体業界の大きなニュースから始めます。格付け大手S&Pが、NVIDIAの長期信用格付けをダブルAからダブルAマイナスへと1段階引き下げました。",
+          "t": 33.11
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why did S and P cut the rating of such a wealthy company?",
+          "ja": "あれほど業績の良い企業の格付けを、なぜS&Pは引き下げたのですか。",
+          "t": 42.5
+        },
+        {
+          "speaker": "Alex",
+          "en": "S and P pointed to governance problems and senior management failures. They also cited risks from United States export control investigations. Nvidia's stock fell nearly five percent after the news.",
+          "ja": "S&Pは経営陣の統治問題や指導力不足を指摘しました。また、米国の輸出規制を巡る調査リスクも挙げています。報道を受けてNVIDIA株は約5パーセント下落しました。",
+          "t": 46.92
+        },
+        {
+          "speaker": "Mika",
+          "en": "Governance means how a company is managed and controlled, right? Did something happen to chief executive Jensen Huang?",
+          "ja": "ガバナンスとは企業の管理体制のことですよね。Jensen Huang最高経営責任者に何かあったのでしょうか。",
+          "t": 58.94
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. Jensen Huang spoke on the No Priors podcast. He said his recent brief ouster felt like getting hit by a bus. He confirmed that Nvidia now has an emergency succession plan in place.",
+          "ja": "はい。Jensen Huang氏はポッドキャストで、先月の短期間の退任劇はバスに跳ねられたような衝撃だったと語りました。そして会社が緊急の事業承継計画を策定したと認めました。",
+          "t": 66.65
+        },
+        {
+          "speaker": "Mika",
+          "en": "A succession plan explains who takes over if the leader leaves. Why does this rating cut matter for the broader tech market?",
+          "ja": "承継計画はトップが離職した際の後継手順ですね。この格下げはテック市場全体にどう影響するのですか。",
+          "t": 77.98
+        },
+        {
+          "speaker": "Alex",
+          "en": "Nvidia is the foundation of global artificial intelligence hardware. A lower credit rating can raise borrowing costs for projects that rely on Nvidia financial guarantees. S and P warned that further downgrades could happen if export breaches are proven.",
+          "ja": "NVIDIAは世界のAI機器基盤を支える大黒柱です。信用格付けの低下は、同社の保証に頼るプロジェクトの資金調達コストを押し上げかねません。S&Pは輸出違反が確認されれば追加格下げもあり得ると警告しています。",
+          "t": 86.01
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Nvidia faces rare management and regulatory doubts, leading to a credit downgrade despite strong overall sales.",
+          "ja": "つまり要約すると、NVIDIAは好調な業績の一方で、異例の経営管理と規制面のリスクから信用格下げを受けたということですね。",
+          "t": 101.06
+        },
+        {
+          "speaker": "Alex",
+          "en": "That is exactly right.",
+          "ja": "その通りです。",
+          "t": 109.15
+        }
+      ],
+      "lang": "en",
+      "t": 33.11
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "日本語でおさらいします。信用格付け大手のS&Pが、経営陣の統治問題や米国の輸出規制を巡る調査リスクを理由に、NVIDIAの格付けを1段階引き下げました。Jensen Huang CEOも緊急の事業承継計画を認めました。AIインフラを支える巨人の信用低下は、業界全体の資金調達に影響を与える可能性があります。",
+          "en": "",
+          "lang": "ja",
+          "t": 111.68
+        }
+      ],
+      "t": 111.68
+    },
+    {
+      "kind": "story",
+      "heading_en": "Intel Secures $22 Billion in AI Chip Pledges From China",
+      "heading_ja": "Intel、中国クラウド大手から最大220億ドルのAI半導体購入意向",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Next, Intel has secured huge commitments for its new artificial intelligence chips in China. Major cloud companies have pledged to buy over two million Crescent Island accelerators.",
+          "ja": "続いて、Intelが中国市場で新型AI半導体の大口受注を取り付けました。現地のクラウド大手各社が「Crescent Island」アクセラレータを200万個以上購入する意向を示しました。",
+          "t": 135.76
+        },
+        {
+          "speaker": "Mika",
+          "en": "Which Chinese companies are making these pledges, and how much money is involved?",
+          "ja": "どのような中国企業が関わっていて、金額規模はどれくらいですか。",
+          "t": 147.04
+        },
+        {
+          "speaker": "Alex",
+          "en": "The companies include Alibaba, ByteDance, and Tencent. According to Reuters, the purchase commitments are worth between 16 billion and 22 billion dollars. The chip is also known as the Intel GPU D270.",
+          "ja": "企業にはAlibaba、ByteDance、Tencentが含まれます。Reutersによると、購入意向額は160億ドルから220億ドルに上ります。製品はIntel GPU D270とも呼ばれています。",
+          "t": 152.85
+        },
+        {
+          "speaker": "Mika",
+          "en": "That sounds like a massive win for Intel. Why are Chinese firms turning to Intel now?",
+          "ja": "Intelにとって大きな勝利に見えますね。なぜ中国企業は今Intelに注目しているのですか。",
+          "t": 165.18
+        },
+        {
+          "speaker": "Alex",
+          "en": "Nvidia suspended shipments of its competing chips due to strict United States export controls. Intel is also pricing its chips lower, between 8,000 and 11,000 dollars each. That undercuts Nvidia's 11,400 dollar card.",
+          "ja": "米国の厳しい輸出規制によってNVIDIAが出荷を停止したためです。さらにIntelは1個あたり8,000ドルから11,000ドルと、NVIDIAの約11,400ドルより安く設定しています。",
+          "t": 171.2
+        },
+        {
+          "speaker": "Mika",
+          "en": "Can Intel actually deliver these chips without running into United States export rules?",
+          "ja": "Intelは米国の輸出規制に抵触せずにチップを納品できるのでしょうか。",
+          "t": 184.4
+        },
+        {
+          "speaker": "Alex",
+          "en": "That is the big question. The chip's processing performance appears to exceed the limits set by Washington for export without a license. Also, these are customer commitments, not binding contracts, and Intel faces production limits before 2027.",
+          "ja": "そこが最大の論点です。この半導体の計算性能は、無許可輸出が認められる米政府の基準を超えているとみられます。また、契約は拘束力のない内諾であり、2027年までの生産能力にも制約があります。",
+          "t": 190.54
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Intel gained up to 22 billion dollars in Chinese chip pledges, but export rules and manufacturing limits remain big hurdles.",
+          "ja": "つまり要約すると、Intelは中国で最大220億ドルの購入意向を獲得したものの、輸出規制と量産体制の壁が残っているわけですね。",
+          "t": 205.27
+        },
+        {
+          "speaker": "Alex",
+          "en": "Spot on, Mika.",
+          "ja": "その通りです、Mika。",
+          "t": 214.2
+        }
+      ],
+      "lang": "en",
+      "t": 135.76
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "米Intelが、AlibabaやByteDanceなど中国のクラウド大手から、新型AI半導体「Crescent Island」について最大220億ドル、200万個以上の購入意向を取り付けました。NVIDIAへの輸出規制を受けた動きですが、米国の規制基準を上回る可能性や拘束力のない合意である点など、供給には課題も残ります。",
+          "en": "",
+          "lang": "ja",
+          "t": 216.34
+        }
+      ],
+      "t": 216.34
+    },
+    {
+      "kind": "story",
+      "heading_en": "SpaceX Recovers Both Starship Stages in Landmark Flight",
+      "heading_ja": "SpaceX、第16回試験飛行でロケット両段の回収に初成功",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our third story is a historic achievement in space flight. SpaceX has recovered both parts of its massive Starship rocket in a single test flight.",
+          "ja": "3つ目は宇宙開発の歴史的な快挙です。SpaceXが巨大ロケットStarshipの試験飛行において、1回の打ち上げで機体の両段を回収することに成功しました。",
+          "t": 241.52
+        },
+        {
+          "speaker": "Mika",
+          "en": "That was Flight 16 from Starbase in Texas, right? How did they catch both parts?",
+          "ja": "テキサス州スターベースからの第16回試験飛行ですね。どのようにして両方を回収したのですか。",
+          "t": 250.89
+        },
+        {
+          "speaker": "Alex",
+          "en": "On Monday, the giant Super Heavy booster lifted the rocket and returned six minutes later. Giant mechanical arms on the launch tower caught it. Then, the Starship spacecraft orbited Earth for 22 hours and landed into the very same tower arms on Tuesday.",
+          "ja": "月曜日に巨大なSuper Heavyブースターが上昇し、約6分後に帰還して発射塔のアームに掴まれました。その後、宇宙船本体が地球を22時間周回し、火曜日に同じ発射塔のアームに着陸しました。",
+          "t": 256.64
+        },
+        {
+          "speaker": "Mika",
+          "en": "Is this the first time both stages have returned intact?",
+          "ja": "両方の機体が無傷で戻ってきたのは初めてのことですか。",
+          "t": 271.87
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. SpaceX had recovered the booster before, and tested the upper stage, but never caught both in one mission. SpaceX engineer Kate Tice called this milestone the holy grail of rocketry. Elon Musk confirmed that both parts will fly again.",
+          "ja": "はい。ブースター回収や第2段のテストは別々に行っていましたが、同一飛行で双方を掴み取ったのは初です。SpaceXの技術者はロケット開発の至高の目標と呼び、Elon Musk氏も双方が再飛行可能だと述べました。",
+          "t": 276.3
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is catching both rocket stages so important for commercial space business?",
+          "ja": "ロケットの両方を回収することが、民間宇宙ビジネスにとってなぜそれほど重要なのですか。",
+          "t": 290.76
+        },
+        {
+          "speaker": "Alex",
+          "en": "Traditional rockets are thrown away after one launch. By reusing both stages with minimal repair, SpaceX hopes to lower launch costs dramatically. That makes launching satellites and future space stations much cheaper.",
+          "ja": "従来のロケットは1回ごとに使い捨てでした。最小限の整備で両段を再利用できれば打ち上げ費用を大幅に削減でき、衛星や将来の宇宙ステーション運用のコストが激減します。",
+          "t": 296.41
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, SpaceX caught both the booster and spacecraft, proving that a fully reusable orbital rocket is truly possible.",
+          "ja": "つまり要約すると、SpaceXはブースターと宇宙船の双方を回収し、完全再利用型ロケットが実現可能であることを証明したのですね。",
+          "t": 309.72
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly. It changes space economics.",
+          "ja": "その通りです。宇宙産業の経済構造を変滅させます。",
+          "t": 317.88
+        }
+      ],
+      "lang": "en",
+      "t": 241.52
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "SpaceXが大型宇宙船Starshipの第16回飛行試験で、第1段ブースターと宇宙船本体の双方を発射塔の機械アームで回収することに初成功しました。ロケットの完全再利用に向けた極めて重要な節目です。機体の再整備と打ち上げコストが大幅に抑えられれば、民間宇宙ビジネスや衛星運用の構造が大きく変わります。",
+          "en": "",
+          "lang": "ja",
+          "t": 321.67
+        }
+      ],
+      "t": 321.67
+    },
+    {
+      "kind": "story",
+      "heading_en": "Amazon Inks Historic Nuclear Deal for AI Data Centers",
+      "heading_ja": "Amazon、AI電力確保へ原子力大手と大型契約",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Moving to artificial intelligence infrastructure, Amazon has signed a major new nuclear energy agreement in the state of Pennsylvania.",
+          "ja": "AIインフラの話題に移ります。Amazonがペンシルベニア州において、新たな原子力エネルギーに関する大型契約を結びました。",
+          "t": 349.65
+        },
+        {
+          "speaker": "Mika",
+          "en": "Tech companies need huge amounts of clean electricity for data centers today. What did Amazon agree to do with power company Vistra?",
+          "ja": "最近のテック企業はデータセンター用に膨大なクリーン電力を必要としていますね。電力会社Vistraとどのような合意を結んだのですか。",
+          "t": 359.99
+        },
+        {
+          "speaker": "Alex",
+          "en": "Amazon signed a firm 20-year contract to buy 1,872 megawatts of electricity from the existing Beaver Valley Nuclear Power Plant. That supply starts on January 1, 2027.",
+          "ja": "Amazonは既存のBeaver Valley原子力発電所から1,872メガワットの電力を買い取る20年契約を締結しました。電力供給は2027年1月1日に始まります。",
+          "t": 370.21
+        },
+        {
+          "speaker": "Mika",
+          "en": "I also saw reports about small modular reactors, or SMRs. Is Amazon actually building new reactors at that site?",
+          "ja": "小型モジュール炉、SMRに関する報道も目にしました。Amazonはその敷地で新たな原子炉も建設するのですか。",
+          "t": 382.7
+        },
+        {
+          "speaker": "Alex",
+          "en": "They want to. Amazon and energy firm X-Energy agreed to study building 12 small modular reactors. Each Xe-100 reactor can generate 80 megawatts, which would add 960 megawatts of new clean power.",
+          "ja": "その構想です。Amazonは新興のX-Energyと組み、12基の小型モジュール炉の設置可能性を調査します。80メガワットの炉を12基並べることで、新たに960メガワットの電力を追加できます。",
+          "t": 391.61
+        },
+        {
+          "speaker": "Mika",
+          "en": "But are these small modular reactors approved and ready to build today?",
+          "ja": "しかし、その小型モジュール炉は認可されていて、すぐに着工できる状態なのですか。",
+          "t": 405.86
+        },
+        {
+          "speaker": "Alex",
+          "en": "Not yet. This part of the deal is an exploratory feasibility study. It requires permits from the Nuclear Regulatory Commission, and building new reactors takes several years. Tech firms are trying to secure power before local grids run out of room.",
+          "ja": "まだです。こちらは実現可能性を調べる調査段階です。米原子力規制委員会の許認可が必要で、建設には何年もかかります。テック各社は送電網が逼迫する前に電源を抑えようとしています。",
+          "t": 412.11
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Amazon secured existing nuclear energy for its AI data centers now, while testing small modular reactors for long-term power.",
+          "ja": "つまり要約すると、Amazonは目先のAI電力として既存の原発電力を押さえつつ、将来に向けて小型原子炉の導入を探っているわけですね。",
+          "t": 429.87
+        },
+        {
+          "speaker": "Alex",
+          "en": "That is the dual approach.",
+          "ja": "まさにその二段構えのアプローチです。",
+          "t": 440.54
+        }
+      ],
+      "lang": "en",
+      "t": 349.65
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "Amazonがペンシルベニア州のBeaver Valley原子力発電所から1,872メガワットの電力を20年間購入する契約を結びました。さらにX-energyと組み、小型モジュール炉12基の設置に向けた事業化調査も進めます。急増するAIデータセンターの電力を確保するため、既存原発と次世代炉の双方を押さえる狙いです。",
+          "en": "",
+          "lang": "ja",
+          "t": 443.86
+        }
+      ],
+      "t": 443.86
+    },
+    {
+      "kind": "story",
+      "heading_en": "Apple Patches Actively Exploited iOS Zero-Day Flaw",
+      "heading_ja": "Apple、標的型攻撃で悪用されたiOSゼロデイ欠陥を修正",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "For our final tech story, Apple has released emergency security updates for iPhones, iPads, and Mac computers. The company patched an actively exploited zero-day security flaw.",
+          "ja": "テック部門の最後のニュースです。AppleがiPhone、iPad、Mac向けに緊急セキュリティ更新を公開しました。実際に悪用されていたゼロデイ脆弱性を修正しました。",
+          "t": 473.69
+        },
+        {
+          "speaker": "Mika",
+          "en": "What is a zero-day flaw, and how did this specific security bug work?",
+          "ja": "ゼロデイ脆弱性とは何ですか。また、今回の不具合はどのような仕組みだったのでしょうか。",
+          "t": 484.69
+        },
+        {
+          "speaker": "Alex",
+          "en": "A zero-day is a software flaw that attackers discover before the creator can fix it. This flaw lived in Apple's MobileBackup system. Attackers used a specially crafted database file during backups to run unauthorized computer code.",
+          "ja": "ゼロデイとは、開発元が修正する前に攻撃者に発見された欠陥のことです。今回はバックアップ機能に潜んでおり、細工されたデータベースファイルを処理させることで不正コードを実行できました。",
+          "t": 489.83
+        },
+        {
+          "speaker": "Mika",
+          "en": "Who discovered the vulnerability, and were regular users targeted by these hackers?",
+          "ja": "誰がこの欠陥を発見したのですか。一般ユーザーも標的にされていたのでしょうか。",
+          "t": 503.83
+        },
+        {
+          "speaker": "Alex",
+          "en": "Bill Marczak from The Citizen Lab and Maddie Stone from OpenAI discovered it. Apple warned that attackers used the flaw in extremely sophisticated attacks against specific targeted people. OpenAI noted that its new GPT-6.2 Cyber model helped with the research.",
+          "ja": "Citizen LabのBill Marczak氏とOpenAIのMaddie Stone氏が発見しました。Appleは特定の個人を狙った極めて高度な攻撃で悪用されたと警告しています。OpenAIの新モデルも解析を支援しました。",
+          "t": 509.74
+        },
+        {
+          "speaker": "Mika",
+          "en": "The Citizen Lab often investigates government spyware used against activists and journalists, right?",
+          "ja": "Citizen Labといえば、活動家や記者を狙った政府系スパイウェアの調査で有名ですね。",
+          "t": 525.33
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, exactly. That suggests private spyware firms may have deployed it. Apple fixed the issue by restricting how database files are processed. The patch is included in iOS 27.3.1.",
+          "ja": "その通りです。民間スパイウェア企業が使っていた可能性が疑われます。Appleはデータベースの処理制限を行って対処しました。修正はiOS 27.3.1に含まれています。",
+          "t": 532.17
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Apple patched a dangerous zero-day vulnerability used in targeted attacks, and all Apple users should update their devices immediately.",
+          "ja": "つまり要約すると、Appleは標的型攻撃に使われていた危険なゼロデイ欠陥を修正したため、利用者は速やかに更新すべきということですね。",
+          "t": 543.33
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, do not delay that update.",
+          "ja": "はい、更新を先延ばしにしないでください。",
+          "t": 552.85
+        }
+      ],
+      "lang": "en",
+      "t": 473.69
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "AppleがiPhoneやMac向けに緊急セキュリティ修正を配信しました。バックアップ機能の脆弱性を突き、不正なコードを実行させるゼロデイ攻撃が確認されたためです。Citizen LabやOpenAIが発見に関わっており、特定の個人を狙った高度な標的型スパイウェア攻撃とみられます。速やかなOS更新が推奨されています。",
+          "en": "",
+          "lang": "ja",
+          "t": 555.86
+        }
+      ],
+      "t": 555.86
+    },
+    {
+      "kind": "health",
+      "heading_en": "US Regulators Investigate Electronic Health Records Giant Epic",
+      "heading_ja": "米保健当局、電子カルテ大手Epicの情報遮断を調査",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now, our digital health story. Federal health regulators in the United States have stepped up an investigation into Epic Systems, the dominant maker of electronic health record systems.",
+          "ja": "続いて、デジタルヘルスの話題です。米連邦規制当局が、電子カルテ最大手Epic Systemsに対する調査を本格化させました。",
+          "t": 580.71
+        },
+        {
+          "speaker": "Mika",
+          "en": "What are federal investigators examining, and why is Epic Systems under scrutiny?",
+          "ja": "連邦当局は何を調べていて、なぜEpic Systemsが問題視されているのですか。",
+          "t": 592.2
+        },
+        {
+          "speaker": "Alex",
+          "en": "The Office of Inspector General at the Department of Health and Human Services is investigating information blocking. That is the practice of stopping patients, independent software makers, or modern AI tools from accessing electronic health information.",
+          "ja": "米保健福祉省の監察総監室が「情報遮断」について調べています。これは患者や独立系ソフトウェア会社、最新AIツールが電子健康情報へアクセスするのを不当に阻む行為です。",
+          "t": 598.0
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is sharing electronic medical records such a huge issue for hospitals?",
+          "ja": "電子カルテのデータ共有は、なぜ病院にとってそれほど大きな問題なのですか。",
+          "t": 613.26
+        },
+        {
+          "speaker": "Alex",
+          "en": "Investigators are reviewing the fees Epic charges when outside technology connects to its system. Industry critics say those fees lock hospitals into Epic's software and stop rival health tech firms from competing fairly.",
+          "ja": "外部技術を接続する際にEpicが請求する手数料が調査対象です。業界からは、その高額な手数料が病院を囲い込み、他社の健全な競争を妨げていると批判されています。",
+          "t": 618.68
+        },
+        {
+          "speaker": "Mika",
+          "en": "How does this impact patients and public health systems in practice?",
+          "ja": "実際の医療現場や患者、公衆衛生システムにはどんな影響があるのでしょうか。",
+          "t": 632.14
+        },
+        {
+          "speaker": "Alex",
+          "en": "When patient data cannot move freely, doctors cannot see full patient records across different clinics. It also stops new diagnostic AI tools from working directly inside hospital systems. Epic says its policies maintain system safety and patient privacy.",
+          "ja": "データが円滑に移動しないと、医師は他院での受診履歴を十分に確認できません。また診断用AIの直接連携も遅れます。Epic側は患者のプライバシーや安全性維持のための規約だと主張しています。",
+          "t": 637.22
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, federal regulators are investigating whether Epic unfairly blocks medical data flow, which could reshape digital health technology and hospital records.",
+          "ja": "つまり要約すると、米当局はEpicが医療データの流れを不当に阻害していないか調査しており、デジタルヘルスとカルテ業界の構造に影響を与えうるのですね。",
+          "t": 652.54
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, this investigation matters for healthcare innovation.",
+          "ja": "はい、この調査は医療イノベーションの今後に深く関わります。",
+          "t": 662.99
+        }
+      ],
+      "lang": "en",
+      "t": 580.71
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "health",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "米保健福祉省の監察総監室が、電子カルテ最大手Epic Systemsに対し「情報遮断」の疑いで本格調査を開始しました。外部ツールやAIの連携に高額な手数料を課し、患者データへのアクセスや他社参入を阻害しているとの指摘を調べています。医療データの相互運用性や病院のシステム選択肢に大きな影響を与えそうです。",
+          "en": "",
+          "lang": "ja",
+          "t": 667.98
+        }
+      ],
+      "t": 667.98
+    },
+    {
+      "kind": "world",
+      "heading_en": "US Drone Strike in Iraq Triggers Missile Retaliation",
+      "heading_ja": "米軍のイラク無人機攻撃、ミサイル報復と湾岸緊張を誘発",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now, a look at the world beyond tech. A targeted drone strike in southern Iraq has triggered dangerous new tensions in the Middle East.",
+          "ja": "ここからはテック以外の国際ニュースです。イラク南部での標的型無人機攻撃が、中東で新たな危険な緊張を引き起こしています。",
+          "t": 692.1
+        },
+        {
+          "speaker": "Mika",
+          "en": "What happened on the highway in Iraq, and who was killed?",
+          "ja": "イラクの幹線道路で何が起き、誰が死亡したのですか。",
+          "t": 700.97
+        },
+        {
+          "speaker": "Alex",
+          "en": "On Monday, a drone strike hit a vehicle on the highway in Dhi Qar province. The attack killed four people: three Iranian military advisers and an Iraqi commander from Kataib Hezbollah named Abu Saleh al-Halfi.",
+          "ja": "月曜日、ジーカール県の道路を走行中の車両が無人機に攻撃されました。イラン軍事顧問3名と、カタイブ・ヒズボラの司令官アブサレハ・アルハルフィ氏を含む計4名が死亡しました。",
+          "t": 705.51
+        },
+        {
+          "speaker": "Mika",
+          "en": "Did the United States confirm the attack, and how did Iran respond?",
+          "ja": "米国はこの攻撃を認めたのですか。またイランはどう対応しましたか。",
+          "t": 718.48
+        },
+        {
+          "speaker": "Alex",
+          "en": "United States officials confirmed their role to news outlets, though the Pentagon did not comment publicly. In response, Iran launched surface-to-surface missiles at the Ali Al Salem United States air base in Kuwait on Tuesday.",
+          "ja": "米政府高官は報道機関に対して攻撃の実施を認めましたが、国防総省は公式コメントを避けています。これに対しイランは火曜日、クウェートにある米軍アリアルサレム空軍基地に向けて地対地ミサイルを発射しました。",
+          "t": 723.57
+        },
+        {
+          "speaker": "Mika",
+          "en": "How is the Iraqi government reacting to these strikes on its land?",
+          "ja": "自国内で起きた攻撃に対してイラク政府はどう反応していますか。",
+          "t": 737.54
+        },
+        {
+          "speaker": "Alex",
+          "en": "Iraqi Prime Minister Ali al-Zaidi condemned the strike as a violation of international law. Meanwhile, oil prices jumped three percent due to worries over shipping in the Persian Gulf.",
+          "ja": "イラクのアリ・アルザイディ首相は国際法違反として攻撃を非難しました。一方、ペルシャ湾での船舶航行への不安から原油価格が3パーセント急騰しました。",
+          "t": 742.58
+        }
+      ],
+      "lang": "en",
+      "t": 692.1
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "イラク南部で車両を狙った無人機攻撃があり、親イラン武装組織の司令官とイラン軍事顧問ら4人が死亡しました。米当局者の関与報道に対し、イランはクウェートの米軍基地へミサイル攻撃を実施したと発表。中東情勢の緊迫化を受けて原油価格が急伸しており、ホルムズ海峡周辺の航行リスクへの懸念が高まっています。",
+          "en": "",
+          "lang": "ja",
+          "t": 754.16
+        }
+      ],
+      "t": 754.16
+    },
+    {
+      "kind": "world",
+      "heading_en": "Ukraine Hits Russian Base With New Domestic Ballistic Missile",
+      "heading_ja": "ウクライナ、国産弾道ミサイルでロシア軍拠点を初攻撃",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In Ukraine, the government announced its first successful combat strike using a domestically produced ballistic missile.",
+          "ja": "ウクライナ情勢です。政府は自国で開発・生産した弾道ミサイルによる初の実戦攻撃に成功したと発表しました。",
+          "t": 777.38
+        },
+        {
+          "speaker": "Mika",
+          "en": "What is this new missile called, and what target did it hit?",
+          "ja": "その新型ミサイルは何と呼ばれ、どの標的を攻撃したのですか。",
+          "t": 785.42
+        },
+        {
+          "speaker": "Alex",
+          "en": "President Volodymyr Zelenskyy said Ukraine used its new FP-7 missile against a Russian military base in occupied Kherson. The missile is made by a Ukrainian private defense company called Fire Point.",
+          "ja": "Zelenskyy大統領は、占領下ヘルソン州にあるロシア軍基地に対して新型「FP-7」ミサイルを発射したと明らかにしました。ウクライナの民間防衛企業Fire Pointが製造しています。",
+          "t": 790.13
+        },
+        {
+          "speaker": "Mika",
+          "en": "What are the key features of the FP-7 missile?",
+          "ja": "FP-7ミサイルにはどのような特徴があるのでしょうか。",
+          "t": 802.54
+        },
+        {
+          "speaker": "Alex",
+          "en": "Fire Point says the missile has a range of up to 250 kilometers and travels at high speed. It can be launched from mobile vehicles disguised as regular trucks, making them hard to detect.",
+          "ja": "Fire Pointによると射程は最大250キロメートルで、高速で飛翔します。一般トラックに偽装した移動式発射台から発射できるため探知が困難です。",
+          "t": 806.47
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is developing its own ballistic missiles so critical for Ukraine right now?",
+          "ja": "なぜ今、国産弾道ミサイルの開発がウクライナにとってそれほど重要なのでしょうか。",
+          "t": 818.22
+        },
+        {
+          "speaker": "Alex",
+          "en": "Western allies have often restricted Ukraine from using Western-supplied long-range weapons inside Russian territory. By building its own weapons, Ukraine can hit enemy supply lines independently. The strike also comes right before a temporary Christmas ceasefire begins on Wednesday night.",
+          "ja": "欧米諸国は供与した長距離兵器によるロシア領内攻撃を制限してきました。国産化により、ウクライナは独自判断で補給線を攻撃できます。水曜夜から始まる48時間のクリスマス停戦直前の攻撃となりました。",
+          "t": 823.98
+        }
+      ],
+      "lang": "en",
+      "t": 777.38
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "ウクライナのZelenskyy大統領は、国産の新型弾道ミサイル「FP-7」を用いたロシア軍拠点への実戦攻撃に初成功したと発表しました。民間防衛企業Fire Pointが開発したもので、射程は約250キロです。欧米供与兵器の使用制限にとらわれず、自前の長距離打撃力を確保する重要な一歩と位置づけられています。",
+          "en": "",
+          "lang": "ja",
+          "t": 841.88
+        }
+      ],
+      "t": 841.88
+    },
+    {
+      "kind": "world",
+      "heading_en": "New Israeli PM Eisenkot Meets Trump at Mar-a-Lago",
+      "heading_ja": "イスラエル新首相Eisenkot氏、Trump大統領とフロリダで初会談",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Turning to diplomacy, Israel's newly elected Prime Minister Gadi Eisenkot has arrived in Florida to meet United States President Donald Trump.",
+          "ja": "外交の話題です。イスラエルの新首相に就任したGadi Eisenkot氏が米フロリダ州を訪れ、Donald Trump大統領との首脳会談に臨みました。",
+          "t": 866.13
+        },
+        {
+          "speaker": "Mika",
+          "en": "This is Eisenkot's first overseas trip as prime minister, right? Why are they meeting in Florida?",
+          "ja": "首相就任後初となる外遊ですね。なぜ首都ワシントンではなくフロリダで会談するのですか。",
+          "t": 875.37
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. Eisenkot replaced Benjamin Netanyahu earlier this month. He traveled directly to Trump's Mar-a-Lago estate in Palm Beach instead of the White House in Washington.",
+          "ja": "はい。今月Netanyahu前首相に代わって就任したEisenkot氏は、ホワイトハウスではなくパームビーチにあるTrump氏の私邸Mar-a-Lagoを直接訪問しました。",
+          "t": 882.12
+        },
+        {
+          "speaker": "Mika",
+          "en": "What key topics are on their meeting agenda?",
+          "ja": "会談ではどのような重要課題が話し合われているのですか。",
+          "t": 892.75
+        },
+        {
+          "speaker": "Alex",
+          "en": "The leaders are discussing regional strategy against Iran, hostage negotiations in Gaza, and potential diplomacy with Syria. President Trump told reporters he feels good about the talks, while Netanyahu urged military action on television.",
+          "ja": "対イラン戦略、ガザの人質交渉、シリアとの外交可能性などが協議されています。Trump大統領は会談に好意的な姿勢を示しましたが、Netanyahu前首相はテレビで軍事行動を訴えました。",
+          "t": 896.57
+        },
+        {
+          "speaker": "Mika",
+          "en": "What did Prime Minister Eisenkot bring as a personal gift for President Trump?",
+          "ja": "Eisenkot首相はTrump大統領にどんな記念品を持参したのですか。",
+          "t": 911.18
+        },
+        {
+          "speaker": "Alex",
+          "en": "Eisenkot presented Trump with a sculpted olive tree made from rocket metal. It was mounted on stone from Jabaliya in Gaza, where Eisenkot's own son was killed in combat in 2023.",
+          "ja": "ロケット弾の破片で作られたオリーブの木の彫刻を贈りました。台座には2023年に自身の息子が戦死したガザ地区ジャバリヤの石が使われています。",
+          "t": 916.88
+        }
+      ],
+      "lang": "en",
+      "t": 866.13
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "イスラエルの新首相Gadi Eisenkot氏が就任後初の外遊で米フロリダ州を訪れ、Mar-a-LagoでTrump大統領と初会談を行いました。イランへの対抗策やガザの人質交渉、シリア情勢が主要議題です。Netanyahu前首相の退任を受けた新たな米・イスラエル関係の構築と、中東戦略の行方が注目されています。",
+          "en": "",
+          "lang": "ja",
+          "t": 928.06
+        }
+      ],
+      "t": 928.06
+    },
+    {
+      "kind": "ceo_watch",
+      "heading_en": "Nvidia CEO Jensen Huang Addresses Succession and Turmoil",
+      "heading_ja": "CEOウォッチ：NVIDIAのHuang氏、退任騒動と後継体制を語る",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In CEO Watch, Nvidia chief executive Jensen Huang spoke openly about recent leadership turmoil on the No Priors podcast.",
+          "ja": "CEOウォッチです。NVIDIAのJensen Huang最高経営責任者が、ポッドキャスト「No Priors」で最近の経営混乱について率直に語りました。",
+          "t": 952.61
+        },
+        {
+          "speaker": "Mika",
+          "en": "What did he say about his brief departure and return?",
+          "ja": "一連の短期退任と復帰について何と述べたのですか。",
+          "t": 960.64
+        },
+        {
+          "speaker": "Alex",
+          "en": "Huang said, quote, \"In the event I am hit by a bus, and recently it felt like I was, there wasn't an interim organisation that was put in place.\"",
+          "ja": "Huang氏は「自分がバスに跳ねられた場合、そして最近まさに跳ねられたように感じましたが、代行組織が用意されていませんでした」と述べました。",
+          "t": 964.95
+        },
+        {
+          "speaker": "Mika",
+          "en": "He also confirmed that Nvidia has now put an emergency succession plan into place to reassure investors and business partners.",
+          "ja": "同氏は投資家や提携企業を安心させるため、緊急の事業承継計画を正式に整えたことも明らかにしました。",
+          "t": 974.36
+        }
+      ],
+      "lang": "en",
+      "t": 952.61
+    },
+    {
+      "kind": "phrase",
+      "heading_en": "Phrase of the Day: Hit by a Bus",
+      "heading_ja": "今日の一言英語表現：hit by a bus",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "en": "Today's phrase of the day is hit by a bus. Alex used this expression when quoting Jensen Huang.",
+          "ja": "今日のフレーズ・オブ・ザ・デイは「hit by a bus」です。Jensen Huang氏の言葉を引用した際に登場しました。",
+          "t": 983.17
+        },
+        {
+          "speaker": "Alex",
+          "en": "To say someone is hit by a bus is an informal way to describe an unexpected shock or sudden disaster.",
+          "ja": "「hit by a bus」は、予期せぬ大きな衝撃や突然の災難に見舞われることを表す日常的な比喩表現です。",
+          "t": 989.09
+        },
+        {
+          "speaker": "Mika",
+          "en": "It is also used in business planning. For example: We need clear documentation in case our lead developer gets hit by a bus. It reminds teams to prepare for surprise emergencies.",
+          "ja": "ビジネスの危機管理でもよく使われます。「主任開発者が突然離脱した場合に備えて明確な文書が必要だ」のように、予期せぬ緊急事態への準備を促す際に便利です。",
+          "t": 995.31
+        }
+      ],
+      "lang": "en",
+      "t": 983.17
+    },
+    {
+      "kind": "outro",
+      "heading_en": "See You on Tomorrow's Commute",
+      "heading_ja": "エンディング",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "That is all for today's Commute News. From Nvidia's credit rating and Intel's China deals to space history, technological change moves fast.",
+          "ja": "本日のCommute Newsは以上です。NVIDIAの格付け問題からIntelの対中取引、宇宙開発の進展まで、テクノロジーの変化は止まりません。",
+          "t": 1005.33
+        },
+        {
+          "speaker": "Mika",
+          "en": "Stay safe, keep your devices updated, and see you on tomorrow's commute.",
+          "ja": "端末のアップデートを忘れず、安全な一日をお過ごしください。明日の通勤でお会いしましょう。",
+          "t": 1013.47
+        },
+        {
+          "speaker": "Alex",
+          "en": "Have a wonderful Wednesday, everyone.",
+          "ja": "皆さん、素晴らしい水曜日を。",
+          "t": 1018.26
+        }
+      ],
+      "lang": "en",
+      "t": 1005.33
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "outro",
+      "heading_en": "Japanese",
+      "heading_ja": "日本語",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "以上、Commute Newsでした。今日も気をつけて、いってらっしゃい。",
+          "en": "",
+          "lang": "ja",
+          "t": 1021.32
+        }
+      ],
+      "t": 1021.32
+    }
+  ],
+  "stories": [
+    {
+      "title_en": "S&P Downgrades Nvidia Over Governance Turmoil as Huang Confirms Succession Plan",
+      "title_ja": "S&Pが経営統治懸念でNVIDIAを格下げ、Huang氏は後継計画の存在認める",
+      "summary_ja": "S&Pグローバル・レーティングがNVIDIAの長期信用格付けをダブルAからダブルAマイナスへと引き下げました。経営陣の統治問題や米国による輸出規制違反の調査リスクが理由として挙げられています。CEOのJensen Huang氏も緊急後継計画の存在を認めました。",
+      "why_ja": "世界的なAIハードウェア供給の中核を担うNVIDIAの信用低下は、AIインフラ企業全体の借入コストやサプライチェーン信用に波及する恐れがあります。",
+      "section": "tech",
+      "topic_key": "nvidia-sp-credit-downgrade-succession",
+      "companies": [
+        "Nvidia",
+        "S&P Global Ratings"
+      ],
+      "sources": [
+        {
+          "publisher": "Yahoo Finance",
+          "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXVidVdkY1ZVVE9GWFhOVjRJSEhuSVg5WkdNTG80bnZlX2k5ekdNWmpOanhOQUh0WXo5dFdvcUg0SEt0UzNUMzM3ZHJmR3RDdXNqcTdEeWtZczRxQ3hQNjZPR0drTWxMbXlfcUtibWF6MHh1V2c5WXhTT1Q3RzgwN2t1c3Jla2syRkREdlh5WEpTUTE0NnRyLVp6WkJNdkw5a00zUGZNZUV3TUZJNXJmRm9GT2NRQzhLRzl0X1Nn?oc=5"
+        },
+        {
+          "publisher": "Bloomberg.com",
+          "title": "Nvidia’s Credit Rating Cut by S&P on Senior Management ‘Failure’",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZmQwS2djVjJiTjg5OS1fNllGT1BaQmtINnA3UU1mQ0oxaVYwZWlSV0pZcEJrRzZTSHhIMXp0eHNJM1dsVndHdDBxMlI2Tzc3amZ3TlBPRUNybklxdEh3X0JkQ3gxTnR2SzdEa3MwVXMwX1lsalh2MENodG55c1lpVXV0VHdJTjVEOGhTNDRfbmlVT1BFcWRYbml1SFNjSjktYTVyWlBFZzJmdy1DbE1NUUw5VQ?oc=5"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHY0MV9sMHRpdVFMSUtKWl92cnpqSjJmc1dLVHVGN1dhLUNNNEpqMEY1eWxKaHowb3IwOW1Ha3lhQXVuUUp2LWpseHRHRVdlNDY2NUotX29YU0UtVlRTaHI1Zm1TR01uNkR0b2RESEF6ZG1hNWJrX1JSc2JNd1JPLTFPdGs?oc=5"
+        },
+        {
+          "publisher": "Business Insider",
+          "title": "Jensen Huang says his ouster felt like getting 'hit by a bus' — and Nvidia now has an emergency succession plan",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZEFteUV5Nl85SUc1SUJnOE55bVNXY3FTeng2alVBLXFJaGNIZjVPUktNQTc5djBuak56WUNWZk1YOG9FdmVZZ2I4LXFTVDVhN1ZWZ1p1UGZVUlJQcnlDeTN3NE9XMnNoVmlMbjgzNVpTSHktQzRtTjU5d3o5YlpfWW5US1BjR3VGTUhrV1kzYm8wclBNNVZmVEt2dHA?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Intel Lands Up to $22 Billion in AI Chip Commitments From Chinese Tech Giants",
+      "title_ja": "Intel、中国クラウド大手から最大220億ドルのAIアクセラレータ購入意向獲得",
+      "summary_ja": "Intelが新型AI半導体「Crescent Island」について、Alibaba、ByteDance、Tencentから200万個以上、最大220億ドル規模の購入意向を取り付けました。NVIDIAが米国の輸出規制で供給を停止した間隙を突いた形です。",
+      "why_ja": "米国の輸出管理基準を超える懸念や法的拘束力のない合意というハードルはあるものの、Intelがデータセンター向けAI半導体市場で存在感を高める大きな契機となります。",
+      "section": "tech",
+      "topic_key": "intel-crescent-island-china-commitments",
+      "companies": [
+        "Intel",
+        "Alibaba",
+        "ByteDance",
+        "Tencent",
+        "Nvidia"
+      ],
+      "sources": [
+        {
+          "publisher": "Tom's Hardware",
+          "title": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators"
+        },
+        {
+          "publisher": "TechTarget",
+          "title": "Intel reportedly lands up to $22B in China AI chip commitments",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYVVXdG9keUF3RWs1X25OTE9haU9JZXRad3JaamlCY3BJM1VPTUluTWRJU0I4aDMxMzRKZER3RUVEWmlET05VX3RPSV9ZcDItUFNFZ3hwcGhWSzcwU2ZBdWhDUVllVUhsektSc2ZucGFRWlJRbEZUbFFGd0xTZXJDbjVPQ0xtODBoa2dIbnVLVmgzRDZ3T0JLTXpCRnNVUXM2SjY0?oc=5"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "SpaceX Catches Super Heavy Booster and Lands Starship Intact in Landmark Test Flight",
+      "title_ja": "SpaceX、第16回試験飛行でブースターと宇宙船の双方を回収成功",
+      "summary_ja": "SpaceXはStarshipの第16回飛行試験において、巨大ブースター「Super Heavy」を発射塔のアームで空中回収したのに続き、22時間軌道周回した宇宙船本体も同じタワーに着地させることに初成功しました。",
+      "why_ja": "ロケット両段の同時回収成功により完全再利用型宇宙輸送の基盤が確立され、商業衛星網の展開や長期的な宇宙探査コストの劇的な低減につながります。",
+      "section": "tech",
+      "topic_key": "spacex-starship-flight-16-full-recovery",
+      "companies": [
+        "SpaceX"
+      ],
+      "sources": [
+        {
+          "publisher": "TechCrunch",
+          "title": "SpaceX recovered Starship and its booster together for the first time",
+          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+        },
+        {
+          "publisher": "The Register",
+          "title": "SpaceX launches Starship and catches a Super Heavy Booster",
+          "url": "https://www.theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101"
+        },
+        {
+          "publisher": "Ars Technica",
+          "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+          "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "SpaceX successfully catches booster after Starship rocket launch",
+          "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "CNN",
+          "title": "Live updates: Starship soars in orbit, notching key milestones as SpaceX aims for the ‘holy grail’ of rocketry",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSjkySEV2VWszbTJ4cDVBT1FYTXd0WGc5WlcxaDRBLUNydUNvSUd3aDBURGhUZE5VQ0tWRjVfUExZVWJGSU1tQVpWYTdoWksxQk9OT1FQOHN3WHNvVDdiV3NyUTJLM2M1YVJmQ09fa0RuNUFpNWpSZkRHcU44XzBuZW5IMEExT290RGRscE9TdENhYS1BVkh6WUJfdw?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Amazon Signs Historic Deal for 12 Small Modular Nuclear Reactors to Power AI Data Centers",
+      "title_ja": "Amazon、AI電力調達のため原発20年契約と小型モジュール炉12基の調査協定を締結",
+      "summary_ja": "AmazonはVistraが運営する原発から1,872メガワットを20年間購入する契約を結びました。同時にX-energyと組み、同敷地内に計960メガワットの発電能力を持つ小型モジュール炉（SMR）12基の設置を検討する調査協定を締結しました。",
+      "why_ja": "AIデータセンターの急激な電力消費拡大に対応するため、メガクラウド企業が既存の原子力電源を囲い込みつつ次世代小型炉の開発を直接支援する潮流が鮮明になっています。",
+      "section": "tech",
+      "topic_key": "amazon-smr-nuclear-data-centers",
+      "companies": [
+        "Amazon",
+        "Vistra",
+        "X-Energy"
+      ],
+      "sources": [
+        {
+          "publisher": "Tom's Hardware",
+          "title": "Amazon goes nuclear with deal for 12 small modular reactors for AI data centers",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal"
+        },
+        {
+          "publisher": "ESG Dive",
+          "title": "Amazon inks agreements to support new nuclear development at Pennsylvania facility",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRXlrSGUzdDRCUmJkQ3BHMVkwOWhyU1hwc2RDNlNibUNiZUUycjdZYXBJai1VY3BvcjdzNzhwYzJvelNERGtobWhiYklISVN5eS12bjFpeUx4aWFDR3B2U2xfaUhQbnVHSUc3NUotTGlmc0NMYW02dVBURFp0RThnNkZNZmhvMnk4UVBZakZrbkhvVTU4MGRrdkotdGNGMU1OVDBXZTFXSDRPQUJRdnFuQXRiZEg?oc=5"
+        },
+        {
+          "publisher": "Utility Dive",
+          "title": "Texas approves Amazon-Vistra nuclear co-location deal",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbS1Ib292NzVhUHhJZmE2VFNuajFzVjdKN1lITWtaaUhfUFVEQV81TmJTSUF2aFVxQjR3UFRFZEVfWk14eUNpRklLcXNSV2JmbWlqNnZPazRVYUo1LUJWa0RSZERTWnhobGxjNnM3R01KNHREUk5fb0VfaFBveUpsVnlkMzFab3hiUDVsV0s1TmEtYjZfc3RhWjhn?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Apple Patches Exploited iOS Zero-Day Uncovered by Citizen Lab and OpenAI",
+      "title_ja": "Apple、標的型スパイウェア攻撃に悪用されたiOSゼロデイ脆弱性を緊急修正",
+      "summary_ja": "AppleはiOSなどの緊急更新をリリースし、バックアップ処理におけるコード実行のゼロデイ脆弱性を修正しました。Citizen LabとOpenAIの研究者が発見し、特定個人を狙った極めて高度な攻撃で実際に悪用されていました。",
+      "why_ja": "政府機関や企業の端末を狙う民間スパイウェアへの対抗において、AI解析モデルを活用した脆弱性特定の重要性が高まっています。",
+      "section": "tech",
+      "topic_key": "apple-ios-zero-day-targeted-attacks",
+      "companies": [
+        "Apple",
+        "OpenAI"
+      ],
+      "sources": [
+        {
+          "publisher": "The Register",
+          "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
+          "url": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
+        },
+        {
+          "publisher": "New York Post",
+          "title": "Apple warns iPhone users of security flaw linked to ‘extremely sophisticated attack’",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaGY2N2pEZE01R1lJNDJ3eEhLdFhHbVVTVlFxakEwcFYybnkzU1Bwb2JHS0F0czFNX2w0QnpMcmdlem5EMDlCOEFUb3BUcGdwTVFqMHJxN3kyRHRpMHJMM0NQRTR1bkVUN0RnajJlbFZHeDVmaWlOUHg1a2h1bEI2QmVRS1hZeURuVFctLTBBRzE5OUF4WTRIYTd4cUZndVRTa0tnaDByRnBGQWRXRjUyUVJRN2NrYlQ1eFhqV2NCOA?oc=5"
+        },
+        {
+          "publisher": "ZDNET",
+          "title": "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTOG83UDBQYlhvVy1hMEhSUXhxYUhrQnBtOWpLTmZDZlBJcGU3STVDNjdFNmtQNG5WamlPN2RuZWgtcUYzbXdxdGtwSjBuUkp1X2l0TGlhM3ptQUN0V2xIUDVYemVWWFR1clhB?oc=5"
+        },
+        {
+          "publisher": "The Register",
+          "title": "Apple has plugged an iPhone zero-day that may have been used in 'highly targeted' attacks.",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTGNqZGsxakpRbGl3YVZrVVhIZ1hNWDhHYjRDY3NWQUtRNWJrVHhIU2lsRUV1c2tvU05PeElGaUMybUdzYjdHR09WNVdYczZFRWR0OS1tN1NCb3RjYjlLY0laZ0NJVHp4am8wZHd4UDlnQmtNLWl0TGczUVlBRWlpbXA4Zkh5ZTZnb0praTEyNDBBSGdlMTZlYzNGLWtuODFYWkNpcWpjaHZSeFlmOEl1bWI2Zy1POXJqenFaZEFn?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "US Regulators Launch Information-Blocking Investigation Into Healthcare Records Giant Epic",
+      "title_ja": "米保健福祉省、電子カルテ最大手Epicによる医療情報遮断の調査を開始",
+      "summary_ja": "米保健福祉省（HHS）の監察総監室は、電子カルテ最大手Epic Systemsが外部ソフトウェアやAIツールによる患者データへのアクセスを不当に阻んでいるとして、情報遮断（Information Blocking）に関する本格調査を開始しました。",
+      "why_ja": "大手ITベンダーによる病院データの囲い込み是正は、医療データの相互運用性向上や外部AI・デジタルヘルス企業の新規参入を後押しする重要な転換点となります。",
+      "section": "health",
+      "topic_key": "health-data-interoperability-patient-privacy-lawsuit",
+      "companies": [
+        "Epic Systems"
+      ],
+      "sources": [
+        {
+          "publisher": "STAT News",
+          "title": "STAT+: HHS watchdog probes Epic over information blocking",
+          "url": "https://www.statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech/?utm_campaign=rss"
+        },
+        {
+          "publisher": "STAT News",
+          "title": "STAT+: Federal investigators ramp up scrutiny of Epic’s alleged information blocking practices",
+          "url": "https://www.statnews.com/2026/12/22/epic-systems-information-blocking-hhs-ftc-texas-ag-investigation/?utm_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title_en": "US Drone Strike Kills Iranians in Iraq, Spurring Missile Retaliation and Gulf Escalation",
+      "title_ja": "米無人機攻撃でイラク内のイラン軍事顧問ら死亡、クウェート米軍基地にミサイル報復",
+      "summary_ja": "イラク南部で走行中の車両が無人機攻撃を受け、イラン革命防衛隊顧問3名と地元親イラン組織の司令官が死亡しました。イランは米国による犯行と断定し、クウェートの米軍基地へ地対地ミサイルを発射するなど湾岸情勢が緊迫化しています。",
+      "why_ja": "イラク国内での主権侵害問題にとどまらず、ペルシャ湾周辺の原油輸送航路の安全や原油価格の高騰など世界経済に直接的な影響を及ぼします。",
+      "section": "world",
+      "topic_key": "us-drone-strike-iraq-iranian-retaliation",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+          "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+          "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Iran blames US for deadly drone strike in Iraq",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "Yahoo Finance",
+          "title": "Oil prices jump 3% on escalating Middle East attacks",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JMnR5NUJEWVU0Z2pBWlpkY3F6dUhySTNSVW9aV0pGY1A1LVZvWnJBZ1NLd2JkZFB0cEZQb2l5LWNiMFpEZ2IxS19kQW41cEc0d0dQUzdvUkplN0JlWGk5dUdaT3NWaG1SWXZoYXVvc0VWVzA2NHE2ZjZBOTBUSlE?oc=5"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Iran says attack that killed Iranians in Iraq will not go unanswered",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Ukraine Deploys Domestically Developed Ballistic Missile in First Successful Combat Strike",
+      "title_ja": "ウクライナ、国産弾道ミサイル「FP-7」による実戦攻撃に初成功",
+      "summary_ja": "ウクライナのZelenskyy大統領は、国内の民間防衛企業Fire Pointが開発した弾道ミサイル「FP-7」を用い、ロシア軍基地への初の実戦攻撃を成功させたと発表しました。射程は約250キロメートルとされています。",
+      "why_ja": "欧米による供与兵器の使用制限を受けない独自の長距離打撃兵器を確保したことで、ウクライナ軍は後方補給路への圧力を独自に強化できるようになります。",
+      "section": "world",
+      "topic_key": "ukraine-domestic-ballistic-missile-strike",
+      "companies": [
+        "Fire Point"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News",
+          "title": "What we know about Ukraine's new ballistic missile",
+          "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "CBS News",
+          "title": "Ukraine strikes Russia with domestically produced ballistic missile for the first time, Zelenskyy says",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbzVxQldtUXZIaFFQX3hINFJTRWxmd3lOa2xtZl9xNXh3UDlDYTVPbDFnOFhjWWF1R2dYellVYVdNdjJodmhVQVdub1d5emhCSG1DcGNfSG53Z1ptdUhjSXhZNWIwTEU5RXdpbzlKLUxtYzE1VEp5TUF0VXlROGM5dzhOaWdMNm9jTFlSRk1LdjZValRuMlhrQTZWUHVYTlRkSlZxcg?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "New Israeli PM Eisenkot Flies to US for Crucial Wartime Strategy Talks With Trump",
+      "title_ja": "イスラエル新首相Eisenkot氏、Trump大統領と初の首脳会談を実施",
+      "summary_ja": "12月に就任したイスラエルのGadi Eisenkot新首相がフロリダ州のMar-a-Lagoを訪れ、Trump米大統領と初の直接会談を行いました。対イラン軍事方針、ガザの人質解放交渉、シリア情勢への対応が協議されました。",
+      "why_ja": "Netanyahu長期政権の終焉後、新たなイスラエル連立政権と米国との同盟関係の方向性や、中東和平・対イラン抑止の枠組みを決定づける重要な会談です。",
+      "section": "world",
+      "topic_key": "israel-pm-eisenkot-trump-meeting",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "AP News",
+          "title": "Trump and Israel’s Eisenkot to discuss Iran, Gaza and Syria in their first face-to-face talks",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "credit rating",
+      "meaning_ja": "信用格付け",
+      "note_ja": "企業や債券の信用リスクを格付け会社が評価した記号のこと。",
+      "example_en": "S and P Global Ratings cut Nvidia's credit rating by one notch, from double-A to double-A-minus."
+    },
+    {
+      "term": "succession plan",
+      "meaning_ja": "後継者育成計画、事業承継計画",
+      "note_ja": "トップや重要役員が急にいなくなった場合に備える引き継ぎ計画。",
+      "example_en": "He confirmed that Nvidia now has an emergency succession plan in place."
+    },
+    {
+      "term": "undercut",
+      "meaning_ja": "〜より安く売る、下回る価格をつける",
+      "note_ja": "競合相手よりも低い価格を設定してシェアを奪う際によく使われます。",
+      "example_en": "That undercuts Nvidia's 11,400 dollar card."
+    },
+    {
+      "term": "holy grail",
+      "meaning_ja": "至高の目標、悲願",
+      "note_ja": "誰もが渇望しながら達成が極めて困難だった究極の到達点を指す表現。",
+      "example_en": "SpaceX engineer Kate Tice called this milestone the holy grail of rocketry."
+    },
+    {
+      "term": "feasibility study",
+      "meaning_ja": "事業可能性調査、フィージビリティスタディ",
+      "note_ja": "計画が技術的・経済的に実現可能かを着工前に検証する調査。",
+      "example_en": "This part of the deal is an exploratory feasibility study."
+    },
+    {
+      "term": "zero-day flaw",
+      "meaning_ja": "ゼロデイ脆弱性",
+      "note_ja": "開発元が修正パッチを提供する前、または認知する前に発見されたセキュリティ上の欠陥。",
+      "example_en": "The company patched an actively exploited zero-day security flaw."
+    },
+    {
+      "term": "information blocking",
+      "meaning_ja": "情報遮断（医療データの共有妨害）",
+      "note_ja": "医療分野において、電子カルテデータへのアクセスや相互運用を不当に阻む違法行為。",
+      "example_en": "The Office of Inspector General at the Department of Health and Human Services is investigating information blocking."
+    },
+    {
+      "term": "lock into",
+      "meaning_ja": "〜に囲い込む、縛り付ける",
+      "note_ja": "顧客を他社製品へ乗り換えにくくする状況（ベンダーロックイン）を表します。",
+      "example_en": "Industry critics say those fees lock hospitals into Epic's software and stop rival health tech firms from competing fairly."
+    },
+    {
+      "term": "retaliation",
+      "meaning_ja": "報復、返答としての攻撃",
+      "note_ja": "受けた損害に対して同様の攻撃でやり返す軍事・政治的措置。",
+      "example_en": "In response, Iran launched surface-to-surface missiles at the Ali Al Salem United States air base in Kuwait on Tuesday."
+    },
+    {
+      "term": "domestically produced",
+      "meaning_ja": "国内生産された、国産の",
+      "note_ja": "海外からの輸入や供与ではなく、自国内で開発・製造された製品を表す言葉。",
+      "example_en": "In Ukraine, the government announced its first successful combat strike using a domestically produced ballistic missile."
+    }
+  ],
+  "phrase_of_the_day": {
+    "phrase": "hit by a bus",
+    "meaning_ja": "突然の災難に見舞われる、（重要人物が）不測の事態で突然いなくなる",
+    "example_en": "We need clear documentation in case our lead developer gets hit by a bus.",
+    "example_ja": "主任開発者が突然いなくなった場合に備えて、明確なドキュメントを残しておく必要があります。"
+  }
+}
