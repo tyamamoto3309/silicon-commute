@@ -1,0 +1,1361 @@
+{
+  "date": "2026-12-30",
+  "published": "2026-12-30T07:07:55+09:00",
+  "title_en": "Google AI Code Breach, TSMC Prices, and Hospital AI Strikes",
+  "title_ja": "GoogleのAIコード流出、TSMC値上げ検討、看護師のAIストライキ",
+  "summary_ja": "Googleのクラウド環境からGeminiモデルのコードが盗み出され、TSMCは工場の高稼働率を背景に値上げを検討しています。デジタルヘルス分野では、医療AIの安全性や責任の所在を巡って看護師約2万5000人がストライキを実施しました。世界情勢では、キューバ攻撃を巡る国連の対立やフィンランド領空侵犯に対するロシアの異例の謝罪を取り上げます。",
+  "duration": 1240.2,
+  "audio": {
+    "file": "2026-12-30.mp3",
+    "bytes": 9922017,
+    "release_tag": "ep-2026-12-30"
+  },
+  "word_count": 2291,
+  "ja_chars": 1441,
+  "hosts": [
+    "Alex",
+    "Mika"
+  ],
+  "models": {
+    "select": "gemini-3.8-flash",
+    "write": "gemini-3.8-flash",
+    "revise": "gemini-3.8-flash",
+    "tts": "gemini-3.8-flash-tts"
+  },
+  "segments": [
+    {
+      "kind": "intro",
+      "heading_en": "Welcome to Commute News",
+      "heading_ja": "オープニング",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Good morning, it is Wednesday, December 30. This is Commute News.",
+          "ja": "おはようございます。12月30日水曜日、Commute Newsです。",
+          "t": 0.0
+        },
+        {
+          "speaker": "Alex",
+          "en": "We bring you the day's top business and technology stories in clear, easy English.",
+          "ja": "その日の主要なビジネスやテクノロジーのニュースを、分かりやすい英語でお届けします。",
+          "t": 4.74
+        },
+        {
+          "speaker": "Mika",
+          "en": "Good morning! Today, Google reports a cyber attack where a hacker stole code from its Gemini models.",
+          "ja": "おはようございます！本日は、GoogleがGeminiモデルのコードを盗まれたサイバー攻撃を公表しました。",
+          "t": 10.38
+        },
+        {
+          "speaker": "Mika",
+          "en": "In digital health, 25,000 nurses walk out over the rapid spread of AI in hospitals.",
+          "ja": "デジタルヘルスでは、病院でのAI普及を巡り2万5000人の看護師がストライキを行っています。",
+          "t": 16.96
+        },
+        {
+          "speaker": "Mika",
+          "en": "And in world news, the United States faces global pushback at the United Nations over strikes on Cuba.",
+          "ja": "そして国際ニュースでは、キューバ攻撃を巡りアメリカが国連で国際的な反発に直面しています。",
+          "t": 22.65
+        },
+        {
+          "speaker": "Alex",
+          "en": "Let us get started with our first technology story.",
+          "ja": "それでは、最初のテクノロジーストーリーから始めましょう。",
+          "t": 29.34
+        }
+      ],
+      "lang": "en",
+      "t": 0.0
+    },
+    {
+      "kind": "story",
+      "heading_en": "Hacker Steals Gemini AI Model Code from Google",
+      "heading_ja": "Google、Geminiのモデルコード盗難被害を公表",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Google disclosed a major cybersecurity breach. An external attacker broke into a testing environment and stole code belonging to two widely used Gemini artificial intelligence models.",
+          "ja": "Googleは重大なサイバーセキュリティ侵害を公表しました。外部の攻撃者がテスト環境に侵入し、広く利用されている2つのGemini人工知能モデルのコードを盗み出しました。",
+          "t": 33.35
+        },
+        {
+          "speaker": "Mika",
+          "en": "When did this breach happen, and which specific AI models were targeted?",
+          "ja": "この侵害はいつ発生し、どの特定のAIモデルが標的にされたのですか？",
+          "t": 44.31
+        },
+        {
+          "speaker": "Alex",
+          "en": "The incident occurred over the holiday weekend on December 24 and 25. The perpetrator managed to access source code for versions of Gemini 4 Hydrogen and Gemini 4 Carbon.",
+          "ja": "事案は12月24日と25日の連休中に発生しました。侵入者はGemini 4 HydrogenおよびGemini 4 Carbonのバージョンのソースコードにアクセスしました。",
+          "t": 49.42
+        },
+        {
+          "speaker": "Mika",
+          "en": "How did the hacker manage to get inside Google's cloud systems?",
+          "ja": "ハッカーはどのようにしてGoogleのクラウドシステム内に侵入したのですか？",
+          "t": 59.69
+        },
+        {
+          "speaker": "Alex",
+          "en": "Google explained that the attacker exploited a vulnerability involving a compromised employee credential. This allowed unauthorized entry into a standalone cloud testing environment.",
+          "ja": "Googleの説明によると、攻撃者は流出した従業員のログイン情報に関する脆弱性を悪用しました。これにより、隔離されたクラウドテスト環境への不正アクセスが可能になりました。",
+          "t": 64.33
+        },
+        {
+          "speaker": "Mika",
+          "en": "Was any sensitive customer information stolen, or were the AI models altered in any way?",
+          "ja": "機密扱いの顧客情報は盗まれましたか、あるいはAIモデルが改ざんされた形跡はありましたか？",
+          "t": 75.23
+        },
+        {
+          "speaker": "Alex",
+          "en": "Google confirmed there were no signs of model tampering, insider involvement, or access to customer, user, or training data. In addition, unreleased next-generation models remained completely untouched and safe.",
+          "ja": "Googleは、モデルの改ざんや内部関係者の関与、顧客・ユーザー・学習データへのアクセスは一切確認されなかったと表明しました。さらに、未公開の次世代モデルも完全に無事でした。",
+          "t": 81.18
+        },
+        {
+          "speaker": "Mika",
+          "en": "What steps is the company taking now to handle the aftermath?",
+          "ja": "同社は現在、事後対応としてどのような措置を講じていますか？",
+          "t": 93.62
+        },
+        {
+          "speaker": "Alex",
+          "en": "Security teams blocked the intruder immediately and contacted law enforcement. Alphabet also filed a cybersecurity disclosure notice with financial regulators. Google highlighted that hostile actors are increasingly trying to exfiltrate and distill AI code across the tech industry.",
+          "ja": "セキュリティチームは侵入者を即座に遮断し、法執行機関に連絡しました。Alphabetは金融規制当局にも事案を開示しました。Googleは、敵対的な攻撃者が業界全体でAIコードの流出や蒸留を試みる動きを強めていると強調しています。",
+          "t": 98.15
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why does this security incident matter so much for the broader tech sector?",
+          "ja": "このセキュリティ事案は、テクノロジー業界全体にとってなぜそれほど重要なのでしょうか？",
+          "t": 114.32
+        },
+        {
+          "speaker": "Alex",
+          "en": "It represents the first publicly acknowledged theft of proprietary model code from a leading Silicon Valley AI laboratory.",
+          "ja": "シリコンバレーのトップAI研究所から、自社開発のモデルコードが盗難被害に遭ったことが公表された初の事例だからです。",
+          "t": 119.59
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, an intruder breached Google's cloud testing network using an employee credential, exposing proprietary AI code and spotlighting new cybersecurity risks for frontier labs.",
+          "ja": "要するに、侵入者が従業員の認証情報を悪用してGoogleのテスト環境に侵入し、自社AIコードを流出させたことで、先端研究所における新たなセキュリティリスクが浮き彫りになりました。",
+          "t": 127.33
+        }
+      ],
+      "lang": "en",
+      "t": 33.35
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "日本語でおさらいします。Googleは12月24日と25日、隔離されたテスト環境が不正アクセスを受け、Gemini 4 HydrogenとGemini 4 Carbonのコードが盗まれたと発表しました。顧客データや学習データへの影響はなく、改ざんも確認されていませんが、大手AI企業の基幹技術を狙うサイバー攻撃の脅威が改めて浮き彫りになりました。",
+          "en": "",
+          "lang": "ja",
+          "t": 138.34
+        }
+      ],
+      "t": 138.34
+    },
+    {
+      "kind": "story",
+      "heading_en": "Moore Threads Unveils High-End S180 GPU",
+      "heading_ja": "中国Moore Threads、ハイエンドGPU「S180」を発表",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Chinese semiconductor company Moore Threads has unveiled a powerful new graphics processor named the MTT S180 at its developer conference in Beijing.",
+          "ja": "中国の半導体企業Moore Threadsが、北京で開催された開発者会議でMTT S180と名付けられた強力な新型グラフィックスプロセッサを発表しました。",
+          "t": 164.72
+        },
+        {
+          "speaker": "Mika",
+          "en": "What makes this new Chinese graphics card so unusual?",
+          "ja": "この中国製の新しいグラフィックスカードは、何がそれほど特異なのでしょうか？",
+          "t": 174.71
+        },
+        {
+          "speaker": "Alex",
+          "en": "The S180 features an enormous 96 gigabytes of memory on a wide 768-bit bus. That represents the largest memory pool ever offered on a consumer graphics card.",
+          "ja": "S180は、幅広な768ビットバス上に96ギガバイトという極めて大容量のメモリを搭載しています。これはコンシューマー向けカードとして史上最大です。",
+          "t": 179.19
+        },
+        {
+          "speaker": "Mika",
+          "en": "How does its computing performance compare to established Western hardware?",
+          "ja": "既存の欧米製ハードウェアと比べて、計算性能はどのように匹敵するのですか？",
+          "t": 189.64
+        },
+        {
+          "speaker": "Alex",
+          "en": "Moore Threads claims the dual-die card offers theoretical performance comparable to Nvidia's GeForce RTX 5080, delivering 57.6 teraflops of standard computing power and 920 teraflops for dense AI calculations.",
+          "ja": "Moore Threadsによると、このマルチダイカードは理論上NVIDIAのRTX 5080に匹敵し、標準演算で57.6テラフロップス、高密度AI計算で920テラフロップスを発揮すると主張しています。",
+          "t": 195.39
+        },
+        {
+          "speaker": "Mika",
+          "en": "Can this hardware support heavy artificial intelligence workloads?",
+          "ja": "このハードウェアは、負荷の重い人工知能ワークロードに対応できるのでしょうか？",
+          "t": 208.82
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. Large video memory is especially helpful for loading massive local AI models. The company also introduced the C256 computing cluster, which connects 256 accelerator chips together to provide 610 petaflops of compute.",
+          "ja": "はい。大容量メモリは大規模なローカルAIモデルの読み込みに極めて有用です。同社は256個のアクセラレータチップを連結して610ペタフロップスを提供するC256クラスタも発表しました。",
+          "t": 214.05
+        },
+        {
+          "speaker": "Mika",
+          "en": "Should buyers and investors believe these impressive performance claims right away?",
+          "ja": "購入者や投資家は、これら驚くべき性能の主張をすぐに信じるべきでしょうか？",
+          "t": 228.18
+        },
+        {
+          "speaker": "Alex",
+          "en": "Analysts urge caution because these numbers are strictly theoretical. Moore Threads has not yet published independent benchmark tests, frame rates, official pricing, or a confirmed launch date.",
+          "ja": "アナリストらは、これらの数値があくまで理論値であるため注意を促しています。第三者機関によるテスト結果、フレームレート、正式価格、発売日はまだ公表されていません。",
+          "t": 234.38
+        },
+        {
+          "speaker": "Mika",
+          "en": "What does this announcement tell us about the US-China technology rivalry?",
+          "ja": "この発表は、米中の技術競争について何を物語っていますか？",
+          "t": 246.9
+        },
+        {
+          "speaker": "Alex",
+          "en": "Moore Threads' chief executive noted that China's computing capacity currently trails the United States seven to one. Domestic designs aim to bridge that hardware gap despite tight American export controls.",
+          "ja": "Moore ThreadsのCEOは、中国の計算能力は現在米国に7対1で後れを取っていると指摘しました。国産設計は米国の輸出規制にもかかわらず、その格差を埋めることを目指しています。",
+          "t": 252.58
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, Moore Threads introduced a 96-gigabyte GPU and a multi-chip cluster to supply domestic AI developers and reduce reliance on foreign chips.",
+          "ja": "要するに、Moore Threadsは国内のAI開発者に供給し外国製チップへの依存を減らすため、96ギガバイトGPUとマルチチップクラスタを発表しました。",
+          "t": 265.85
+        }
+      ],
+      "lang": "en",
+      "t": 164.72
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "中国の半導体企業Moore Threadsは、コンシューマー向けで最大級となる96ギガバイトのメモリを備えた新型GPU「S180」を発表しました。NVIDIAのRTX 5080匹敵を掲げ、256個のチップをつなぐAIシステムも公開しました。米国による輸出規制が続くなか、国内でAI計算基盤を確保しようとする中国の技術的な進展を示しています。",
+          "en": "",
+          "lang": "ja",
+          "t": 276.02
+        }
+      ],
+      "t": 276.02
+    },
+    {
+      "kind": "story",
+      "heading_en": "TSMC Weighs Price Hikes as Fabs Reach 97 Percent Capacity",
+      "heading_ja": "TSMC、稼働率97％で最大10％の値上げを検討か",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Taiwan Semiconductor Manufacturing Company, the world's leading contract chipmaker known as TSMC, is reportedly preparing to raise its manufacturing prices.",
+          "ja": "世界大手の受託半導体製造企業である台湾TSMCが、製造受託価格の引き上げを準備していると報じられました。",
+          "t": 303.81
+        },
+        {
+          "speaker": "Mika",
+          "en": "How big will the potential price increase be, and when will it take effect?",
+          "ja": "値上げ幅はどの程度になり、いつから適用される見通しですか？",
+          "t": 314.2
+        },
+        {
+          "speaker": "Alex",
+          "en": "Media reports indicate TSMC is weighing price increases between 5 and 10 percent for its most advanced manufacturing processes, beginning in early 2027.",
+          "ja": "メディア報道によると、TSMCは最先端の製造プロセスについて、2027年初頭から5％から10％の値上げを検討しています。",
+          "t": 319.95
+        },
+        {
+          "speaker": "Mika",
+          "en": "Which specific semiconductor technologies will be affected by these higher rates?",
+          "ja": "どの半導体製造技術が、これらの値上げの影響を受けることになるのでしょうか？",
+          "t": 330.11
+        },
+        {
+          "speaker": "Alex",
+          "en": "The price adjustments will focus on cutting-edge production lines, specifically TSMC's two-nanometer, three-nanometer, and five-nanometer chip nodes.",
+          "ja": "価格調整は最先端の生産ライン、具体的にはTSMCの2ナノメートル、3ナノメートル、5ナノメートルの各ノードに集中する見込みです。",
+          "t": 336.2
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is TSMC able to raise its prices during this period?",
+          "ja": "なぜTSMCは、この時期に価格を引き上げることができるのでしょうか？",
+          "t": 346.19
+        },
+        {
+          "speaker": "Alex",
+          "en": "Unprecedented global demand for artificial intelligence hardware has filled TSMC's fabrication plants to 97 percent capacity, well above the domestic industry average of 90 percent. Advanced production lines are already booked solid through 2027.",
+          "ja": "世界的なAIハードウェア需要によりTSMCの工場稼働率は業界平均の90％を大きく上回る97％に達しています。先端ラインはすでに2027年まで予約で埋まっています。",
+          "t": 350.84
+        },
+        {
+          "speaker": "Mika",
+          "en": "How does TSMC's market position impact major technology customers?",
+          "ja": "TSMCの市場支配力は、主要なハイテク顧客にどのような影響を与えますか？",
+          "t": 366.41
+        },
+        {
+          "speaker": "Alex",
+          "en": "TSMC controls roughly 74 percent of the global chip foundry market. This dominant position gives the company tremendous pricing leverage over heavyweight clients such as Apple, Nvidia, and AMD.",
+          "ja": "TSMCは世界の受託製造市場の約74％を支配しています。この圧倒的な地位により、AppleやNVIDIA、AMDといった大手顧客に対して強大な価格交渉力を持っています。",
+          "t": 371.63
+        },
+        {
+          "speaker": "Mika",
+          "en": "Has TSMC officially confirmed this price adjustment to the public?",
+          "ja": "TSMCは今回の価格改定を公に認めたのでしょうか？",
+          "t": 384.15
+        },
+        {
+          "speaker": "Alex",
+          "en": "A TSMC spokesperson declined to discuss exact prices, stating only that their pricing strategy is strategic rather than opportunistic and reflects the value delivered to clients.",
+          "ja": "TSMCの広報担当者は具体的な価格への言及を避け、価格設定は日和見的ではなく戦略的なものであり顧客への提供価値を反映していると述べるにとどめました。",
+          "t": 389.38
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, TSMC is using near-maximum factory utilization and strong market dominance to prepare price hikes across its premier chip manufacturing lines.",
+          "ja": "要するに、TSMCは工場のほぼ満杯の稼働率と市場支配力を背景に、主要な半導体製造ラインでの値上げを準備しています。",
+          "t": 401.04
+        }
+      ],
+      "lang": "en",
+      "t": 303.81
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "世界最大の半導体受託製造企業TSMCが、2ナノや3ナノなど先端プロセスの製造価格を5％から10％値上げする見通しだと報じられました。世界的なAI需要の急増により、工場の稼働率は97％に達しています。受託製造で74％のシェアを持つTSMCの強い価格支配力と、先端半導体の供給逼迫が浮き彫りになっています。",
+          "en": "",
+          "lang": "ja",
+          "t": 411.88
+        }
+      ],
+      "t": 411.88
+    },
+    {
+      "kind": "story",
+      "heading_en": "Top Tech CEOs to Testify Before Congress on AI Safety",
+      "heading_ja": "米テックCEOら、AI安全性公聴会で議会証言へ",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Five prominent technology chief executives have agreed to testify together before the United States Congress at an upcoming hearing on artificial intelligence safety.",
+          "ja": "米テクノロジー大手5社のCEOが、近く開かれる人工知能の安全性に関する公聴会で、米議会において揃って証言することに合意しました。",
+          "t": 436.64
+        },
+        {
+          "speaker": "Mika",
+          "en": "Which technology leaders will appear, and when is the session taking place?",
+          "ja": "どの首脳たちが出席し、公聴会はいつ行われるのですか？",
+          "t": 447.57
+        },
+        {
+          "speaker": "Alex",
+          "en": "The hearing is scheduled for February 9 before the House Energy and Commerce Committee. The witnesses include Elon Musk, Mark Zuckerberg, Sam Altman, Sundar Pichai, and Dario Amodei.",
+          "ja": "公聴会は下院エネルギー・商業委員会で2月9日に予定されています。出席者はElon Musk、Mark Zuckerberg、Sam Altman、Sundar Pichai、Dario Amodeiの各氏です。",
+          "t": 453.3
+        },
+        {
+          "speaker": "Mika",
+          "en": "Have these five technology chiefs ever testified together like this before?",
+          "ja": "これら5人のCEOが、このように揃って証言したことは過去にあるのですか？",
+          "t": 465.14
+        },
+        {
+          "speaker": "Alex",
+          "en": "No. This will mark the very first time all five executive leaders appear side-by-side in front of congressional lawmakers to address artificial intelligence governance.",
+          "ja": "いいえ。5人の首脳全員が横並びで米議員の前に立ち、人工知能のガバナンスについて証言するのは今回が史上初めてのことです。",
+          "t": 470.86
+        },
+        {
+          "speaker": "Mika",
+          "en": "What key issues do lawmakers plan to investigate during the hearing?",
+          "ja": "議員らは公聴会でどのような重要課題を追及する予定ですか？",
+          "t": 481.91
+        },
+        {
+          "speaker": "Alex",
+          "en": "Lawmakers intend to question the leaders about independent safety audits for advanced models, legal liability for cyber risks, and the heavy power and water consumption required by massive AI data centers.",
+          "ja": "議員らは先端モデルの独立監査、サイバーリスクの法的責任、そして巨大AIデータセンターによる膨大な電力や水の消費について質問する方針です。",
+          "t": 487.23
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is Congress taking such an aggressive stance right now?",
+          "ja": "なぜ議会は今、これほど積極的な姿勢を見せているのでしょうか？",
+          "t": 500.39
+        },
+        {
+          "speaker": "Alex",
+          "en": "Incoming Democratic committee leaders took power after running on tech accountability mandates during the midterm elections. Committee chairman Frank Pallone stated that lawmakers are determined to establish strong, enforceable guardrails rather than relying on voluntary industry pledges.",
+          "ja": "中間選挙でテック企業への責任追及を掲げた民主党の委員会幹部が主導権を握ったためです。Frank Pallone委員長は、業界の自主規制に頼るのではなく法的拘束力のある強固なガードレールを構築すると表明しました。",
+          "t": 505.2
+        },
+        {
+          "speaker": "Mika",
+          "en": "How might this hearing influence upcoming federal regulations?",
+          "ja": "この公聴会は今後の連邦規制にどのような影響を与えそうですか？",
+          "t": 523.17
+        },
+        {
+          "speaker": "Alex",
+          "en": "It sets the stage for formal legislation governing frontier model development and data center environmental impacts.",
+          "ja": "先端モデルの開発やデータセンターの環境負荷を規制する正式な法制化に向けた土台となります。",
+          "t": 528.15
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, five top tech leaders will testify before Congress in February as lawmakers push to enact binding safety rules and resource standards for artificial intelligence.",
+          "ja": "要するに、議員らがAIの拘束力ある安全基準や資源利用規制の成立を目指す中、5人のトップ経営者が2月に議会で証言します。",
+          "t": 536.22
+        }
+      ],
+      "lang": "en",
+      "t": 436.64
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "米議会下院の委員会は2月9日、Elon Musk氏、Mark Zuckerberg氏、Sam Altman氏ら5人のトップCEOを呼び、AIの安全性に関する公聴会を開くと発表しました。これら5人が揃って証言するのは初めてです。モデルの安全性検査やデータセンターのエネルギー消費を巡り、法的拘束力のある規制法案に向けた議論が本格化します。",
+          "en": "",
+          "lang": "ja",
+          "t": 547.72
+        }
+      ],
+      "t": 547.72
+    },
+    {
+      "kind": "story",
+      "heading_en": "China Proposes Total Ban on Bitcoin Mining Hardware",
+      "heading_ja": "中国、ビットコイン採掘機の製造・保管禁止を提案",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "China's chief economic planning agency has introduced draft regulations that could completely outlaw the manufacturing, distribution, and storage of Bitcoin mining equipment.",
+          "ja": "中国の国家経済企画機関が、ビットコイン採掘機器の製造、流通、保管を全面的に非合法化し得る規制案を発表しました。",
+          "t": 575.56
+        },
+        {
+          "speaker": "Mika",
+          "en": "China already banned cryptocurrency mining years ago, so what makes this new proposal different?",
+          "ja": "中国は何年も前に採掘を禁止していますが、今回の新提案は何が違うのですか？",
+          "t": 586.72
+        },
+        {
+          "speaker": "Alex",
+          "en": "China outlawed active cryptocurrency mining operations in 2021. However, this new draft from the National Development and Reform Commission redefines the law so that manufacturing, selling, repairing, or simply storing mining hardware is legally treated as mining itself.",
+          "ja": "中国は2021年に実際の採掘を禁止しました。しかし国家発展改革委員会による新草案は、機器の製造、販売、修理、さらには単なる保管までも法的に採掘行為そのものと再定義しています。",
+          "t": 593.51
+        },
+        {
+          "speaker": "Mika",
+          "en": "Does that mean companies cannot even keep idle mining servers in storage facilities?",
+          "ja": "企業は停止した採掘サーバーを倉庫に保管しておくことすらできなくなるのですか？",
+          "t": 610.11
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly. Under the proposed rules, authorities can penalize operators even if the specialized hardware is switched off and sitting in a warehouse.",
+          "ja": "その通りです。規則案では、専用ハードウェアの電源が切られて倉庫に置かれているだけでも、当局は事業者を処罰できます。",
+          "t": 616.23
+        },
+        {
+          "speaker": "Mika",
+          "en": "Which hardware manufacturers would feel the greatest impact from this rule?",
+          "ja": "どのハードウェアメーカーが、この規則から最も大きな打撃を受けるのでしょうか？",
+          "t": 625.82
+        },
+        {
+          "speaker": "Alex",
+          "en": "The world's three largest Bitcoin mining rig suppliers, Bitmain, Canaan, and MicroBT, are all headquartered in China. Together, they design the vast majority of specialized proof-of-work machinery used worldwide.",
+          "ja": "世界最大のビットコイン採掘機サプライヤーであるBitmain、Canaan、MicroBTはいずれも中国に本社を置いています。世界で使われる専用マシンの大半を彼らが設計しています。",
+          "t": 631.43
+        },
+        {
+          "speaker": "Mika",
+          "en": "How are these hardware companies preparing to handle the proposed ban?",
+          "ja": "これらの機器メーカーは、禁止案に対してどのように備えているのですか？",
+          "t": 644.72
+        },
+        {
+          "speaker": "Alex",
+          "en": "Many have already begun diversifying. For instance, Canaan earned 59 percent of its revenue from international sales in 2025 and established assembly lines in Southeast Asia and North America. An enacted ban would force these firms to relocate all remaining domestic factories overseas.",
+          "ja": "多くはすでに多角化を進めています。例えばCanaanは2025年の売上の59％を海外から得ており、東南アジアや北米に組立ラインを新設しました。規制が施行されれば、残る国内工場もすべて海外移転せざるを得なくなります。",
+          "t": 650.05
+        },
+        {
+          "speaker": "Mika",
+          "en": "Has the regulation officially taken effect yet?",
+          "ja": "この規制はすでに正式発効したのですか？",
+          "t": 667.49
+        },
+        {
+          "speaker": "Alex",
+          "en": "It is currently a public consultation draft, but it highlights Beijing's strict commitment to closing any lingering regulatory loopholes.",
+          "ja": "現在は意見公募段階の草案ですが、残された規制の抜け穴を完全に塞ごうとする中国政府の強い意志を示しています。",
+          "t": 671.53
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, China's proposed hardware ban could compel the world's premier cryptocurrency rig makers to shift all domestic assembly lines abroad.",
+          "ja": "要するに、中国のハードウェア禁止案は、世界トップの仮想通貨機器メーカーに対し国内組立ラインの完全な海外移転を強いる可能性があります。",
+          "t": 680.62
+        }
+      ],
+      "lang": "en",
+      "t": 575.56
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "中国の国家発展改革委員会は、ビットコイン採掘機器の製造、販売、保管などを禁止する規制案を公表しました。2021年の採掘禁止に続く措置で、電源を切った機器の保管も違法となります。BitmainやCanaanなど世界大手メーカーは、機器の組み立てやサプライチェーンを完全に国外へ移す必要に迫られています。",
+          "en": "",
+          "lang": "ja",
+          "t": 690.27
+        }
+      ],
+      "t": 690.27
+    },
+    {
+      "kind": "health",
+      "heading_en": "Kaiser Nurses Strike Over Clinical AI Safeguards",
+      "heading_ja": "カイザーの看護師2万5000人、医療AI規制を求めストライキ",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In our digital health story, approximately 25,000 registered nurses at Kaiser Permanente staged a 48-hour walkout across more than 22 medical facilities in California.",
+          "ja": "デジタルヘルスでは、Kaiser Permanenteの正看護師約2万5000人がカリフォルニア州の22以上の医療施設で48時間のストライキを実施しました。",
+          "t": 714.38
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why are hospital nurses choosing to go on strike over artificial intelligence?",
+          "ja": "なぜ病院の看護師たちが人工知能を理由にストライキを決行したのですか？",
+          "t": 725.15
+        },
+        {
+          "speaker": "Alex",
+          "en": "The California Nurses Association argues that hospital management is pouring hundreds of millions of dollars into unproven AI tools while ignoring critical workplace protections during contract negotiations.",
+          "ja": "カリフォルニア看護師協会は、病院経営陣が労働協約交渉で重要な現場保護を怠る一方で、未検証のAIツールに数億ドルを注ぎ込んでいると主張しています。",
+          "t": 730.93
+        },
+        {
+          "speaker": "Mika",
+          "en": "What specific protections are the striking nurses demanding from the hospital system?",
+          "ja": "ストライキ中の看護師たちは、病院側にどのような具体的な保護を求めているのですか？",
+          "t": 743.94
+        },
+        {
+          "speaker": "Alex",
+          "en": "The union is seeking clear liability protections so individual nurses are not blamed if an automated system harms a patient. They also want strict safeguards for patient data and the right to opt out of AI tools whenever they believe the clinical recommendations are unsafe.",
+          "ja": "組合は、自動化システムが患者に危害を加えた場合に看護師個人が責任を問われない法的保護を求めています。また、患者データの厳格な保護や、推奨が危険だと判断した際にAIの使用を拒絶できる権利も要求しています。",
+          "t": 750.11
+        },
+        {
+          "speaker": "Mika",
+          "en": "How did Kaiser Permanente management respond to the walkout?",
+          "ja": "Kaiser Permanenteの経営陣は、このストライキにどう反応しましたか？",
+          "t": 766.88
+        },
+        {
+          "speaker": "Alex",
+          "en": "Kaiser called the strike irresponsible during the holiday season and peak respiratory illness period. Management emphasized that existing agreements already protect nursing judgment and stated that predictive AI alerts currently save an estimated 500 patient lives every year.",
+          "ja": "Kaiserはホリデー期や呼吸器疾患の流行期におけるストライキを無責任だと批判しました。現行の協約で看護判断は保護されており、AIの予測アラートが年間約500人の命を救っていると強調しました。",
+          "t": 771.65
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is this labor dispute drawing attention from healthcare leaders nationwide?",
+          "ja": "なぜこの労働争議が全国の医療関係者から注目を集めているのでしょうか？",
+          "t": 788.54
+        },
+        {
+          "speaker": "Alex",
+          "en": "This walkout represents one of the largest clinical labor actions centered on generative AI, automated discharge software, and electronic documentation tools in hospital wards.",
+          "ja": "病棟における生成AIや自動退院支援ソフト、電子記録ツールを直接の争点とした、過去最大規模の臨床労働運動だからです。",
+          "t": 794.37
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, 25,000 Kaiser nurses walked out to demand legal liability shields and opt-out rights for artificial intelligence, establishing a benchmark for digital health governance.",
+          "ja": "要するに、カイザーの看護師2万5000人がAIの免責保護と拒否権を求めてストライキを行い、デジタルヘルスのガバナンスに重要な基準を打ち立てました。",
+          "t": 805.64
+        }
+      ],
+      "lang": "en",
+      "t": 714.38
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "health",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "米医療大手Kaiser Permanenteの看護師約2万5000人が、医療現場での急速なAI導入に抗議して2日間のストライキを行いました。看護師側はAIの誤診による法的責任からの保護や、安全でないと判断した際にAIの使用を拒絶できる権利を求めています。医療現場でのAI活用における責任と安全基準を巡る重要な前例となります。",
+          "en": "",
+          "lang": "ja",
+          "t": 817.76
+        }
+      ],
+      "t": 817.76
+    },
+    {
+      "kind": "world",
+      "heading_en": "US Faces Backlash at UN Over Cuba Strikes",
+      "heading_ja": "米国のキューバ攻撃、国連安保理で各国が反発",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In world news, the United States faced intense diplomatic isolation during an emergency meeting of the United Nations Security Council in New York.",
+          "ja": "国際ニュースでは、ニューヨークで開かれた国連安全保障理事会の緊急会合において、米国が強い外交的孤立に直面しました。",
+          "t": 842.57
+        },
+        {
+          "speaker": "Mika",
+          "en": "What triggered this emergency session at the United Nations?",
+          "ja": "国連でこの緊急会合が開かれるきっかけは何だったのですか？",
+          "t": 851.79
+        },
+        {
+          "speaker": "Alex",
+          "en": "The council met after American military aircraft launched airstrikes against a naval shipyard in Havana, Cuba, dropping 32 bombs on suspected drone facilities.",
+          "ja": "米軍機がキューバのハバナにある海軍造船所を空爆し、ドローン関連とみられる施設に32発の爆弾を投下したことを受けて理事会が招集されました。",
+          "t": 856.35
+        },
+        {
+          "speaker": "Mika",
+          "en": "How did other world powers and American allies react during the debate?",
+          "ja": "議論の中で、他国の主要国や米国の同盟国はどのように反応しましたか？",
+          "t": 866.22
+        },
+        {
+          "speaker": "Alex",
+          "en": "All four other permanent Security Council members—Britain, France, Russia, and China—criticized the unilateral strikes or expressed grave reservations. Outgoing UN Secretary-General António Guterres stated that the military action violated international law under the United Nations Charter.",
+          "ja": "イギリス、フランス、ロシア、中国という他の常任理事国4カ国すべてが単独空爆を批判、あるいは深い懸念を示しました。グテーレス国連事務総長も、この軍事行動は国連憲章下の国際法に違反すると明言しました。",
+          "t": 871.37
+        },
+        {
+          "speaker": "Mika",
+          "en": "How did the United States ambassador defend the military operation?",
+          "ja": "米国国連大使は、この軍事作戦をどのように弁護したのですか？",
+          "t": 888.33
+        },
+        {
+          "speaker": "Alex",
+          "en": "Ambassador Mike Waltz argued President Donald Trump acted properly to protect the homeland from offensive attack drones, holding up a sign reminding diplomats that Cuba is only 90 miles from Florida.",
+          "ja": "Mike Waltz大使は、Trump大統領が攻撃ドローンから祖国を守るために適切に行動したと主張し、キューバがフロリダからわずか90マイルしか離れていないことを示すボードを掲げました。",
+          "t": 893.26
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, the United States stood diplomatically isolated at the UN after allies and rivals alike condemned the Havana strikes as a breach of international law.",
+          "ja": "要するに、同盟国と敵対国の双方がハバナ攻撃を国際法違反と非難したことで、米国は国連で外交的に孤立しました。",
+          "t": 905.28
+        }
+      ],
+      "lang": "en",
+      "t": 842.57
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "国連安保理の緊急会合で、アメリカによるキューバへの空爆に対し、イギリスやフランスを含む他の常任理事国4カ国すべてが批判や懸念を示しました。米国側は自国防衛のための措置だと主張しましたが、Guterres事務総長は国際法違反だと指摘し、同盟国の間でも孤立が際立つ形となりました。",
+          "en": "",
+          "lang": "ja",
+          "t": 915.42
+        }
+      ],
+      "t": 915.42
+    },
+    {
+      "kind": "world",
+      "heading_en": "Putin Apologizes to Finland for Missile Incursion",
+      "heading_ja": "プーチン大統領、フィンランド領空侵犯で異例の謝罪",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Russian President Vladimir Putin held a direct telephone conversation with Finnish President Alexander Stubb to address a serious border airspace violation.",
+          "ja": "ロシアのプーチン大統領はフィンランドのストゥブ大統領と直接電話会談を行い、深刻な国境領空侵犯に対処しました。",
+          "t": 936.75
+        },
+        {
+          "speaker": "Mika",
+          "en": "What happened along the Finnish border to prompt this high-level call?",
+          "ja": "首脳級の電話会談に至るきっかけとなった、フィンランド国境での出来事とは何ですか？",
+          "t": 946.46
+        },
+        {
+          "speaker": "Alex",
+          "en": "Last week, Finnish fighter jets shot down a Russian Kh-101 cruise missile that crossed into Finnish airspace over a central forested region.",
+          "ja": "先週、フィンランドの戦闘機が、同国中部の森林地帯上空で領空に侵入したロシアのKh-101巡航ミサイルを撃墜しました。",
+          "t": 951.55
+        },
+        {
+          "speaker": "Mika",
+          "en": "What did President Putin say about the errant missile during their discussion?",
+          "ja": "プーチン大統領は会談で、迷い込んだミサイルについて何と説明したのですか？",
+          "t": 960.41
+        },
+        {
+          "speaker": "Alex",
+          "en": "President Stubb reported that Putin issued a rare apology, explaining that the missile entered Finnish airspace due to an unintentional technical malfunction and promising that a thorough investigation is underway.",
+          "ja": "ストゥブ大統領によると、プーチン氏は技術的な誤作動による予期せぬ侵入だったと釈明して異例の謝罪を行い、徹底的な調査を実施中だと約束しました。",
+          "t": 965.93
+        },
+        {
+          "speaker": "Mika",
+          "en": "How is Finland responding to safeguard its 1,340-kilometer border with Russia?",
+          "ja": "フィンランドはロシアとの1340キロの国境を守るため、どう対応していますか？",
+          "t": 978.75
+        },
+        {
+          "speaker": "Alex",
+          "en": "Finland announced an 85-million-dollar deal to purchase advanced anti-drone radar systems from a Dutch manufacturer to reinforce its national airspace surveillance.",
+          "ja": "フィンランドは領空監視体制を強化するため、オランダのメーカーから8500万ドル規模の高度な対ドローンレーダーシステムを購入すると発表しました。",
+          "t": 984.28
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why is this exchange significant for the NATO alliance?",
+          "ja": "このやり取りはNATO同盟にとってなぜ重要なのですか？",
+          "t": 994.42
+        },
+        {
+          "speaker": "Alex",
+          "en": "It marks an unprecedented diplomatic admission of fault from Moscow toward a NATO member, while accelerating defense investments across the Nordic frontier.",
+          "ja": "モスクワがNATO加盟国に対して過失を認めた前例のない外交的動きであると同時に、北欧国境での防衛投資を加速させているからです。",
+          "t": 998.71
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, Putin offered an unprecedented apology to Finland for an errant cruise missile as Helsinki moves rapidly to upgrade its border radar defenses.",
+          "ja": "要するに、フィンランドが国境防空網の強化を急ぐ中、プーチン氏は巡航ミサイルの侵入について異例の謝罪を行いました。",
+          "t": 1008.42
+        }
+      ],
+      "lang": "en",
+      "t": 936.75
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "ロシアのPutin大統領は、ロシアの巡航ミサイルがフィンランド領空に侵入し撃墜された件について、フィンランドのAlexander Stubb大統領に電話で異例の謝罪を行いました。ロシア側は機器の故障と説明していますが、NATO加盟国であるフィンランドは約8500万ドルを投じて対ドローンレーダー網を導入することを決定しました。",
+          "en": "",
+          "lang": "ja",
+          "t": 1018.58
+        }
+      ],
+      "t": 1018.58
+    },
+    {
+      "kind": "world",
+      "heading_en": "Gaza Conflict Death Toll Passes 75,000",
+      "heading_ja": "ガザの死者数が7万5000人を突破",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In the Middle East, the recorded Palestinian death toll in the Gaza Strip has officially surpassed 75,000 people since the conflict began in 2023.",
+          "ja": "中東では、2023年に戦闘が始まって以来のガザ地区におけるパレスチナ人の記録された死者数が、公式に7万5000人を突破しました。",
+          "t": 1044.74
+        },
+        {
+          "speaker": "Mika",
+          "en": "Is violent conflict continuing despite the ceasefire framework announced last year?",
+          "ja": "昨年発表された停戦の枠組みにもかかわらず、武力衝突はまだ続いているのですか？",
+          "t": 1054.36
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. Health officials report that approximately 85 Palestinians have been killed since Israel's new prime minister, Gadi Eisenkot, took office on December 10.",
+          "ja": "はい。保健当局の報告によると、12月10日にイスラエルの新首相アイゼンコット氏が就任して以降も、約85人のパレスチナ人が死亡しています。",
+          "t": 1060.43
+        },
+        {
+          "speaker": "Mika",
+          "en": "Who were some of the recent casualties reported by local medical workers?",
+          "ja": "現地の医療関係者から報告された最近の犠牲者には、どのような方々がいますか？",
+          "t": 1070.72
+        },
+        {
+          "speaker": "Alex",
+          "en": "Recent victims include Anwar Abu Riala, a 43-year-old nurse shot near the military demarcation boundary, and Rawan al-Marnakh, a 10-year-old girl killed by gunfire in northern Gaza.",
+          "ja": "軍事境界線の近くで銃撃された43歳の看護師Anwar Abu Riala氏や、ガザ北部で銃撃により命を落とした10歳の少女Rawan al-Marnakhさんなどが含まれます。",
+          "t": 1076.24
+        },
+        {
+          "speaker": "Mika",
+          "en": "What official explanation did the Israeli military provide regarding these incidents?",
+          "ja": "イスラエル軍はこれらの一連の出来事について、どのような公式説明を行いましたか？",
+          "t": 1087.82
+        },
+        {
+          "speaker": "Alex",
+          "en": "Israeli military officials stated that soldiers fired at a suspect crossing the boundary line who engaged in suspicious activity, while noting they had no record of the young girl's death.",
+          "ja": "イスラエル軍は、境界線を越えて不審な行動を取っていた容疑者に向けて発砲したと説明する一方、幼い少女の死亡については記録がないとしています。",
+          "t": 1094.01
+        },
+        {
+          "speaker": "Mika",
+          "en": "What are conditions like right now for civilian families inside the enclave?",
+          "ja": "現在、ガザ地区の民間人家族はどのような生活状況に置かれているのでしょうか？",
+          "t": 1105.99
+        },
+        {
+          "speaker": "Alex",
+          "en": "Roughly 2.3 million residents remain confined to overcrowded refugee zones, facing severe shortages of shelter, food, and medical supplies.",
+          "ja": "約230万人の住民が過密な避難地域に押し込められたままであり、住居や食料、医療物資の深刻な不足に直面しています。",
+          "t": 1111.67
+        },
+        {
+          "speaker": "Alex",
+          "en": "So, in short, the Gaza death toll passed 75,000 as isolated strikes and border shootings continue to strain the fragile humanitarian situation.",
+          "ja": "要するに、散発的な空爆や境界線での発砲が脆弱な人道状況を悪化させ続ける中、ガザの死者数は7万5000人を超えました。",
+          "t": 1120.9
+        }
+      ],
+      "lang": "en",
+      "t": 1044.74
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "ガザ保健当局は、2023年の戦闘開始以来の死者数が7万5000人を突破したと発表しました。停戦合意後も散発的な攻撃が続いており、境界線付近での看護師や10歳の少女の犠牲が報告されています。過酷な状況が続く現地では、民間人の安全確保を求める国際社会の懸念が一段と強まっています。",
+          "en": "",
+          "lang": "ja",
+          "t": 1130.34
+        }
+      ],
+      "t": 1130.34
+    },
+    {
+      "kind": "ceo_watch",
+      "heading_en": "Tech Leaders on AI Chips and Future Robots",
+      "heading_ja": "CEO動向：AIチップとヒューマノイドロボット",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In executive leadership news, Elon Musk publicly addressed rumors regarding hardware pricing, stating that his aerospace firm pays the exact same market price as other customers for Nvidia artificial intelligence processors without special discounts.",
+          "ja": "経営陣の動向として、Elon Musk氏はハードウェア価格の噂に公に言及し、自身の航空宇宙企業がNVIDIAのAIプロセッサに対して特別割引なしで他顧客と全く同額の市場価格を支払っていると述べました。",
+          "t": 1152.71
+        },
+        {
+          "speaker": "Mika",
+          "en": "Meanwhile, XPeng founder and chief executive Xiaopeng He told reporters he expects humanoid robots to become more profitable than his company's electric vehicle business within three to four years.",
+          "ja": "一方、小鵬汽車（XPeng）創業者の何小鵬CEOは記者団に対し、ヒューマノイドロボット事業が3〜4年以内に自社の電気自動車事業よりも多くの利益をもたらすようになるとの見方を示しました。",
+          "t": 1168.17
+        },
+        {
+          "speaker": "Alex",
+          "en": "Additionally, Hewlett Packard Enterprise chief Antonio Neri dismissed AI bubble fears, arguing hardware demand will remain robust through 2030 as long as capital investment continues.",
+          "ja": "さらに、Hewlett Packard Enterpriseのアントニオ・ネリCEOはAIバブル懸念を一蹴し、投資が続く限りハードウェア需要は2030年まで堅調に推移すると主張しました。",
+          "t": 1180.66
+        }
+      ],
+      "lang": "en",
+      "t": 1152.71
+    },
+    {
+      "kind": "phrase",
+      "heading_en": "Phrase of the Day: Opt Out",
+      "heading_ja": "今日のフレーズ：opt out（選択して除外する・拒否する）",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "en": "Today's phrase is opt out. It means to choose not to participate in something or not to use a service.",
+          "ja": "今日のフレーズは「opt out」です。何かに参加しないこと、あるいはサービスを利用しないことを選択するという意味です。",
+          "t": 1192.81
+        },
+        {
+          "speaker": "Alex",
+          "en": "In our health story, striking nurses asked for the legal right to opt out of automated AI systems when they feel patient care is at risk.",
+          "ja": "本日のヘルスケアのニュースでは、ストライキを行った看護師たちが、患者のケアにリスクがあると判断した際に自動AIシステムの使用を「opt out」（拒否）する法的権利を求めました。",
+          "t": 1198.66
+        },
+        {
+          "speaker": "Mika",
+          "en": "Here is another example: You can easily opt out of marketing emails by clicking the link at the bottom.",
+          "ja": "もう一つの例はこちらです。「メールの最下部にあるリンクをクリックすれば、マーケティングメールの配信を簡単に「opt out」（停止）できます。」",
+          "t": 1206.12
+        }
+      ],
+      "lang": "en",
+      "t": 1192.81
+    },
+    {
+      "kind": "outro",
+      "heading_en": "Closing Thoughts",
+      "heading_ja": "エンディング",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "From stolen frontier AI code and hospital strikes to shifting chip supply chains and tense diplomatic summits, managing modern technology requires careful oversight across every sector.",
+          "ja": "先端AIコードの盗難や病院のストライキから、チップ供給網の変動や緊迫した外交サミットに至るまで、現代のテクノロジー管理にはあらゆる分野で綿密な監視が必要です。",
+          "t": 1212.02
+        },
+        {
+          "speaker": "Mika",
+          "en": "We hope today's stories help you navigate these rapid developments with confidence.",
+          "ja": "今日のニュースが、こうした急速な変化を自信を持って見極める助けになれば幸いです。",
+          "t": 1221.69
+        },
+        {
+          "speaker": "Alex",
+          "en": "Thank you for listening to Commute News. Join us again tomorrow morning for your daily briefing.",
+          "ja": "Commute Newsをお聴きいただきありがとうございました。明日の朝のデイリーブリーフィングでまたお会いしましょう。",
+          "t": 1226.67
+        },
+        {
+          "speaker": "Mika",
+          "en": "Have a safe commute and a wonderful day ahead!",
+          "ja": "安全な通勤と、素晴らしい一日をお過ごしください！",
+          "t": 1232.24
+        }
+      ],
+      "lang": "en",
+      "t": 1212.02
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "outro",
+      "heading_en": "Japanese",
+      "heading_ja": "日本語",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "以上、Commute Newsでした。いってらっしゃい。",
+          "en": "",
+          "lang": "ja",
+          "t": 1235.52
+        }
+      ],
+      "t": 1235.52
+    }
+  ],
+  "stories": [
+    {
+      "title_en": "Google Discloses Cyber Breach as Hacker Steals Gemini AI Model Source Code",
+      "title_ja": "Google、Geminiのモデルコード盗難被害を公表",
+      "summary_ja": "Googleは、隔離されたテスト環境への不正アクセスにより、Gemini 4 HydrogenおよびGemini 4 Carbonのコードが流出したと発表しました。侵入は12月24日と25日に発生し、従業員の資格情報が悪用されました。ユーザーデータやモデル自体の改ざんは確認されていません。",
+      "why_ja": "大手AI企業の中核モデルコードが盗難に遭った初の公表事例であり、最先端AI開発におけるサプライチェーンやクラウド環境の安全対策に警鐘を鳴らしています。",
+      "section": "tech",
+      "topic_key": "google-gemini-code-theft-breach",
+      "companies": [
+        "Google",
+        "Alphabet"
+      ],
+      "sources": [
+        {
+          "publisher": "Google Blog",
+          "title": "Unauthorized exfiltration from a testing environment",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        },
+        {
+          "publisher": "Bloomberg.com",
+          "title": "Google System Breached by Hacker Who Stole Gemini AI Code",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Google says hacker stole code of two Gemini AI models in data breach",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5"
+        },
+        {
+          "publisher": "The New York Times",
+          "title": "Google Says Attacker Stole Code From Two of Its A.I. Models",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN0FQN185WHVGeW5lbXBTVEhnalhPelE1MFJnQ280YzR5NGp1MGZYei1Ea2dHM3JOcTdPXzg1Ml9TTnliYlBHb2pYNFVxWGxNNnQ5SWJ3TjU2VWJNMlZNTUhwWVVrSEpjdjVob1ZtMGJUZDUyeFBOYXJNYTNMd1UzcFhPeDZCZmhyelhkZDB1Q2U?oc=5"
+        },
+        {
+          "publisher": "CNBC",
+          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcHJVN3RXek1YMVRxemduUG11djU0QlNQRUE4dzRnalI4VlJJT0ljSV81REhTT0V4SkdEd3dSQzVKZVRoSzU0Vm9JbU04bUJWYUY2YW5mWThfS2hDUGRKbFd4UnplN1NaalRGWnM4cWxmdFpXMEJoOWdySGpkdG1RdzNTTTFLNjU0Z0RxclR2NncwMU9sRldSUjJWNGVFeUVLcUhFMlhQY9IBrAFBVV95cUxONUk0dUQwYkxmcXhMTlAyU0hjX1Mwd09ZMUV2VkE5a1cyWGZjZlNLSEpYb2ZMVWtPUWlDOTJLelJjUTFmWEVkUDNkT0VDbk0ydHJpajNOclZhM1RrU0lWOThYaUx3OGpRaFBQRm00UFdvcU9uR1FYcUxZcXRtSHNVRW9pQTlVNHBtcWZ0VzVyeENMZElITjdrdXNTckNXTWZCSTB0QVYzU2NubDl0?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "China's Moore Threads Unveils High-End S180 GPU and 256-Chip AI System",
+      "title_ja": "中国Moore Threads、ハイエンドGPU「S180」と256基連携システムを発表",
+      "summary_ja": "中国のMoore Threadsは、民生用として最大級の96GBメモリを搭載した新型GPU「S180」を発表しました。NVIDIAのRTX 5080に匹敵する性能を謳い、256個のチップを接続したAI計算システム「C256」も同時に公開しました。独立した検証スコアはまだ公開されていません。",
+      "why_ja": "米国の半導体輸出規制が厳格化する中、中国企業がマルチダイ技術や大容量メモリを駆使してAI計算基盤の国産化を急ピッチで進めている実態を示しています。",
+      "section": "tech",
+      "topic_key": "moore-threads-s180-gpu-launch",
+      "companies": [
+        "Moore Threads",
+        "NVIDIA",
+        "Intel"
+      ],
+      "sources": [
+        {
+          "publisher": "Tom's Hardware",
+          "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI",
+          "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai"
+        },
+        {
+          "publisher": "South China Morning Post",
+          "title": "Moore Threads targets US-China computing gap with new 256-chip AI system",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQamNnTmhraFJsbUFLWFR2bENRZDBYRTYtRHZBSEk1X1psSWF0WWdyV3lUNUZpM3RNb00zemZfQUNwaC0wMzVVSUVzNDdIV3dJTGtaSFhScjlYZlcxbXpIbnNmZDRvUmJkOWN2QVZIQXVIZkdXUm02MmttNDNtMWNCcktwRWFrWWNPeXpDUFd0TTBEQVQwQUhNMlJqTXcyUkQ0X2hDRVctUzIxTC04NnVMQkpmSXlOOFpLYkHSAboBQVVfeXFMTzZiMFFOMlVzQzBpaHRiYjI1cndQQzZoZG9mMnhTWlAtempkc092d0xkdlFZekRSdmVfMFRGUHBtRnNoemxmd1dKeDZSS0dRbmVoRlQzdXlWSW9ONW1aZGstanJETVNackl3ci1xRGhpcU1INGtsbTR1eFVGSmFpUDVVTTdSaHNXQmlRaTlremVYOXhKaGx3Zk9yMV9waUd6Tld1MUFJOTlENFBhVHBJS01EM2JCVnV6NUpR?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "TSMC Weighs 10% Price Hike as AI Demand Pushes Fabs to 97% Capacity",
+      "title_ja": "TSMC、稼働率97％で最大10％の値上げを検討",
+      "summary_ja": "台湾TSMCが、世界的なAI需要の急拡大に伴いファウンドリ稼働率が97％に達したことを受けて、最先端プロセスの製造価格を最大10％引き上げる計画が報じられました。2ナノや3ナノなどの先端ノードが対象となります。TSMCは価格設定は戦略的価値に基づくとして詳細を明かしていません。",
+      "why_ja": "ファウンドリ市場で74％の圧倒的シェアを誇るTSMCの価格決定力と、世界的なAIハードウェア供給網におけるボトルネックを浮き彫りにしています。",
+      "section": "tech",
+      "topic_key": "tsmc-price-hikes-capacity-strain",
+      "companies": [
+        "TSMC",
+        "Apple",
+        "NVIDIA",
+        "AMD"
+      ],
+      "sources": [
+        {
+          "publisher": "TradingView",
+          "title": "TSMC Stock: Reported 10% Price Hike Comes With Factories 97% Full",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOemFEZVk3N1hMeE5sQ0w2MF9ocDdfR0NZY2lPLUR6dWZJX0RIOGJsQ1ZuaE1KNC14Wkk2enZIN0I3SERVZ2F3WFU5QlJKY1VneVc4YnRXVzNnbExtaE83X1ZfQUFkZm1VVnJtMk44UllFam83S1NRZ1ExelJrUmlUN3R6M2tZVjVDWWFDQS1XcW9xWWt6TGswbElucUZRTTRadHQyS0pqT1BSVFkxanNxOUFoalBCd0Yzb3R0by1Faw?oc=5"
+        },
+        {
+          "publisher": "The Globe and Mail",
+          "title": "Cathie Wood’s ARK Boosted Its TSMC Stake 29% in Two Weeks. Now TSMC Reportedly Plans to Raise Chip Prices Up to 10%, and the Stock Has Jumped 15% This Year",
+          "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPRVl2MVlOcGJjM0F3SGk2Und3VXFIMlBJcjkyXzM2Y0VfWlpnU3JoUTBISUxyaEd1bktWbFdpMTFuNDd6WHVtVEN3T0F5Qmo4LS0zTDhieUhRQWlNR2YtR0g1b0REOTU2LThMcXQ3LWxLT2FYMVc5UXp0YXJ1SU1uN2txM2d3OHcxUkJ4NHdTZFR3TjU3SzNjcDgxY1BOT0xXbzhkM1FvQlhrYVQyeE1HemRwTTRTUExjYnR6SmxLRFZpdU80TXAxcjkzaTVoNllYTjdSRXNtT0h3a2xtN2RHYldCTjJqWEM0c2lUODg0OHhta0M0TGw4M2FlaHpZb0tnMUU4eGtBNDhPb1pSN2ExZEdEdW03dGQ2VTB4a2VGQlotY2o5X1hLQzRiZ1g2YVNqOTVKWjFmM0ZfY1d1bjZKal85Z3E4VEJzR0diUURoLXlEQnpT?oc=5"
+        },
+        {
+          "publisher": "Fortune",
+          "title": "Record TSMC spending estimate signals the $1.4 trillion AI capex bonanza will continue in 2027",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EdTl5Ujk4V2xfc19tRUxFQ044T1hUaXFrWVJGTnowRmhmY0dzTVdXLXJQYkZpNWZ5Rk1uZWlIeE5WVGJyMHdhM3JiVXJVS01MRGliU0xKM1UzZlJWbHY2c0hkaU9qY0xKeUZj?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Tech Leaders Musk, Zuckerberg, and Altman Slated to Testify on AI Safety",
+      "title_ja": "Musk氏やAltman氏ら米テック首脳、AI安全性巡り議会証言へ",
+      "summary_ja": "米下院委員会は、Elon Musk氏、Mark Zuckerberg氏、Sam Altman氏ら大手テックCEO 5名が2027年2月9日にAIの安全性に関する公聴会で揃って証言することに合意したと発表しました。新議会はモデル監査やデータセンターの環境負荷などを法制化する方針です。",
+      "why_ja": "米連邦議会がこれまでの自主的規制から法的拘束力を持つルール策定へと舵を切る姿勢を明確にしており、各国のAI政策にも大きな影響を与える可能性があります。",
+      "section": "tech",
+      "topic_key": "congress-ai-safety-hearing-tech-ceos",
+      "companies": [
+        "Meta",
+        "OpenAI",
+        "Google",
+        "Anthropic",
+        "SpaceX"
+      ],
+      "sources": [
+        {
+          "publisher": "The Verge",
+          "title": "A guide to Congress’ big plans for Big Tech",
+          "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
+        },
+        {
+          "publisher": "Engadget",
+          "title": "Elon Musk, Mark Zuckerberg And Sam Altman Will Testify In Congress About AI Safety",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd2gybHRsOUdmYUZLVWxKOEJ5ZFRXd3JEWlVXWW5WeXVsWVJBWWlVNGo0aVNKS0dwRUsyRHdNRWo1QnMwcDNNcldHcTFvR055MTRDWFpNSWZOOTd5Rm43OUdzZnBjMF9GZ1JrM2FxYW9OZk9sRW91Sm8wVkxGLUpUNWVob2R2N2c2NXJhZGNab3ZZWDRkZTFQTkR0ZXFHR1FUaEpYTzZ1TGg1UGZURWR5Z1VLakdjZw?oc=5"
+        },
+        {
+          "publisher": "New York Post",
+          "title": "Elon Musk, Mark Zuckerberg among AI moguls set to appear before Congress",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVzFVSlhjSW5CaWtWaER3OVZiUnlIN1JQRVVBMUpBeEtXa0twa0gzTFRKMkhUQTh1bFpjbjhkTEdYdnpLVXFnMkdaanhISV81MS1tRGNLSTJETzYteXNPakJvSWxpcjBScVJpZDd1a3JoM2NHSHdQMHNXc1NvYkhGMHU3RElUR3lYQWF0QTg5RWNmYXo0OWlMX3h6ZVdkd1BhaXZrVDltTE9FTnlBVFhr?oc=5"
+        },
+        {
+          "publisher": "The New York Times",
+          "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRF9JZHV3Y3lSTk00dlU0ZllXUDRYT2czSnRjaVhKeHJacHFMVFlpLU4tUVdxVUxJV1dQdmIyTFBaYWVYM1RNMmlQOGtUcHlJOTNGZ01TMWZXdEJxYzZwMUdha0VRUEZDZkVYX204endNZHBzRnJ6YVoydnVYLW1wbVF0UkJaVVlLSXpPaGFVV3lFeFUtR3Nj?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "China Weighs Ban on Bitcoin Mining Hardware Manufacturing",
+      "title_ja": "中国、ビットコイン採掘機の製造・販売・保管の全面禁止を検討",
+      "summary_ja": "中国国家発展改革委員会（NDRC）は、暗号資産マイニング機器の製造、販売、保管をマイニング行為と見なして禁止する規制草案を公表しました。BitmainやCanaanなど世界シェアの大半を握る中国企業が対象となります。未稼働機器の倉庫保管も処罰対象に含まれます。",
+      "why_ja": "世界の暗号資産向け特定用途向け半導体（ASIC）サプライチェーンの海外全面移転を加速させ、東南アジアや北米への生産拠点シフトを決定づける動きとなります。",
+      "section": "tech",
+      "topic_key": "china-bitcoin-mining-hardware-ban",
+      "companies": [
+        "Bitmain",
+        "Canaan",
+        "MicroBT",
+        "Bitdeer"
+      ],
+      "sources": [
+        {
+          "publisher": "Tom's Hardware",
+          "title": "China plans to ban Bitcoin mining hardware production, sales, and storage",
+          "url": "https://www.tomshardware.com/tech-industry/cryptomining/china-plans-to-ban-bitcoin-mining-hardware-production-sales-and-storage-worlds-three-largest-bitcoin-miner-suppliers-may-have-to-shift-more-output-overseas"
+        }
+      ]
+    },
+    {
+      "title_en": "25,000 Kaiser Permanente Nurses Launch Strike Over Clinical AI Protections",
+      "title_ja": "カイザーの看護師2万5000人、医療AI規制と責任保護を求めストライキ",
+      "summary_ja": "カリフォルニア州のKaiser Permanenteで、看護師約2万5000人が病院のAI導入政策に反対する2日間のストライキを実施しました。労働組合は、AIによる医療過誤発生時の免責保護や、安全でないと判断した際にAI利用を拒否する権利、患者データの保護を要求しています。",
+      "why_ja": "生成AIが臨床現場に普及する中で、医療従事者の専門的裁量権と法的責任の明確化を求めて起きた先駆的な労働争議であり、各国の医療DX政策にも重要な教訓を与えます。",
+      "section": "health",
+      "topic_key": "kaiser-permanente-nurses-ai-strike",
+      "companies": [
+        "Kaiser Permanente",
+        "California Nurses Association"
+      ],
+      "sources": [
+        {
+          "publisher": "Fierce Healthcare",
+          "title": "25,000-nurse Kaiser Permanente union launches 2-day strike over AI",
+          "url": "https://www.fiercehealthcare.com/providers/25000-nurse-kaiser-permanente-union-launches-2-day-strike-over-ai"
+        }
+      ]
+    },
+    {
+      "title_en": "US Faces Global Backlash and UN Isolation Following Strikes on Cuba",
+      "title_ja": "米国によるキューバ軍事攻撃、国連安保理で各国から非難浴び孤立",
+      "summary_ja": "米軍がハバナの造船所などを空爆したことを受け、国連安全保障理事会が緊急会合を開きました。英国、フランス、ロシア、中国の常任理事国4カ国が批判や懸念を表明し、グテーレス国連事務総長は国際法違反だと非難しました。米国側は自国防衛のための正当な攻撃だったと主張しています。",
+      "why_ja": "米国の単独軍事行動に対して同盟国である英国やカナダなども足並みを揃えず懸念を示しており、国際外交秩序における米国の孤立と緊張が深まっています。",
+      "section": "world",
+      "topic_key": "us-military-strikes-cuba",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "US isolated as UN security council members condemn attack on Cuba",
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "UN Security Council members spar over US strike on Cuba, international law",
+          "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
+          "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
+          "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
+          "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss"
+        },
+        {
+          "publisher": "NPR",
+          "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+        }
+      ]
+    },
+    {
+      "title_en": "Putin Issues Rare Apology to Finland After Cruise Missile Enters Airspace",
+      "title_ja": "プーチン大統領、巡航ミサイルの領空侵犯でフィンランドに異例の謝罪",
+      "summary_ja": "ロシアのプーチン大統領はフィンランドのストゥブ大統領と電話会談を行い、先週ロシアの巡航ミサイルがフィンランド領空に侵入した事案について技術的トラブルだったと釈明し、異例の謝罪を行いました。フィンランドはこれを受け、8500万ドル規模の対ドローンレーダー購入を決定しました。",
+      "why_ja": "NATO加盟国に対するロシア首脳からの謝罪は極めて異例であり、北欧国境での緊張激化を防ぐ狙いがあるとみられる一方、NATO東部地域の防空強化が加速しています。",
+      "section": "world",
+      "topic_key": "finland-russia-missile-incursion-apology",
+      "companies": [
+        "Robin Radar"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News",
+          "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+          "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Finland boosts air defences after shooting down Russian missile",
+          "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+          "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
+        }
+      ]
+    },
+    {
+      "title_en": "Gaza Death Toll Surpasses 75,000 as Airstrikes and Clashes Continue",
+      "title_ja": "ガザの死者数が7万5000人を突破、散発的戦闘が続く",
+      "summary_ja": "ガザ保健当局は、2023年からの戦闘によるパレスチナ人の死者数が7万5000人を突破したと発表しました。停戦合意下でも小規模な軍事衝突が続いており、境界線付近で看護師や10歳の少女が犠牲になりました。イスラエル軍は不審人物への対応だったと説明しています。",
+      "why_ja": "停戦合意後も続く人道的被害の深刻さを浮き彫りにしており、イスラエルの新政権や国際社会に対して恒久的な停戦遵守を求める圧力が一段と高まっています。",
+      "section": "world",
+      "topic_key": "gaza-death-toll-milestone-75k",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+          "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss"
+        },
+        {
+          "publisher": "NPR",
+          "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza"
+        },
+        {
+          "publisher": "The Washington Post",
+          "title": "Gaza death toll passes 75,000, Health Ministry says",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdC1kdU5qcXFYMlluQWV1a29NTXhiaGZaTmRuZ214bDRnRENUQnhuTWdrUnFTX2dCcEhFTGplcVJiRXFpeXpVVnF0ckRyanFHaUUtc0hhV043cWZKRGh2Y3Z3MUhwSlluVGVETm1jdC14SGVaZW1TY1dqVjlQMHNMRzQteTYxc2hNNnRaM1VOd0xFck93b092c1k4N3N2OVk?oc=5"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "disclose",
+      "meaning_ja": "公表する、開示する",
+      "note_ja": "秘密や公式な事実を一般に明らかにする際に広く使われます。",
+      "example_en": "Google disclosed a significant cyber security breach."
+    },
+    {
+      "term": "tampering",
+      "meaning_ja": "改ざん、不法な変更",
+      "note_ja": "データや機器を勝手にいじったり変更したりすることを指すセキュリティ用語です。",
+      "example_en": "There are also no signs of model tampering."
+    },
+    {
+      "term": "credential",
+      "meaning_ja": "ログイン情報、認証資格",
+      "note_ja": "IDやパスワードなど、システムにアクセスするための資格情報を表します。",
+      "example_en": "Google explained that the attacker used a stolen employee login to enter a separate cloud testing environment."
+    },
+    {
+      "term": "theoretical",
+      "meaning_ja": "理論上の、理論的な",
+      "note_ja": "実際の測定結果や実績ではなく、計算上導き出された数値を指す際に用います。",
+      "example_en": "However, hardware experts note these figures are theoretical."
+    },
+    {
+      "term": "pricing power",
+      "meaning_ja": "価格決定力",
+      "note_ja": "市場での優位性を背景に、企業が自らの都合で価格を引き上げられる能力です。",
+      "example_en": "With a 74 percent share in global chip foundry work, TSMC has immense pricing power over customers like Apple and Nvidia."
+    },
+    {
+      "term": "guardrails",
+      "meaning_ja": "安全基準、防止策、ガードレール",
+      "note_ja": "暴走やリスクを防ぐための法的・技術的な歯止めや枠組みを比喩的に表現します。",
+      "example_en": "The newly elected Congress wants strong guardrails rather than voluntary promises from tech firms."
+    },
+    {
+      "term": "consultation",
+      "meaning_ja": "意見公募、協議",
+      "note_ja": "法案や規制を正式決定する前に一般や関係者から意見を募る手続きを指します。",
+      "example_en": "It is currently a public consultation draft, but it signals Beijing's desire to erase the industry entirely."
+    },
+    {
+      "term": "deterioration",
+      "meaning_ja": "悪化、容体急変",
+      "note_ja": "医療分野では患者の病状や容体が急速に悪化することを指す頻出単語です。",
+      "example_en": "Kaiser called the holiday strike irresponsible and stated that AI tools help nurses by predicting patient deterioration early."
+    },
+    {
+      "term": "precedent",
+      "meaning_ja": "先例、前例",
+      "note_ja": "将来の決定や同様の事案の基準となる出来事を意味します。",
+      "example_en": "So, in short, 25,000 nurses struck over AI liability and human clinical oversight, setting a precedent for healthcare worldwide."
+    },
+    {
+      "term": "malfunction",
+      "meaning_ja": "故障、誤作動",
+      "note_ja": "機械やシステムが正常に動作しなくなる状態を指します。",
+      "example_en": "President Stubb told reporters that Putin issued a rare apology and described the incident as a technical malfunction."
+    },
+    {
+      "term": "boundary",
+      "meaning_ja": "境界線、境界",
+      "note_ja": "国境や軍事管理区域などの仕切り線を表す基本的な語彙です。",
+      "example_en": "Recent victims include a 43-year-old nurse near the military boundary and a 10-year-old girl in northern Gaza."
+    }
+  ],
+  "phrase_of_the_day": {
+    "phrase": "opt out",
+    "meaning_ja": "選択して除外する、参加しないことを選ぶ、拒否する",
+    "example_en": "You can easily opt out of marketing emails by clicking the link at the bottom.",
+    "example_ja": "下部にあるリンクをクリックすれば、マーケティングメールの配信を簡単に停止できます。"
+  }
+}
