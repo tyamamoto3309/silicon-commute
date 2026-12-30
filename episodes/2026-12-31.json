@@ -1,0 +1,1293 @@
+{
+  "date": "2026-12-31",
+  "published": "2026-12-31T07:02:37+09:00",
+  "title_en": "Chip Giants Expand, US Restricts Teen Feeds, and Record Heat Strikes",
+  "title_ja": "半導体大手の巨額投資、米国の若者SNS利用制限、記録的エルニーニョの衝撃",
+  "summary_ja": "SK Hynixによる70億ドルのASML製造装置購入やOracleの巨額AI融資など、先端半導体を巡る競争が激化しています。また、米Snapが10代の利用時間を制限する大型和解に応じ、医療ITでは米国の高齢者施設で電子カルテ障害が発生しました。世界情勢では南シナ海での中国による滑走路建設や米FRBの利上げ観測、世界平均気温が一時2度を超えるエルニーニョの影響が注目されています。",
+  "duration": 1030.9,
+  "audio": {
+    "file": "2026-12-31.mp3",
+    "bytes": 8247899,
+    "release_tag": "ep-2026-12-31"
+  },
+  "word_count": 1912,
+  "ja_chars": 1466,
+  "hosts": [
+    "Alex",
+    "Mika"
+  ],
+  "models": {
+    "select": "gemini-3.8-flash",
+    "write": "gemini-3.8-flash",
+    "revise": "gemini-3.8-flash",
+    "tts": "gemini-3.8-flash-tts"
+  },
+  "segments": [
+    {
+      "kind": "intro",
+      "heading_en": "Welcome to Commute News",
+      "heading_ja": "オープニング",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Good morning, it is Thursday, December 31. This is Commute News.",
+          "ja": "おはようございます。12月31日木曜日、Commute Newsです。",
+          "t": 0.0
+        },
+        {
+          "speaker": "Mika",
+          "en": "Good morning, everyone. Today, we look at big moves in artificial intelligence memory chips.",
+          "ja": "みなさん、おはようございます。本日はまず、AI向けメモリーチップを巡る大きな動きを取り上げます。",
+          "t": 4.82
+        },
+        {
+          "speaker": "Alex",
+          "en": "We will also cover a major settlement limiting screen time for teenagers on social media.",
+          "ja": "また、SNSにおける若者の利用時間を制限する大型和解についても解説します。",
+          "t": 11.15
+        },
+        {
+          "speaker": "Mika",
+          "en": "In digital health, we examine how software outages hit senior nursing homes in the United States.",
+          "ja": "デジタルヘルスでは、ソフトウェア障害が米国の高齢者施設に与えた影響を検証します。",
+          "t": 17.32
+        },
+        {
+          "speaker": "Alex",
+          "en": "And in world news, a new military runway in the South China Sea raises regional tensions.",
+          "ja": "そして国際ニュースでは、南シナ海に建設された新たな軍用滑走路が地域の緊張を高めています。",
+          "t": 23.92
+        },
+        {
+          "speaker": "Mika",
+          "en": "Let us get right into the headlines for your morning commute.",
+          "ja": "それでは、今朝の通勤ニュースを早速始めましょう。",
+          "t": 30.09
+        }
+      ],
+      "lang": "en",
+      "t": 0.0
+    },
+    {
+      "kind": "story",
+      "heading_en": "SK Hynix Signs 7 Billion Dollar Deal with ASML",
+      "heading_ja": "SK Hynix、ASMLと70億ドルの半導体製造装置契約を締結",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "South Korean chipmaker SK Hynix has signed a very big deal with Dutch company ASML. The contract is worth about seven billion dollars.",
+          "ja": "韓国の半導体メーカーSK Hynixが、オランダのASMLと極めて大型の契約を結びました。契約額は約70億ドルにのぼります。",
+          "t": 34.75
+        },
+        {
+          "speaker": "Mika",
+          "en": "That is a huge number. What kind of tools is SK Hynix buying?",
+          "ja": "途方もない金額ですね。SK Hynixはどのような製造装置を購入するのですか？",
+          "t": 43.35
+        },
+        {
+          "speaker": "Alex",
+          "en": "It is buying deep ultraviolet, or DUV, lithography machines. Lithography machines use light to print tiny circuits onto silicon wafers.",
+          "ja": "同社が購入するのは深紫外線、いわゆるDUV露光装置です。露光装置は光を使ってシリコンウエハー上に微細な回路を焼き付けます。",
+          "t": 48.01
+        },
+        {
+          "speaker": "Alex",
+          "en": "Deliveries will run through December 2028. This new equipment could support about 200,000 extra wafers each month.",
+          "ja": "納入は2028年12月まで順次行われます。この新装置により、毎月約20万枚のウエハー増産が可能になると見込まれています。",
+          "t": 56.67
+        },
+        {
+          "speaker": "Mika",
+          "en": "Does this follow any earlier purchases from ASML?",
+          "ja": "これは以前のASMLからの購入に続くものなのでしょうか？",
+          "t": 64.19
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. It follows an eight billion dollar purchase of extreme ultraviolet tools signed in March, bringing total orders to fifteen billion dollars.",
+          "ja": "はい。3月に契約した80億ドルの極端紫外線（EUV）露光装置の購入に続くもので、累計発注額は約150億ドルに達します。",
+          "t": 68.19
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why does SK Hynix need so much new capacity right now?",
+          "ja": "SK Hynixはなぜ今、これほど大規模な生産能力の増強を必要としているのでしょうか？",
+          "t": 77.34
+        },
+        {
+          "speaker": "Alex",
+          "en": "The demand for artificial intelligence hardware is exploding. SK Hynix makes high-bandwidth memory, known as HBM.",
+          "ja": "人工知能向けハードウェアの需要が爆発的に高まっているからです。SK HynixはHBMと呼ばれる広帯域メモリーを製造しています。",
+          "t": 81.62
+        },
+        {
+          "speaker": "Alex",
+          "en": "HBM is a special, very fast memory chip used directly with AI processors. SK Hynix is a top supplier to NVIDIA.",
+          "ja": "HBMはAIプロセッサーと直接組み合わせて使われる特殊な超高速メモリーチップです。SK HynixはNVIDIAへの主要供給元となっています。",
+          "t": 89.09
+        },
+        {
+          "speaker": "Mika",
+          "en": "How will these tools help their manufacturing plants in South Korea?",
+          "ja": "これらの装置は韓国国内の製造工場にどのように役立ちますか？",
+          "t": 96.45
+        },
+        {
+          "speaker": "Alex",
+          "en": "They will supply new factories, including their second fab in Yongin, keeping production moving smoothly.",
+          "ja": "龍仁（ヨンイン）の第2工場を含む新工場に導入され、生産を円滑に進めるために役立ちます。",
+          "t": 101.48
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, this deal secures the equipment SK Hynix needs to stay ahead of Samsung and Micron?",
+          "ja": "要するに、SK HynixがSamsungやMicronに対する優位を維持するために必要な装置を確保したということですね？",
+          "t": 108.52
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly. It strengthens their supply chain for next-generation AI memory over the next few years.",
+          "ja": "その通りです。今後数年間にわたる次世代AIメモリーの供給網を強固なものにしました。",
+          "t": 115.12
+        }
+      ],
+      "lang": "en",
+      "t": 34.75
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "日本語でおさらいします。韓国のSK Hynixが、オランダの半導体露光装置大手ASMLと約70億ドルの大型売買契約を結びました。DUV露光装置を2028年末にかけて導入し、月産約20万枚の増産を図ります。AI需要で不可欠な広帯域メモリーHBMの生産体制を固め、SamsungやMicronに対するリードを守る狙いです。",
+          "en": "",
+          "lang": "ja",
+          "t": 121.72
+        }
+      ],
+      "t": 121.72
+    },
+    {
+      "kind": "story",
+      "heading_en": "Oracle Secures Nearly 16 Billion Dollar Loan from Broadcom",
+      "heading_ja": "Oracle、OpenAIチップ調達に向けBroadcomから約160億ドルの融資枠を確保",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our second tech story is another very large deal in artificial intelligence hardware. Broadcom has agreed to lend Oracle up to 15.7 billion dollars.",
+          "ja": "2つ目のテックニュースも、AIハードウェアを巡る非常に大規模な契約です。BroadcomがOracleに対し、最大157億ドルの融資枠を提供することに合意しました。",
+          "t": 146.76
+        },
+        {
+          "speaker": "Mika",
+          "en": "Wait, a chip company is lending money to a cloud company? Why would Broadcom do that?",
+          "ja": "半導体企業がクラウド企業にお金を貸すのですか？なぜBroadcomはそんなことをするのでしょう？",
+          "t": 155.58
+        },
+        {
+          "speaker": "Alex",
+          "en": "This is called vendor financing. Oracle will use the borrowed money to buy custom AI chips made by Broadcom.",
+          "ja": "これはベンダーファイナンスと呼ばれる仕組みです。Oracleはその借入金を使って、Broadcomが製造する特注AIチップを購入します。",
+          "t": 161.19
+        },
+        {
+          "speaker": "Alex",
+          "en": "These chips are custom-designed for OpenAI, under the project code name Jalapeño. Oracle will buy the chips and lease them back to OpenAI.",
+          "ja": "この半導体は「Jalapeño」という開発コード名でOpenAI向けに特別設計されたものです。Oracleがチップを購入し、OpenAIにリースします。",
+          "t": 167.97
+        },
+        {
+          "speaker": "Mika",
+          "en": "How will Oracle pay back this 15.7 billion dollar credit line?",
+          "ja": "Oracleはこの157億ドルの融資枠をどのように返済するのですか？",
+          "t": 176.28
+        },
+        {
+          "speaker": "Alex",
+          "en": "The loan has a fixed annual interest rate of 5.5 percent. Oracle can borrow funds through March 2029 and repay over five years.",
+          "ja": "融資の固定金利は年5.5％です。Oracleは2029年3月まで借り入れが可能で、5年間かけて返済します。",
+          "t": 180.72
+        },
+        {
+          "speaker": "Mika",
+          "en": "Has Oracle already spent any of that credit facility?",
+          "ja": "Oracleはすでにその融資枠から資金を引き出しているのですか？",
+          "t": 188.47
+        },
+        {
+          "speaker": "Alex",
+          "en": "No. Regulatory filings show Oracle had drawn zero dollars by late November, and borrowing remains completely at their option.",
+          "ja": "いいえ。提出書類によると、11月下旬時点でOracleの引き出し額はゼロであり、利用するかどうかは完全に同社の任意です。",
+          "t": 192.45
+        },
+        {
+          "speaker": "Alex",
+          "en": "Oracle Chief Financial Officer Hilary Maxson confirmed they have funding options in place to expand AI infrastructure through fiscal 2030.",
+          "ja": "OracleのHilary Maxson最高財務責任者は、2030年度までのAIインフラ拡張に向けた資金手当てが整っていることを確認しました。",
+          "t": 200.09
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Broadcom is funding Oracle so Oracle can build massive AI infrastructure for OpenAI?",
+          "ja": "要するに、Broadcomが資金を提供することで、OracleがOpenAI向けの大規模AI基盤を構築できるようにするのですね？",
+          "t": 208.41
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. It shows how tech giants are working together to build alternatives to NVIDIA chips.",
+          "ja": "その通りです。テック大手が協力してNVIDIA製チップへの依存を減らそうとする動きを示しています。",
+          "t": 214.68
+        }
+      ],
+      "lang": "en",
+      "t": 146.76
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "Oracleが、半導体大手Broadcomから最大157億ドルの融資枠を確保したことが報じられました。資金はOpenAIが独自設計しBroadcomが製造するAIチップ「Jalapeño」の調達とリースに充てられます。半導体サプライヤーが顧客の購入資金を用立てる異例の仕組みで、NVIDIA依存からの脱却を加速させる動きです。",
+          "en": "",
+          "lang": "ja",
+          "t": 220.49
+        }
+      ],
+      "t": 220.49
+    },
+    {
+      "kind": "story",
+      "heading_en": "Snap Reaches Landmark Child Safety Settlement",
+      "heading_ja": "Snap、10代利用者の90分制限などを含む大型和解に合意",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Snap, the maker of Snapchat, has agreed to a landmark legal settlement in the United States over teen safety.",
+          "ja": "Snapchatを運営するSnapが、若者の安全性に関する訴訟で米当局と歴史的な和解に合意しました。",
+          "t": 244.2
+        },
+        {
+          "speaker": "Mika",
+          "en": "How much money is Snap paying, and who is part of this deal?",
+          "ja": "Snapはいくら支払い、どの地域がこの合意に参加しているのですか？",
+          "t": 251.04
+        },
+        {
+          "speaker": "Alex",
+          "en": "Snap will pay an initial 350 million dollars to 34 states, Washington, D.C., and four territories. That could rise to 500 million dollars.",
+          "ja": "Snapは当初34州、ワシントンD.C.、4つの準州に計3億5000万ドルを支払います。参加州が増えれば最大5億ドルに達します。",
+          "t": 255.37
+        },
+        {
+          "speaker": "Alex",
+          "en": "The states accused Snap of designing features that keep young people addicted. Snap admitted no wrongdoing, but agreed to change its app.",
+          "ja": "各州は、Snapが若者を依存させる設計を施したと追及していました。Snapは不正行為を認めていませんが、アプリの仕様変更に合意しました。",
+          "t": 263.68
+        },
+        {
+          "speaker": "Mika",
+          "en": "What changes will young users see on Snapchat under this agreement?",
+          "ja": "この合意により、若い利用者はSnapchatでどのような変更を経験することになりますか？",
+          "t": 271.94
+        },
+        {
+          "speaker": "Alex",
+          "en": "Teens aged 13 to 17 will get a default daily limit of 90 minutes on content feeds like Spotlight.",
+          "ja": "13歳から17歳の利用者は、Spotlightなどのフィード機能に1日90分の利用制限が初期設定されます。",
+          "t": 276.63
+        },
+        {
+          "speaker": "Alex",
+          "en": "There will also be a nighttime curfew between midnight and six in the morning, and disappearing chats will stay for seven days.",
+          "ja": "また午前0時から6時までは夜間制限が設けられ、消えるチャットは標準で7日間保存されるようになります。",
+          "t": 282.85
+        },
+        {
+          "speaker": "Mika",
+          "en": "Are there other tools being added to help parents keep teens safe?",
+          "ja": "保護者が10代の若者の安全を守るためのツールも追加されるのですか？",
+          "t": 290.6
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. The app will mute alerts during school hours, blur sensitive images, and give parents more controls through Family Center.",
+          "ja": "はい。授業中の通知を停止し、センシティブな画像を自動でぼかし、ファミリーセンターを通じて保護者により多くの管理機能を提供します。",
+          "t": 295.24
+        },
+        {
+          "speaker": "Alex",
+          "en": "Most of these product safety updates must take effect across participating states by August 2027.",
+          "ja": "これらの安全性に関する変更の多くは、参加州において2027年8月までに施行される必要があります。",
+          "t": 302.99
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, US states are forcing social media apps to set strict time limits on teenagers?",
+          "ja": "要するに、米国の州政府がSNSアプリに対し、10代の利用時間に厳格な制限を課すよう強制しているのですね？",
+          "t": 309.21
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. This follows Meta's massive settlement in August and sets a new legal standard for youth protection.",
+          "ja": "そうです。これは8月のMetaによる巨額和解に続くもので、子どもの保護に関する新たな法的基準を打ち立てています。",
+          "t": 315.23
+        }
+      ],
+      "lang": "en",
+      "t": 244.2
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "米Snapは、SNSの依存性や安全性を巡る訴訟で米34州などと最大5億ドルの和解に合意しました。13歳から17歳の利用者に対し、フィード閲覧を1日90分に制限するほか、深夜帯のアクセス制限やチャットの7日間保持を導入します。8月のMetaの和解に続く措置で、プラットフォームの若者保護基準が急速に厳格化しています。",
+          "en": "",
+          "lang": "ja",
+          "t": 322.31
+        }
+      ],
+      "t": 322.31
+    },
+    {
+      "kind": "story",
+      "heading_en": "US Bans Prediction Market Bets on War and Death",
+      "heading_ja": "米大統領、戦争や死亡を対象とする予測市場の取引を禁止する法案に署名",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "President Donald Trump has signed a new law that bans prediction markets from offering contracts on war, military strikes, and human death.",
+          "ja": "ドナルド・トランプ大統領は、戦争や軍事攻撃、人命の喪失を対象とした予測市場の取引を禁止する新法に署名しました。",
+          "t": 348.59
+        },
+        {
+          "speaker": "Mika",
+          "en": "What exactly are prediction markets? Are they like regular stock exchanges?",
+          "ja": "予測市場とは具体的にどのようなものですか？通常の株式取引所のようなものですか？",
+          "t": 358.19
+        },
+        {
+          "speaker": "Alex",
+          "en": "Prediction markets allow people to trade financial contracts based on real-world events. Popular platforms include Kalshi and Polymarket.",
+          "ja": "予測市場とは、現実の出来事の結末に対して金銭的な取引を行えるプラットフォームです。KalshiやPolymarketが有名です。",
+          "t": 364.05
+        },
+        {
+          "speaker": "Alex",
+          "en": "The new law is called the DEATH BETS Act. It prohibits contracts where payouts depend mainly on whether someone dies or is attacked.",
+          "ja": "この新法は「DEATH BETS法」と呼ばれています。誰かが死亡するか、あるいは攻撃されるかに結果が左右される取引を禁じます。",
+          "t": 373.53
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why did lawmakers act so quickly to pass this ban?",
+          "ja": "なぜ議員たちはこれほど迅速に法案を成立させたのでしょうか？",
+          "t": 382.72
+        },
+        {
+          "speaker": "Alex",
+          "en": "Regulators saw serious insider trading risks. An active-duty US soldier used classified information to win over 400,000 dollars betting on foreign military operations.",
+          "ja": "規制当局が深刻なインサイダー取引のリスクを確認したためです。現役の米軍兵士が機密情報を利用し、外国での軍事作戦に賭けて40万ドル以上を儲けた事例がありました。",
+          "t": 387.11
+        },
+        {
+          "speaker": "Alex",
+          "en": "Analysts also noticed dozens of brand new user accounts placing highly accurate bets right before a military strike on Cuba.",
+          "ja": "またアナリストは、キューバへの軍事攻撃の直前に、極めてタイミングの良い賭けを行った多数の新規アカウントを発見しました。",
+          "t": 398.35
+        },
+        {
+          "speaker": "Mika",
+          "en": "Did members of both political parties support this legislative action?",
+          "ja": "この法案には与野党双方の議員が賛成したのでしょうか？",
+          "t": 407.08
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. Senators Adam Schiff and John Curtis led the bill, stating that profiting from tragedy creates terrible incentives and threatens national defense.",
+          "ja": "はい。アダム・シフ上院議員とジョン・カーティス上院議員が主導し、悲劇から利益を得ることは危険な動機を生み、国防を脅かすと述べました。",
+          "t": 412.64
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Washington is placing hard moral and legal limits on event-based betting platforms?",
+          "ja": "要するに、米政府は出来事予測プラットフォームに対し、明確な道徳的かつ法的な境界線を引いたわけですね？",
+          "t": 422.94
+        },
+        {
+          "speaker": "Alex",
+          "en": "That is right. Federal regulators will strictly block contracts linked to armed conflict and loss of life.",
+          "ja": "その通りです。連邦規制当局は、武力紛争や人命の喪失に結びつく取引を厳しく排除することになります。",
+          "t": 430.08
+        }
+      ],
+      "lang": "en",
+      "t": 348.59
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "トランプ米大統領は、戦争や軍事行動、人の死を対象とした予測市場の取引を禁止する「DEATH BETS法」に署名しました。現役軍人が機密情報を悪用して賭けで利益を得た事件などを受け、超党派で規制が成立しました。KalshiやPolymarketといった急成長する予測取引に対し、国家安全保障と倫理の観点から明確な制限が課されます。",
+          "en": "",
+          "lang": "ja",
+          "t": 437.75
+        }
+      ],
+      "t": 437.75
+    },
+    {
+      "kind": "story",
+      "heading_en": "Japanese Toolmakers Expand Wafer Prober Production",
+      "heading_ja": "東京エレクトロンと東京精密、ウエハー検査装置の増産へ",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In Japan, semiconductor equipment makers Tokyo Electron and Tokyo Seimitsu are expanding production of wafer probers to meet strong AI demand.",
+          "ja": "日本国内では、半導体製造装置大手の東京エレクトロンと東京精密が、AI需要に応えるためウエハー検査装置の増産を進めています。",
+          "t": 465.59
+        },
+        {
+          "speaker": "Mika",
+          "en": "What is a wafer prober, and why is it so important for chipmaking?",
+          "ja": "ウエハー検査装置（ウエハープロバー）とは何ですか？なぜ半導体製造でそれほど重要なのですか？",
+          "t": 474.41
+        },
+        {
+          "speaker": "Alex",
+          "en": "A wafer prober is a precision machine that tests silicon chips while they are still on the whole wafer, before they are cut.",
+          "ja": "ウエハープロバーとは、ウエハーを切断して小分けにする前に、ウエハー上のシリコンチップを検査する精密機械です。",
+          "t": 479.21
+        },
+        {
+          "speaker": "Alex",
+          "en": "It presses tiny probes onto chip contacts to check electrical signals. If a chip is broken, it is marked before expensive packaging.",
+          "ja": "微細な針を電極に当てて電気信号を確認します。故障しているチップがあれば、高価なパッケージ工程に進む前に除外できます。",
+          "t": 487.07
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why are testing steps increasing so much for new AI hardware?",
+          "ja": "新しいAI向けハードウェアで、なぜこれほど検査工程が増えているのですか？",
+          "t": 495.36
+        },
+        {
+          "speaker": "Alex",
+          "en": "Advanced AI processors combine many small chiplets and tall stacks of high-bandwidth memory. That design requires many more testing hours per wafer.",
+          "ja": "最先端のAIプロセッサーは、多数の小さなチップレットと高く積み重ねたHBMを統合しているためです。この構造によりウエハー1枚あたりの検査時間が急増しています。",
+          "t": 499.9
+        },
+        {
+          "speaker": "Mika",
+          "en": "What happens if there are not enough prober machines on factory floors?",
+          "ja": "もし工場の検査ラインでプロバー装置が不足するとどうなるのですか？",
+          "t": 509.03
+        },
+        {
+          "speaker": "Alex",
+          "en": "Manufacturing lines stall. Testing becomes a severe bottleneck, delaying shipments of advanced graphics processors and memory to AI customers worldwide.",
+          "ja": "製造ラインが停滞します。検査工程が深刻なボトルネックとなり、世界中のAI顧客への先端GPUやメモリーの出荷が遅れてしまいます。",
+          "t": 514.1
+        },
+        {
+          "speaker": "Alex",
+          "en": "Tokyo Electron and Tokyo Seimitsu together dominate the global market for these prober machines.",
+          "ja": "東京エレクトロンと東京精密の2社は、このウエハー検査装置の世界市場において圧倒的なシェアを誇っています。",
+          "t": 523.44
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Japanese equipment makers are clearing a critical bottleneck in the global AI supply chain?",
+          "ja": "要するに、日本の装置メーカーが世界のAI供給網における深刻なボトルネックを解消しようとしているのですね？",
+          "t": 529.83
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. Without their testing tools, advanced AI chips cannot ship to data centers.",
+          "ja": "その通りです。これら検査装置の増産がなければ、最先端のAIチップをデータセンターへ出荷することができません。",
+          "t": 536.69
+        }
+      ],
+      "lang": "en",
+      "t": 465.59
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "東京エレクトロンと東京精密が、半導体ウエハー検査装置（ウエハープロバー）の生産能力を大幅に引き上げています。最新のAIプロセッサーやHBMは複数のチップを組み合わせる複雑な構造を持ち、検査時間が大幅に増加しています。世界市場を主導する日本企業2社が増産に踏み切ることで、AI半導体供給網のボトルネック解消が期待されます。",
+          "en": "",
+          "lang": "ja",
+          "t": 542.24
+        }
+      ],
+      "t": 542.24
+    },
+    {
+      "kind": "health",
+      "heading_en": "Healthcare Software Outages Disrupt US Nursing Homes",
+      "heading_ja": "米国の電子カルテ障害、高齢者介護施設で混乱を引き起こす",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now, our digital health story. Widespread software outages have disrupted senior nursing homes and long-term care facilities across the United States.",
+          "ja": "それでは、デジタルヘルスのニュースです。米国の介護施設や長期療養施設で、広範囲にわたるソフトウェア障害が発生し、現場が混乱しました。",
+          "t": 566.36
+        },
+        {
+          "speaker": "Mika",
+          "en": "Which software systems went down, and did this affect patient care?",
+          "ja": "どのソフトウェアが停止したのですか？入所者のケアにも影響が出たのでしょうか？",
+          "t": 575.6
+        },
+        {
+          "speaker": "Alex",
+          "en": "Three separate electronic health record providers had disruptions: WellSky, MatrixCare, and PointClickCare. PointClickCare serves about 60 percent of skilled nursing facilities.",
+          "ja": "電子カルテ大手のWellSky、MatrixCare、PointClickCareの3社で障害が起きました。PointClickCareは全米の高度介護施設の約6割に導入されています。",
+          "t": 580.45
+        },
+        {
+          "speaker": "Alex",
+          "en": "PointClickCare detected suspicious activity and took its main system offline for about 42 hours over Christmas. It confirmed this was a security incident.",
+          "ja": "同社は不審な挙動を検知し、クリスマス期間中に主幹システムを約42時間停止させました。セキュリティ事案であることを確認しています。",
+          "t": 591.12
+        },
+        {
+          "speaker": "Mika",
+          "en": "Did other vendors also experience problems during this same late December period?",
+          "ja": "同じ12月下旬の時期に、他のベンダーでも問題が発生していたのですか？",
+          "t": 600.57
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. WellSky took platforms offline on December 17, affecting twenty thousand client sites, while MatrixCare dealt with emergency downtime before Christmas.",
+          "ja": "はい。WellSkyは12月17日にプラットフォームを停止し2万の顧客拠点に影響を与え、MatrixCareもクリスマス前に緊急停止に見舞われました。",
+          "t": 606.16
+        },
+        {
+          "speaker": "Mika",
+          "en": "How did nursing home staff manage medicine without electronic records?",
+          "ja": "電子記録が使えない間、介護職員はどのように投薬を管理したのですか？",
+          "t": 615.72
+        },
+        {
+          "speaker": "Alex",
+          "en": "Nurses had to switch to paper records. They wrote down medication passes, tracked controlled pain medicines by hand, and reviewed old paper charts.",
+          "ja": "看護師らは紙の記録へと切り替えました。手作業で投薬を確認し、麻薬性鎮痛薬の数量を手書きで照合し、過去のカルテをめくって対応しました。",
+          "t": 620.73
+        },
+        {
+          "speaker": "Alex",
+          "en": "This incident shows that healthcare facilities must keep strong offline backup plans when cloud systems fail.",
+          "ja": "この事案は、クラウドシステムがダウンした際に備え、医療・介護施設が強固なオフライン代替手順を維持する必要性を浮き彫りにしています。",
+          "t": 629.81
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, cloud failures in healthcare can quickly force medical staff back to pencil and paper?",
+          "ja": "要するに、医療ITの障害は、現場のスタッフを瞬時に紙と鉛筆の時代へと引き戻してしまうわけですね？",
+          "t": 636.88
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly. Digital health systems need tested offline protocols to keep patients safe during unexpected downtime.",
+          "ja": "その通りです。予期せぬシステム停止時に入所者の安全を守るため、デジタルヘルスには実効性のあるオフライン手順が不可欠です。",
+          "t": 643.48
+        }
+      ],
+      "lang": "en",
+      "t": 566.36
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "health",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "米国の高齢者介護施設で利用される電子カルテ大手3社で相次ぎシステム障害が発生しました。シェア約6割を占めるPointClickCareは不審な挙動を検知して約42時間システムを停止し、現場は紙カルテでの投薬管理を余儀なくされました。デジタル化が進む医療・介護現場において、オフライン時の事業継続計画が急務となっています。",
+          "en": "",
+          "lang": "ja",
+          "t": 651.11
+        }
+      ],
+      "t": 651.11
+    },
+    {
+      "kind": "world",
+      "heading_en": "China Nears Completion of Airstrip on Antelope Reef",
+      "heading_ja": "中国、南シナ海のアンテロープ礁で軍用滑走路の完成間近",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now, a look at the world beyond tech. Satellite images show China is nearing completion of a two-mile military runway on Antelope Reef.",
+          "ja": "ここからは、テック以外の世界情勢に目を向けます。衛星画像によると、中国がアンテロープ礁（羚羊礁）に建設中の約2マイルの軍用滑走路が完成に近づいています。",
+          "t": 676.57
+        },
+        {
+          "speaker": "Alex",
+          "en": "Antelope Reef is in the disputed Paracel Islands in the South China Sea. It sits less than 200 miles off the coast of Vietnam.",
+          "ja": "アンテロープ礁は南シナ海の領有権が争われている西沙（パラセル）諸島に位置し、ベトナム沿岸から200マイル未満の距離にあります。",
+          "t": 685.48
+        },
+        {
+          "speaker": "Mika",
+          "en": "What kinds of military planes will Beijing be able to land on this runway?",
+          "ja": "中国はこの滑走路にどのような軍用機を配備できるようになるのですか？",
+          "t": 693.89
+        },
+        {
+          "speaker": "Alex",
+          "en": "Security analysts say the airstrip can support fighter jets, heavy bombers, and long-range surveillance planes. It is expected to become operational in 2027.",
+          "ja": "安全保障のアナリストによると、戦闘機や大型爆撃機、長距離哨戒機の離着陸が可能です。2027年の運用開始が見込まれています。",
+          "t": 699.4
+        },
+        {
+          "speaker": "Mika",
+          "en": "How large is this outpost compared to other bases in the area?",
+          "ja": "この拠点は周辺の他の基地と比べてどのくらいの規模なのですか？",
+          "t": 709.54
+        },
+        {
+          "speaker": "Alex",
+          "en": "Maritime monitors say land reclamation transformed this submerged reef into Beijing's largest outpost in the Paracels, giving China a second operational runway alongside Woody Island.",
+          "ja": "海洋監視機関によると、埋め立てによりこの暗礁はパラセル諸島における中国最大の拠点へと変貌し、ウッディー島に続く2本目の滑走路を手に入れることになります。",
+          "t": 714.39
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why does this matter for maritime security across the wider region?",
+          "ja": "この動きは、より広い地域の海上安全保障にとってなぜ重大なのでしょうか？",
+          "t": 725.97
+        },
+        {
+          "speaker": "Alex",
+          "en": "The South China Sea is a vital trade corridor for global energy and cargo shipping to Japan and neighboring countries. The base strengthens Beijing's control over shipping lanes.",
+          "ja": "南シナ海は日本や近隣諸国にとってエネルギーや物資の輸送を支える生命線です。この基地は周辺航路に対する中国の支配力を一段と強めることになります。",
+          "t": 731.1
+        }
+      ],
+      "lang": "en",
+      "t": 676.57
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "衛星写真の分析により、中国が南シナ海のパラセル諸島アンテロープ礁で建設している約3.2キロの軍用滑走路が2027年に完成予定であることが判明しました。戦闘機や大型爆撃機が運用可能とされ、ベトナム沖での軍事的存在感を強めています。日本へのシーレーンにも直結する要衝での軍備拡張であり、地域緊張が懸念されます。",
+          "en": "",
+          "lang": "ja",
+          "t": 742.4
+        }
+      ],
+      "t": 742.4
+    },
+    {
+      "kind": "world",
+      "heading_en": "Federal Reserve Minutes Signal Possible Rate Hikes",
+      "heading_ja": "米FRB議事要旨、追加利上げの可能性を示唆",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In Washington, the Federal Reserve released minutes from its December policy meeting, showing strong concerns about inflation.",
+          "ja": "米国の首都ワシントンでは、連邦準備制度理事会（FRB）が12月の会合議事要旨を公表し、根強いインフレへの強い懸念を示しました。",
+          "t": 766.81
+        },
+        {
+          "speaker": "Mika",
+          "en": "Are central bankers planning to raise benchmark interest rates even higher?",
+          "ja": "中央銀行の政策担当者たちは、政策金利をさらに引き上げる計画なのでしょうか？",
+          "t": 775.22
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. A solid majority of policymakers indicated they may support further interest rate hikes in 2027. Some officials even discussed larger increases if price pressures jump.",
+          "ja": "はい。多数の当局者が2027年の追加利上げを支持する姿勢を示しました。物価上昇が加速した場合には大幅な引き上げも辞さないとの意見も出ました。",
+          "t": 780.79
+        },
+        {
+          "speaker": "Alex",
+          "en": "Fed officials stated that progress toward their two-percent inflation target has essentially stalled, driven by high service costs and wage increases.",
+          "ja": "サービス価格の高止まりや賃金上昇により、2％のインフレ目標に向けた進展が実質的に足踏みしていると指摘されています。",
+          "t": 791.81
+        },
+        {
+          "speaker": "Mika",
+          "en": "Did officials share any specific worries about consumer prices accelerating again?",
+          "ja": "消費者物価の再加速について、当局者から具体的な懸念は示されたのですか？",
+          "t": 801.56
+        },
+        {
+          "speaker": "Alex",
+          "en": "Several participants warned that robust economic activity could keep price pressures elevated, meaning borrowing costs might stay higher for much longer.",
+          "ja": "複数の参加者が、底堅い経済活動が物価圧力を高止まりさせる可能性を警告し、借入金利がより長期にわたって高水準にとどまる可能性を示唆しました。",
+          "t": 807.52
+        },
+        {
+          "speaker": "Mika",
+          "en": "How did financial markets react to this hawkish tone?",
+          "ja": "このタカ派的な内容に金融市場はどう反応しましたか？",
+          "t": 817.44
+        },
+        {
+          "speaker": "Alex",
+          "en": "US stock markets dropped sharply, with the Dow falling over 500 points. Meanwhile, the US dollar gained strength against major currencies, including the Japanese yen.",
+          "ja": "米株式市場は急落し、ダウ平均は500ドル以上下落しました。一方で米ドルは日本円などの主要通貨に対して上昇しています。",
+          "t": 821.78
+        }
+      ],
+      "lang": "en",
+      "t": 766.81
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "米連邦準備制度理事会（FRB）が公表した12月の政策会合議事要旨で、インフレ目標に向けた進展の停滞を理由に、2027年の追加利上げを支持する声が多数を占めたことが明らかになりました。議事要旨を受けて米株式市場は急落し、為替市場では金利差拡大観測からドル高・円安圧力が再び強まっています。",
+          "en": "",
+          "lang": "ja",
+          "t": 832.87
+        }
+      ],
+      "t": 832.87
+    },
+    {
+      "kind": "world",
+      "heading_en": "Record El Nino Pushes Global Temperatures Above Two Degrees",
+      "heading_ja": "記録的エルニーニョで世界平均気温が一時2度を突破",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Our final world story is a serious milestone for global climate. A record-breaking El Nino has pushed global temperatures more than two degrees Celsius above pre-industrial levels.",
+          "ja": "最後の国際ニュースは、地球環境に関する深刻な記録です。記録的な勢力のエルニーニョ現象により、世界の平均気温が産業革命前と比べて一時2度以上上昇しました。",
+          "t": 856.49
+        },
+        {
+          "speaker": "Mika",
+          "en": "What kind of extreme weather disasters are Pacific countries experiencing right now?",
+          "ja": "環太平洋地域では現在、どのような異常気象災害が発生しているのですか？",
+          "t": 868.27
+        },
+        {
+          "speaker": "Alex",
+          "en": "Heavy rains and mudslides have caused deadly floods in South America, killing over 100 people in Ecuador and dozens in Peru.",
+          "ja": "南米では豪雨と土砂崩れによる壊滅的な洪水が発生し、エクアドルで100人以上、ペルーでも多数の死者が出ています。",
+          "t": 874.53
+        },
+        {
+          "speaker": "Alex",
+          "en": "At the same time, the western Pacific faces severe drought. The Philippines declared a state of calamity, reporting heavy losses in rice and corn harvests.",
+          "ja": "一方で西太平洋地域は深刻な干ばつに見舞われています。フィリピンは災難事態を宣言し、コメやトウモロコシの収穫量が大幅に減少しています。",
+          "t": 883.09
+        },
+        {
+          "speaker": "Mika",
+          "en": "Are remote island nations in the South Pacific also suffering from water shortages?",
+          "ja": "南太平洋の離島諸国も水不足に苦しんでいるのでしょうか？",
+          "t": 893.43
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes. Island nations like Tonga, Fiji, and Samoa face critical shortages, requiring emergency water deliveries by Australian and New Zealand defense forces.",
+          "ja": "はい。トンガやフィジー、サモアなどの島国が危機的な水不足に直面しており、オーストラリアやニュージーランドの軍による緊急給水支援が必要となっています。",
+          "t": 899.63
+        },
+        {
+          "speaker": "Mika",
+          "en": "Do meteorologists expect temperatures to cool down soon?",
+          "ja": "気象の専門家は、気温が近いうちに下がると見ているのでしょうか？",
+          "t": 909.98
+        },
+        {
+          "speaker": "Alex",
+          "en": "Not immediately. Weather agencies predict high ocean temperatures will continue into early 2027, making next year one of the hottest ever recorded.",
+          "ja": "すぐには下がりません。気象機関は海水温の高温状態が2027年初頭まで続くと予測しており、来年は観測史上最も暑い年の一つになると警告しています。",
+          "t": 914.63
+        }
+      ],
+      "lang": "en",
+      "t": 856.49
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "強力なスーパー・エルニーニョの影響で、世界平均気温が産業革命前を一時2度以上上回る記録を記録しました。東太平洋のエクアドルやペルーでは豪雨による洪水被害が相次ぐ一方、西太平洋のフィリピンなどでは干ばつにより農作物に甚大な被害が出ています。気象当局は2027年も記録的な高温が続くと予測しています。",
+          "en": "",
+          "lang": "ja",
+          "t": 924.51
+        }
+      ],
+      "t": 924.51
+    },
+    {
+      "kind": "ceo_watch",
+      "heading_en": "CEO Watch: Musk, Intel, and Microsoft AI",
+      "heading_ja": "CEOウォッチ：Musk氏、Intel、Microsoft AI幹部の動向",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In CEO Watch, Elon Musk revealed a long-term agreement between Tesla and Anthropic, after reports showed SpaceX had secretly used Anthropic technology to train Grok.",
+          "ja": "CEOウォッチです。Elon Musk氏は、SpaceXがAI「Grok」の訓練にAnthropicの技術を使用していたとの報道を受け、TeslaとAnthropicの長期提携を明らかにしました。",
+          "t": 948.9
+        },
+        {
+          "speaker": "Mika",
+          "en": "Meanwhile, Intel's chief executive talked up a startup acquisition intended to reverse the company's slump in central processing units.",
+          "ja": "一方、IntelのCEOはCPU事業の低迷を挽回するため、スタートアップ企業の買収効果を強調しました。",
+          "t": 959.82
+        },
+        {
+          "speaker": "Alex",
+          "en": "And Microsoft AI's chief warned publicly that 2027 could mark the start of an intense battle between humanity and artificial intelligence.",
+          "ja": "そしてMicrosoft AIのトップは、2027年が人類とAIの間の激しい戦いの始まりになるかもしれないと警告を発しました。",
+          "t": 969.01
+        },
+        {
+          "speaker": "Mika",
+          "en": "These comments highlight how quickly competitive rivalries and strategic risks are escalating across the tech industry.",
+          "ja": "これらの発言は、テクノロジー業界全体で競争の激化と戦略的リスクがいかに急速に高まっているかを浮き彫りにしています。",
+          "t": 978.38
+        }
+      ],
+      "lang": "en",
+      "t": 948.9
+    },
+    {
+      "kind": "phrase",
+      "heading_en": "Phrase of the Day: In Short",
+      "heading_ja": "本日の便利フレーズ：In short",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "en": "Now for our Phrase of the Day. Today, we used the phrase: in short.",
+          "ja": "それでは「本日のフレーズ」です。今日、私たちは「in short」という表現を何度も使いました。",
+          "t": 987.1
+        },
+        {
+          "speaker": "Alex",
+          "en": "In short is an easy, natural way to summarize your main point in just a few words.",
+          "ja": "「in short」は、自分の言いたい要点を手短にまとめる際に使える、とても自然で簡単な表現ですね。",
+          "t": 991.27
+        },
+        {
+          "speaker": "Mika",
+          "en": "Yes! You can say: In short, the project was a great success. It helps your listeners understand the big picture quickly.",
+          "ja": "その通りです。例えば「In short, the project was a great success.（要するに、そのプロジェクトは大成功でした）」のように使えます。聞き手が全体像を素早く把握するのに役立ちます。",
+          "t": 996.12
+        },
+        {
+          "speaker": "Alex",
+          "en": "Try using in short during your next business update when you need a clear, quick summary.",
+          "ja": "手短でわかりやすい要約が必要なときは、次の仕事の報告でぜひ「in short」を使ってみてください。",
+          "t": 1002.69
+        }
+      ],
+      "lang": "en",
+      "t": 987.1
+    },
+    {
+      "kind": "outro",
+      "heading_en": "Closing Thoughts and Sign-Off",
+      "heading_ja": "エンディング",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "As we close 2026, technology supply chains and government regulations are moving faster than ever.",
+          "ja": "2026年を締めくくるにあたり、テクノロジーの供給網と各国の法規制はかつてない速さで動いています。",
+          "t": 1007.86
+        },
+        {
+          "speaker": "Mika",
+          "en": "Thank you for listening to Commute News throughout the year. We wish you a safe and peaceful commute.",
+          "ja": "今年一年、Commute Newsをお聴きいただきありがとうございました。安全で穏やかな通勤をお過ごしください。",
+          "t": 1013.43
+        },
+        {
+          "speaker": "Alex",
+          "en": "See you on tomorrow's commute, and Happy New Year!",
+          "ja": "明日の通勤時にお会いしましょう。良いお年を！",
+          "t": 1019.14
+        }
+      ],
+      "lang": "en",
+      "t": 1007.86
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "outro",
+      "heading_en": "Japanese",
+      "heading_ja": "日本語",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "以上、Commute Newsでした。今年もお付き合いいただきありがとうございました。どうぞ良いお年をお迎えください。",
+          "en": "",
+          "lang": "ja",
+          "t": 1022.54
+        }
+      ],
+      "t": 1022.54
+    }
+  ],
+  "stories": [
+    {
+      "title_en": "SK Hynix Inks 7 Billion Dollar ASML Deal for Memory Expansion",
+      "title_ja": "SK Hynix、ASMLと70億ドルの製造装置契約を結びメモリー増産へ",
+      "summary_ja": "韓国のSK HynixはオランダのASMLから約70億ドル相当のDUV露光装置を購入する契約を締結しました。納入は2028年末まで行われ、月間約20万枚のウエハー増産を支える見通しです。この投資によりAI向け広帯域メモリーHBMの主導権を固め、競合のSamsungやMicronに対する優位性を維持します。",
+      "why_ja": "生成AI向けGPUに不可欠なHBMの供給能力を長期確保する動きであり、半導体製造サプライチェーンの勢力図に大きな影響を与えます。",
+      "section": "tech",
+      "topic_key": "sk-hynix-asml-equipment-deal",
+      "companies": [
+        "SK Hynix",
+        "ASML",
+        "NVIDIA",
+        "Samsung",
+        "Micron"
+      ],
+      "sources": [
+        {
+          "publisher": "Stocktwits",
+          "title": "SK Hynix Stock Rises Premarket After $7B ASML Order",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM3dsMnRjUWdiWDIzcXhsaTdpS0c2elF1ZzlGWVMydF9YanZ2M2x0TVFRckF5LWg4bWhfV0Z3WnZhTDRTZE1SUVM3THc4VmFlOU1LYktCTkRPUlkta2VwVmF6ektXSHdhODI3dVdFdXpTVEV2U19ySnUwUDg2RjlEY2ZMdlRYMC1RclRVbGRZRVlYMHQyZU9MQUFRdnFjQUpLUDdwX3ZJNElYcU9Uc0tzalhsVHdNdw?oc=5"
+        },
+        {
+          "publisher": "The Motley Fool",
+          "title": "SK hynix’s $7 Billion ASML Deal Raises the Stakes for Micron as AI Memory Race Intensifies",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQm95VWdSTVlKNUlqcmtvN3g2bEN5TEwzVWI4OE82MHoxQ08wdEE4ZzNyYndDWGcyRTd4Tm04TEJfaHhFbEtETGVScXB2ZExCU1hqYXlyaWZLZUNsazl5NUpCaTRBSERaM0E4UUU4bU5leE9qa0JESzgzMm95d0xNZ0p2RXdOb24ycDFtQm51aU1Ob3NUN0dZY1RMMVNJbjM4dXZfTlk5dm8tSDRqVHF5MWpYMkUyX3MwSWZHWUlmNFJlNjZELWRJVW9zTlpOSFpp?oc=5"
+        },
+        {
+          "publisher": "Barron's",
+          "title": "Micron Stock: SK Hynix’s ASML Deal Isn’t Memory Chip Maker’s Only Problem",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sN25CQ0dabXhoUldER25QbFd6aDF5OWRoOXU5TWJkUks5SkV6Zzk4UDFCdGJtOVJvdDI5Nk9CSVJfRkVST2ZJeWQyYUM3bl8yOVI0ekx1NXlzaHpraThkWUJoX1BXOVVWUGJYQVlRM2lCZ05vNF9JVUQ0V2dNaEk?oc=5"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "SK Hynix to buy $6.9 billion worth of DUV chipmaking tools from ASML",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUprS1UxWGJiZFhDWXo5LU5DLVJYbGdzNnVkR2M0Q214a1lkZzA2bFVWTmczNExDZDV5cmdTcDJDdXExZVhqWmtncGtHa0p4TGZYbTVaM0U5eFdqRlNlMEVXZEJJZXJjSnptZ1F1ZFRzYW9KSk9ZMlJkeldkRDNpT2dxSlFOMVBRdmpwSzhxZWtSYXdOaVB3LTRzejhyY1dHMUdUeTF6WVlHMzBYMWdCVWJvNA?oc=5"
+        },
+        {
+          "publisher": "WSJ",
+          "title": "SK Hynix to Buy About $7 Billion of Equipment From ASML",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORjhqVXNDNVVZRElOQmNMcW1lUTNYcXViV3VMMGMweUZKZy12ckFrS0lmUDloZlFzQUdDdEQ3bS1BZks5RTgxa1ZiS2hhX2lFZFZTMEZ5OU9oYWJGVUtFQXR6WUo4R2lUVkRZT1AwNWsyMlNUb05ubXpaWksxTkJhcHhycjhua2hfRU5uSEZYUmRCc09RbkV2X3BDVUV3V0U?oc=5"
+        },
+        {
+          "publisher": "digitimes",
+          "title": "SK Hynix moves ahead with second Yongin fab",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX05fVEtUTFJWWFhlQ29xV0JTenZlZTZyQnZwNXU4TUNWUjhuSE95QzNnd1plSF9HYmI1Q1FFWFpOalBYVGZRQi1tQjVQdS14MmVjUE9OS3JhdGhob0puLVA3X0RkTHZWejNWMmhvUjAyU1BVakpTZFlXS1lfNk9GQnJOOTJjTFFheEdXbVlMSVUtQVpVVEVvQUlVekx3blJRNUE?oc=5"
+        },
+        {
+          "publisher": "Bloomberg",
+          "title": "SK Hynix Plans to Spend $7 Billion on ASML Chipmaking Gear",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMEhuTVR2S0pHVjZqdF9TeWw2RGhNQzl1TmItZFhvRHpLeXR4QUYyRGFrRDdsUWJjSlZQdVFOVTdtZW8tYTVnVGhpTHlUdGJiNUZ5ZVNPWVRNNzlYYnVvUW92QThaYW9vRXdWZmJqOXZJcXNtel9HeE9XUXdsR0tSQUNabmxvS2RKQXNrb2xoT2VUYTFhcnlHamEtX1ZWWFdRdWRSXzJtQURfNmtq?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Oracle Arranges Nearly 16 Billion Dollar Loan from Broadcom for OpenAI Silicon",
+      "title_ja": "Oracle、OpenAI独自チップ調達に向けBroadcomから約160億ドルの融資枠を確保",
+      "summary_ja": "BroadcomはOracleに対し、最大157億ドルの融資枠を提供する合意を結びました。Oracleはこの資金を活用してOpenAIのカスタム設計チップ「Jalapeño」を購入し、OpenAIへリースします。半導体サプライヤーが顧客に融資を行うベンダーファイナンスの先駆例となっています。",
+      "why_ja": "クラウド大手が巨額のインフラ投資資金を調達する新たな手法を示すとともに、AI半導体におけるNVIDIA一強の打破を加速させます。",
+      "section": "tech",
+      "topic_key": "oracle-broadcom-openai-chip-financing",
+      "companies": [
+        "Oracle",
+        "Broadcom",
+        "OpenAI",
+        "NVIDIA"
+      ],
+      "sources": [
+        {
+          "publisher": "Trefis",
+          "title": "Why Broadcom’s $15.7B AI Loan Deserves a Closer Look",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR2t0RU56UlF5STdkU0NsaER5OUtBd25obGh2YzYzR1A3YTJxODl1MXdzaVJHNk5SVVo1aUh0cWlra0tCNXlNdEFZcmI2dXhmTmxudVNtV0hHdXc3bkZEcG5mVXMzb0xNQ1o1Vm9pX3h5elJXeFQyeVNPLWdVZkNMeF8wQmlwMS1fQ0loR2Z3SXAwYWZoY3JtZzJrX3pKMkhQYXZIaFZsTDRsakE?oc=5"
+        },
+        {
+          "publisher": "SiliconANGLE",
+          "title": "Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOHBpWWZVTEI2amtPMW9UZGhrZGtCU2h1RGptSDU3U2NlaFJ1TUllNnNUUEZhUENyRk10N2RPRUN1dFlwbUNBcUMxWDBVQjJITTJWZ0dwRG80ek9oOGxoQ0J4djZiWlZXQjFIXzBJVlhsajRrZlhhcXhXbzg4UF8xT3RtMVc3eHlpd0JXYXQ5VWlrSjJfSnQtQTk4aHdGalNOLTZSU1V5VVN3V2NzS1Fj?oc=5"
+        },
+        {
+          "publisher": "Yahoo Finance",
+          "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeGw5VHdTSDZZcjdGQnhmUkJ3VjVoTkJkQzJWXzhPSEhMeENMM0RlYm03dW5ra2NRcl9ySmozaFUwQ09vZHR1NjRZekxqS2NveGhhT2pSWXFUMk0xYlRtdnc4Rno4cy1sakJQLUp2OWVjWEtuSHI4VWk3VGV6enBIcGlwQ0RBZGNySWFMemduQTdPU2hvZkFZNXFIcVMtWGN0T0I2N2E3cl92LUpoLTkxOTEyUXppNWtEcGVZMDBJa3Badm1iQlJsZ1BxNko?oc=5"
+        },
+        {
+          "publisher": "CNBC",
+          "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV2VEaTR6SlN3cmV5bEhfRE5vMUFRbll1dklVS1FmZjBQR1NSajY4c3BXekpVZWJncGpZSG9xa3ZEdWgzN0FyYkF1X2s2NGxETjlkOU5OOFhNbWwzNjh5VjhfQV9DYVQyY3ZCWFkybDZqRGoxbElzcnEtSGg3Umw1R9IBhgFBVV95cUxPWHZuLXpLU01HTzlDYUtadGZiUjhmZk5RemFsc0JiX09ZbUhheTlFd0ZDVVZRYU9uRm5wOHltUmRJV3FaSUxCeDJIUlFnazRka0xaSG9Yb2xiTkZmdVlfZTFreDFBckR4ckt6bGFkS3g5U0d5OWoyYi03aEhoV0h2WENtQ2xDZw?oc=5"
+        },
+        {
+          "publisher": "The Information",
+          "title": "Oracle Borrowing Up To $16 Billion to Buy OpenAI’s Jalapeño Chips",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeUdsWUdFS294cnRnYno1UkFrc0xqQTJpbzhNWlRWaUs2bmdiSjhEVDc4QVVNcXFwMGtRVFRPOGEyVFZIRW5mTUVqR0FMWHM0T0c1MFJVcVVzWS1RM1lHaUZpRDRkRzJRa1VfNVBVX2tHMG8yT0lNbmdMeVJPbHJISnFfdmFNVlZoeWQ2WDV6M013b3BhV28wZmVR?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Snap Imposes 90-Minute Daily Limits on Teens in Multistate Agreement",
+      "title_ja": "Snap、米州政府との和解で10代の利用時間を90分に制限",
+      "summary_ja": "米Snapは若者のSNS依存や安全性を巡る訴訟で、全米34州などと最大5億ドル規模の和解に合意しました。13歳から17歳の利用者に対してSpotlightなどのフィード利用を1日90分に制限するほか、深夜利用制限やチャットの7日間保持を実施します。不正行為は認めていませんが、抜本的な安全対策を導入します。",
+      "why_ja": "Metaに続く大手SNSの機能制限であり、子どもの精神的健康やデジタル依存に対するプラットフォームの法的責任基準を決定づけています。",
+      "section": "tech",
+      "topic_key": "snap-teen-safety-settlement",
+      "companies": [
+        "Snap",
+        "Meta"
+      ],
+      "sources": [
+        {
+          "publisher": "The Verge",
+          "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+          "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
+          "url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title_en": "Trump Signs Legislation Banning Prediction Markets on War and Casualties",
+      "title_ja": "トランプ米大統領、戦争や死亡を対象とする予測取引禁止法に署名",
+      "summary_ja": "トランプ米大統領は、戦争や軍事衝突、要人の暗殺など人命の喪失を対象とした予測市場の取引を禁止する「DEATH BETS法」に署名しました。現役軍人による機密情報を悪用した取引事件などが契機となりました。KalshiやPolymarketなどの米商品先物取引委員会（CFTC）認可プラットフォームに適用されます。",
+      "why_ja": "急拡大する予測市場において、紛争や暴力を投機の対象とすることを防ぎ、国家安全保障と倫理的境界線を確立する法整備です。",
+      "section": "tech",
+      "topic_key": "us-prediction-markets-war-ban",
+      "companies": [
+        "Kalshi",
+        "Polymarket"
+      ],
+      "sources": [
+        {
+          "publisher": "TechCrunch",
+          "title": "Is Kalshi stacked against the little guy?",
+          "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
+        },
+        {
+          "publisher": "The Verge",
+          "title": "Trump signs ban on prediction market gambling involving war and death",
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+        },
+        {
+          "publisher": "Ars Technica",
+          "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+          "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/"
+        }
+      ]
+    },
+    {
+      "title_en": "Tokyo Electron and Tokyo Seimitsu Ramp Up Wafer Prober Capacity",
+      "title_ja": "東京エレクトロンと東京精密、AI向け検査需要急増でウエハープロバー増産",
+      "summary_ja": "東京エレクトロンと東京精密は、AI半導体とHBMの需要急増に伴いウエハー検査装置（ウエハープロバー）の生産拡大に乗り出しました。複雑なチップレット構造によりウエハー1枚当たりの検査時間が倍増し、検査工程がボトルネックとなっていました。両社は世界シェアの大半を握っており、積極的な増産で供給不足を防ぎます。",
+      "why_ja": "日本の半導体製造装置メーカーが世界の最先端AIチップ製造工程において不可欠な役割を果たしていることを示しています。",
+      "section": "tech",
+      "topic_key": "japan-chip-equipment-wafer-prober-expansion",
+      "companies": [
+        "Tokyo Electron",
+        "Tokyo Seimitsu"
+      ],
+      "sources": [
+        {
+          "publisher": "digitimes",
+          "title": "Tokyo Electron, Tokyo Seimitsu ramp up wafer prober capacity as AI drives testing demand",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVnU1ejFVMWkyY1B5NzA0MWk3VWIxSlZ4bDlsZjBlQ01lcW1Obmo1S0llOTU5VHU0WHhKZWxuZ01YQWJLVE5jUmtMTHhOcFh0WFpMbTlTWTB6cV92emd4UFpYZkwtTl9kVVlfcXptenBsdWtwNVc2d0NzNGQ2bHprY3NLZmxnUHdSbEtNdlg3SXVRbmYzamRnS1k0VQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Software Outage Disrupts US Senior Care Facilities and Nursing Homes",
+      "title_ja": "米国の電子カルテ障害、高齢者施設に打撃とオフライン対策の課題",
+      "summary_ja": "米国で介護施設向け電子カルテ（EHR）を提供する主要3社で相次ぎシステム障害が発生しました。シェア6割を持つPointClickCareはセキュリティ事案により主幹システムをクリスマス中に約42時間停止させました。看護現場は紙カルテでの投薬管理や麻薬在庫確認を余儀なくされました。",
+      "why_ja": "医療・介護現場におけるクラウド依存の脆弱性を露呈させ、行政や施設におけるオフライン事業継続手順の重要性を浮き彫りにしました。",
+      "section": "health",
+      "topic_key": "ehr-vendor-outage-senior-care-preparedness",
+      "companies": [
+        "PointClickCare",
+        "WellSky",
+        "MatrixCare"
+      ],
+      "sources": [
+        {
+          "publisher": "McKnight's Long-Term Care News",
+          "title": "Major EHR outage exposes gaps in nursing home downtime preparedness",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV19XSk5Gc01kMW1Ja0k2dGdKS185NG01T0Y3WXFxVnRBa3NXYnZxX2ZmTmRSRW9vTE9nSE05TXhFT1JHamhPLVlvWUx2U1VidW5uRTRRZ21TQmJ1c2JRSWtaYmw5TG9PYVBBSlFkS0VKZ1NjSW5XY1owUTZqMWQwaUVFUWY1c0VTMWJvR2hXT1VNeUFwVnFMUVhNQ1AwaXg5?oc=5"
+        },
+        {
+          "publisher": "The HIPAA Journal",
+          "title": "Senior Care Facilities Experience Disruption Due to Outages at Three EHR Vendors",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZUhnSUZfaXJidkUwaElPbnB6cVpYcnBXVC01MGxKRmN4cmdDMGNQMVNSaVdQcG5zOFJmWTNLOWxiaTdFNVZtX3FIRk85NkZIamU4bkFVWDA5M0pjQU9WdUZxdXhHSE1DQVNnMGdNbTlpUkJSZVVDUHZnZ0plUTBmejl5blFXT0RjSWgxbzdkcW8zN2xPd1BoR0RJTUdvU2MzTWxjT2NiaVF5WGhJVzNB?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "China Nears Completion of Airstrip on Disputed Antelope Reef",
+      "title_ja": "中国、南シナ海アンテロープ礁の軍用滑走路が完成間近",
+      "summary_ja": "衛星写真の分析により、中国が南シナ海パラセル諸島のアンテロープ礁で進める約3.2キロの軍用滑走路建設が2027年に完成予定であることが明らかになりました。ベトナム沿岸から約320キロに位置し、戦闘機や爆撃機、大型哨戒機の配備が可能となります。中国による南シナ海の軍事拠点化が一段と加速しています。",
+      "why_ja": "日本のエネルギー・物資輸送を支えるシーレーン直近での軍事拠点構築であり、地域の安全保障と航行の自由に対する直接的なリスクとなります。",
+      "section": "world",
+      "topic_key": "china-antelope-reef-runway-south-china-sea",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "China nearing completion of new military runway in disputed South China Sea",
+          "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea"
+        }
+      ]
+    },
+    {
+      "title_en": "Fed Meeting Minutes Point Toward Further Interest Rate Hikes",
+      "title_ja": "米FRB議事要旨、インフレ懸念から追加利上げの意向を強く示唆",
+      "summary_ja": "米FRBが公表した12月の連邦公開市場委員会（FOMC）議事要旨で、2027年の追加利上げを示唆する意見が多数を占めたことが判明しました。サービス価格や賃金の上昇により2％インフレ目標への到達が停滞しているとの認識が示され、米ダウ平均は500ドル以上急落しました。為替市場ではドル高が進行しています。",
+      "why_ja": "米国の金融引き締め長期化は世界的な資本移動に直結し、為替の円安進行や日本銀行の金融政策判断にも大きな影響を与えます。",
+      "section": "world",
+      "topic_key": "federal-reserve-december-minutes-rate-hikes",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Unprecedented El Nino Pushes Global Warming Past Two-Degree Threshold",
+      "title_ja": "超強力エルニーニョで世界平均気温が一時2度超過、環太平洋で災害頻発",
+      "summary_ja": "スーパー・エルニーニョの影響により、世界平均気温が一時的に産業革命前比で2度を超える異常水準に達しました。南米のエクアドルやペルーでは豪雨による土砂崩れや洪水で多数の死者が出る一方、西太平洋のフィリピンでは大干ばつにより穀物収穫が急減しています。気象機関は2027年も記録的高温が続くと警鐘を鳴らしています。",
+      "why_ja": "地球温暖化と気候変動が公衆衛生や食料安全保障、災害対策にもたらす現実の脅威を如実に示しています。",
+      "section": "world",
+      "topic_key": "record-el-nino-pacific-climate-extremes",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+          "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "lithography machine",
+      "meaning_ja": "半導体露光装置",
+      "note_ja": "光を使ってシリコンウエハー上に微細な電子回路パターンを焼き付ける装置。",
+      "example_en": "Lithography machines use light to print tiny circuits onto silicon wafers."
+    },
+    {
+      "term": "high-bandwidth memory (HBM)",
+      "meaning_ja": "広帯域メモリー",
+      "note_ja": "DRAMチップを垂直に積み重ねてデータ伝送速度を飛躍的に高めた、AI処理に不可欠な特殊メモリー。",
+      "example_en": "SK Hynix makes high-bandwidth memory, known as HBM."
+    },
+    {
+      "term": "vendor financing",
+      "meaning_ja": "販売元融資、ベンダーファイナンス",
+      "note_ja": "製品を販売する企業が、顧客に対して購入資金を貸し付ける取引形態。",
+      "example_en": "This is called vendor financing."
+    },
+    {
+      "term": "curfew",
+      "meaning_ja": "夜間利用制限、門限",
+      "note_ja": "特定の時間帯（特に深夜）における行動やアプリの使用を禁止・制限すること。",
+      "example_en": "There will also be a nighttime curfew between midnight and six in the morning."
+    },
+    {
+      "term": "prediction market",
+      "meaning_ja": "予測市場",
+      "note_ja": "選挙や政策、出来事の結果に対して参加者が契約を売買する取引プラットフォーム。",
+      "example_en": "Prediction markets allow people to trade financial contracts based on real-world events."
+    },
+    {
+      "term": "wafer prober",
+      "meaning_ja": "ウエハー検査装置、ウエハープロバー",
+      "note_ja": "シリコンウエハーを切断する前に、微小な電極針を接触させてチップの電気的特性を検査する装置。",
+      "example_en": "A wafer prober is a precision machine that tests silicon chips while they are still on the whole wafer."
+    },
+    {
+      "term": "electronic health record (EHR)",
+      "meaning_ja": "電子カルテ",
+      "note_ja": "患者の診療記録、投薬履歴、検査結果などをデジタルデータとして管理するシステム。",
+      "example_en": "Three separate electronic health record providers had disruptions: WellSky, MatrixCare, and PointClickCare."
+    },
+    {
+      "term": "downtime",
+      "meaning_ja": "システム停止時間、ダウンタイム",
+      "note_ja": "保守点検や障害によってコンピューターや工場システムが停止している時間。",
+      "example_en": "Digital health systems need tested offline protocols to keep patients safe during unexpected downtime."
+    },
+    {
+      "term": "surveillance plane",
+      "meaning_ja": "哨戒機、監視機",
+      "note_ja": "洋上や国境地帯でレーダーやセンサーを用いて敵や船舶の動向を監視する軍用機。",
+      "example_en": "Security analysts say the airstrip can support fighter jets, heavy bombers, and long-range surveillance planes."
+    },
+    {
+      "term": "hawkish",
+      "meaning_ja": "タカ派的な、金融引き締めに前向きな",
+      "note_ja": "インフレ抑制のために利上げや金融引き締めを支持する姿勢を表す経済用語。",
+      "example_en": "How did financial markets react to this hawkish tone?"
+    },
+    {
+      "term": "state of calamity",
+      "meaning_ja": "災難事態、非常事態宣言",
+      "note_ja": "自然災害などにより深刻な被害が発生した際に自治体や政府が発令する公式宣言。",
+      "example_en": "The Philippines declared a state of calamity, reporting heavy losses in rice and corn harvests."
+    }
+  ],
+  "phrase_of_the_day": {
+    "phrase": "in short",
+    "meaning_ja": "要するに、手短に言えば",
+    "example_en": "In short, the project was a great success.",
+    "example_ja": "要するに、そのプロジェクトは大成功でした。"
+  }
+}
