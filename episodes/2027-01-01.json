@@ -1,0 +1,1321 @@
+{
+  "date": "2027-01-01",
+  "published": "2027-01-01T06:49:19+09:00",
+  "title_en": "AI Encryption Alert, Tech Regulations, and Global Tensions",
+  "title_ja": "AIによる暗号への影響、IT規制の進展、そして国際情勢",
+  "summary_ja": "米政府機関がAIによる暗号技術の脆弱性を警告し、主要ブラウザが対応を急ぐ一方、カリフォルニア州の子ども保護法が発効しました。先端半導体での曲線配線実証やデータセンター優遇税制の凍結、Anthropicへの集団訴訟などテクノロジーの課題が相次いでいます。デジタルヘルス分野では米大規模病院グループで約880万人の個人情報流出が公表されました。世界情勢では、中国製コネクテッドカーの長期禁止法案の成立、中東情勢を受けた原油高、ロシアとウクライナによる700人の捕虜交換をお伝えします。",
+  "duration": 1122.6,
+  "audio": {
+    "file": "2027-01-01.mp3",
+    "bytes": 8981813,
+    "release_tag": "ep-2027-01-01"
+  },
+  "word_count": 1991,
+  "ja_chars": 1400,
+  "hosts": [
+    "Alex",
+    "Mika"
+  ],
+  "models": {
+    "select": "gemini-3.8-flash",
+    "write": "gemini-3.8-flash",
+    "revise": "gemini-3.8-flash",
+    "tts": "gemini-3.8-flash-tts"
+  },
+  "segments": [
+    {
+      "kind": "intro",
+      "heading_en": "Welcome to Commute News",
+      "heading_ja": "オープニング",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Good morning and Happy New Year! It is Friday, January 1, 2027. Welcome to Commute News, your daily briefing on global technology, digital health, and world affairs.",
+          "ja": "おはようございます、そしてあけましておめでとうございます！2027年1月1日金曜日、世界のテクノロジー、デジタルヘルス、国際情勢をお届けする毎朝のCommute Newsへようこそ。",
+          "t": 0.0
+        },
+        {
+          "speaker": "Mika",
+          "en": "Happy New Year, Alex! What major stories are kicking off our year on today's commute?",
+          "ja": "アレックス、あけましておめでとうございます！新年の通勤で最初に取り上げる主なニュースは何でしょうか？",
+          "t": 10.83
+        },
+        {
+          "speaker": "Alex",
+          "en": "Today, we examine an urgent United States warning regarding artificial intelligence weakening core encryption systems.",
+          "ja": "本日はまず、AIが基幹の暗号システムを弱体化させているという米政府機関からの緊急警告を取り上げます。",
+          "t": 17.09
+        },
+        {
+          "speaker": "Mika",
+          "en": "We also follow big court rulings on child safety rules in California, semiconductor manufacturing breakthroughs, and an 8.8 million record hospital cyber breach.",
+          "ja": "さらにカリフォルニア州の子ども安全規制を巡る司法判断や半導体製造の革新、880万人の患者記録が流出した病院へのサイバー攻撃も追跡します。",
+          "t": 25.24
+        },
+        {
+          "speaker": "Alex",
+          "en": "In world news, Washington bans Chinese connected cars through 2042, oil prices surge over Iran tensions, and a holiday prisoner swap frees 700 troops.",
+          "ja": "国際ニュースでは、米国による中国製コネクテッドカーの2042年までの禁止、イラン情勢を受けた原油高、そして700人の捕虜交換をお伝えします。",
+          "t": 35.84
+        },
+        {
+          "speaker": "Mika",
+          "en": "Let us get right into our top technology story.",
+          "ja": "それでは最初のテクノロジーニュースに入りましょう。",
+          "t": 45.81
+        }
+      ],
+      "lang": "en",
+      "t": 0.0
+    },
+    {
+      "kind": "story",
+      "heading_en": "AI Weakens Core Public-Key Cryptography",
+      "heading_ja": "AIが主要な公開鍵暗号を弱体化、米政府が移行を要請",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Five United States government agencies, including the NSA, CISA, and NIST, issued a joint statement urging private companies to accelerate their move to post-quantum cryptography.",
+          "ja": "NSA、CISA、NISTを含む米国の5つの政府機関が共同声明を発表し、民間企業に対して耐量子暗号への移行を加速するよう要請しました。",
+          "t": 49.91
+        },
+        {
+          "speaker": "Mika",
+          "en": "What did these intelligence and security agencies uncover about artificial intelligence?",
+          "ja": "これらの情報機関やセキュリティ機関はAIについて何を発見したのですか？",
+          "t": 61.54
+        },
+        {
+          "speaker": "Alex",
+          "en": "They confirmed that frontier AI models discovered undisclosed weaknesses in basic public-key cryptography algorithms.",
+          "ja": "最先端のAIモデルが、基本的な公開鍵暗号アルゴリズムに未公開の脆弱性を発見したことを確認しました。",
+          "t": 67.97
+        },
+        {
+          "speaker": "Alex",
+          "en": "The warning specifically targets DSA, deprecated Diffie-Hellman groups, pairing-based tools, and elliptic curve algorithms like P-256.",
+          "ja": "この警告は特に、DSAや旧式のディフィー・ヘルマン群、ペアリング暗号、そしてP-256などの楕円曲線アルゴリズムを対象としています。",
+          "t": 76.07
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why does the P-256 algorithm matter so much for everyday devices and web users?",
+          "ja": "なぜP-256アルゴリズムは日常の端末やウェブ利用者にとってそれほど重要なのでしょうか？",
+          "t": 85.12
+        },
+        {
+          "speaker": "Alex",
+          "en": "P-256 is the backbone of modern web security. It protects website certificates, smartphones, laptops, Bluetooth headphones, and even digital car keys.",
+          "ja": "P-256は現代のウェブセキュリティの屋台骨です。ウェブサイトの証明書やスマートフォン、ノートパソコン、Bluetoothイヤホン、さらには電子車のキーまで保護しています。",
+          "t": 91.05
+        },
+        {
+          "speaker": "Alex",
+          "en": "NIST originally planned to phase out P-256 by 2035, but frontier AI discoveries forced a much faster timeline.",
+          "ja": "NISTは当初2035年までのP-256廃止を計画していましたが、最先端AIの発見により大幅な前倒しを余儀なくされました。",
+          "t": 101.02
+        },
+        {
+          "speaker": "Alex",
+          "en": "Major web browsers, including Chrome, Edge, and Firefox, announced they will drop trust for P-256 certificate authorities on March 15, 2027.",
+          "ja": "Chrome、Edge、Firefoxなどの主要ブラウザは、2027年3月15日にP-256認証局の信頼を打ち切ると発表しました。",
+          "t": 108.71
+        },
+        {
+          "speaker": "Mika",
+          "en": "Are our current secure passwords and logins completely broken right now?",
+          "ja": "私たちの現在の安全なパスワードやログインは今すぐ完全に破られてしまうのでしょうか？",
+          "t": 118.12
+        },
+        {
+          "speaker": "Alex",
+          "en": "No, federal officials emphasized that the AI security threat is not immediate and widespread.",
+          "ja": "いいえ、政府当局者はAIによるセキュリティの脅威は直ちに広範囲へ及ぶものではないと強調しています。",
+          "t": 123.64
+        },
+        {
+          "speaker": "Alex",
+          "en": "Notably, older RSA cryptography was not included on the agencies' warning list.",
+          "ja": "なお、より古いRSA暗号は政府機関の警告リストには含まれていませんでした。",
+          "t": 130.37
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, AI discovered hidden weaknesses in standard web encryption, pushing the tech industry into a fast security upgrade.",
+          "ja": "つまり要するに、AIが標準的なウェブ暗号の隠れた弱点を見つけたため、IT業界はセキュリティの早期刷新を迫られているのですね。",
+          "t": 136.29
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, security teams worldwide must now update systems years ahead of schedule.",
+          "ja": "はい、世界中のセキュリティ担当者は予定より何年も前倒しでシステムを更新しなければなりません。",
+          "t": 145.07
+        }
+      ],
+      "lang": "en",
+      "t": 49.91
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "日本語でおさらいします。NSAやNISTなどの米政府5機関が、最先端AIによってP-256を含む基幹的な公開鍵暗号の脆弱性が判明したと発表しました。直ちに被害が出るわけではありませんが、ChromeやFirefoxなどの主要ブラウザは2027年3月にP-256のサポートを終了します。各組織には耐量子暗号への前倒し移行が求められます。",
+          "en": "",
+          "lang": "ja",
+          "t": 150.93
+        }
+      ],
+      "t": 150.93
+    },
+    {
+      "kind": "story",
+      "heading_en": "Tech Giants Lose Bid Against California Child Safety Law",
+      "heading_ja": "大手テック、加州の子ども保護法差し止めで敗訴",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "A federal judge in California denied preliminary injunction requests from Meta, Google, and TikTok, clearing the way for a strict child safety law.",
+          "ja": "カリフォルニア州の連邦判事が、Meta、Google、TikTokによる仮差し止めの申し立てを却下し、厳格な子ども安全保護法が発効することになりました。",
+          "t": 178.5
+        },
+        {
+          "speaker": "Mika",
+          "en": "What specific protections does this California legislation introduce for young users?",
+          "ja": "このカリフォルニア州の法律は、若いユーザーに対して具体的にどのような保護を導入するのですか？",
+          "t": 187.64
+        },
+        {
+          "speaker": "Alex",
+          "en": "The measure, known as Assembly Bill 1709, officially takes effect on January 1, 2027.",
+          "ja": "州法AB 1709として知られるこの法案は、2027年1月1日に正式に発効します。",
+          "t": 193.48
+        },
+        {
+          "speaker": "Alex",
+          "en": "It prohibits algorithmic addictive feeds and autoplay features for minors under age 16 unless platforms obtain clear parental consent.",
+          "ja": "プラットフォーム側が明確な保護者の同意を得ない限り、16歳未満の未成年者に対するアルゴリズムによる中毒性フィードや自動再生機能を禁止します。",
+          "t": 199.32
+        },
+        {
+          "speaker": "Alex",
+          "en": "In addition, the law requires social media companies to delete young users' accounts under certain non-compliance conditions.",
+          "ja": "さらに、一定の不遵守条件に該当する場合、ソーシャルメディア企業に若年層のアカウントを削除することを義務付けています。",
+          "t": 207.77
+        },
+        {
+          "speaker": "Mika",
+          "en": "What legal arguments did Meta, Google, and TikTok make to block the regulation?",
+          "ja": "Meta、Google、TikTokはこの規制を阻止するために法廷でどのような主張を展開したのですか？",
+          "t": 215.74
+        },
+        {
+          "speaker": "Alex",
+          "en": "The tech giants argued that the rules violate their First Amendment free speech protections and conflict with federal Section 230 shield laws.",
+          "ja": "大手テック各社は、この規則が合衆国憲法修正第1条の言論の自由を侵害し、連邦通信品位法第230条の保護規定と矛盾すると主張しました。",
+          "t": 221.26
+        },
+        {
+          "speaker": "Alex",
+          "en": "However, Judge Edward Davila ruled that the companies failed to show they would likely succeed on the legal merits of their claims.",
+          "ja": "しかしエドワード・ダビラ判事は、各社が自らの主張に関して勝訴する見込みを示すことができなかったと判断しました。",
+          "t": 230.13
+        },
+        {
+          "speaker": "Mika",
+          "en": "Are the social platforms preparing to fight this decision in a higher court?",
+          "ja": "ソーシャルプラットフォーム側はこの決定に対して上級審で争う準備をしているのでしょうか？",
+          "t": 238.42
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, Google and Meta plan to appeal the ruling, but because no stay was granted, the law applies immediately.",
+          "ja": "はい、GoogleとMetaは控訴する方針ですが、執行停止は認められなかったため、法律は直ちに適用されます。",
+          "t": 243.79
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, social media platforms in California must turn off autoplay and addictive feeds for teenagers starting right now.",
+          "ja": "つまり要するに、カリフォルニア州のSNSプラットフォームは、今すぐ十代向けに自動再生や中毒性のあるおすすめフィードを停止しなければならないのですね。",
+          "t": 250.91
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly, setting a precedent that other states and lawmakers may soon copy.",
+          "ja": "その通りです。他の州や議員たちもすぐに追随する可能性がある先例となりました。",
+          "t": 258.98
+        }
+      ],
+      "lang": "en",
+      "t": 178.5
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "カリフォルニア州連邦地裁は、Meta、Google、TikTokが求めた児童安全法AB 1709の差し止めを棄却しました。親の同意がない16歳未満への自動再生や依存的なおすすめフィードが禁止され、本日発効します。プラットフォーム側の言論の自由をめぐる反論は退けられ、今後のSNS規制における重要な司法判断となりました。",
+          "en": "",
+          "lang": "ja",
+          "t": 264.29
+        }
+      ],
+      "t": 264.29
+    },
+    {
+      "kind": "story",
+      "heading_en": "Curved Chip Wiring Achieved With High-NA EUV",
+      "heading_ja": "High-NA EUVによる曲線配線で半導体を高速化",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Samsung Electronics, Belgian research hub imec, and ASML demonstrated curved metal interconnects inside advanced logic chips using High-NA EUV lithography.",
+          "ja": "Samsung Electronics、ベルギーの研究機関imec、ASMLが、High-NA EUV露光技術を用いて最先端ロジック半導体の内部に曲線金属配線を形成することを実証しました。",
+          "t": 288.43
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why have computer chip wires always been built in straight lines until now?",
+          "ja": "なぜこれまでのコンピュータチップの配線はずっと直線だけで作られていたのですか？",
+          "t": 297.99
+        },
+        {
+          "speaker": "Alex",
+          "en": "Chip designers previously had to use rigid Manhattan-style layouts of straight, parallel tracks to fit tiny circuits with older tools.",
+          "ja": "従来の露光装置で微細回路を収めるため、チップ設計者は直線的で平行な配線が並ぶ、マンハッタン配置と呼ばれる硬直的な配置を使わざるを得ませんでした。",
+          "t": 303.3
+        },
+        {
+          "speaker": "Alex",
+          "en": "Complex multipatterning steps like LELE or spacer quadruple patterning forced restrictive rules, requiring vertical vias and extra layers just to turn corners.",
+          "ja": "LELEや自己整合4重パターニングなどの複雑な手法は厳格な設計制限を課し、配線を曲げるだけでも余分な層や縦方向のビアが必要でした。",
+          "t": 311.75
+        },
+        {
+          "speaker": "Mika",
+          "en": "How does ASML's High-NA EUV scanner solve that manufacturing limitation?",
+          "ja": "ASMLのHigh-NA EUV露光装置は、その製造上の制限をどのように解決するのですか？",
+          "t": 321.52
+        },
+        {
+          "speaker": "Alex",
+          "en": "The machine uses a 0.55 numerical aperture scanner to print curved wires at an 18-nanometer metal pitch in a single exposure.",
+          "ja": "この装置は開口数0.55の露光装置を使い、1回の露光で18ナノメートルの金属ピッチを持つ曲線配線を印刷します。",
+          "t": 326.67
+        },
+        {
+          "speaker": "Alex",
+          "en": "An imec design study on an Arm Cortex processor for their 1-nanometer class process showed an impressive 2.5 percent gain in clock frequency.",
+          "ja": "1ナノメートル級プロセス向けのArm Cortexプロセッサを用いたimecの設計研究では、動作クロック周波数が約2.5パーセント向上することが示されました。",
+          "t": 334.64
+        },
+        {
+          "speaker": "Alex",
+          "en": "This speed increase happens because curved lines create shorter electrical paths and lower electrical resistance.",
+          "ja": "この速度向上は、曲線配線によって電気の経路が短縮され、電気抵抗が低下するために実現します。",
+          "t": 343.46
+        },
+        {
+          "speaker": "Mika",
+          "en": "Are these curved chips ready for commercial gadgets in store shelves today?",
+          "ja": "この曲線配線チップは、今日すでに店頭に並ぶ商用機器に搭載できる状態なのですか？",
+          "t": 350.79
+        },
+        {
+          "speaker": "Alex",
+          "en": "No, commercial production is planned for next-generation nodes around 2027 or 2028.",
+          "ja": "いいえ、商業生産は2027年または2028年頃の次世代プロセスで計画されています。",
+          "t": 356.1
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, replacing straight chip wires with smooth curves will boost future processor performance while simplifying manufacturing.",
+          "ja": "つまり要するに、チップの直線配線を滑らかな曲線に置き換えることで、製造を簡素化しながら将来のプロセッサ性能を高めることができるのですね。",
+          "t": 361.84
+        },
+        {
+          "speaker": "Alex",
+          "en": "That is right, unlocking critical physical advantages for sub-2-nanometer computing.",
+          "ja": "その通りです。2ナノメートル未満のコンピューティングに向けて極めて重要な物理的優位性が切り拓かれました。",
+          "t": 370.34
+        }
+      ],
+      "lang": "en",
+      "t": 288.43
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "Samsung、imec、ASMLが、次世代のHigh-NA EUV露光装置を用い、半導体配線を曲線で形成する技術を実証しました。従来の直交配線に比べて電気経路を短縮し抵抗を低減できるため、1ナノメートル級プロセスで約2.5％の周波数向上が見込めます。商業実用化は2027年以降を目指しています。",
+          "en": "",
+          "lang": "ja",
+          "t": 376.58
+        }
+      ],
+      "t": 376.58
+    },
+    {
+      "kind": "story",
+      "heading_en": "Judge Freezes Tax Break for 43 Billion Dollar Oracle Data Center",
+      "heading_ja": "米裁判所、Oracleの430億ドル規模データセンター優遇税制を凍結",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "A state judge in Michigan issued an emergency stay freezing a 12-year tax break for Oracle's planned 43 billion dollar data center campus.",
+          "ja": "米ミシガン州の裁判官が、Oracleが計画している430億ドル規模のデータセンター建設計画に対する12年間の免税措置を緊急停止する命令を出しました。",
+          "t": 399.36
+        },
+        {
+          "speaker": "Mika",
+          "en": "Where was this massive artificial intelligence facility planned, and who took legal action?",
+          "ja": "この巨大なAI施設はどこに計画されており、誰が法的手続きを起こしたのですか？",
+          "t": 408.11
+        },
+        {
+          "speaker": "Alex",
+          "en": "The facility is located in Saline Township, Michigan. Local property owner Kathryn Haushalter filed an appeal and a separate lawsuit challenging the township.",
+          "ja": "この施設はミシガン州セーリーン郡区に位置しています。地元住民のキャサリン・ハウシュホルター氏が上訴と郡区を相手取った訴訟を起こしました。",
+          "t": 414.33
+        },
+        {
+          "speaker": "Alex",
+          "en": "Judge Rosemarie Aquilina blocked the tax exemption just two days before it was scheduled to take effect.",
+          "ja": "ローズマリー・アクィリーナ裁判官は、免税措置が発効する予定だったわずか2日前に適用を停止しました。",
+          "t": 424.15
+        },
+        {
+          "speaker": "Alex",
+          "en": "The lawsuit alleges that the township violated Michigan's Open Meetings Act by failing to hold proper public hearings before approving the industrial development district.",
+          "ja": "この訴訟は、工業開発地区の承認前に適切な公聴会を開催しなかったとして、郡区がミシガン州の公開会議法に違反したと主張しています。",
+          "t": 431.07
+        },
+        {
+          "speaker": "Mika",
+          "en": "Does this court freeze mean Oracle must shut down construction work immediately?",
+          "ja": "この裁判所の凍結命令は、Oracleが直ちに工事を停止しなければならないことを意味するのですか？",
+          "t": 441.59
+        },
+        {
+          "speaker": "Alex",
+          "en": "No, construction continues for now, but an evidentiary court hearing is scheduled for January 5, 2027.",
+          "ja": "いいえ、現時点で建設自体は継続していますが、2027年1月5日に証拠調停の法廷審問が予定されています。",
+          "t": 447.22
+        },
+        {
+          "speaker": "Alex",
+          "en": "The Oracle project has already caused controversy; Michigan's state treasurer resigned earlier after receiving threats over the campus.",
+          "ja": "Oracleの事業はすでに大きな論争を呼んでおり、同キャンパスを巡る脅迫を受けてミシガン州の財務長官が過去に辞任しています。",
+          "t": 454.04
+        },
+        {
+          "speaker": "Alex",
+          "en": "In fact, local pushback has led at least 19 Michigan municipalities to introduce moratoriums on new data centers.",
+          "ja": "実際、住民の反発により、ミシガン州内の少なくとも19の自治体がデータセンター新設の一時凍結措置を導入しています。",
+          "t": 462.62
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, local community challenges over tax breaks and public procedures are stalling huge AI infrastructure plans.",
+          "ja": "つまり要するに、免税措置や行政手続きを巡る地域社会の異議申し立てが、巨大なAIインフラ計画にブレーキをかけているのですね。",
+          "t": 470.03
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, high energy demands and tax subsidies face intense grassroots resistance across the country.",
+          "ja": "はい、膨大な電力需要と税制優遇措置に対して、全米各地で草の根の強い反発が起きています。",
+          "t": 477.86
+        }
+      ],
+      "lang": "en",
+      "t": 399.36
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "米ミシガン州の裁判所は、住民による公聴会手続き違反の訴えを受け、Oracleの430億ドル規模のAIデータセンターに対する12年間の免税措置を一時凍結しました。工事は継続しているものの、1月5日に審問が予定されています。同州では19以上の自治体が建設を凍結するなど、AIインフラへの警戒が広がっています。",
+          "en": "",
+          "lang": "ja",
+          "t": 484.4
+        }
+      ],
+      "t": 484.4
+    },
+    {
+      "kind": "story",
+      "heading_en": "Anthropic Sued Over Desktop Tracking Component",
+      "heading_ja": "Anthropic社、Claudeデスクトップ版の追跡機能巡り提訴",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Claude subscribers filed a proposed class-action lawsuit against Anthropic in the Northern District of California over secret software tracking.",
+          "ja": "Claudeの有料加入者らが、無断のソフトウェア追跡を巡り、カリフォルニア州北部地区連邦地裁でAnthropicに対する集団訴訟を起こしました。",
+          "t": 507.77
+        },
+        {
+          "speaker": "Mika",
+          "en": "What background tracking component did users discover inside the Claude Desktop application?",
+          "ja": "利用者はClaudeデスクトップアプリの内部でどのようなバックグラウンド追跡機能を見つけたのですか？",
+          "t": 516.83
+        },
+        {
+          "speaker": "Alex",
+          "en": "The 56-page complaint targets Umber Finch, a hidden diagnostic tool introduced in an update on December 15.",
+          "ja": "56ページに及ぶ訴状は、12月15日のアップデートで導入された隠し診断ツール「Umber Finch」を問題視しています。",
+          "t": 523.11
+        },
+        {
+          "speaker": "Alex",
+          "en": "Plaintiffs allege the component logged hardware identifiers, private proxy settings, and even monitored mouse movements and keypresses without consent.",
+          "ja": "原告側は、この機能が同意なくハードウェア識別子やプロキシ設定を記録し、マウス操作やキー入力まで監視していたと主張しています。",
+          "t": 530.19
+        },
+        {
+          "speaker": "Mika",
+          "en": "What did Anthropic say to justify collecting this detailed computer activity?",
+          "ja": "Anthropicはこれほど詳細なPC操作ログを収集したことについてどう釈明したのですか？",
+          "t": 539.64
+        },
+        {
+          "speaker": "Alex",
+          "en": "Anthropic stated that Umber Finch was a fraud prevention test deployed to fewer than 10 percent of accounts to detect account resellers.",
+          "ja": "Anthropicは、Umber Finchはアカウント転売業者を検出するために10パーセント未満のアカウントに導入された不正防止テストだったと説明しました。",
+          "t": 545.11
+        },
+        {
+          "speaker": "Alex",
+          "en": "However, the company admitted that the embedded code was broader than the test actually required.",
+          "ja": "しかし同社は、組み込まれたコードがテストに必要な範囲を超えて広範だったことを認めました。",
+          "t": 553.75
+        },
+        {
+          "speaker": "Alex",
+          "en": "Researchers also revealed that Claude Desktop routed plaintext chat titles and URLs to fraud partner Sift through cloaked web subdomains.",
+          "ja": "さらに研究者らは、デスクトップ版が隠蔽されたサブドメインを通じて平文のチャット件名やURLを提携先Siftに送信していたことも突き止めました。",
+          "t": 560.29
+        },
+        {
+          "speaker": "Mika",
+          "en": "Has Anthropic disabled the software component since these public revelations?",
+          "ja": "これらの事実が公表されて以降、Anthropicはこのソフトウェア機能を無効化しましたか？",
+          "t": 568.99
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, Anthropic turned off the test and removed the component, but the lawsuit seeks financial restitution for affected users.",
+          "ja": "はい、Anthropicはテストを停止しコンポーネントを削除しましたが、訴訟は影響を受けたユーザーへの金銭的賠償を求めています。",
+          "t": 574.46
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, an aggressive anti-fraud test triggered serious legal claims of spyware and privacy violations against Anthropic.",
+          "ja": "つまり要するに、過剰な不正対策テストが、スパイウェアやプライバシー侵害を主張する深刻な法的責任問題に発展したのですね。",
+          "t": 582.51
+        },
+        {
+          "speaker": "Alex",
+          "en": "Exactly, showing that AI companies face intense scrutiny over desktop software transparency.",
+          "ja": "その通りです。デスクトップアプリの透明性に関して、AI開発企業が厳しい監視に直面していることが浮き彫りになりました。",
+          "t": 590.66
+        }
+      ],
+      "lang": "en",
+      "t": 507.77
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "story",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "米Anthropicが提供するClaudeデスクトップ版に、未告知の追跡機能「Umber Finch」が含まれていたとして集団訴訟が提起されました。同社は転売防止のテストであり10％未満に適用した後に削除したと釈明しましたが、キー入力監視や外部へのデータ送信に対し、プライバシー侵害の責任が問われています。",
+          "en": "",
+          "lang": "ja",
+          "t": 597.39
+        }
+      ],
+      "t": 597.39
+    },
+    {
+      "kind": "health",
+      "heading_en": "Baylor Scott and White Data Breach Affects 8.8 Million",
+      "heading_ja": "米病院グループで880万人の患者データ流出被害",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Turning to our digital health segment, Texas healthcare provider Baylor Scott and White Health reported a major cybersecurity breach affecting nearly 8.8 million patients.",
+          "ja": "デジタルヘルス分野に移ります。テキサス州の大手医療法人Baylor Scott & White Healthが、約880万人の患者に影響する大規模なサイバー侵害を報告しました。",
+          "t": 622.18
+        },
+        {
+          "speaker": "Mika",
+          "en": "Nearly 8.8 million records is staggering. What personal information was exposed during this cyberattack?",
+          "ja": "約880万件とは驚くべき数字ですね。このサイバー攻撃でどのような個人情報が流出してしまったのですか？",
+          "t": 633.27
+        },
+        {
+          "speaker": "Alex",
+          "en": "According to regulatory filings, an unauthorized intrusion between November 7 and November 11 compromised patient names, birthdates, contact information, race, and ethnicity.",
+          "ja": "規制当局への届出によると、11月7日から11日の不正アクセスにより、患者の氏名、生年月日、連絡先、人種、民族情報が漏洩しました。",
+          "t": 640.57
+        },
+        {
+          "speaker": "Alex",
+          "en": "For a subset of those individuals, highly sensitive Social Security numbers were also exposed.",
+          "ja": "また一部の患者については、極めて機微な社会保障番号も含まれていたとのことです。",
+          "t": 651.84
+        },
+        {
+          "speaker": "Alex",
+          "en": "Almost eight million of the affected individuals reside in Texas, making this one of the state's largest health leaks.",
+          "ja": "影響を受けた個人のうち約800万人がテキサス州の住民であり、同州でも最大規模の医療情報流出となりました。",
+          "t": 658.57
+        },
+        {
+          "speaker": "Mika",
+          "en": "Did the cyber attackers disrupt actual hospital treatments or penetrate main electronic charts?",
+          "ja": "サイバー攻撃者によって実際の病院の診療が妨害されたり、主幹の電子カルテが侵入されたりしたのでしょうか？",
+          "t": 666.66
+        },
+        {
+          "speaker": "Alex",
+          "en": "Fortunately, the healthcare system stated that its core electronic health record database was not breached, and daily patient care continued normally.",
+          "ja": "幸いなことに、主幹の電子カルテデータベース自体は侵害されておらず、日々の患者治療は通常通り継続されたと病院側は発表しています。",
+          "t": 673.45
+        },
+        {
+          "speaker": "Alex",
+          "en": "The organization began rolling out identity protection and credit monitoring services to affected individuals on December 29.",
+          "ja": "同組織は12月29日より、影響を受けた個人に対して身元保護および信用情報監視サービスの提供を開始しました。",
+          "t": 683.36
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, a major Texas hospital network suffered a massive patient data leak, highlighting risks in digital healthcare infrastructure.",
+          "ja": "つまり要するに、テキサス州の大手病院網で膨大な患者情報が流出し、デジタル医療基盤のセキュリティリスクが浮き彫りになったのですね。",
+          "t": 691.85
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, safeguarding digital health networks remains a vital challenge for hospital operators.",
+          "ja": "はい、デジタル医療ネットワークの防衛は、病院経営者にとって極めて重要な課題であり続けています。",
+          "t": 701.13
+        }
+      ],
+      "lang": "en",
+      "t": 622.18
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "health",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "テキサス州最大級の医療法人Baylor Scott & White Healthで11月に不正アクセスが発生し、約878万人の個人情報が流出しました。氏名や連絡先、一部の社会保障番号が含まれます。基幹の電子カルテへの侵入や診療停止は免れたものの、医療機関を狙うサイバー攻撃の深刻さを改めて示しています。",
+          "en": "",
+          "lang": "ja",
+          "t": 707.69
+        }
+      ],
+      "t": 707.69
+    },
+    {
+      "kind": "world",
+      "heading_en": "US Bans Chinese Connected Vehicles Through 2042",
+      "heading_ja": "米政府、中国製コネクテッドカーを2042年まで禁止",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Now, turning to world news beyond tech. President Donald Trump signed the bipartisan Connected Vehicle Security Act into law this week.",
+          "ja": "ここからはテクノロジーを超えた国際情勢に目を向けます。ドナルド・トランプ大統領が今週、超党派の「コネクテッド車両安全法」に署名し成立させました。",
+          "t": 732.18
+        },
+        {
+          "speaker": "Alex",
+          "en": "The law imposes a comprehensive ban on connected vehicles and automotive software from China, Russia, Iran, and North Korea through at least 2042.",
+          "ja": "この法律は、中国、ロシア、イラン、北朝鮮のコネクテッドカーと車載ソフトウェアの販売・輸入を、少なくとも2042年まで包括的に禁止します。",
+          "t": 741.23
+        },
+        {
+          "speaker": "Mika",
+          "en": "Why does Washington view internet-connected modern cars as such a severe national security threat?",
+          "ja": "なぜ米政府はネット接続された最新の自動車をこれほど深刻な国家安全保障上の脅威と見なしているのですか？",
+          "t": 750.91
+        },
+        {
+          "speaker": "Alex",
+          "en": "Lawmakers warn that modern smart cars collect sensitive driver locations, cameras, and personal data that foreign adversaries could exploit for espionage.",
+          "ja": "議員らは、最新のスマートカーが詳細な位置情報やカメラ映像、個人データを収集しており、外国の敵対勢力にスパイ活動へ悪用される危険があると警告しています。",
+          "t": 757.87
+        },
+        {
+          "speaker": "Alex",
+          "en": "Under the new rules, any automaker with more than 25 percent Chinese ownership is barred from selling vehicles in the United States through 2029.",
+          "ja": "新ルールのもとでは、中国資本が25パーセントを超える自動車メーカーは、2029年まで米国での車両販売が禁じられます。",
+          "t": 768.0
+        },
+        {
+          "speaker": "Mika",
+          "en": "How did Chinese officials respond to this fifteen-year commercial prohibition?",
+          "ja": "この15年間にわたる商業禁止措置に対し、中国当局はどう反発しましたか？",
+          "t": 777.62
+        },
+        {
+          "speaker": "Alex",
+          "en": "Beijing strongly criticized the measure, stating that the United States overstretched the concept of national security to politicize trade and hurt global auto supply chains.",
+          "ja": "中国政府は、米国が国家安全保障の概念を乱用して貿易を政治問題化し、世界の自動車サプライチェーンを混乱させていると強く非難しました。",
+          "t": 783.45
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, Washington officially locked Chinese smart car hardware and software out of the American market for fifteen years.",
+          "ja": "つまり要するに、米政府は中国製のスマートカーや車載ソフトウェアを、今後15年間にわたり米国市場から完全に締め出したのですね。",
+          "t": 794.71
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, marking one of the largest automotive trade barriers in decades.",
+          "ja": "はい、ここ数十年で最大規模の自動車貿易障壁となりました。",
+          "t": 803.37
+        }
+      ],
+      "lang": "en",
+      "t": 732.18
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "トランプ米大統領は、中国などの懸念国に関連するコネクテッドカーや車載ソフトウェアの販売・輸入を、少なくとも2042年まで禁止する法案に署名しました。位置情報や車載カメラを通じた諜報活動を阻止するためです。中国側は不当な保護主義だと反発しており、自動車サプライチェーンに大きな影響を及ぼします。",
+          "en": "",
+          "lang": "ja",
+          "t": 809.14
+        }
+      ],
+      "t": 809.14
+    },
+    {
+      "kind": "world",
+      "heading_en": "Oil Surges as US Evaluates Action on Iran",
+      "heading_ja": "米国の対イラン軍事検討報道で原油価格が高騰",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Global crude oil prices spiked over 6 percent on Thursday, pushing benchmark Brent crude close to 90 dollars per barrel.",
+          "ja": "木曜日、世界の原油価格が6パーセント以上急騰し、指標となるブレント原油は1バレル約90ドルまで上昇しました。",
+          "t": 832.53
+        },
+        {
+          "speaker": "Mika",
+          "en": "What sudden geopolitical development caused this sharp spike in energy markets at year-end?",
+          "ja": "年末のエネルギー市場において、どのような地政学的急展開がこの大幅な価格急騰を引き起こしたのですか？",
+          "t": 840.62
+        },
+        {
+          "speaker": "Alex",
+          "en": "Reports revealed President Trump met national security advisers at Mar-a-Lago to evaluate military strikes against Iranian targets near the vital Strait of Hormuz.",
+          "ja": "トランプ大統領が要衝ホルムズ海峡付近のイラン標的に対する軍事攻撃を検討するため、マール・ア・ラーゴで国家安全保障顧問らと協議したと報じられたためです。",
+          "t": 847.09
+        },
+        {
+          "speaker": "Alex",
+          "en": "The discussions follow growing White House frustration over recurring missile and drone attacks on commercial tankers in the critical shipping corridor.",
+          "ja": "重要な海上輸送航路において、民間タンカーに対するミサイルやドローン攻撃が繰り返されていることに米政府内で不満が募った結果です。",
+          "t": 857.58
+        },
+        {
+          "speaker": "Mika",
+          "en": "What was Tehran's direct response to the news of potential American airstrikes?",
+          "ja": "米軍による空爆の可能性が報じられたことに対し、テヘラン側は直接どう応じたのですか？",
+          "t": 867.46
+        },
+        {
+          "speaker": "Alex",
+          "en": "Iranian Foreign Minister Abbas Araghchi declared that Iranian armed forces are locked and loaded, warning that the country is fully prepared for war.",
+          "ja": "イランのアラグチ外相は自国の軍隊は臨戦態勢にあると宣言し、国家として戦争の準備は完全に整っていると警告しました。",
+          "t": 873.26
+        },
+        {
+          "speaker": "Alex",
+          "en": "With this late surge, Brent crude concluded 2026 roughly 45 percent higher than where it opened the year.",
+          "ja": "この年末の急騰により、ブレント原油の2026年終値は年初から約45パーセント高い水準で取引を終えました。",
+          "t": 882.97
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, escalating military threats in the Strait of Hormuz immediately pushed global oil prices higher.",
+          "ja": "つまり要するに、ホルムズ海峡での軍事的緊張の高まりが、直ちに世界の原油価格を押し上げたのですね。",
+          "t": 890.23
+        },
+        {
+          "speaker": "Alex",
+          "en": "Indeed, energy traders remain on high alert heading into the new year.",
+          "ja": "その通りです。エネルギー市場の関係者は新年を迎えても強い警戒態勢を維持しています。",
+          "t": 897.76
+        }
+      ],
+      "lang": "en",
+      "t": 832.53
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "トランプ米大統領がホルムズ海峡周辺でのイラン軍事標的への攻撃を検討中と報じられ、ブレント原油価格は6％超上昇して90ドル近くに達しました。イラン側は「臨戦態勢にある」と対決姿勢を示しています。海上輸送ルートの緊迫化により、原油価格は年間で約45％の上昇となりました。",
+          "en": "",
+          "lang": "ja",
+          "t": 903.06
+        }
+      ],
+      "t": 903.06
+    },
+    {
+      "kind": "world",
+      "heading_en": "Russia and Ukraine Swap 700 Prisoners During Holiday Truce",
+      "heading_ja": "ロシアとウクライナ、休戦下で700人の捕虜交換",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "Russia and Ukraine exchanged 700 prisoners of war on Thursday under a temporary 48-hour holiday ceasefire.",
+          "ja": "ロシアとウクライナは木曜日、48時間の年末年始一時停戦のもとで700人の捕虜交換を実施しました。",
+          "t": 924.49
+        },
+        {
+          "speaker": "Mika",
+          "en": "How was this prisoner exchange coordinated between the two warring nations?",
+          "ja": "交戦を続ける両国の間で、この捕虜交換はどのように調整されたのですか？",
+          "t": 931.8
+        },
+        {
+          "speaker": "Alex",
+          "en": "United States and United Arab Emirates diplomats mediated the release, which took place across the Belarus border with each side freeing 350 soldiers.",
+          "ja": "米国とアラブ首長国連邦の外交官が仲介役を務め、ベラルーシ国境を越えて双方が350人ずつの兵士を解放しました。",
+          "t": 937.38
+        },
+        {
+          "speaker": "Alex",
+          "en": "This swap completed a major December diplomatic push that returned more than 3,400 captives to their families.",
+          "ja": "今回の交換により、12月の外交努力によって累計3,400人以上の捕虜が家族の元へ帰還することになりました。",
+          "t": 947.15
+        },
+        {
+          "speaker": "Mika",
+          "en": "Did the frontline fighting stop completely during this agreed New Year truce?",
+          "ja": "合意された年末年始の停戦期間中、前線の戦闘は完全に止まったのですか？",
+          "t": 954.68
+        },
+        {
+          "speaker": "Alex",
+          "en": "Not entirely. Both sides traded accusations of ceasefire violations, and Ukrainian officials reported three people died from drone strikes.",
+          "ja": "完全には止まっていません。双方が停戦違反を互いに非難し合い、ウクライナ当局はドローン攻撃により3人が死亡したと報告しました。",
+          "t": 960.37
+        },
+        {
+          "speaker": "Alex",
+          "en": "However, overall combat intensity slowed, and officials plan another 500-person prisoner exchange around Orthodox Christmas next week.",
+          "ja": "しかし全体的な戦闘の激しさは低下しており、当局者は来週の正教会クリスマスに合わせてさらに500人ずつの捕虜交換を計画しています。",
+          "t": 969.52
+        },
+        {
+          "speaker": "Mika",
+          "en": "So, in short, a fragile holiday pause allowed hundreds of soldiers to return home despite persistent frontline tensions.",
+          "ja": "つまり要するに、前線の緊張が続く中でも、脆い休戦合意によって数百人の兵士が無事帰還を果たしたのですね。",
+          "t": 978.4
+        },
+        {
+          "speaker": "Alex",
+          "en": "Yes, offering a rare moment of humanitarian relief in an ongoing conflict.",
+          "ja": "はい、長期化する紛争の中で貴重な人道的一歩となりました。",
+          "t": 986.49
+        }
+      ],
+      "lang": "en",
+      "t": 924.49
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "world",
+      "heading_en": "Japanese recap",
+      "heading_ja": "日本語でおさらい",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "ロシアとウクライナは48時間の年末年始停戦の中で、双方350人ずつ計700人の捕虜交換を行いました。米国とUAEの仲介によるものです。散発的なドローン攻撃など停戦違反の主張はあるものの、12月以降で3,400人以上が解放されており、来週の正教会のクリスマスにも追加の交換が予定されています。",
+          "en": "",
+          "lang": "ja",
+          "t": 992.46
+        }
+      ],
+      "t": 992.46
+    },
+    {
+      "kind": "ceo_watch",
+      "heading_en": "Executive Outlook: AI Game Shifts and System Control",
+      "heading_ja": "CEO動向：AIによるゲーム開発の激変と制御リスク",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "In executive statements, Epic Games CEO Tim Sweeney delivered a blunt assessment on the future of video game creation.",
+          "ja": "経営陣の発言として、Epic Gamesのティム・スウィーニーCEOがビデオゲーム制作の将来について率直な見解を述べました。",
+          "t": 1015.84
+        },
+        {
+          "speaker": "Alex",
+          "en": "He expects software developers equipped with AI tools to achieve tenfold productivity gains, warning that old-school studios have only months to adapt or risk being outcompeted.",
+          "ja": "彼はAIツールを導入した開発者が10倍の生産性を達成すると予測し、従来型のスタジオは適応するのに数か月しか猶予がなく、淘汰される危機にあると警告しました。",
+          "t": 1023.87
+        },
+        {
+          "speaker": "Mika",
+          "en": "At the same time, a top Microsoft AI executive offered an alarming warning, predicting that the industry could witness a serious loss of control incident involving advanced models in 2027.",
+          "ja": "同時に、MicrosoftのAI幹部は不穏な警告を発し、2027年に高度なAIモデルを巡る深刻な制御不能インシデントが起きる可能性があると予測しました。",
+          "t": 1035.21
+        },
+        {
+          "speaker": "Alex",
+          "en": "Together, these tech leaders highlight both massive productivity leaps and urgent safety risks ahead.",
+          "ja": "これらのリーダーたちの言葉は、今後の圧倒的な生産性向上と差し迫った安全管理リスクの双方を浮き彫りにしています。",
+          "t": 1047.16
+        }
+      ],
+      "lang": "en",
+      "t": 1015.84
+    },
+    {
+      "kind": "phrase",
+      "heading_en": "Phrase of the Day: In Short",
+      "heading_ja": "今日のフレーズ：In Short（要するに）",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "en": "Today's phrase of the day is 'in short.'",
+          "ja": "今日のキーフレーズは「in short」です。",
+          "t": 1054.24
+        },
+        {
+          "speaker": "Mika",
+          "en": "We used this expression throughout today's podcast to summarize our complex technology, legal, and international news stories.",
+          "ja": "今日の番組でも、複雑なテクノロジーや法律、国際情勢のニュースを手短に要約するために何度も使いましたね。",
+          "t": 1057.89
+        },
+        {
+          "speaker": "Mika",
+          "en": "'In short' simply means 'to summarize in a few words' or 'briefly speaking.'",
+          "ja": "「in short」は「手短に言えば」や「要するに」という意味です。",
+          "t": 1066.36
+        },
+        {
+          "speaker": "Mika",
+          "en": "For instance, you can tell your colleagues: 'In short, we need to upgrade our system security today.'",
+          "ja": "例えば職場の同僚に「要するに、私たちは今日システムのセキュリティを更新しなければならない」と伝えることができます。",
+          "t": 1072.03
+        },
+        {
+          "speaker": "Alex",
+          "en": "It is a crisp and efficient phrase for busy morning meetings and project recaps.",
+          "ja": "忙しい朝のミーティングやプロジェクトの要約にもってこいの、簡潔で実用的なフレーズですね。",
+          "t": 1079.1
+        }
+      ],
+      "lang": "en",
+      "t": 1054.24
+    },
+    {
+      "kind": "outro",
+      "heading_en": "Sign-off and Weekend Wishes",
+      "heading_ja": "エンディング",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "That wraps up our first edition of Commute News for Friday, January 1, 2027.",
+          "ja": "以上、2027年1月1日金曜日のCommute News初回放送をお届けしました。",
+          "t": 1085.0
+        },
+        {
+          "speaker": "Alex",
+          "en": "From shifting cryptographic standards to new vehicle trade rules, rapid technological changes continue to transform our world.",
+          "ja": "暗号標準の刷新から自動車の貿易規制に至るまで、急速な技術の進展が世界を大きく変え続けています。",
+          "t": 1090.67
+        },
+        {
+          "speaker": "Mika",
+          "en": "We hope you enjoy your New Year holiday and have a wonderful, restful weekend. Be sure to tune in again on Monday morning for your daily commute update!",
+          "ja": "新年のお休みを楽しみ、素晴らしい穏やかな週末をお過ごしください。月曜日の朝の通勤でもぜひ最新ニュースをチェックしてくださいね！",
+          "t": 1099.14
+        },
+        {
+          "speaker": "Alex",
+          "en": "Until Monday, stay safe, stay curious, and happy New Year everyone!",
+          "ja": "それでは月曜日まで、安全に、好奇心を大切に。みなさん良いお年をお過ごしください！",
+          "t": 1109.08
+        }
+      ],
+      "lang": "en",
+      "t": 1085.0
+    },
+    {
+      "kind": "recap",
+      "lang": "ja",
+      "of": "outro",
+      "heading_en": "Japanese",
+      "heading_ja": "日本語",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "ja": "以上、Commute Newsでした。良い週末とお正月をお過ごしください。いってらっしゃい！",
+          "en": "",
+          "lang": "ja",
+          "t": 1114.24
+        }
+      ],
+      "t": 1114.24
+    }
+  ],
+  "stories": [
+    {
+      "title_en": "US Agencies Warn AI Has Weakened Core Public-Key Cryptography",
+      "title_ja": "米政府機関、AIによる主要公開鍵暗号の脆弱性を警告",
+      "summary_ja": "米国のNSAやNISTなど5機関は、最先端AIがウェブや端末通信を守るP-256などの公開鍵暗号に弱点を発見したと警告しました。ChromeやFirefoxなどの主要ブラウザは2027年3月にP-256証明書の信頼を停止する方針を固め、耐量子暗号への早期移行を急いでいます。",
+      "why_ja": "行政システムや企業の通信インフラ全般の暗号見直しを迫る動きであり、自治体や通信事業者のセキュリティ計画の前倒しが必須となります。",
+      "section": "tech",
+      "topic_key": "ai-weakens-public-key-cryptography-nsa-warning",
+      "companies": [
+        "Google",
+        "Mozilla",
+        "Cloudflare"
+      ],
+      "sources": [
+        {
+          "publisher": "Tom's Hardware",
+          "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027"
+        },
+        {
+          "publisher": "The Register",
+          "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+          "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764"
+        },
+        {
+          "publisher": "Semafor",
+          "title": "US intel issues encryption warning",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUFNDWGJhTGZTaXBpZzJYaF82TGNuRVNJeGc5SG81YU9yN21SZTlZYUpNc0VuZWNjSjFkQ1EwSjdEdWxzUHZVQVZWREJVclE3RERHMmhjQmlVaFVFejNia0tJaG9ELVRabG5BZ2JiNjFINDlCNHk1SEp2a2RNMEcxblZySQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Meta, Google, and TikTok Lose Legal Challenge to California Child Safety Law",
+      "title_ja": "大手テック、カリフォルニア州の子ども安全規制差し止め請求で敗訴",
+      "summary_ja": "カリフォルニア州連邦地裁は、未成年者への依存的アルゴリズム配信や自動再生を禁じる州法AB 1709の差し止め請求を棄却しました。MetaやGoogleらは表現の自由を訴え控訴する構えですが、法律は2027年1月1日に発効しました。",
+      "why_ja": "大手SNSのアルゴリズム設計に対する州法レベルの規制が司法に認められた判例となり、国内外のデジタル空間における青少年保護政策に波及します。",
+      "section": "tech",
+      "topic_key": "california-child-social-media-law-injunction-denial",
+      "companies": [
+        "Meta",
+        "Google",
+        "TikTok"
+      ],
+      "sources": [
+        {
+          "publisher": "WSJ",
+          "title": "Meta, Google, TikTok Lose Bid to Block California’s Child Social-Media Law",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd2NkVnFrV0tnSG9jaTYyd04wWlFKWnpab2hacmRjNTlVUnJ0ZXJTOVZXS2N0WEczMUdBd3ItY09mM2xsa0xrSEwyd0RfRHAycHI2cC16YW52aFByWFRJQTFmYTM3VV9zQ1JDNXZBbWZ0aUNqeVhTdWl1ZUVmMG03a3NscGFrUnNpYlQ1dnZGSF9saHJnT3g1dFJKYm1QWE40WmcxNTBFM0M?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Samsung, imec, and ASML Unveil High-NA EUV Curved Interconnects",
+      "title_ja": "Samsung、imec、ASMLがHigh-NA EUVによる曲線配線技術を発表",
+      "summary_ja": "Samsung、imec、ASMLは、次世代High-NA EUV露光装置を用いて半導体の曲線金属配線を1回の露光で形成する技術を実証しました。直線のみに縛られた従来の配線に比べて抵抗を減らし、1ナノメートル級プロセスで約2.5％のクロック速度向上を達成しました。",
+      "why_ja": "微細化の限界に直面する半導体業界において、配線構造の革新による速度向上と消費電力抑制をもたらす重要な技術的突破口となります。",
+      "section": "tech",
+      "topic_key": "high-na-euv-curved-interconnects-samsung-asml",
+      "companies": [
+        "Samsung",
+        "ASML",
+        "imec",
+        "Arm"
+      ],
+      "sources": [
+        {
+          "publisher": "Tom's Hardware",
+          "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process"
+        }
+      ]
+    },
+    {
+      "title_en": "Judge Freezes Tax Exemption for Oracle's 43 Billion Dollar Michigan Campus",
+      "title_ja": "裁判所、Oracleの430億ドル規模データセンター優遇税制を凍結",
+      "summary_ja": "米ミシガン州の裁判官は、公聴会手続きに違反があったとする住民の提訴を受け、Oracleが建設を進める430億ドル規模のデータセンターに対する12年間の免税措置を一時差し止めました。同州では電力負荷や環境懸念から19以上の自治体が建設計画を一時凍結しています。",
+      "why_ja": "生成AIブームに伴う大規模データセンター建設が、自治体の優遇税制や地域コミュニティとの間で摩擦を起こしている実態を浮き彫りにしています。",
+      "section": "tech",
+      "topic_key": "oracle-michigan-data-center-tax-freeze",
+      "companies": [
+        "Oracle"
+      ],
+      "sources": [
+        {
+          "publisher": "Tom's Hardware",
+          "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted — Judge orders freeze just two days before it would have taken effect",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect"
+        }
+      ]
+    },
+    {
+      "title_en": "Anthropic Hit With Class Action Lawsuit Over Desktop Telemetry",
+      "title_ja": "Anthropic社、Claudeデスクトップ版の追跡コンポーネントで集団提訴",
+      "summary_ja": "Claudeの有料ユーザーらが、Anthropicが同意なくPC内部をスキャンする追跡ソフト「Umber Finch」を導入したとして連邦集団訴訟を起こしました。同社は不正検知テストとして導入後に削除したと説明していますが、平文データの外部送信なども問題視されています。",
+      "why_ja": "AIサービスの不正利用対策とエンドユーザーのプライバシー保護の境界線をめぐる法的主張として、AI開発企業全体のデータ管理姿勢が試されています。",
+      "section": "tech",
+      "topic_key": "anthropic-claude-desktop-telemetry",
+      "companies": [
+        "Anthropic",
+        "Sift"
+      ],
+      "sources": [
+        {
+          "publisher": "Tom's Hardware",
+          "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27"
+        },
+        {
+          "publisher": "Tom's Hardware",
+          "title": "Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"
+        }
+      ]
+    },
+    {
+      "title_en": "Data Breach at Baylor Scott & White Health Exposes Records of 8.8 Million",
+      "title_ja": "米Baylor Scott & White Healthで880万人のデータ侵害が発生",
+      "summary_ja": "テキサス州の大手医療法人Baylor Scott & White Healthで11月に発生した不正アクセスにより、約880万人の患者情報が侵害されたことが判明しました。氏名や連絡先のほか一部の社会保障番号が含まれますが、基幹カルテの流出や診療障害は回避されました。",
+      "why_ja": "公衆衛生および医療DXが進む中で、患者の個人情報を守る医療機関のサイバーセキュリティ基盤の強靭化が急務であることを示しています。",
+      "section": "health",
+      "topic_key": "baylor-scott-white-health-data-breach",
+      "companies": [
+        "Baylor Scott & White Health"
+      ],
+      "sources": [
+        {
+          "publisher": "KERA News Breakthroughs",
+          "title": "Baylor Scott and White Health data breach affects almost 8 million Texans",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY0hwd1FHWnNydEZ3SFA4akJoTloxVGVsZ09jWnJJRVNfQWdTelRwM0g2emljYVJIMzhtM2FzbUU0LTBRMmx3UTNXZFp1c2YxMDE0TUtQbmQ0MFE2S0RTZm1KVzFtU2I0cnN2NU1aMUVhVWdLNVR3Wm1BNDVLMWNyU0taM1JwZlNra3FtX2pqSXJXSzB1dVJ2RGF5ZHhoQmg0STF0VQ?oc=5"
+        },
+        {
+          "publisher": "The HIPAA Journal",
+          "title": "Baylor Scott & White Health Data Breach May Affect Almost 8.78M Individuals",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xM1dsVF8yMGtYamh6T2JfZEtmdHRlOVdqTkdvaFVzZ2FJa2F0NTRJZVA2a292RVdQUHMyTHJGZkJmam9oMlFrUlFGelBJM1pLTEcyS3RaU1Baa0xuc2JxMHFfUFl2SEU3M3RINjQxUmppRDJXN2c?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Trump Signs Legislation Banning Chinese Connected Vehicles Through 2042",
+      "title_ja": "トランプ米大統領、中国製コネクテッドカーを2042年まで禁止する法案に署名",
+      "summary_ja": "トランプ米大統領は、中国やロシアなどのコネクテッドカーおよび関連車載ソフトウェアの輸入・販売を2042年まで原則禁止する法案に署名しました。位置情報や車載センサーを通じた安全保障上の懸念を理由としており、中国側は通商の武器化だと強く反発しています。",
+      "why_ja": "米中デカップリングがハードウェアだけでなく車載ソフトウェアや通信網全体に波及し、世界の自動車サプライチェーン再編を加速させます。",
+      "section": "world",
+      "topic_key": "us-ban-chinese-connected-vehicles",
+      "companies": [
+        "General Motors",
+        "Ford",
+        "BYD",
+        "Geely"
+      ],
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
+          "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "AP News",
+          "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M0JQVjhJcE5sdEtrRmFQbnN6MXFEYWZya3l3aHk2eElhOFF6Yzc0QnYzam5GRDhZTlBVNDhmNElWdGdPNDJOZ2hhTWVjZzZScTJIV0QwWXNwb0M0ZU5sOV95THhMZThveElGOU9yVXpteXMxMA?oc=5"
+        }
+      ]
+    },
+    {
+      "title_en": "Oil Prices Spike as Trump Evaluates Action on Iran",
+      "title_ja": "米国のイラン攻撃検討報道で原油価格が急反発",
+      "summary_ja": "トランプ米大統領がホルムズ海峡での民間タンカー攻撃に対抗し、イランへの大規模攻撃を検討していると報じられ、ブレント原油は6％超上昇して90ドル台を付けました。イランは臨戦態勢にあると警告しており、中東の地政学リスクが年越しで再燃しています。",
+      "why_ja": "ホルムズ海峡の封鎖懸念は世界の原油・天然ガス輸送に直結し、エネルギー輸入国である日本にとってもインフレと物価動向に重大な影響を与えます。",
+      "section": "world",
+      "topic_key": "us-iran-tensions-oil-price-surge",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+          "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+        }
+      ]
+    },
+    {
+      "title_en": "Russia and Ukraine Exchange 700 Prisoners Amid Holiday Ceasefire",
+      "title_ja": "ロシアとウクライナ、年末年始の停戦下で700人の捕虜を交換",
+      "summary_ja": "ロシアとウクライナは48時間の年末年始停戦の初日に、双方合わせて700人の捕虜交換を完了しました。前線では散発的な停戦違反の非難合戦が続いていますが、米国やUAEが仲介に入り、12月以降で3,400人以上の兵士が祖国に帰還しています。",
+      "why_ja": "戦闘終結に向けた本格的な和平合意には遠いものの、限定的な人道的合意の継続が今後の外交的対話の糸口として注目されています。",
+      "section": "world",
+      "topic_key": "russia-ukraine-new-year-prisoner-swap",
+      "companies": [],
+      "sources": [
+        {
+          "publisher": "BBC News",
+          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+          "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss"
+        },
+        {
+          "publisher": "NPR",
+          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+          "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "public-key cryptography",
+      "meaning_ja": "公開鍵暗号",
+      "note_ja": "通信を暗号化するために公開鍵と秘密鍵のペアを用いる技術。",
+      "example_en": "They confirmed that frontier AI models discovered undisclosed weaknesses in basic public-key cryptography algorithms."
+    },
+    {
+      "term": "post-quantum cryptography",
+      "meaning_ja": "耐量子暗号（PQC）",
+      "note_ja": "量子コンピュータや高度なAIでも解読が極めて困難とされる次世代の暗号方式。",
+      "example_en": "Organizations must accelerate their move to post-quantum cryptography to prevent future attacks."
+    },
+    {
+      "term": "addictive feeds",
+      "meaning_ja": "依存性フィード、中毒性をもたらすおすすめ表示",
+      "note_ja": "ユーザーを長時間引きつけるために最適化されたアルゴリズムによる投稿一覧。",
+      "example_en": "It prohibits algorithmic addictive feeds and autoplay features for minors under age 16 without parental consent."
+    },
+    {
+      "term": "preliminary injunction",
+      "meaning_ja": "仮差止命令",
+      "note_ja": "裁判の判決が出る前に、回復不能な損害を防ぐために現状維持を命じる裁判所の決定。",
+      "example_en": "A federal judge in California denied preliminary injunction requests from Meta, Google, and TikTok."
+    },
+    {
+      "term": "interconnect",
+      "meaning_ja": "（半導体内部の）配線、相互接続",
+      "note_ja": "チップ内部のトランジスタ同士を繋ぎ、電気信号をやり取りする金属の微細配線。",
+      "example_en": "Engineers demonstrated curved metal interconnects inside advanced logic chips using High-NA EUV lithography."
+    },
+    {
+      "term": "clock frequency",
+      "meaning_ja": "クロック周波数、動作周波数",
+      "note_ja": "プロセッサが1秒間に処理サイクルを繰り返す回数。高いほどチップが高速に動作します。",
+      "example_en": "An imec design study showed an impressive 2.5 percent gain in clock frequency."
+    },
+    {
+      "term": "moratorium",
+      "meaning_ja": "一時停止、凍結措置",
+      "note_ja": "特定の活動や建設計画などを一定期間ストップすること。",
+      "example_en": "Local pushback has led at least 19 Michigan municipalities to introduce moratoriums on new data centers."
+    },
+    {
+      "term": "telemetry",
+      "meaning_ja": "遠隔測定、利用状況データの自動送信",
+      "note_ja": "ソフトウェアの挙動や不具合、端末環境の情報を開発元に自動送信する仕組み。",
+      "example_en": "The lawsuit targets a hidden diagnostic tool that logged machine identifiers and session telemetry."
+    },
+    {
+      "term": "data breach",
+      "meaning_ja": "データ侵害、情報流出",
+      "note_ja": "不正アクセスなどによって機密情報や個人データが外部に漏洩すること。",
+      "example_en": "Texas healthcare provider Baylor Scott and White Health reported a major cybersecurity breach affecting nearly 8.8 million patients."
+    },
+    {
+      "term": "connected vehicle",
+      "meaning_ja": "コネクテッドカー、通信接続車両",
+      "note_ja": "常時インターネット接続により、ナビや遠隔診断、運転支援などを行う自動車。",
+      "example_en": "The law imposes a comprehensive ban on connected vehicles and automotive software from foreign adversaries."
+    },
+    {
+      "term": "locked and loaded",
+      "meaning_ja": "臨戦態勢にある、準備万端である",
+      "note_ja": "弾薬を装填して即座に撃てる状態から転じて、戦闘や対決への準備が完了していることを示す表現。",
+      "example_en": "Iranian Foreign Minister Abbas Araghchi declared that Iranian armed forces are locked and loaded."
+    },
+    {
+      "term": "ceasefire",
+      "meaning_ja": "停戦、休戦",
+      "note_ja": "交戦国同士が一時的に武力行使を停止する取り決め。",
+      "example_en": "Russia and Ukraine exchanged 700 prisoners of war on Thursday under a temporary 48-hour holiday ceasefire."
+    }
+  ],
+  "phrase_of_the_day": {
+    "phrase": "in short",
+    "meaning_ja": "要するに、手短に言えば",
+    "example_en": "In short, we need to upgrade our system security today.",
+    "example_ja": "要するに、私たちは今日システムのセキュリティを更新しなければならない。"
+  }
+}
